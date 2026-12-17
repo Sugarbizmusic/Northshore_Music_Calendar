@@ -75,7 +75,7 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Sugar Business — no public show listings found (web search; frontstagefestivals artist page would not load; Viberate needs a paid subscription).
 - Walk That Walk — only past shows found (2023).
 - Skunk Sessions — found in The Rhumb Line's calendar.
-- Weekly update: rescan the venues into data/raw/, run scripts/build.py, commit the new shows.json.
+- Updates: see "How a scheduled run works" at the end of this file.
 
 ## Data fields and links (added 2026-12-17)
 - scripts/build.py holds each venue's town, region and schedule page. data/shows-full.json records carry town, band (headline act), band_url, band_link_kind (instagram, facebook or search), event_url (the show's own page when the venue has one) and venue_url (schedule page).
@@ -108,3 +108,49 @@ Method for band links (every scan, about 30 bands per scan, North Shore acts fir
 - Band page (#band-<slug of band field>): opened by tapping a band name. Buttons list that band, then up to 30 bands playing the same regions: tracked bands first, then same-town bands, then by show count. A button by the heading links to the band's Instagram or Facebook from band_links.json, or to a web search when the link isn't known yet.
 - "Show page" in a listing's details links to the event's own page when one exists.
 - Weekly rescans only rebuild shows.json, so these views stay as they are.
+
+## How a scheduled run works (from this repository alone)
+A run needs nothing outside this repository. Work in a fresh clone (or git pull origin main first), so you start from the latest files.
+
+1. Rescan every venue above with its read method (fetch or browser). For each venue, compare the site's upcoming shows with that venue's section in data/raw/ and update the section: add new shows, change moved or retitled ones, remove cancelled ones. Past dates may stay; scripts/build.py drops anything before today (America/New_York).
+2. Read the SOSS calendar in a browser (see Also) for Chianti and Longboards. Read The Rhumb Line's calendar in a browser (the address of its calendar is given in the run's own instructions, not here). Search Bandsintown for Drift, and check Decklyn's from spring on.
+3. Keep data/raw/raw9.txt (the band's own date list) as it is unless the band's own list changes.
+4. Tracked bands: search each tracked band (list above; the match words are TRACKS in scripts/build.py) for new public dates at venues not scanned here. A tracked band's show at a scanned venue is picked up automatically from the title.
+5. Band links: look up about 30 bands per run that still have a search link, North Shore acts first (run the snippet below to list them), using the method above. Add only links you are confident about to data/band_links.json, keyed by the exact band name the page shows. Note doubtful matches under "Band link notes" below instead.
+6. Run python3 scripts/build.py. It prints the show count, writes shows.json and data/shows-full.json, and stamps today's date.
+7. Push as described under "Pushing" below.
+
+Where each venue's shows live (one section per venue, header #key|source page):
+- raw1.txt: backbeat, thecut, grog, minglewood, taffeta
+- raw2.txt: mideast
+- raw3.txt: nbpt, obriens, plough, sally, pressroom
+- raw4.txt: stonechurch, soundcheck
+- raw5.txt: sanctuary
+- raw6.txt: haze
+- raw7.txt: rhumbline
+- raw8.txt: jimmys
+- raw9.txt: nbpt
+- raw10.txt: chianti, longboards
+- raw11.txt: beehive, capones, roadrunner, sinclair, brighton, mgm, wallysnh, blueocean
+- raw12.txt: deepcuts, faces, aeronaut, jungle, regattabar, scullers, burren, lizard, cantab, citywinery, lilypad, bebop, paradise, squareroot, wallyscafe
+A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: North Shore, Boston, NH, South Shore, MetroWest.
+
+Raw line format: date|time|title|price|url
+- date YYYY-MM-DD; time like 8:00 PM (blank if unknown); title as the venue lists it, headliner first; price as shown (blank if none); url = the show's own page (blank to use the venue page).
+- Leave out non-music events: trivia, karaoke, comedy, drag, theater, kids' shows, DJ and dance parties, open mics, recurring jams and sessions (keep named jazz nights at The Lilypad).
+
+List the bands that still need a link (run from the repository root):
+    python3 -c "import json,collections;d=json.load(open('data/shows-full.json'));c=collections.Counter(s['band'] for s in d['shows'] if s['band_link_kind']=='search' and s['region']=='North Shore');print('\n'.join(b for b,_ in c.most_common(40)))"
+
+## Band link notes (2026-12-17 scan)
+- Searched but not added (several acts share the name, or no clear New England page): Dave Sags Blues Party, Matt Rich, The Carnivals, The Bordellos, John Troy, Jim & Tonic, The Cormorants, Mostly Young, Dexter Handy Organ Trio, Eyehategod, HardTop Funk, Mojo Slim, The Better Things, Aruda Brothers, Allegra & the Daydreamers, Groove Therapy, Alex Anthony, Jetti Trio, Steve Dennis. Try them again with the town in the search.
+- Steve Trapper & Shira Moss: the duo's own page spells it Steve Tapper.
+- Zane Christopher and the Alchemists: linked to Zane Christopher's page; not confirmed it is the same act.
+
+## Pushing
+Repository: Sugarbizmusic/Northshore_Music_Calendar, branch main. The site is served by GitHub Pages.
+- Pull first: always start from a fresh clone or run git pull origin main before copying anything in.
+- Keep the CNAME file. GitHub Pages adds a file named CNAME at the root when a custom domain (a subdomain) is saved. Never delete, rename or edit it, and never replace the working tree with a copy that lacks it. Before committing, run git status; if CNAME shows as deleted or changed, run git checkout -- CNAME and check again.
+- Before committing, search the changed files for personal names and email addresses; this repository is public. Keep owner names, email addresses and private links out.
+- Commit with a message like "Update shows (scan YYYY-MM-DD)" and push. If the push is refused as out of date, pull with rebase and push again. Never force-push.
+- Check that the new commit is on main (git log origin/main -1 after a fetch).

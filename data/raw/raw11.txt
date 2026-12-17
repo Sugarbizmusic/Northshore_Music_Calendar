@@ -121,6 +121,7 @@
 2027-05-22|7:00 PM|Hudson Freeman||https://www.sinclaircambridge.com/events/detail/1677262
 2027-06-18|7:30 PM|Windhand||https://www.sinclaircambridge.com/events/detail/1722449
 2027-09-18|7:00 PM|Bon Entendeur||https://www.sinclaircambridge.com/events/detail/1738764
+2027-01-16||Neighbor||https://www.sinclaircambridge.com/events/all
 #brighton|https://ticketmaster.com/brighton-music-hall-presented-by-citizens-tickets-boston/venue/9089 (read 2026-12-17)
 2026-12-18|7:00 PM|Manic Focus||https://www.ticketmaster.com/event/01006545D7F64D76
 2026-12-30|7:00 PM|Pigeons Playing Ping Pong: NYE 2026||https://www.ticketmaster.com/event/010064F5E3C3C6AF

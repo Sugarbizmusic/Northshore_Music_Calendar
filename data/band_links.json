@@ -1,47 +1,26 @@
-{
- "Sugar Business": {
-  "url": "https://www.instagram.com/sugarbizmusic/",
-  "kind": "instagram"
- },
- "Walk That Walk": {
-  "url": "https://www.instagram.com/walkthatwalkblues/",
-  "kind": "instagram"
- },
- "Skunk Sessions": {
-  "url": "https://www.instagram.com/skunk.sessions/",
-  "kind": "instagram"
- },
- "Sans Souci": {
-  "url": "https://www.facebook.com/SansSouciJGB/",
-  "kind": "facebook",
-  "note": "NH Jerry Garcia Band tribute"
- },
- "Liz Frame and the Kickers": {
-  "url": "https://www.facebook.com/LizFrameandtheKickers/",
-  "kind": "facebook"
- },
- "Krewe de Groove": {
-  "url": "https://www.facebook.com/krewedegroove/",
-  "kind": "facebook",
-  "note": "a second page, krewedegrooveco, looks like another act"
- },
- "Henley Douglas Jr (HD RnB)": {
-  "url": "https://www.facebook.com/hdrnb/",
-  "kind": "facebook",
-  "note": "Also spelled Henly Douglas; HD RnB at The Grog is led by saxophonist Henley Douglas Jr"
- },
- "Space Moose": {
-  "url": "https://www.facebook.com/p/Space-Moose-61556827537755/",
-  "kind": "facebook"
- },
- "Funbucket": {
-  "url": "https://www.facebook.com/Funbucketband/",
-  "kind": "facebook",
-  "note": "IG funbucketkustoms is a different business"
- },
- "Dwayne Haggins": {
-  "url": "https://soundcloud.com/dhaggss",
-  "kind": "soundcloud",
-  "note": "Also spelled Dwayne Haskins; no IG or FB found, SoundCloud used"
- }
-}
+{"Sugar Business":{"url": "https://www.instagram.com/sugarbizmusic/", "kind": "instagram"},
+ "Walk That Walk":{"url": "https://www.instagram.com/walkthatwalkblues/", "kind": "instagram"},
+ "Skunk Sessions":{"url": "https://www.instagram.com/skunk.sessions/", "kind": "instagram"},
+ "Sans Souci":{"url": "https://www.facebook.com/SansSouciJGB/", "kind": "facebook", "note": "NH Jerry Garcia Band tribute"},
+ "Liz Frame and the Kickers":{"url": "https://www.facebook.com/LizFrameandtheKickers/", "kind": "facebook"},
+ "Krewe de Groove":{"url": "https://www.facebook.com/krewedegroove/", "kind": "facebook", "note": "a second page, krewedegrooveco, looks like another act"},
+ "Henley Douglas Jr (HD RnB)":{"url": "https://www.facebook.com/hdrnb/", "kind": "facebook", "note": "Also spelled Henly Douglas; HD RnB at The Grog is led by saxophonist Henley Douglas Jr"},
+ "Space Moose":{"url": "https://www.facebook.com/p/Space-Moose-61556827537755/", "kind": "facebook"},
+ "Funbucket":{"url": "https://www.facebook.com/Funbucketband/", "kind": "facebook", "note": "IG funbucketkustoms is a different business"},
+ "Dwayne Haggins":{"url": "https://soundcloud.com/dhaggss", "kind": "soundcloud", "note": "Also spelled Dwayne Haskins; no IG or FB found, SoundCloud used"},
+ "Orville Giddings":{"url": "https://www.facebook.com/p/Orville-Giddings-Band-100066648468580/", "kind": "facebook"},
+ "Orville Giddings Band":{"url": "https://www.facebook.com/p/Orville-Giddings-Band-100066648468580/", "kind": "facebook"},
+ "Orville Giddings & Allen Estes":{"url": "https://www.facebook.com/p/Orville-Giddings-Band-100066648468580/", "kind": "facebook"},
+ "Headlands":{"url": "https://www.facebook.com/theHeadlands/", "kind": "facebook"},
+ "Headlands Acoustic Trio":{"url": "https://www.facebook.com/theHeadlands/", "kind": "facebook"},
+ "Piebald":{"url": "https://www.facebook.com/piebaldmusic/", "kind": "facebook"},
+ "Grace Marshall & The Heartland Trio":{"url": "https://www.facebook.com/heartlandtriomusic/", "kind": "facebook"},
+ "BrassFed Nation's Holiday Bash":{"url": "https://www.instagram.com/brassfed_nation/", "kind": "instagram"},
+ "Los Sugar Kings perform Santana's Abraxas":{"url": "https://www.facebook.com/lossugarkings/", "kind": "facebook"},
+ "Spittin Vinnies":{"url": "https://www.instagram.com/spittinvinnies/", "kind": "instagram"},
+ "Two Towns Band":{"url": "https://www.facebook.com/TwoTownsBand/", "kind": "facebook"},
+ "AF2K":{"url": "https://www.instagram.com/af2ktribute/", "kind": "instagram"},
+ "A Farewell to Kings":{"url": "https://www.instagram.com/af2ktribute/", "kind": "instagram"},
+ "Steve Trapper & Shira Moss":{"url": "https://www.facebook.com/p/Steve-Tapper-and-Shira-Moss-Flute-and-Percussion-Duo-100087570474291/", "kind": "facebook", "note": "The venue spells it Trapper; the duo page says Steve Tapper"},
+ "Ian Coss Presents":{"url": "https://www.instagram.com/iancoss/", "kind": "instagram"},
+ "Zane Christopher and the Alchemists":{"url": "https://www.facebook.com/zanechristophermusic/", "kind": "facebook", "note": "Zane Christopher page; not confirmed it is the same act"}}

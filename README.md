@@ -16,8 +16,6 @@ Filter by region, venue, town or tracked band, search by band name, and tap a to
 
 ## Updating
 
-1. Rescan the venues listed in `SOURCES.md` into `data/raw/`.
-2. Run `python3 scripts/build.py`.
-3. Commit the new `shows.json` and `data/shows-full.json`.
+Every step of an update, including how to read each venue's site and how to push, is in `SOURCES.md` under "How a scheduled run works". In short: rescan into `data/raw/`, run `python3 scripts/build.py`, then pull, keep the `CNAME` file, commit and push.
 
 Prices and times can change, so check the venue's page before you go.

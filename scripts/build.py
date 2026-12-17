@@ -59,7 +59,10 @@ def tracked_band(t):
         if any(m in tl for m in ms): return b
     return None
 BL=json.load(open(os.path.join(DATA,'band_links.json')))
-SCAN='2026-12-17T14:00:00Z'
+import datetime, zoneinfo
+NOW=datetime.datetime.now(datetime.timezone.utc)
+SCAN=NOW.strftime('%Y-%m-%dT%H:%M:%SZ')
+TODAY=NOW.astimezone(zoneinfo.ZoneInfo('America/New_York')).strftime('%Y-%m-%d')  # drop shows before today
 def head(t):
     b=tracked_band(t)
     if b: return b
@@ -82,7 +85,7 @@ for f in sorted(glob.glob(os.path.join(DATA,'raw','raw*.txt'))):
         if line.startswith('#'):
             key,src=line[1:].split('|',1); continue
         d,t,title,price,url=line.split('|')
-        if d<'2026-12-17': continue
+        if d<TODAY: continue
         name,town,reg,sched=V[key]
         sid=hashlib.sha1(f'{key}|{d}|{t}|{title}'.encode()).hexdigest()[:12]
         if sid in seen: continue
