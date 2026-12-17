@@ -45,6 +45,8 @@ h2.town{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 [hidden]{display:none!important}
 .site{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:var(--sea);border-radius:18px;padding:8px 14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
 .heart:focus-visible{outline:2px solid var(--heart)}
+.mybtn{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--sea);background:var(--card);border:2px solid var(--sea);border-radius:18px;padding:0 14px;min-height:36px;cursor:pointer}
+.mybtn.in{color:#fff;background:var(--heart);border-color:var(--heart)}
 .savenote{font-size:13px;color:var(--mute);margin:4px 0 0}
 .bands{margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
 .bands p{margin:0 0 8px;font-size:14px;color:var(--mute)}
@@ -95,7 +97,7 @@ footer{color:var(--mute);font-size:13px;padding:0 16px 32px}
 <div id="list"></div>
 <button class="more" id="more" hidden>Show more dates</button>
 </div></main>
-<footer><div class="wrap">Tap the heart on a show to save it; tap it again to unsave. The Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. The band or venue page has a button to their Instagram, Facebook or website; for bands whose page isn't known yet it opens a web search. "Show page" opens the show's own page where the venue has one. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
+<footer><div class="wrap">Tap the heart on a show to save it; tap it again to unsave. The Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. A band's page also has an "Add to My Bands" button. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. The band or venue page has a button to their Instagram, Facebook or website; for bands whose page isn't known yet it opens a web search. "Show page" opens the show's own page where the venue has one. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -164,6 +166,7 @@ function chips(){
   if(r){const u=mode==='venue'?r[9]:r[11],kind=r[12];
    const lab=mode==='venue'?'View website':kind==='instagram'?'View Instagram':kind==='facebook'?'View Facebook':kind==='search'?'Search for their page':'View their page';
    if(/^https:\/\//.test(u))link=`<a class="site" href="${esc(u)}" target="_blank" rel="noopener">${lab}</a>`}
+  if(mode==='band')link+=myBtn(focus);
  }else{
   ch.innerHTML=REG.map(x=>`<button type="button" data-r="${x}" aria-pressed="${x===reg}">${x}</button>`).join('');
   ch.setAttribute('aria-label','Region');head=reg==='All'?'All regions':reg;
@@ -173,6 +176,16 @@ function chips(){
  $('venue').hidden=mode==='venue';
  bandPanel();
 }
+function myBtn(b){
+ const fixed=rows.some(r=>r[10]===b&&r[8]),added=EXTRA.some(x=>x.toLowerCase()===b.toLowerCase());
+ if(fixed)return `<span class="mybtn in" style="display:inline-flex;align-items:center">✓ In My Bands</span>`;
+ return added?`<button type="button" class="mybtn in" id="mytoggle" data-b="${esc(b)}" aria-pressed="true">✓ In My Bands · Remove</button>`:`<button type="button" class="mybtn" id="mytoggle" data-b="${esc(b)}" aria-pressed="false">+ Add to My Bands</button>`;
+}
+function refreshHead(){if(mode==='band'){chips();render();$('mytoggle')?.focus()}}
+$('townh').addEventListener('click',e=>{const b=e.target.closest('#mytoggle');if(!b)return;const n=b.dataset.b;
+ if(EXTRA.some(x=>x.toLowerCase()===n.toLowerCase())){EXTRA=EXTRA.filter(x=>x.toLowerCase()!==n.toLowerCase());keepBands();setBand(n,false)}
+ else{EXTRA=[...EXTRA,n];keepBands();setBand(n,true)}
+ refreshHead()});
 function bandPanel(){
  const el=$('bands'),on=!town&&!mode&&reg==='My bands';el.hidden=!on;if(!on)return;
  const fixed=BANDS.map(b=>`<span class="bt fixed">${esc(b[0])}</span>`).join('');
@@ -275,7 +288,7 @@ function toggleSave(k){
    const was=bconfirmed;
    EXTRA=snap.docs.map(d=>d.data().name).filter(x=>typeof x==='string');
    if(!was){bconfirmed=true;for(const [b,v] of bpend){if(v){if(!EXTRA.includes(b))EXTRA.push(b)}else EXTRA=EXTRA.filter(x=>x!==b);bwrite(b,v)}bpend.clear()}
-   keepBands();if(!adding)bandPanel();venues();render();
+   keepBands();if(mode==='band')chips();else if(!adding)bandPanel();venues();render();
   },()=>{});
   const timer=setTimeout(()=>{note.textContent='Saved shows from your other devices could not be loaded yet.'},10000);
   sdb.onSnapshot(snap=>{
