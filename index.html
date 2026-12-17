@@ -90,7 +90,7 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const REG=['All','My bands','Saved','North Shore','Boston','NH','South Shore','MetroWest'];
 const BANDS=[['Sugar Business',['sugar business']],['Walk That Walk',['walk that walk']],['Skunk Sessions',['skunk sessions']],['Sans Souci',['sans souci','san souci']],['Funk Jerry',['funk jerry']],['Liz Frame and the Kickers',['liz frame']],['Krewe de Groove',['krewe de groove']],['Henley Douglas Jr',['henley douglas','henly douglas','hd rnb','hdrnb']],['Space Moose',['space moose']],['Funbucket',['funbucket','fun bucket']],['Dwayne Haggins',['dwayne haggins','dwayne haskins']]];
-const GEO={Beverly:[42.558,-70.88],Salem:[42.519,-70.896],Gloucester:[42.616,-70.662],Newburyport:[42.812,-70.877],Lowell:[42.633,-71.316],Cambridge:[42.373,-71.11],Allston:[42.355,-71.132],Somerville:[42.388,-71.1],Portsmouth:[43.071,-70.763],Newmarket:[43.083,-70.935],Pembroke:[42.065,-70.809],Maynard:[42.433,-71.45],Worcester:[42.263,-71.802]};
+const GEO={Beverly:[42.558,-70.88],Salem:[42.519,-70.896],Gloucester:[42.616,-70.662],Newburyport:[42.812,-70.877],Lowell:[42.633,-71.316],Cambridge:[42.373,-71.11],Allston:[42.355,-71.132],Somerville:[42.388,-71.1],Portsmouth:[43.071,-70.763],Newmarket:[43.083,-70.935],Pembroke:[42.065,-70.809],Maynard:[42.433,-71.45],Worcester:[42.263,-71.802],Boston:[42.36,-71.059],Hampton:[42.938,-70.839],Salisbury:[42.842,-70.861],Peabody:[42.528,-70.929]};
 const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
 let rows=[],reg='All',ven='',q='',shown=40,town='';
 const st=(()=>{try{return JSON.parse(localStorage.getItem('nsmc')||'{}')}catch(e){return {}}})();

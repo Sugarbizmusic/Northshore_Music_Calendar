@@ -4,6 +4,9 @@ Read each page with a plain web fetch, and use a real browser where noted (some 
 Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, bingo, run club, closures).
 
 ## North Shore
+- Blue Ocean Music Hall, Salisbury (added 2026-12-17) — https://www.blueoceanhall.com/calendar/ — fetch; the last page (/calendar/page/5/ on 12/17) lists everything; long, read with offset. Skip comedy, hypnotist, drag and DJ nights.
+- Capone's, Peabody (added 2026-12-17) — https://caponesdining.com/events/calendar/ — BROWSER (the calendar loads by script). Ticket links go to capones.turntabletickets.com.
+- Dire Wolf Tavern, Salem (added 2026-12-17) — no own website found; seems to post shows only on social pages (sign-in needed). Nothing read.
 - Backbeat Brewing, Beverly — https://backbeatbrewing.com/events/ — fetch. Lists only a few days ahead (3 shows through 12/19).
 - The Cut, Gloucester — https://thecutlive.com/ — fetch.
 - The Deck, Salisbury — https://thedecksalisbury.com/music/ — closed for the season; nothing listed.
@@ -20,6 +23,12 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Alfalfa Farm Winery, Topsfield — own site failed to load; Facebook events need sign-in.
 
 ## Boston
+- The Beehive, Boston (South End) (added 2026-12-17) — https://www.beehiveboston.com/musiccalendar — fetch; no set times shown for most nights; press Load More for later weeks.
+- Wally's Cafe Jazz Club, Boston (added 2026-12-17) — https://wallyscafe.com/one-night/ — no dated listings or named acts, only the nightly jam and late set. Nothing added.
+- MGM Music Hall at Fenway, Boston (added 2026-12-17; asked for as "MGM Grand Boston") — own site not found, so read Ticketmaster venue page https://www.ticketmaster.com/mgm-music-hall-at-fenway-boletos-boston/venue/9407 — fetch, plus ?page=1, ?page=2 (page numbers start at 0). Skip comedy, MMA, talks and podcasts.
+- Roadrunner, Boston (Brighton) (added 2026-12-17) — https://www.roadrunnerboston.com/calendar — BROWSER (loads by script); tickets are AXS event pages; times are doors.
+- Brighton Music Hall, Allston (added 2026-12-17) — Ticketmaster venue page https://ticketmaster.com/brighton-music-hall-presented-by-citizens-tickets-boston/venue/9089 — fetch, plus ?page=1..3. Skip DJ nights (Emo Night, Gimme Gimme Disco, Broadway Rave).
+- The Sinclair, Cambridge (added 2026-12-17) — https://www.sinclaircambridge.com/events/all — fetch (full list); times are doors. Skip DJ and dance parties.
 - The Middle East, Cambridge — https://mideastclub.com/ — fetch, follow /page/N/ for all pages.
 - Notch Brewing (Salem & Brighton) — https://www.notchbrewing.com/events-our-tap-rooms — no live music, only run club/darts/markets.
 - O'Brien's Pub, Allston — https://obrienspubboston.com/ — fetch.
@@ -28,6 +37,8 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Sally O'Brien's, Somerville — https://www.sallyobriensbar.com/music/ — fetch (no per-show links).
 
 ## NH
+- Wally's, Hampton Beach (added 2026-12-17) — https://wallysnh.com/calendar/ — fetch; no set times shown.
+- Bernie's Beach Bar, Hampton Beach (added 2026-12-17) — no own site found; AXS venue page https://www.axs.com/venues/130936/bernie-s-beach-bar-hampton-tickets showed no upcoming shows (summer season). Check again in spring.
 - The Press Room, Portsmouth — https://www.pressroomnh.com/calendar — fetch; some shows only in Instagram promos.
 - The Stone Church, Newmarket — https://stonechurchrocks.com/newmarket-the-stone-church-music-club-events — fetch (long page, read with offset). Weekly series capped at about one month out.
 - Jimmy's Jazz & Blues Club, Portsmouth — https://jimmysoncongress.com/tickets/ — fetch.
