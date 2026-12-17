@@ -4,6 +4,10 @@ Read each page with a plain web fetch, and use a real browser where noted (some 
 Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, bingo, run club, closures).
 
 ## North Shore
+- Deep Cuts, Medford (added 2026-12-17; owner put it in North Shore) — https://bostonshows.org/venues/deep-cuts.html — fetch; tickets are DICE pages; times are doors.
+- Faces Brewing, Malden (added 2026-12-17; North Shore) — https://bostonshows.org/venues/faces-brewing.html — fetch; few shows listed.
+- Decklyn's, Gloucester (added 2026-12-17) — https://www.decklyns.com/music — fetch. Seasonal: the site said CLOSED FOR THE SEASON on 12/17 and its last show was Sept 27. Funbucket and Skunk Sessions played there in 2026, so check every scan from spring on.
+- Drift, Gloucester (3 Main St) (added 2026-12-17) — no website or schedule found; https://discovergloucester.com/directory/drift/ only says it has live music. Old shows were on Bandsintown and allevents. Search "Drift Gloucester" on Bandsintown each scan. Nothing added yet.
 - Blue Ocean Music Hall, Salisbury (added 2026-12-17) — https://www.blueoceanhall.com/calendar/ — fetch; the last page (/calendar/page/5/ on 12/17) lists everything; long, read with offset. Skip comedy, hypnotist, drag and DJ nights.
 - Capone's, Peabody (added 2026-12-17) — https://caponesdining.com/events/calendar/ — BROWSER (the calendar loads by script). Ticket links go to capones.turntabletickets.com.
 - Dire Wolf Tavern, Salem (added 2026-12-17) — no own website found; seems to post shows only on social pages (sign-in needed). Nothing read.
@@ -23,8 +27,20 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Alfalfa Farm Winery, Topsfield — own site failed to load; Facebook events need sign-in.
 
 ## Boston
+- Source for the Boston venues below: bostonshows.org venue pages (added 2026-12-17). Use it ONLY for the venues picked, not the whole site. Each page lists every upcoming show with time, price and a ticket link. Skip the recurring jams and sessions (Irish session, bluegrass/blues/jazz/R&B jams, Old Timey, Sunday Sessions, Jazz Night, Bluegrass and Gypsy Jazz brunches), DJ/Dancehall nights, kids' shows and songwriter nights.
+- Wally's Cafe Jazz Club, Boston (Roxbury) (updated 2026-12-17) — https://bostonshows.org/venues/wallys-cafe.html — fetch; nightly named bands, free, 21+.
+- The Burren, Somerville — https://bostonshows.org/venues/the-burren.html — main room (ticketed) and front room (free).
+- Aeronaut Brewing, Somerville — https://bostonshows.org/venues/aeronaut-brewing.html — free, 21+.
+- City Winery Boston (West End) — https://bostonshows.org/venues/city-winery.html — long list. 
+- Lizard Lounge, Cambridge — https://bostonshows.org/venues/lizard-lounge.html — the page shows no year; on 12/17 the stored copy was from 11/26, so check the weekday matches.
+- The Cantab Lounge, Cambridge — https://bostonshows.org/venues/the-cantab-lounge.html — tunehatch ticket links.
+- The Jungle, Somerville — https://bostonshows.org/venues/the-jungle.html
+- The Lilypad, Cambridge — https://bostonshows.org/venues/the-lilypad.html — weekly jazz nights (Elan Mehler, Jerry Bergonzi, The Fringe, Gill Aharon) are kept.
+- The Bebop, Boston (Fenway) — https://bostonshows.org/venues/the-bebop.html — mostly jams; keep only named acts.
+- Paradise Rock Club, Allston — https://bostonshows.org/venues/paradise-rock-club.html — no prices shown.
+- Regattabar, Cambridge — https://bostonshows.org/venues/regattabar.html
+- Scullers Jazz Club, Allston — https://bostonshows.org/venues/scullers-jazz-club.html
 - The Beehive, Boston (South End) (added 2026-12-17) — https://www.beehiveboston.com/musiccalendar — fetch; no set times shown for most nights; press Load More for later weeks.
-- Wally's Cafe Jazz Club, Boston (added 2026-12-17) — https://wallyscafe.com/one-night/ — no dated listings or named acts, only the nightly jam and late set. Nothing added.
 - MGM Music Hall at Fenway, Boston (added 2026-12-17; asked for as "MGM Grand Boston") — own site not found, so read Ticketmaster venue page https://www.ticketmaster.com/mgm-music-hall-at-fenway-boletos-boston/venue/9407 — fetch, plus ?page=1, ?page=2 (page numbers start at 0). Skip comedy, MMA, talks and podcasts.
 - Roadrunner, Boston (Brighton) (added 2026-12-17) — https://www.roadrunnerboston.com/calendar — BROWSER (loads by script); tickets are AXS event pages; times are doors.
 - Brighton Music Hall, Allston (added 2026-12-17) — Ticketmaster venue page https://ticketmaster.com/brighton-music-hall-presented-by-citizens-tickets-boston/venue/9089 — fetch, plus ?page=1..3. Skip DJ nights (Emo Night, Gimme Gimme Disco, Broadway Rave).
@@ -44,6 +60,7 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Jimmy's Jazz & Blues Club, Portsmouth — https://jimmysoncongress.com/tickets/ — fetch.
 
 ## South Shore
+- The Square Root, Roslindale (added 2026-12-17; owner put it in South Shore) — https://bostonshows.org/venues/square-root.html — no prices shown. Skip the Old Time Players session and Song Party.
 - Soundcheck Studios, Pembroke — https://www.soundcheck-studios.com/shows — fetch (no times shown).
 
 ## MetroWest
@@ -51,6 +68,7 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - Electric Haze, Worcester — https://www.thehaze.com/calendar/ — browser; wait for the widget, press Load More until it stops.
 
 ## Also
+- bostonshows.org (added 2026-12-17) — listings for most Boston clubs. Only the venues picked are scanned (see Boston section).
 - SOSS calendar — https://www.sossrecords.com/sosscal/ — READ IN THE BROWSER, not with a fetch. The list loads by script after the page opens ("Loading concert data..." until then), so a plain fetch sees no shows. Wait for that text to go, then read every entry (date, start time, title, venue link, Event Info link). On 2026-12-17 it listed 17 shows at Chianti Bar & Lounge (Beverly), Longboards (Salem) and The Cut (Gloucester). Saved in raw10.txt under keys chianti and longboards; The Cut entries are skipped because The Cut's own site is scanned. Its venue filter lists every venue it covers, so add a key in build.py if a new one appears.
 
 ## Tracked bands
