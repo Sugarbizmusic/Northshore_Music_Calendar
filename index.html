@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>North Shore Music Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--heart:light-dark(#1f8a4c,#4cd987);--bg:light-dark(#f4efe6,#0d1b26);--card:light-dark(#fffdf8,#132634);--ink:light-dark(#14212b,#eef2f0);--mute:light-dark(#5a6670,#9fb1ba);--sea:light-dark(#0f5e66,#5cc2bd);--buoy:#ff5a1f;--line:light-dark(#ddd3c3,#233b4b);--hero:#0d1b26}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--hero);color:#eef2f0;padding:28px 16px 22px;position:relative;overflow:hidden}
+header svg{position:absolute;right:-20px;bottom:-10px;width:min(55%,460px);opacity:.9}
+.wrap{max-width:1000px;margin:0 auto;position:relative}
+h1{font:clamp(32px,7vw,52px)/1.05 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;max-width:12ch}
+.sub{color:#b9cad1;margin:0;font-size:15px}
+.sub b{color:#fff}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.top{display:flex;gap:8px;align-items:flex-start}
+.back{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:var(--ink);color:var(--bg);font:700 15px Archivo,sans-serif;cursor:pointer}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;flex:1}
+.chips button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.chips small{font-weight:400;opacity:.75;margin-left:4px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
+select,input{width:100%;min-height:44px;font:16px Archivo,sans-serif;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--buoy);outline-offset:2px}
+main{padding:0 16px 48px}
+h2.town{font:28px/1.1 "Archivo Black",sans-serif;margin:20px 0 0}
+h3{font:18px/1.2 "Archivo Black",sans-serif;margin:26px 0 6px;color:var(--sea)}
+.show{display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0}
+.show.t{border:2px solid var(--buoy)}
+.show{position:relative}.show .acts{padding-right:40px}
+.show.s{border:2px solid var(--heart)}
+.show.t.s{border:2px solid var(--buoy);box-shadow:inset 0 0 0 2px var(--heart)}
+.heart{position:absolute;top:6px;right:6px;width:40px;height:40px;min-width:40px;flex:none;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:var(--mute);border-radius:20px;padding:0}
+.heart svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.heart[aria-pressed=true]{color:var(--heart)}.heart[aria-pressed=true] svg{fill:var(--heart)}
+.tag.sv{background:var(--heart);color:light-dark(#fff,#062814)}
+.blink,.vlink{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-decoration-color:var(--sea);text-underline-offset:3px;cursor:pointer;text-align:left}
+.vlink{color:var(--ink);font-weight:600}.vname{color:var(--ink);font-weight:600}
+h2.town{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+[hidden]{display:none!important}
+.site{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:var(--sea);border-radius:18px;padding:8px 14px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.heart:focus-visible{outline:2px solid var(--heart)}
+.savenote{font-size:13px;color:var(--mute);margin:4px 0 0}
+.time{font-weight:700;color:var(--mute);font-size:15px}
+.acts{display:grid;gap:4px}
+.title{font-weight:700;font-size:17px;line-height:1.3}
+.title a{color:inherit;text-decoration-color:var(--sea);text-underline-offset:3px}
+.title .rest{font-weight:600}
+.title .at{font-weight:600;color:var(--mute);font-size:14px;margin-right:6px}
+.hint{font-size:12px;font-weight:600;color:var(--mute);margin-left:5px}
+.meta{grid-column:2;color:var(--mute);font-size:14px}
+.meta a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.tlink{background:none;border:0;padding:0;font:inherit;color:var(--sea);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.tag{display:inline-block;background:var(--buoy);color:#1a0d06;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.count{color:var(--mute);font-size:14px;margin:14px 0 0}
+.more{display:block;margin:18px auto;min-height:44px;padding:0 22px;border-radius:22px;border:0;background:var(--sea);color:#fff;font:700 16px Archivo,sans-serif;cursor:pointer}
+footer{color:var(--mute);font-size:13px;padding:0 16px 32px}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}.show{grid-template-columns:64px minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>North Shore Music Calendar</h1>
+<p class="sub" id="upd">Loading shows…</p>
+</div>
+<svg viewBox="0 0 400 160" aria-hidden="true"><path d="M0 120 Q50 105 100 120 T200 120 T300 120 T400 120 V160 H0Z" fill="#14384a"/><path d="M0 135 Q50 122 100 135 T200 135 T300 135 T400 135 V160 H0Z" fill="#1d4c5f"/><rect x="250" y="40" width="16" height="78" fill="#eef2f0"/><rect x="250" y="62" width="16" height="12" fill="#ff5a1f"/><rect x="250" y="88" width="16" height="12" fill="#ff5a1f"/><path d="M246 40 h24 l-12 -14z" fill="#ff5a1f"/><path d="M266 34 L400 0 V36Z" fill="#f7e9a0" opacity=".25"/><circle cx="80" cy="30" r="2" fill="#fff"/><circle cx="140" cy="18" r="1.5" fill="#fff"/><circle cx="190" cy="44" r="1.5" fill="#fff"/><circle cx="340" cy="60" r="2" fill="#fff"/></svg>
+</header>
+<div class="bar"><div class="wrap">
+<div class="top"><button type="button" class="back" id="back" hidden>← Back</button><div class="chips" id="chips" role="group" aria-label="Filter"></div></div>
+<div class="row2">
+<select id="venue" aria-label="Venue"></select>
+<input id="q" type="search" placeholder="Search bands" aria-label="Search bands">
+</div>
+</div></div>
+<main><div class="wrap">
+<h2 class="town" id="townh" hidden></h2>
+<p class="count" id="count"></p><p class="savenote" id="savenote"></p>
+<div id="list"></div>
+<button class="more" id="more" hidden>Show more dates</button>
+</div></main>
+<footer><div class="wrap">Tap the heart on a show to save it; tap it again to unsave. The Saved button lists your saved shows. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. The band or venue page has a button to their Instagram, Facebook or website; for bands whose page isn't known yet it opens a web search. "Show page" opens the show's own page where the venue has one. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const REG=['All','My bands','Saved','North Shore','Boston','NH','South Shore','MetroWest'];
+const BANDS=[['Sugar Business',['sugar business']],['Walk That Walk',['walk that walk']],['Skunk Sessions',['skunk sessions']],['Sans Souci',['sans souci','san souci']],['Funk Jerry',['funk jerry']],['Liz Frame and the Kickers',['liz frame']],['Krewe de Groove',['krewe de groove']],['Henley Douglas Jr',['henley douglas','henly douglas','hd rnb','hdrnb']],['Space Moose',['space moose']],['Funbucket',['funbucket','fun bucket']],['Dwayne Haggins',['dwayne haggins','dwayne haskins']]];
+const GEO={Beverly:[42.558,-70.88],Salem:[42.519,-70.896],Gloucester:[42.616,-70.662],Newburyport:[42.812,-70.877],Lowell:[42.633,-71.316],Cambridge:[42.373,-71.11],Allston:[42.355,-71.132],Somerville:[42.388,-71.1],Portsmouth:[43.071,-70.763],Newmarket:[43.083,-70.935],Pembroke:[42.065,-70.809],Maynard:[42.433,-71.45],Worcester:[42.263,-71.802]};
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+let rows=[],reg='All',ven='',q='',shown=40,town='';
+const st=(()=>{try{return JSON.parse(localStorage.getItem('nsmc')||'{}')}catch(e){return {}}})();
+reg=st.reg||'All';ven=st.ven||'';
+let SAVED=new Set((()=>{try{return JSON.parse(localStorage.getItem('nsmc-saved')||'[]')}catch(e){return []}})());
+let sdb=null,sconfirmed=false;const spend=new Map();
+const skey=r=>r[0]+'_'+slug(r[2]);
+const keepLocal=()=>{try{localStorage.setItem('nsmc-saved',JSON.stringify([...SAVED]))}catch(e){}};
+const save=()=>{try{localStorage.setItem('nsmc',JSON.stringify({reg,ven}))}catch(e){}};
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const t=new Date();const today=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`;
+const dayLabel=s=>pd(s).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:pd(s).getFullYear()!==t.getFullYear()?'numeric':undefined});
+const tk=x=>{const m=/(\d+):(\d+)\s*(AM|PM)/i.exec(x||'');return m?(m[1]%12+(/p/i.test(m[3])?12:0))*60+ +m[2]:9999};
+let mode='',focus='';
+const inReg=r=>town?r[3]===town:mode==='venue'?r[2]===focus:mode==='band'?r[10]===focus:reg==='All'||(reg==='My bands'?r[8]:reg==='Saved'?SAVED.has(skey(r)):r[4]===reg);
+const dist=(a,b)=>{const p=GEO[a],q=GEO[b];return p&&q?Math.hypot(p[0]-q[0],(p[1]-q[1])*.74):99};
+const HEART='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>';
+function act(r,multi,saved){
+ const b=r[10],st=r[5].toLowerCase().startsWith(b.toLowerCase()),rest=st?r[5].slice(b.length):'';
+ const name=`<button type="button" class="blink" data-band="${esc(b)}">${esc(st?r[5].slice(0,b.length):b)}</button>`;
+ const body=st?name+`<span class="rest">${esc(rest)}</span>`:`${esc(r[5])} · ${name}`;
+ return `<div class="title">${multi&&r[1]?`<span class="at">${esc(r[1])}</span>`:''}${body}${r[8]?'<span class="tag">Your band</span>':''}${saved?'<span class="tag sv">Saved</span>':''}</div>`;
+}
+function card(g){
+ const f=g[0],ev=g.find(r=>r[7]);
+ const showReg=!town&&!mode&&(reg==='All'||reg==='My bands'||reg==='Saved');
+ const prices=[...new Set(g.map(r=>r[6]).filter(Boolean))].join(' / ');
+ const k=skey(f),on=SAVED.has(k);
+ const vbtn=mode==='venue'?`<span class="vname">${esc(f[2])}</span>`:`<button type="button" class="vlink" data-venue="${esc(f[2])}">${esc(f[2])}</button>`;
+ return `<div class="show${g.some(r=>r[8])?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(f[2])} on ${esc(f[0])}">${HEART}</button><div class="time">${esc(f[1]||'Time TBA')}</div><div class="acts">${g.map((r,i)=>act(r,g.length>1,on&&i===0)).join('')}</div><div class="meta">${vbtn}, <button type="button" class="tlink" data-town="${esc(f[3])}">${esc(f[3])}</button>${showReg?' · '+esc(f[4]):''}${prices?' · '+esc(prices):''}${ev?` · <a href="${esc(ev[7])}" target="_blank" rel="noopener">Show page</a>`:''}</div></div>`;
+}
+const vtown=v=>(rows.find(r=>r[2]===v)||[])[3];
+function focusChips(){
+ const up=rows.filter(r=>r[0]>=today);
+ if(mode==='venue'){
+  const t0=vtown(focus);
+  const vs=[...new Set(up.map(r=>r[2]))].filter(v=>v!==focus).sort((a,b)=>dist(t0,vtown(a))-dist(t0,vtown(b))||a.localeCompare(b));
+  return [focus,...vs].map(x=>`<button type="button" data-v="${esc(x)}" aria-pressed="${x===focus}">${esc(x)}</button>`).join('');
+ }
+ const mine=up.filter(r=>r[10]===focus),regs=new Set(mine.map(r=>r[4])),towns=new Set(mine.map(r=>r[3]));
+ const sc={};
+ for(const r of up){if(r[10]===focus||!regs.has(r[4]))continue;const o=sc[r[10]]||(sc[r[10]]={n:0,t:0,b:r[8]});o.n++;if(towns.has(r[3]))o.t=1}
+ const bs=Object.keys(sc).sort((a,b)=>(sc[b].b-sc[a].b)||(sc[b].t-sc[a].t)||(sc[b].n-sc[a].n)||a.localeCompare(b)).slice(0,30);
+ return [focus,...bs].map(x=>`<button type="button" data-b="${esc(x)}" aria-pressed="${x===focus}">${esc(x)}</button>`).join('');
+}
+function chips(){
+ const ch=$('chips');let head='',link='';
+ if(town){
+  const others=Object.keys(GEO).filter(x=>x!==town&&rows.some(r=>r[3]===x)).sort((a,b)=>dist(town,a)-dist(town,b));
+  ch.innerHTML=[town,...others].map(x=>`<button type="button" data-t="${esc(x)}" aria-pressed="${x===town}">${esc(x)}</button>`).join('');
+  ch.setAttribute('aria-label','Town');head=town;
+ }else if(mode){
+  ch.innerHTML=focusChips();ch.setAttribute('aria-label',mode==='venue'?'Venue':'Band');head=focus;
+  const r=rows.find(x=>mode==='venue'?x[2]===focus:x[10]===focus);
+  if(r){const u=mode==='venue'?r[9]:r[11],kind=r[12];
+   const lab=mode==='venue'?'View website':kind==='instagram'?'View Instagram':kind==='facebook'?'View Facebook':kind==='search'?'Search for their page':'View their page';
+   if(/^https:\/\//.test(u))link=`<a class="site" href="${esc(u)}" target="_blank" rel="noopener">${lab}</a>`}
+ }else{
+  ch.innerHTML=REG.map(x=>`<button type="button" data-r="${x}" aria-pressed="${x===reg}">${x}</button>`).join('');
+  ch.setAttribute('aria-label','Region');
+ }
+ ch.scrollLeft=0;$('back').hidden=!(town||mode);
+ $('townh').hidden=!head;$('townh').innerHTML=head?`<span>${esc(head)}</span>${link}`:'';
+ $('venue').hidden=mode==='venue';
+}
+function venues(){const vs=[...new Set(rows.filter(inReg).map(r=>r[2]))].sort();if(ven&&!vs.includes(ven))ven='';$('venue').innerHTML=`<option value="">All venues</option>`+vs.map(v=>`<option${v===ven?' selected':''}>${esc(v)}</option>`).join('')}
+function render(){
+ const up=rows.filter(r=>r[0]>=today);
+ const f=up.filter(r=>inReg(r)&&(!ven||r[2]===ven)&&(!q||(r[5]+' '+r[2]).toLowerCase().includes(q)));
+ const groups=[],idx={};
+ for(const r of f){const k=r[0]+'|'+r[2];if(!(k in idx)){idx[k]=groups.length;groups.push([])}groups[idx[k]].push(r)}
+ groups.forEach(g=>g.sort((a,b)=>tk(a[1])-tk(b[1])));
+ groups.sort((a,b)=>a[0][0]<b[0][0]?-1:a[0][0]>b[0][0]?1:tk(a[0][1])-tk(b[0][1]));
+ const miss=!town&&!mode&&reg==='My bands'?BANDS.filter(([b,ms])=>!up.some(r=>r[8]&&ms.some(m=>r[5].toLowerCase().includes(m)))).map(b=>b[0]):[];
+ const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg!=='All'?' in '+reg:'';
+ $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
+ let html='',last='';
+ for(const g of groups.slice(0,shown)){if(g[0][0]!==last){html+=`<h3>${dayLabel(g[0][0])}</h3>`;last=g[0][0]}html+=card(g)}
+ $('list').innerHTML=html||'<p>No shows match these filters.</p>';
+ $('more').hidden=groups.length<=shown;
+}
+function route(){
+ const h=location.hash.slice(1);
+ town='';mode='';focus='';
+ if(h.startsWith('town-'))town=Object.keys(GEO).find(x=>'town-'+slug(x)===h)||'';
+ else if(h.startsWith('venue-')){focus=[...new Set(rows.map(r=>r[2]))].find(v=>'venue-'+slug(v)===h)||'';if(focus)mode='venue'}
+ else if(h.startsWith('band-')){focus=[...new Set(rows.map(r=>r[10]))].find(v=>'band-'+slug(v)===h)||'';if(focus)mode='band'}
+ ven='';if(!town&&!mode)ven=st.ven||'';
+ shown=40;chips();venues();render();
+}
+const go=(k,x)=>{location.hash=k+'-'+slug(x);window.scrollTo(0,0)};
+const goTown=x=>go('town',x);
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.t){goTown(b.dataset.t);return}
+ if(b.dataset.v){go('venue',b.dataset.v);return}
+ if(b.dataset.b){go('band',b.dataset.b);return}
+ reg=b.dataset.r;shown=40;save();chips();venues();render()});
+$('back').addEventListener('click',()=>{history.replaceState(null,'',location.pathname+location.search);route()});
+$('list').addEventListener('click',e=>{const h=e.target.closest('.heart');if(h){toggleSave(h.dataset.k);return}
+ const t=e.target.closest('.tlink');if(t){goTown(t.dataset.town);return}
+ const v=e.target.closest('.vlink');if(v){go('venue',v.dataset.venue);return}
+ const b=e.target.closest('.blink');if(b)go('band',b.dataset.band)});
+function paintSaved(){
+ const k=document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('heart')?document.activeElement.dataset.k:null;
+ render();
+ if(k){const el=[...document.querySelectorAll('.heart')].find(x=>x.dataset.k===k);if(el)el.focus()}
+}
+const swriting=new Set();
+async function swrite(k){
+ if(!sdb||swriting.has(k))return;swriting.add(k);
+ try{for(;;){const want=SAVED.has(k);const ref=sdb.doc(k);
+  if(want)await ref.set({key:k,saved_at:new Date().toISOString()});else await ref.delete();
+  if(SAVED.has(k)===want)break}}
+ catch(e){$('savenote').textContent='Your saves could not be stored online just now, so they are kept on this device for now.'}
+ finally{swriting.delete(k)}
+}
+function toggleSave(k){
+ if(SAVED.has(k))SAVED.delete(k);else SAVED.add(k);
+ keepLocal();paintSaved();
+ if(sconfirmed)swrite(k);else spend.set(k,SAVED.has(k));
+}
+(async()=>{
+ const note=$('savenote');
+ try{
+  const C=self.claude;if(!C?.use){note.textContent='Saved shows are kept on this device only.';return}
+  const [db,user]=await Promise.all([C.use('db'),C.use('user')]);
+  const id=db&&user?await user.id():null;
+  if(!db||!id){note.textContent='Saved shows are kept on this device only.';return}
+  sdb=db.collection('data/users/'+id);
+  const timer=setTimeout(()=>{note.textContent='Saved shows from your other devices could not be loaded yet.'},10000);
+  sdb.onSnapshot(snap=>{
+   if(snap.metadata.fromCache&&!sconfirmed)return;
+   clearTimeout(timer);note.textContent='';
+   const was=sconfirmed;
+   SAVED=new Set(snap.docs.map(d=>d.id));
+   if(!was){sconfirmed=true;for(const [k,v] of spend){if(v)SAVED.add(k);else SAVED.delete(k);swrite(k)}spend.clear()}
+   keepLocal();paintSaved();
+  },()=>{clearTimeout(timer);note.textContent='Saved shows are kept on this device only.'});
+ }catch(e){note.textContent='Saved shows are kept on this device only.'}
+})();
+$('venue').addEventListener('change',e=>{ven=e.target.value;shown=40;if(!town){st.ven=ven;save()}render()});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();shown=40;render()});
+$('more').addEventListener('click',()=>{shown+=60;render()});
+addEventListener('hashchange',route);
+fetch('shows.json').then(r=>r.json()).then(d=>{rows=d.rows;
+ const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+ $('upd').innerHTML=`Last updated <b>${esc(u)}</b> · ${new Set(rows.map(r=>r[2])).size} venues`;
+ route()}).catch(()=>{$('upd').textContent='The show list could not load. Try reloading the page.'});
+}
+</script>
+
+</body>
+</html>

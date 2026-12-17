@@ -1,0 +1,75 @@
+#backbeat|https://backbeatbrewing.com/events/
+2026-12-17|7:00 PM|Irish Session||
+2026-12-18|7:00 PM|Dexter Handy Organ Trio||
+2026-12-19|4:00 PM|Jazz Jam (4–8 PM)||
+#thecut|https://thecutlive.com/
+2026-12-18|8:00 PM (doors 7)|BrassFed Nation's Holiday Bash w/ Jacyn Tremblay, Alessandro Schoc, Rhiannon Hurst|GA $26.45|https://thecutlive.com/pages/events/brass-fed-nations-holiday-bash
+2026-12-19|8:00 PM (doors 7)|Zane Christopher and the Alchemists|GA $27|https://thecutlive.com/pages/events/zane-christopher-and-the-alchemists
+2026-12-31|9:00 PM (doors 8:30)|Dead to the Core NYE Show|GA $22|https://thecutlive.com/pages/events/dead-to-the-core-nye-show
+2027-01-02|5:00 PM (doors 4:30)|Battle of The Bands - Gloucester Alumni|GA $27|https://thecutlive.com/pages/events/battle-of-the-bands-gloucester-alumni
+2027-01-08|8:00 PM (doors 7:30)|WhiskeyTalk|Free|https://thecutlive.com/pages/events/whiskey-talk-free-show-at-the-cut
+2027-01-09|8:00 PM (doors 7)|Legend of Ozzy|GA $25|https://thecutlive.com/pages/events/legend-of-ozzy
+2027-01-15|8:00 PM (doors 7)|Live Band Karaoke with Groove Therapy|$10 at door|https://thecutlive.com/pages/events/live-band-karaoke-with-groove-therapy-hosted-by-dj-lou
+2027-01-16|8:00 PM (doors 7)|The Beautiful Losers: Bob Seger tribute|GA $34|https://thecutlive.com/pages/events/the-beautiful-losers-a-tribute-to-bob-seger-the-silver-bullet-band-1
+2027-01-19|8:00 PM (doors 7)|Albert Lee w/ The Cryers (16+)|GA $40|https://thecutlive.com/pages/events/albert-lee
+2027-01-22|8:00 PM (doors 7)|John Jerome and his Island Cowboy Band - Record Release|GA $27|https://thecutlive.com/pages/events/john-jerome-and-his-island-cowboy-band-record-release-bash
+2027-01-23|8:00 PM (doors 7)|Groove Party 2027 w/ Big Ol' Dirty Bucket & The Crab Elastic|Free|https://thecutlive.com/pages/events/groove-party-2027-with-big-ol-dirty-bucket-the-crab-elastic
+2027-01-30|8:00 PM (doors 7)|Will Evans w/ Steve Rondo|GA $27|https://thecutlive.com/pages/events/will-evans
+2027-02-06|8:00 PM (doors 7)|Jambalaya Horns Mardi Gras Party|GA $27|https://thecutlive.com/pages/events/jambalaya-horns-mardi-gras-party
+2027-02-11|7:30 PM (doors 7)|Share the Love with Reve Elegant|GA $27|https://thecutlive.com/pages/events/share-the-love-with-reve-elegant
+2027-02-12|8:00 PM (doors 7)|Gabe Dixon|GA $31.45|https://thecutlive.com/pages/events/gabe-dixon
+2027-02-13|8:00 PM (doors 7)|Herland Brothers - Yacht Rock|GA $27|https://thecutlive.com/pages/events/herland-brothers-yacht-rock
+2027-02-19|8:00 PM (doors 7)|Dueling Pianos - Winter Show|GA $22|https://thecutlive.com/pages/events/dueling-pianos-winter27-show
+2027-02-20|8:00 PM (doors 7)|Altan (16+)|GA $34|https://thecutlive.com/pages/events/altan-at-the-cut
+2027-02-26|8:00 PM (doors 7)|No Static - Steely Dan tribute (Aja 50th)|GA $39|https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-dan-ajas-50th-anniversary
+2027-02-27|8:00 PM (doors 7)|Rhythm of the Saints - Paul Simon tribute (16+)|GA $27|https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-tribute
+2027-03-13|8:00 PM (doors 7)|Neon 90's|GA $22|https://thecutlive.com/pages/events/neon-90-s-1
+2027-03-14|7:30 PM (doors 7)|Story Songs of the 70's with Tom DiMenna|GA $27|https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom-di-menna
+2027-03-17|7:30 PM (doors 6:30)|Texas Flood - Stevie Ray Vaughan tribute|GA $35|https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-ray-vaughan
+2027-04-03|8:00 PM (doors 7)|The Clements Brothers 2027 Show|GA $27|https://thecutlive.com/pages/events/the-clements-brothers-2027-show
+2027-04-18|8:00 PM (doors 7)|Etana|GA $35|https://thecutlive.com/pages/events/etana
+2027-05-19|8:00 PM (doors 7)|Journeyman: 50 Years of Slowhand (Eric Clapton tribute)|GA $35|https://thecutlive.com/pages/events/journeyman-presents-50-years-of-slowhand
+2027-07-17|8:00 PM (doors 7)|Western Standard Time Ska Orchestra & The Dubtone Orchestra|GA $32|https://thecutlive.com/pages/events/the-dubtone-orchestra-and-western-standard-time-ska-orchestra
+#grog|https://www.eventbrite.com/o/the-grog-restaurant-120196358831
+2026-12-18|7:00 PM|Grace Marshall & The Heartland Trio||https://www.eventbrite.com/e/grace-marshall-the-heartland-trio-tickets-1998504914999
+2026-12-19|7:00 PM|Steve Dennis||https://www.eventbrite.com/e/steve-dennis-tickets-1998509121581
+2026-12-26|7:00 PM|Jetti Trio (Ugly Sweater Party)||https://www.eventbrite.com/e/jetti-trio-ugly-sweater-party-tickets-1998509454577
+2027-01-01|7:00 PM|James Stark||https://www.eventbrite.com/e/james-stark-tickets-2005173440739
+2027-01-02|7:00 PM|Jump Street||https://www.eventbrite.com/e/jump-street-tickets-2005408088577
+2027-01-08|7:00 PM|Bonus CAT||https://www.eventbrite.com/e/bonus-cat-tickets-2005408430600
+2027-01-09|7:00 PM|Red Tail Hawk||https://www.eventbrite.com/e/red-tail-hawk-tickets-2005415185805
+2027-01-15|7:00 PM|Dead to the Core||https://www.eventbrite.com/e/dead-to-the-core-tickets-2005415702350
+2027-01-16|7:00 PM|Line's End featuring Millie Manning||https://www.eventbrite.com/e/lines-end-featuring-millie-manning-tickets-2005416078475
+2027-01-22|7:00 PM|Maddi Ryan Band||https://www.eventbrite.com/e/maddi-ryan-band-tickets-2005416684287
+2027-01-23|7:00 PM|Krewe De Groove||https://www.eventbrite.com/e/krewe-de-groove-tickets-2005416881878
+2027-01-29|7:00 PM|Lazy Susan||https://www.eventbrite.com/e/lazy-susan-tickets-2005417029319
+#minglewood|https://www.minglewoodharborside.com/events
+2026-12-17|7:00 PM|Thursday Acoustic Corner: Judes & The Hutch||https://www.minglewoodharborside.com/events/thursday-acoustic-corner-433dbf89
+2026-12-18|9:00 PM|Funbucket||https://www.minglewoodharborside.com/events/funbucket-80c6f7f4
+2026-12-19|9:00 PM|Spittin Vinnies (90s covers)||https://www.minglewoodharborside.com/events/spittin-vinnies-f7d2888f
+2026-12-23|6:00 PM|Alex Anthony (acoustic)||https://www.minglewoodharborside.com/events/wednesday-with-alex-anthony-318ffb8e
+2026-12-26|9:00 PM|Street Talk (party covers)||https://www.minglewoodharborside.com/events/street-talk-0553196f
+#taffeta|https://www.taffetamusic.com/shows
+2026-12-17|4:00 PM|Candlelight: A Tribute To Michael Jackson||https://www.taffetamusic.com/shows/candlelight-a-tribute-to-michael-jackson-17-dec-749540
+2026-12-17|6:00 PM|Candlelight: A Tribute To Adele||https://www.taffetamusic.com/shows/candlelight-a-tribute-to-adele-17-dec
+2026-12-17|8:00 PM|Candlelight: A Tribute To Michael Jackson||https://www.taffetamusic.com/shows/candlelight-a-tribute-to-michael-jackson-17-dec
+2026-12-18|7:30 PM|Eyehategod (sold out)|Sold out|https://www.taffetamusic.com/shows/eyehategod-18-dec
+2026-12-19|8:00 PM|AF2K - Rush Tribute||https://www.taffetamusic.com/shows/af2k-rush-tribute-19-dec
+2027-01-02|8:00 PM|Dot Dot Curve :)||https://www.taffetamusic.com/shows/dot-dot-curve-from-this-day-forward-02-jan
+2027-01-09|6:30 PM|Mad Shows Presents: Bonginator and Frog Mallet||https://www.taffetamusic.com/shows/mad-shows-presents-bonginator-and-frog-mallet-09-jan
+2027-01-15|8:00 PM|When Without||https://www.taffetamusic.com/shows/when-without-15-jan
+2027-01-16|7:30 PM|Unplugged (MTV Unplugged Tribute)||https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-jan-4ec09
+2027-01-30|8:00 PM|Walshy + FIXCOOP||https://www.taffetamusic.com/shows/walshy-30-jan
+2027-02-06|7:30 PM|The Back Alley - Back At Home Tour 2027||https://www.taffetamusic.com/shows/the-back-alley-06-feb
+2027-02-13|8:00 PM|King Jeremy: A Pearl Jam Anthology||https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13-feb
+2027-02-20|9:00 PM|CRIMEWAVE: Goth, Post-Punk & Darkwave Party||https://www.taffetamusic.com/shows/crimewave-a-goth-post-punk-and-darkwave-party-20-feb
+2027-02-21|7:00 PM|Youth Fountain w/ Not My Weekend||https://www.taffetamusic.com/shows/youth-fountain-21-feb
+2027-02-23|6:30 PM|Nervosa w/ Castrator, Embryonic Autopsy||https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-castrator-embryonic-autopsy-23-feb
+2027-02-26|8:00 PM|Obey Your Master - Metallica Tribute||https://www.taffetamusic.com/shows/obey-your-master-metallica-tribute-26-feb
+2027-02-27|8:00 PM|Foxtails & Tysk Tysk Task & Andro Queen||https://www.taffetamusic.com/shows/foxtails-tysk-tysk-task-andro-queen-27-feb
+2027-02-28|6:30 PM|Patience in Suffering||https://www.taffetamusic.com/shows/patience-in-suffering-28-feb
+2027-03-13|8:00 PM|Touch The Flame: The U2 Tribute Experience||https://www.taffetamusic.com/shows/touch-the-flame-the-u2-tribute-experience-13-mar
+2027-03-18|7:30 PM|VentanA & Deadly Apples||https://www.taffetamusic.com/shows/ventana-deadly-apples-aeternum-25-nov
+2027-04-03|8:00 PM|Sun & Steel and The Priest: Iron Maiden & Judas Priest night||https://www.taffetamusic.com/shows/sun-steel-the-priest-03-apr
+2027-04-17|9:00 PM|Heated RivalRave||https://www.taffetamusic.com/shows/heated-rivalrave-17-apr
+2027-04-27|7:30 PM|Priest & Julien-K||https://www.taffetamusic.com/shows/priest-julien-k-27-apr

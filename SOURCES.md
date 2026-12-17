@@ -1,0 +1,81 @@
+# North Shore Music Calendar: sources (first scan 2026-12-17)
+
+Read each page with a plain web fetch, and use a real browser where noted (some pages load by script). Never sign in.
+Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, bingo, run club, closures).
+
+## North Shore
+- Backbeat Brewing, Beverly — https://backbeatbrewing.com/events/ — fetch. Lists only a few days ahead (3 shows through 12/19).
+- The Cut, Gloucester — https://thecutlive.com/ — fetch.
+- The Deck, Salisbury — https://thedecksalisbury.com/music/ — closed for the season; nothing listed.
+- NBPT Brewing, Newburyport — use https://www.nbptbrewing.com/events-list (the /events page is script-loaded).
+- The Grog, Newburyport — Eventbrite organizer page https://www.eventbrite.com/o/the-grog-restaurant-120196358831 — fetch.
+- The Rhumb Line, Gloucester — the site times out in the browser; read the Google Calendar embedded on its calendar page in the browser, month view, next-month button. Weekly repeats in Feb look like templates.
+- Minglewood Harborside, Gloucester — https://www.minglewoodharborside.com/events — fetch.
+- Taffeta, Lowell — https://www.taffetamusic.com/shows — fetch.
+- RipTide Cafe & Bar, Plum Island (Newbury) — only Facebook/Instagram; both need sign-in. Nothing read.
+- Byfield Community Arts Center, Byfield — https://byfieldcac.org/new-events-1 — fetch. Nothing upcoming (only a past musical).
+- Bell Inn & Tavern, Peabody — no own site found; listings page on creativecollectivema has no dated music.
+- Mercy Tavern, Salem — only Facebook; needs sign-in.
+- Brodie's Seaport, Salem — Facebook and Instagram; both need sign-in (they post weekend shows weekly there).
+- Alfalfa Farm Winery, Topsfield — own site failed to load; Facebook events need sign-in.
+
+## Boston
+- The Middle East, Cambridge — https://mideastclub.com/ — fetch, follow /page/N/ for all pages.
+- Notch Brewing (Salem & Brighton) — https://www.notchbrewing.com/events-our-tap-rooms — no live music, only run club/darts/markets.
+- O'Brien's Pub, Allston — https://obrienspubboston.com/ — fetch.
+- Plough & Stars, Cambridge — https://calendar.ploughandstars.com/events/calendar — fetch (no per-show links).
+- Midway Cafe, Jamaica Plain — https://midwaycafe.com/ — events only on social pages.
+- Sally O'Brien's, Somerville — https://www.sallyobriensbar.com/music/ — fetch (no per-show links).
+
+## NH
+- The Press Room, Portsmouth — https://www.pressroomnh.com/calendar — fetch; some shows only in Instagram promos.
+- The Stone Church, Newmarket — https://stonechurchrocks.com/newmarket-the-stone-church-music-club-events — fetch (long page, read with offset). Weekly series capped at about one month out.
+- Jimmy's Jazz & Blues Club, Portsmouth — https://jimmysoncongress.com/tickets/ — fetch.
+
+## South Shore
+- Soundcheck Studios, Pembroke — https://www.soundcheck-studios.com/shows — fetch (no times shown).
+
+## MetroWest
+- Sanctuary, Maynard — https://www.sanctuarymaynard.com/concerts/ — fetch.
+- Electric Haze, Worcester — https://www.thehaze.com/calendar/ — browser; wait for the widget, press Load More until it stops.
+
+## Also
+- SOSS calendar — https://www.sossrecords.com/sosscal/ — READ IN THE BROWSER, not with a fetch. The list loads by script after the page opens ("Loading concert data..." until then), so a plain fetch sees no shows. Wait for that text to go, then read every entry (date, start time, title, venue link, Event Info link). On 2026-12-17 it listed 17 shows at Chianti Bar & Lounge (Beverly), Longboards (Salem) and The Cut (Gloucester). Saved in raw10.txt under keys chianti and longboards; The Cut entries are skipped because The Cut's own site is scanned. Its venue filter lists every venue it covers, so add a key in build.py if a new one appears.
+
+## Tracked bands
+- Sugar Business — no public show listings found (web search; frontstagefestivals artist page would not load; Viberate needs a paid subscription).
+- Walk That Walk — only past shows found (2023).
+- Skunk Sessions — found in The Rhumb Line's calendar.
+- Weekly update: rescan the venues into data/raw/, run scripts/build.py, commit the new shows.json.
+
+## Data fields and links (added 2026-12-17)
+- scripts/build.py holds each venue's town, region and schedule page. data/shows-full.json records carry town, band (headline act), band_url, band_link_kind (instagram, facebook or search), event_url (the show's own page when the venue has one) and venue_url (schedule page).
+- band_links.json maps a band name to its Instagram (or Facebook if no Instagram). Bands not in it get a web-search link marked "search" on the page. Add a batch of bands each week.
+- raw9.txt holds Sugar Business dates from the band's own list (NBPT Brewing, Jan 23, Apr 9, Jun 12 time unknown, Oct 30, Dec 17 2027). Keep it on every rescan.
+- Same-day shows at one venue are merged into one listing on the page at the earliest time.
+- Band profile pictures: not included; Instagram needs a sign-in.
+
+
+## Tracked bands and how their links are found (updated 2026-12-17)
+Tracking lives in build.py TRACKS (display name -> words to match anywhere in a show title, so "Dead Mans Waltz with Sans Souci" counts) and in the page's BANDS list. Links live in band_links.json.
+- Sugar Business, Walk That Walk, Skunk Sessions: Instagram.
+- Sans Souci (also spelled "San Souci"): NH Jerry Garcia Band tribute, Facebook SansSouciJGB. No Instagram found.
+- Funk Jerry: no act found under that name yet. Recheck each run.
+- Liz Frame and the Kickers: Facebook LizFrameandtheKickers. No Instagram, no upcoming public dates found.
+- Krewe de Groove: Facebook krewedegroove. A second page, krewedegrooveco, looks like a different act. Unsure.
+- Henley Douglas Jr (also spelled "Henly Douglas"): saxophonist who leads HD RnB (The Grog's Eventbrite page says so). Facebook hdrnb. Matches "Henley Douglas" or "HD RnB" in titles.
+- Space Moose: Facebook (p/Space-Moose-61556827537755).
+- Funbucket: Facebook Funbucketband. The Instagram funbucketkustoms is a different business.
+- Dwayne Haggins (also spelled "Dwayne Haskins"): Boston blues guitarist; only a SoundCloud page found (dhaggss), no Instagram or Facebook.
+Method for band links (every scan, about 30 bands per scan, North Shore acts first): web search restricted to instagram.com and facebook.com for "<band> band <town or region>"; prefer Instagram, then Facebook, then the band's own site or SoundCloud. When a name fits more than one act, pick the New England one and write the doubt here. Never sign in to read a page. Add each find to band_links.json with kind instagram, facebook or other.
+
+## Saved shows (hearts)
+- Each listing has a heart and there is a "Saved" filter button. Saves are kept in the visitor's own browser (localStorage key nsmc-saved), keyed by date + "_" + slug(venue name), so keep venue names unchanged in scripts/build.py or old saves stop matching.
+
+## Page views (2026-12-17)
+- Saved shows look like My bands shows, but in green: a green border, a green "Saved" pill beside the "Your band" pill, and a green-filled heart (an SVG). Tapping the heart again unsaves. A saved My bands show keeps its orange border with a green line inside it.
+- Town page (#town-<slug>): that town is the first button, nearby towns follow, and Back returns to the region view.
+- Venue page (#venue-<slug of venue name>): opened by tapping a venue name. That venue is the first button, the nearest venues follow, and a VIEW WEBSITE button sits by the heading (the venue_url in build.py V).
+- Band page (#band-<slug of band field>): opened by tapping a band name. Buttons list that band, then up to 30 bands playing the same regions: tracked bands first, then same-town bands, then by show count. A button by the heading links to the band's Instagram or Facebook from band_links.json, or to a web search when the link isn't known yet.
+- "Show page" in a listing's details links to the event's own page when one exists.
+- Weekly rescans only rebuild shows.json, so these views stay as they are.

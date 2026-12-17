@@ -1,0 +1,72 @@
+import json, re, hashlib, glob, urllib.parse, os
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA=os.path.join(ROOT,'data')
+# key: name, town, region, schedule page
+V = {
+ 'backbeat':('Backbeat Brewing','Beverly','North Shore','https://backbeatbrewing.com/events/'),
+ 'chianti':('Chianti Bar & Lounge','Beverly','North Shore','https://www.chiantibeverlyma.com/our-calendar'),
+ 'longboards':('Longboards','Salem','North Shore','https://www.longboardsbar.com/'),
+ 'thecut':('The Cut','Gloucester','North Shore','https://thecutlive.com/'),
+ 'nbpt':('NBPT Brewing','Newburyport','North Shore','https://www.nbptbrewing.com/events-list'),
+ 'grog':('The Grog','Newburyport','North Shore','https://www.eventbrite.com/o/the-grog-restaurant-120196358831'),
+ 'rhumbline':('The Rhumb Line','Gloucester','North Shore','https://www.therhumbline.com/calendar'),
+ 'minglewood':('Minglewood Harborside','Gloucester','North Shore','https://www.minglewoodharborside.com/events'),
+ 'taffeta':('Taffeta','Lowell','North Shore','https://www.taffetamusic.com/shows'),
+ 'mideast':('The Middle East','Cambridge','Boston','https://mideastclub.com/'),
+ 'obriens':("O'Brien's Pub",'Allston','Boston','https://obrienspubboston.com/'),
+ 'plough':('Plough & Stars','Cambridge','Boston','https://calendar.ploughandstars.com/events/calendar'),
+ 'sally':("Sally O'Brien's",'Somerville','Boston','https://www.sallyobriensbar.com/music/'),
+ 'pressroom':('The Press Room','Portsmouth','NH','https://www.pressroomnh.com/calendar'),
+ 'stonechurch':('The Stone Church','Newmarket','NH','https://stonechurchrocks.com/newmarket-the-stone-church-music-club-events'),
+ 'jimmys':("Jimmy's Jazz & Blues Club",'Portsmouth','NH','https://jimmysoncongress.com/tickets/'),
+ 'soundcheck':('Soundcheck Studios','Pembroke','South Shore','https://www.soundcheck-studios.com/shows'),
+ 'sanctuary':('Sanctuary','Maynard','MetroWest','https://www.sanctuarymaynard.com/concerts/'),
+ 'haze':('Electric Haze','Worcester','MetroWest','https://www.thehaze.com/calendar/'),
+}
+TRACKS={'Sugar Business':['sugar business'],'Walk That Walk':['walk that walk'],'Skunk Sessions':['skunk sessions'],
+ 'Sans Souci':['sans souci','san souci'],'Funk Jerry':['funk jerry'],'Liz Frame and the Kickers':['liz frame'],
+ 'Krewe de Groove':['krewe de groove'],'Henley Douglas Jr (HD RnB)':['henley douglas','henly douglas','hd rnb','hdrnb'],
+ 'Space Moose':['space moose'],'Funbucket':['funbucket','fun bucket'],'Dwayne Haggins':['dwayne haggins','dwayne haskins']}
+TRACK=list(TRACKS)
+def tracked_band(t):
+    tl=t.lower()
+    for b,ms in TRACKS.items():
+        if any(m in tl for m in ms): return b
+    return None
+BL=json.load(open(os.path.join(DATA,'band_links.json')))
+SCAN='2026-12-17T14:00:00Z'
+def head(t):
+    b=tracked_band(t)
+    if b: return b
+    h=re.split(r' w/ | with | \+ |, | – | - | \| |: | feat\.? | ft\.? | \(',t,maxsplit=1)[0].strip()
+    return h or t
+def blink(h):
+    for k,v in BL.items():
+        if k.lower()==h.lower(): return v['url'],v['kind']
+    return 'https://www.google.com/search?q='+urllib.parse.quote(h+' band instagram'),'search'
+def tkey(t):
+    m=re.match(r'(\d+):(\d+)\s*(AM|PM)',t or '',re.I)
+    if not m: return 9999
+    return (int(m.group(1))%12+(12 if m.group(3).upper()=='PM' else 0))*60+int(m.group(2))
+shows=[];seen=set()
+for f in sorted(glob.glob(os.path.join(DATA,'raw','raw*.txt'))):
+    key=src=None
+    for line in open(f):
+        line=line.rstrip('\n')
+        if not line.strip(): continue
+        if line.startswith('#'):
+            key,src=line[1:].split('|',1); continue
+        d,t,title,price,url=line.split('|')
+        if d<'2026-12-17': continue
+        name,town,reg,sched=V[key]
+        sid=hashlib.sha1(f'{key}|{d}|{t}|{title}'.encode()).hexdigest()[:12]
+        if sid in seen: continue
+        seen.add(sid)
+        h=head(title); bu,bk=blink(h)
+        ev=url if url and url.rstrip('/')!=sched.rstrip('/') else ''
+        shows.append(dict(id=sid,date=d,time=t,venue=name,venue_key=key,town=town,region=reg,title=title,band=h,band_url=bu,band_link_kind=bk,price=price,event_url=ev,venue_url=sched,source_url=src,scanned_at=SCAN,tracked=bool(tracked_band(title))))
+shows.sort(key=lambda s:(s['date'],tkey(s['time']),s['venue']))
+json.dump(dict(scanned_at=SCAN,count=len(shows),shows=shows),open(os.path.join(DATA,'shows-full.json'),'w'),indent=1)
+rows=[[s['date'],s['time'],s['venue'],s['town'],s['region'],s['title'],s['price'],s['event_url'],int(s['tracked']),s['venue_url'],s['band'],s['band_url'],s['band_link_kind']] for s in shows]
+json.dump({'updated':SCAN[:10],'rows':rows},open(os.path.join(ROOT,'shows.json'),'w'),separators=(',',':'))
+print(len(shows), sum(s['tracked'] for s in shows), sum(1 for s in shows if s['event_url']))

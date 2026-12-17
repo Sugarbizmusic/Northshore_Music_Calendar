@@ -1,0 +1,47 @@
+{
+ "Sugar Business": {
+  "url": "https://www.instagram.com/sugarbizmusic/",
+  "kind": "instagram"
+ },
+ "Walk That Walk": {
+  "url": "https://www.instagram.com/walkthatwalkblues/",
+  "kind": "instagram"
+ },
+ "Skunk Sessions": {
+  "url": "https://www.instagram.com/skunk.sessions/",
+  "kind": "instagram"
+ },
+ "Sans Souci": {
+  "url": "https://www.facebook.com/SansSouciJGB/",
+  "kind": "facebook",
+  "note": "NH Jerry Garcia Band tribute"
+ },
+ "Liz Frame and the Kickers": {
+  "url": "https://www.facebook.com/LizFrameandtheKickers/",
+  "kind": "facebook"
+ },
+ "Krewe de Groove": {
+  "url": "https://www.facebook.com/krewedegroove/",
+  "kind": "facebook",
+  "note": "a second page, krewedegrooveco, looks like another act"
+ },
+ "Henley Douglas Jr (HD RnB)": {
+  "url": "https://www.facebook.com/hdrnb/",
+  "kind": "facebook",
+  "note": "Also spelled Henly Douglas; HD RnB at The Grog is led by saxophonist Henley Douglas Jr"
+ },
+ "Space Moose": {
+  "url": "https://www.facebook.com/p/Space-Moose-61556827537755/",
+  "kind": "facebook"
+ },
+ "Funbucket": {
+  "url": "https://www.facebook.com/Funbucketband/",
+  "kind": "facebook",
+  "note": "IG funbucketkustoms is a different business"
+ },
+ "Dwayne Haggins": {
+  "url": "https://soundcloud.com/dhaggss",
+  "kind": "soundcloud",
+  "note": "Also spelled Dwayne Haskins; no IG or FB found, SoundCloud used"
+ }
+}

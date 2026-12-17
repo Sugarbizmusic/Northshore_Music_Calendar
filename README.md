@@ -1,0 +1,23 @@
+# North Shore Music Calendar
+
+A one-page calendar of upcoming live music at clubs, breweries and bars around the North Shore of Massachusetts, with Boston, New Hampshire, the South Shore and MetroWest alongside.
+
+Filter by region, venue, town or tracked band, search by band name, and tap a town, venue or band to see just its shows. Tap the heart on a show to save it (saves stay in your own browser).
+
+## Files
+
+- `index.html`: the page. It loads `shows.json` from the same folder, so it works as a static site (for example with GitHub Pages).
+- `shows.json`: the compact show list the page reads.
+- `data/raw/`: venue listings as scanned, one line per show.
+- `data/shows-full.json`: every show with all its fields (links, source page, scan time).
+- `data/band_links.json`: Instagram or Facebook links for known bands.
+- `scripts/build.py`: rebuilds both JSON files from `data/raw/`.
+- `SOURCES.md`: which venues are scanned, how to read each site, and notes on tracked bands.
+
+## Updating
+
+1. Rescan the venues listed in `SOURCES.md` into `data/raw/`.
+2. Run `python3 scripts/build.py`.
+3. Commit the new `shows.json` and `data/shows-full.json`.
+
+Prices and times can change, so check the venue's page before you go.
