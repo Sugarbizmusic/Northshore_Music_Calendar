@@ -329,7 +329,7 @@ $('pform').addEventListener('submit',e=>{e.preventDefault();
  if(imgs.some(u=>!imgUrl(u)))bad.push('Photo');
  if(bad.length){$('pmsg').textContent=bad.join(', ')+' link'+(bad.length>1?'s need':' needs')+' to start with https://';return}
  if(v.yt&&!ytId(v.yt)){$('pmsg').textContent='That YouTube link doesn’t look like a video link.';$('p_yt').focus();return}
- const p={id:editing||'p'+Date.now().toString(36),...v,time:to12(v.time),end:to12(v.end),imgs,added:editing?(LOCALP.find(x=>x.id===editing)?.added||new Date().toISOString()):new Date().toISOString()};
+ const p={id:editing||'p'+Date.now().toString(36),...v,time:to12(v.time),end:to12(v.end),imgs,updated:new Date().toISOString(),added:editing?(LOCALP.find(x=>x.id===editing)?.added||new Date().toISOString()):new Date().toISOString()};
  LOCALP=[...LOCALP.filter(x=>x.id!==p.id),p];lset('nsmc-promos',LOCALP);
  $('pform').reset();$('pform').hidden=true;$('addpromo').hidden=false;editing='';renderAdmin();
  $('pcopymsg').innerHTML=`Saved “${esc(p.title)}”. <a href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">See it on the calendar</a>. Tap Copy promos and send the text to Claude to make it public.`;$('addpromo').focus();
@@ -340,14 +340,14 @@ $('plist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.del){if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to delete';return}
   LOCALP=LOCALP.filter(p=>p.id!==b.dataset.del);lset('nsmc-promos',LOCALP);renderAdmin();$('addpromo').focus()}
 });
-$('pcopy').addEventListener('click',()=>{const txt=JSON.stringify(LOCALP,null,1);
+$('pcopy').addEventListener('click',()=>{const all={};for(const p of PUB)all[p.id]=p;for(const p of LOCALP)if(!all[p.id]||(p.updated||'')>(all[p.id].updated||''))all[p.id]=p;const txt=JSON.stringify(Object.values(all),null,1);
  const show=()=>{$('pjson').hidden=false;$('pjson').value=txt;$('pjson').select();$('pcopymsg').textContent='Copy the text below and send it to Claude to put these promos on the public page.'};
  try{navigator.clipboard.writeText(txt).then(()=>{$('pcopymsg').textContent='Copied. Send it to Claude to put these promos on the public page for everyone.'},show)}catch(err){show()}});
 
 renderAdmin();
 let PUB=[];
 $('publist').addEventListener('click',e=>{const b=e.target.closest('[data-pedit]');if(!b)return;const p=LOCALP.find(x=>x.id===b.dataset.pedit)||PUB.find(x=>x.id===b.dataset.pedit);if(p){openForm(p);$('admin').scrollIntoView()}});
-fetch('promos.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{PUB=(Array.isArray(a)?a:[]).filter(p=>p&&typeof p.id==='string');$('publist').innerHTML=PUB.length?PUB.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}${LOCALP.some(x=>x.id===p.id)?' · edited in this browser':''}</small></div><a class="cancel" style="display:inline-flex;align-items:center;text-decoration:none" href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">View</a><button type="button" data-pedit="${esc(p.id)}">Edit</button></div>`).join(''):'<p>No public promos yet.</p>'}).catch(()=>{$('publist').innerHTML='<p>The public promo list could not load.</p>'});
+fetch('promos.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{PUB=(Array.isArray(a)?a:[]).filter(p=>p&&typeof p.id==='string');{const stale=LOCALP.filter(l=>{const q=PUB.find(x=>x.id===l.id);return q&&!((l.updated||'')>(q.updated||''))});if(stale.length){LOCALP=LOCALP.filter(l=>!stale.includes(l));lset('nsmc-promos',LOCALP);renderAdmin()}}$('publist').innerHTML=PUB.length?PUB.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}${LOCALP.some(x=>x.id===p.id)?' · edited in this browser':''}</small></div><a class="cancel" style="display:inline-flex;align-items:center;text-decoration:none" href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">View</a><button type="button" data-pedit="${esc(p.id)}">Edit</button></div>`).join(''):'<p>No public promos yet.</p>'}).catch(()=>{$('publist').innerHTML='<p>The public promo list could not load.</p>'});
 }
 </script>
 </body>

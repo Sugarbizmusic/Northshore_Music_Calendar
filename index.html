@@ -340,6 +340,9 @@ function dupOf(r,p){
 function mergePromos(){
  for(const k in P)delete P[k];
  for(const p of PUBP)P[p.id]=p;
+ const won=(l,q)=>(l.updated||'')>(q.updated||'');
+ const stale=LOCALP.filter(l=>{const q=P[l.id];return q&&!won(l,q)});
+ if(stale.length){LOCALP=LOCALP.filter(l=>!stale.includes(l));lset('nsmc-promos',LOCALP)}
  for(const p of LOCALP)P[p.id]=p;
  const ps=Object.values(P).filter(p=>p.date&&p.title&&p.venue);
  rows=[...base.filter(r=>!ps.some(p=>dupOf(r,p))),...ps.map(promoRow)];
