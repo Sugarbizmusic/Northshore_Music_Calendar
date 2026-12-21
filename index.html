@@ -255,6 +255,8 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const inClaude=!!self.claude?.use;
+const PUBLIC_URL='https://route1live.sugarbizmusic.com/';
+const pubUrl=p=>PUBLIC_URL+'#promo-'+p.id;
 const PROMO_EMAIL='sugarbizmusic@gmail.com'; // inbox for promo requests
 const BASE=['Metro North','Boston','NH','Metro South','MetroWest'];
 const PREGS=[...BASE,'Maine'];
@@ -548,7 +550,7 @@ function etUTC(ds,t24){const[y,m,d]=ds.split('-').map(Number),[hh,mm]=t24.split(
  return new Date(g)}
 const zf=d=>d.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
 function calData(p){
- const loc=[p.venue,p.town].filter(Boolean).join(', '),url=inClaude?'':location.href.split('#')[0]+'#promo-'+p.id;
+ const loc=[p.venue,p.town].filter(Boolean).join(', '),url=pubUrl(p);
  const desc=[(p.details||'').slice(0,1200),url].filter(Boolean).join('\n\n');
  if(!p.time){const d0=p.date.replace(/-/g,''),n=pd(p.date);n.setDate(n.getDate()+1);return {all:true,s:d0,e:ymd(n).replace(/-/g,''),loc,desc,url}}
  const s=etUTC(p.date,to24(p.time));let e=p.end?etUTC(p.date,to24(p.end)):new Date(s.getTime()+3*3600000);if(e<=s)e=new Date(e.getTime()+86400000);
@@ -568,7 +570,7 @@ $('im').addEventListener('click',e=>{const b=e.target.closest('#icsbtn');if(!b)r
  try{const u=URL.createObjectURL(new Blob([icsText(p)],{type:'text/calendar'}));const a=document.createElement('a');a.href=u;a.download=(slug(p.title).replace(/^-|-$/g,'')||'event')+'.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}catch(err){toast('Couldn’t make the calendar file')}});
 /* share */
 let toastT=0;function toast(m){const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,2600)}
-function sharePromo(p){const url=inClaude?'':location.href.split('#')[0]+'#promo-'+p.id;const text=`${p.title} · ${dayLabel(p.date)}${p.time?' at '+p.time:''}, ${p.venue}`;
+function sharePromo(p){const url=pubUrl(p);const text=`${p.title} · ${dayLabel(p.date)}${p.time?' at '+p.time:''}, ${p.venue}`;
  if(!inClaude&&navigator.share){navigator.share({title:p.title,text,url}).catch(()=>{});return}
  try{navigator.clipboard.writeText(url?text+'\n'+url:text).then(()=>toast(url?'Link copied':'Event details copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}}
 /* ---------- menu ---------- */

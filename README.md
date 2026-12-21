@@ -1,6 +1,6 @@
 # Route 1 Live
 
-(Formerly North Shore Music Calendar.)
+Live at https://route1live.sugarbizmusic.com/ (formerly North Shore Music Calendar). The CNAME file sets that address; keep it.
 
 A one-page calendar of upcoming live music at clubs, breweries and bars around eastern Massachusetts (Metro North, Boston, Metro South, MetroWest) and New Hampshire.
 
