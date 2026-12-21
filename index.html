@@ -333,7 +333,7 @@ let LOCALP=(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[])(ls('n
 let PUBP=[];
 const P={};
 const okUrl=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/i.test(u.trim());
-const imgUrl=u=>{if(!okUrl(u))return '';u=u.trim();
+const imgUrl=u=>{if(typeof u==='string'&&/^promo-img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u.trim()))return u.trim();if(!okUrl(u))return '';u=u.trim();
  const m=/^https:\/\/(drive|docs)\.google\.com\/.*(?:\/d\/|[?&]id=)([\w-]{20,})/.exec(u);if(m)return `https://drive.google.com/thumbnail?id=${m[2]}&sz=w1600`;
  if(/^https:\/\/www\.dropbox\.com\//.test(u))return u.replace(/([?&])dl=0/,'$1raw=1');
  return u};
