@@ -1,0 +1,202 @@
+#tupelo|https://www.axs.com/venues/134090/tupelo-music-hall-derry-tickets (read 2026-12-21)
+2027-01-15|8:00 PM|Thunderstruck||https://www.axs.com/events/1493939
+2027-01-16|8:00 PM|Roomful of Blues||https://www.axs.com/events/1493916
+2027-01-22|8:00 PM|Billy Prine||https://www.axs.com/events/1494042
+2027-02-04|8:00 PM|Tommy Emmanuel||https://www.axs.com/events/1684245
+2027-02-10|8:00 PM|Lucinda Williams||https://www.axs.com/events/1726977
+2027-02-25|8:00 PM|Naturally 7||https://www.axs.com/events/1565032
+2027-02-26|8:00 PM|Lotus Land||https://www.axs.com/events/1565018
+2027-02-27|8:00 PM|Lotus Land||https://www.axs.com/events/1565036
+2027-03-06|7:00 PM|Vandenberg||https://www.axs.com/events/1565027
+2027-03-20|8:00 PM|Hey Nineteen - Steely Dan Tribute||https://www.axs.com/events/1565040
+#musichallnh|https://www.themusichall.org/calendar/ (read 2026-12-21)
+2026-12-21|5:00 PM|A Sinatra Christmas with Rich DiMare and Ron Poster|sold out|https://www.themusichall.org/events/a-sinatra-christmas/
+2026-12-21|7:30 PM|A Sinatra Christmas with Rich DiMare and Ron Poster|sold out|https://www.themusichall.org/events/a-sinatra-christmas/
+2026-12-22|5:00 PM|Holiday Cheer: Seasonal Songs with Mark Shilansky||https://www.themusichall.org/events/markshalinsky-mc/
+2026-12-22|7:30 PM|A Sinatra Christmas with Rich DiMare and Ron Poster|sold out|https://www.themusichall.org/events/a-sinatra-christmas/
+2026-12-23|5:00 PM|Holiday Cheer: Seasonal Songs with Mark Shilansky||https://www.themusichall.org/events/markshalinsky-mc/
+2027-03-13||Adam Ezra Group||
+#wordbarn|https://www.thewordbarn.com/music (read 2026-12-21)
+2026-12-22||The Orchard Chapel Candlelight Carol Sing||https://www.thewordbarn.com/events/12/22/2026/candlelight-carol-sing
+2027-01-19||Sam Burton||https://www.thewordbarn.com/events/1/19/2027/sam-burton
+2027-01-23||Red Skies||https://www.thewordbarn.com/events/1/23/2027/red-skies
+2027-01-29||Max Gomez||https://www.thewordbarn.com/events/1/29/2027/max-gomez
+2027-02-04||Howley (of We Banjo 3)||https://www.thewordbarn.com/events/2/4/2027/howley
+2027-02-05||Hayley Jane Band||https://www.thewordbarn.com/events/2/5/2027/hayley-jane-band
+2027-02-11||High Horse||https://www.thewordbarn.com/events/2/11/2027/high-horse
+2027-02-18||Zachariah Hickman's Power Outage Party Night I||https://www.thewordbarn.com/events/02/18/2026/zachariah-hickman-power-outage-party
+2027-02-19||Zachariah Hickman's Power Outage Party Night II||https://www.thewordbarn.com/events/02/19/2027/zachariah-hickman-power-outage-party
+2027-02-20||Zachariah Hickman's Power Outage Party Night III||https://www.thewordbarn.com/music
+2027-03-03||Old Blind Dogs||https://www.thewordbarn.com/events/3/3/2027/old-blind-dogs
+2027-03-06||Gnarly Darling / Mary Moore||https://www.thewordbarn.com/events/3/6/2027/gnarly-darling-mary-moore
+2027-03-11||Guitar Dreams feat. Ryan David Green||https://www.thewordbarn.com/events/3/11/2027/ryan-david-green
+2027-03-26||Session Americana with Jefferson Hamer||https://www.thewordbarn.com/events/3/26/2027/session-americana
+2027-04-04||Mike Montali||https://www.thewordbarn.com/events/4/4/2027/mike-montali
+2027-04-15||The Last Revel||https://www.thewordbarn.com/events/4/15/2026/the-last-revel
+2027-04-16||Sam Robbins||https://www.thewordbarn.com/events/4/16/2027/sam-robbins
+2027-04-25||Richard Shindell - Early Show||https://www.thewordbarn.com/events/4/25/2027/richard-shindell-early
+2027-04-25||Richard Shindell||https://www.thewordbarn.com/events/4/25/2027/richard-shindell
+#casino|https://www.casinoballroom.com/tickets-events.php (read 2026-12-21)
+2027-04-16||One Night of Queen (Gary Mullen & The Works)||https://www.casinoballroom.com/events/one-night-of-queen-2027-04-16
+2027-04-18||Toy Factory Project||https://www.casinoballroom.com/events/toy-factory-project
+2027-04-23||Tesla||https://www.casinoballroom.com/events/tesla
+2027-04-24||Tesla||https://www.casinoballroom.com/events/tesla-2027-04-24
+2027-05-28||Hairball||https://www.casinoballroom.com/events/hairball
+2027-06-05||Our Last Night|sold out|https://www.casinoballroom.com/events/our-last-night
+2027-06-06||Our Last Night|sold out|https://www.casinoballroom.com/events/our-last-night-2027-06-06
+2027-06-19||Voyage - Celebrating the Music of Journey||https://www.casinoballroom.com/events/voyage-celebrating-the-music-of-journey-2027-06-19
+#vinegarhill|https://vinegarhillmusictheatre1.thundertix.com/events (read 2026-12-21)
+2027-04-30|8:00 PM|The Mallett Brothers Band|$35 adv / $45 door|https://vinegarhillmusictheatre1.thundertix.com/events/274926
+2027-05-07|8:00 PM|Vyntyge Skynyrd|$25-30 adv / $35-40 door|https://vinegarhillmusictheatre1.thundertix.com/events/273799
+2027-05-15|8:00 PM|Sans Souci|$25 adv / $35 door|https://vinegarhillmusictheatre1.thundertix.com/events/274058
+2027-05-22|8:00 PM|St. Alfonzo - A Tribute to Frank Zappa|$20-25 adv / $30-35 door|https://vinegarhillmusictheatre1.thundertix.com/events/268736
+2027-05-28|8:00 PM|Toby McAllister & The Sierra Sounds and Bailey's Mistake with Nora Haynes|$20-25 adv / $30-35 door|https://vinegarhillmusictheatre1.thundertix.com/events/274401
+2027-05-29|8:00 PM|Livingston Taylor|$60-65 adv / $70-75 door|https://vinegarhillmusictheatre1.thundertix.com/events/274057
+2027-06-12|8:00 PM|Studio Two|$30-35 adv / $40-45 door|https://vinegarhillmusictheatre1.thundertix.com/events/274259
+2027-06-24|8:00 PM|Foreside Funk|$20 adv / $30 door|https://vinegarhillmusictheatre1.thundertix.com/events/274701
+2027-06-27|8:00 PM|Tom DiMenna: Story Songs of the 70s|$35-40 adv / $45-50 door|https://vinegarhillmusictheatre1.thundertix.com/events/274279
+2027-07-23|8:00 PM|Bearly Dead|$25 adv / $35 door|https://vinegarhillmusictheatre1.thundertix.com/events/274749
+2027-07-24|8:00 PM|Classic Rock Orchestra (Night One)|$50-55 adv / $60-65 door|https://vinegarhillmusictheatre1.thundertix.com/events/274750
+2027-07-25|7:00 PM|Classic Rock Orchestra (Night Two)|$50-55 adv / $60-65 door|https://vinegarhillmusictheatre1.thundertix.com/events/274751
+2027-08-05|7:00 PM|Deep Blue C Studio Orchestra|$25-30 adv / $35-40 door|https://vinegarhillmusictheatre1.thundertix.com/events/274799
+2027-08-13|8:00 PM|Everybody Knows: Neil Young Tribute|$30-35 adv / $40-45 door|https://vinegarhillmusictheatre1.thundertix.com/events/274454
+2027-09-11|8:00 PM|Max Chase & Friends and SoulColour & Friends|$20 adv / $30 door|https://vinegarhillmusictheatre1.thundertix.com/events/274797
+#dantes|https://www.fireflysbbq.com/dantes (read 2026-12-21)
+2026-12-26|7:00 PM|Jared Hanrahan|Free|
+2026-12-31|9:00 PM|XS Band|$25|
+2027-01-01|6:30 PM|Kim Trusty|Free|
+2027-01-02|6:30 PM|Jared Hanrahan|Free|
+2027-01-08|6:30 PM|John Copeland|Free|
+2027-01-15|6:30 PM|Carl Schiller|Free|
+2027-01-16|9:00 PM|Seven2Many|$5|
+2027-01-22|6:30 PM|Sean Ryan|Free|
+2027-01-23|9:00 PM|Shady Armadillo|$5|
+2027-01-29|6:30 PM|Mike & Missy Unplugged|Free|
+2027-01-30|9:00 PM|Aquanett|$15|
+#bullrun|https://tickets.bullrunrestaurant.com/ (read in browser 2026-12-21)
+2026-12-27||The Matt Swanton Band||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2542
+2026-12-31||New Year's Eve with The Fools + The Atlantic Avenue Band||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2537
+2027-01-09||The Corvettes Doo Wop Revue||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2543
+2027-01-16||DeadBeat with Mark Karan and Wally Ingram||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2544
+2027-01-23||Anthony Geraci||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2481
+2027-01-30||Danny Klein's Full House||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2545
+2027-01-30||Erin Harpe & Countryman Jim - Front Porch Blues||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2546
+2027-02-20||Delta Generators||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2551
+2027-02-20||Kyle Carey||https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2563
+2027-03-04||Ana Popovic||
+2027-03-05||Disco Lemonade||
+2027-03-06||Ronnie Earl & the Broadcasters||
+2027-03-12||North Mississippi Allstars||
+2027-03-13||Ball In The House||
+#palladium|https://www.axs.com/venues/101528/palladium-worcester-worcester-tickets (read 2026-12-21)
+2026-12-27|7:00 PM|Supremacy - Hatebreed Tribute||https://www.axs.com/events/1741884
+2027-01-02|6:30 PM|Rambudikon Agency Fest||https://www.axs.com/events/1752125
+2027-01-14|7:30 PM|Annisokay||https://www.axs.com/events/1549949
+2027-01-15|7:30 PM|Papercut - A Tribute to Linkin Park||https://www.axs.com/events/1722977
+2027-01-19|8:00 PM|First Day Back||https://www.axs.com/events/1716392
+2027-01-22|8:00 PM|Kur||https://www.axs.com/events/1702632
+2027-01-30|8:00 PM|The Four Horsemen - The Ultimate Tribute to Metallica||https://www.axs.com/events/1675643
+2027-02-10|7:30 PM|Caskets||https://www.axs.com/events/1693790
+2027-02-27|6:30 PM|Chamber||https://www.axs.com/events/1741959
+2027-03-12|7:00 PM|Rev3rent||https://www.axs.com/events/1730086
+2027-03-13|7:00 PM|Jiluka||https://www.axs.com/events/1742083
+#offtherails|https://www.axs.com/venues/130912/off-the-rails-worcester-tickets (read 2026-12-21)
+2026-12-31|8:00 PM|Chase the Past - New Years E(ve)MO||https://www.axs.com/events/1661760
+2027-01-15|8:00 PM|No More Almost||https://www.axs.com/events/1725813
+2027-01-23|6:00 PM|Saving Abel and Tantric||https://www.axs.com/events/1677842
+2027-02-05|8:00 PM|Diamante||https://www.axs.com/events/1735963
+2027-03-20|8:00 PM|Struggle Jennings||https://www.axs.com/events/1663425
+2027-04-18|8:00 PM|Luke Combs UK - Tribute to Luke Combs||https://www.axs.com/events/1754551
+2027-04-23|8:00 PM|Jay Webb||https://www.axs.com/events/1750764
+#narrows|https://songkick.com/venues/2832-narrows-center-for-the-arts (read 2026-12-21)
+2026-12-26||Adam Ezra Group, Jeff Kazee||https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-center-for-the-arts
+2027-01-08||Luke Winslow-King||https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-center-for-the-arts
+2027-01-09||Ronnie Earl||https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-for-the-arts
+2027-01-14||Amythyst Kiah||https://songkick.com/concerts/43542711-amythyst-kiah-at-narrows-center-for-the-arts
+2027-01-16||Entrain||https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-the-arts
+2027-01-30||Club d'Elf, Duke Levine, Mister Rourke, Mike Rivard & Dean Johnston||https://songkick.com/concerts/43461534-club-delf-at-narrows-center-for-the-arts
+2027-02-05||The Gabe Dixon Band||https://songkick.com/concerts/43425952-gabe-dixon-band-at-narrows-center-for-the-arts
+2027-04-01||Jason Carter||https://songkick.com/concerts/43472117-jason-carter-at-narrows-center-for-the-arts
+#sixstring|https://www.ticketmaster.com/six-string-grill-and-stage-tickets-foxborough/venue/339021 (read 2026-12-21)
+2026-12-26|9:00 PM|The Grafters||https://www.ticketweb.com/event/the-grafters-six-string-grill-stage-tickets/15059963
+2027-01-08|9:00 PM|7 Day Weekend||https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-tickets/15102363
+2027-01-09|9:00 PM|American Honey||https://www.ticketweb.com/event/american-honey-six-string-grill-stage-tickets/15102383
+2027-01-15|9:00 PM|Sugah Rush||https://www.ticketweb.com/event/sugah-rush-six-string-grill-stage-tickets/15102393
+2027-01-16|9:00 PM|The Breeze||https://www.ticketweb.com/event/the-breeze-six-string-grill-stage-tickets/15102403
+2027-01-22|9:00 PM|Run for Covers||https://www.ticketweb.com/event/run-for-covers-six-string-grill-stage-tickets/15102423
+2027-01-23|9:00 PM|Amped||https://www.ticketweb.com/event/amped-six-string-grill-stage-tickets/15102443
+2027-01-29|9:00 PM|Nothing Personal||https://www.ticketweb.com/event/nothing-personal-six-string-grill-stage-tickets/15102463
+2027-01-30|9:00 PM|Witzend||https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/15102483
+2027-02-05|9:00 PM|ZBTB Zac Brown Tribute Band||https://www.ticketweb.com/event/zbtb-zac-brown-tribute-six-string-grill-stage-tickets/14453674
+2027-02-06|9:00 PM|Diva & the Playboys||https://www.ticketweb.com/event/diva-the-playboys-six-string-grill-stage-tickets/15102503
+2027-02-12|9:00 PM|The Warped Tour Band, a Tribute To Emo/Pop-Punk||https://www.ticketweb.com/event/the-warped-tour-band-six-string-grill-stage-tickets/15083363
+2027-02-13|9:00 PM|Bad At Math||https://www.ticketweb.com/event/bad-at-math-six-string-grill-stage-tickets/15102513
+2027-02-19|9:00 PM|East Coast Combs, a Tribute To Luke Combs||https://www.ticketweb.com/event/east-coast-combs-a-six-string-grill-stage-tickets/14406924
+2027-02-20|9:00 PM|Never In Vegas||https://www.ticketweb.com/event/never-in-vegas-six-string-grill-stage-tickets/15102523
+2027-02-26|9:00 PM|Eric Grant Band||https://www.ticketweb.com/event/eric-grant-band-six-string-grill-stage-tickets/15102533
+2027-02-27|9:00 PM|Felix Brown Band||https://www.ticketweb.com/event/felix-brown-band-six-string-grill-stage-tickets/15102543
+2027-03-05|9:00 PM|Beach Nights Band||https://www.ticketweb.com/event/beach-nights-band-six-string-grill-stage-tickets/15102553
+2027-03-06|9:00 PM|7 Day Weekend||https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-tickets/15102563
+2027-03-20|9:00 PM|The Breeze||https://www.ticketweb.com/event/the-breeze-six-string-grill-stage-tickets/15102573
+2027-03-26|9:00 PM|Thirty 6 Red||https://www.ticketweb.com/event/thirty-6-red-six-string-grill-stage-tickets/15102593
+2027-03-27|9:00 PM|Run for Covers||https://www.ticketweb.com/event/run-for-covers-six-string-grill-stage-tickets/15102613
+2027-04-02|9:00 PM|Sugah Rush||https://www.ticketweb.com/event/sugah-rush-six-string-grill-stage-tickets/15102633
+2027-04-03|9:00 PM|Witzend||https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/15102643
+2027-04-09|9:00 PM|Highway Boys - Zach Bryan Tribute Band||https://www.ticketweb.com/event/highway-boys-zach-bryan-six-string-grill-stage-tickets/15083293
+2027-04-10|9:00 PM|Madhouse||https://www.ticketweb.com/event/madhouse-six-string-grill-stage-tickets/15102653
+2027-04-16|9:00 PM|7 Day Weekend||https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-tickets/15102663
+2027-04-17|9:00 PM|Pulse||https://www.ticketweb.com/event/pulse-six-string-grill-stage-tickets/15102673
+2027-04-23|9:00 PM|Never In Vegas||https://www.ticketweb.com/event/never-in-vegas-six-string-grill-stage-tickets/15102703
+2027-04-24|9:00 PM|American Honey||https://www.ticketweb.com/event/american-honey-six-string-grill-stage-tickets/15102713
+#circus|https://themusiccircus.org/events/ (read 2026-12-21)
+2027-06-25|8:00 PM|The Mavericks & Friends||https://themusiccircus.org/event/the-mavericks-friends/south-shore-music-circus/cohasset-massachusetts/
+2027-07-14|7:30 PM|Foreigner: Celebrating Fifty Years||https://themusiccircus.org/event/foreigner-celebrating-fifty-years/south-shore-music-circus/cohasset-massachusetts/
+2027-07-24|7:30 PM|An Evening with The Fab Four||https://themusiccircus.org/event/an-evening-with-the-fab-four-2/south-shore-music-circus/cohasset-massachusetts/
+2027-07-31|7:30 PM|KC and The Sunshine Band||https://themusiccircus.org/event/kc-and-the-sunshine-band-2/south-shore-music-circus/cohasset-massachusetts/
+2027-08-05|7:30 PM|The Concert: A Tribute to ABBA||https://themusiccircus.org/event/the-concert-a-tribute-to-abba-2/south-shore-music-circus/cohasset-massachusetts/
+#spire|https://spirecenter.org/events/ (read 2026-12-21)
+2026-12-26|8:00 PM|Another Tequila Sunrise - Tribute to the Eagles|$38.20-$42|https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles/
+2026-12-27|2:00 PM|Another Tequila Sunrise - Tribute to the Eagles|$38.20-$42|https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles-2/
+2026-12-30|8:00 PM|Joshua Tree - Tribute to U2|$38.20-$42|https://spirecenter.org/event/joshua-tree-tribute-to-u2/
+2026-12-31|2:00 PM|NYE Funday with the Shady Roosters||https://spirecenter.org/event/indieferm-brewing-presents-nye-funday-with-the-shady-roosters/
+2026-12-31|7:30 PM|Christine Hurley & Friends - A NYE Celebration|$35.50-$39|https://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/
+2027-01-09|5:00 PM|Music Fights MS: Music for a Great Cause||https://spirecenter.org/event/music-fights-ms-music-for-a-great-cause/
+2027-01-14|7:30 PM|Hawk in the Nest (Lobby Series)|$17|https://spirecenter.org/event/spire-lobby-series-hawk-in-the-nest/
+2027-01-16|8:00 PM|Crystal Ship - Tribute to The Doors|$41.80-$46|https://spirecenter.org/event/crystal-ship-tribute-to-the-doors/
+2027-01-17|2:00 PM|Sunday Funday with the Shady Roosters||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-3/
+2027-01-22|8:00 PM|Knickerbocker All-Stars|$35.50-$39|https://spirecenter.org/event/knickerbocker-all-stars/
+2027-01-24|3:00 PM|The Corvettes Doo Wop Revue|$39.10-$43|https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/
+2027-01-30|8:00 PM|Ellis Paul|$37.30-$41|https://spirecenter.org/event/ellis-paul/
+2027-01-31|3:00 PM|Rhythm Future Quartet|$35.50-$39|https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
+2027-02-04|7:30 PM|Joe Merrick (Lobby Series)|$22|https://spirecenter.org/event/spire-lobby-series-joe-merrick-on-the-mainstage/
+2027-02-05|8:00 PM|Tapestry: The Carole King Songbook|$44.50-$49|https://spirecenter.org/event/tapestry-the-carole-king-songbook/
+2027-02-07|2:00 PM|Sunday Funday with the Shady Roosters||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-4/
+2027-02-12|8:00 PM|Soggy Po' Boys|$30.25-$34.15|https://spirecenter.org/event/soggy-po-boys/
+2027-02-21|3:00 PM|Balourdet Quartet (Classical Serenades)|$53.50-$59|https://spirecenter.org/event/classical-serenades-balourdet-quartet/
+2027-02-25|7:30 PM|Uncle John's Banjo (Lobby Series)|$22|https://spirecenter.org/event/spire-lobby-series-uncle-johns-banjo/
+2027-02-26|8:00 PM|Ímar|$32.95-$36.15|https://spirecenter.org/event/%c3%admar/
+2027-02-27|8:00 PM|The Swinging Steaks|$39.25-$43.15|https://spirecenter.org/event/weekend-with-the-swinging-steaks/
+2027-02-28|3:00 PM|The Swinging Steaks|$39.25-$43.15|https://spirecenter.org/event/weekend-with-the-swinging-steaks-2/
+2027-03-04|7:30 PM|Rachel Sumner & Traveling Light (Lobby Series)|$17|https://spirecenter.org/event/spire-lobby-series-rachel-sumner-traveling-light/
+2027-03-05|8:00 PM|Little Lies - Fleetwood Mac Tribute|$39.25-$43.15|https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
+2027-03-06|8:00 PM|Ana Popović|$57.15-$63.15|https://spirecenter.org/event/ana-popovi%c4%87/
+2027-03-07|3:00 PM|Galvin Cello Quartet (Classical Serenades)|$53.50-$59|https://spirecenter.org/event/classical-serenades-galvin-cello-quartet/
+2027-03-11|7:30 PM|Oneal Armstrong feat. John Cooke w/ James Calandrella (Lobby Series)|$17|https://spirecenter.org/event/spire-lobby-series-oneal-armstrong-featuring-john-cooke-w-special-guest-james-calandrella/
+2027-03-13|8:00 PM|Johnny A Syndicate|$44.65-$49.15|https://spirecenter.org/event/johnny-a-syndicate/
+2027-03-14|2:00 PM|Sunday Funday with the Shady Roosters||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-5/
+2027-03-18|8:00 PM|The Wolff Sisters|$26.50-$29|https://spirecenter.org/event/the-wolff-sisters/
+2027-03-19|8:00 PM|Every Breath You Take - Tribute to Sting & The Police|$39.15-$43.15|https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-the-police/
+2027-03-20|8:00 PM|Jim Messina & His Band The Road Runners|$75.25-$83.15|https://spirecenter.org/event/jim-messina-his-band-the-road-runners/
+2027-03-21|3:00 PM|Candlelight with Lenny Williams, Niav Maher & Friends|$53.50-$59|https://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-williams-niav-maher-friends/
+2027-03-25|7:30 PM|Les Sampou (Lobby Series)|$27|https://spirecenter.org/event/spire-lobby-series-les-sampou/
+2027-04-02|8:00 PM|Steve Sweeney|$31.15-$34.15|https://spirecenter.org/event/steve-sweeney/
+2027-04-04|3:00 PM|The Jacob Jolliff Band|$39.10-$43|https://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/
+2027-04-09|8:00 PM|YYNOT - Rush Tribute|$40.15-$44.15|https://spirecenter.org/event/yynot-rush-tribute/
+2027-04-17|8:00 PM|Harvest & Rust|$40.15-$44.15|https://spirecenter.org/event/harvest-rust/
+2027-04-18|3:00 PM|Story Songs of the 70's: Cat Stevens, Gordon Lightfoot & Harry Chapin|$44.50-$49|https://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-lightfoot-harry-chapin/
+2027-04-22|7:30 PM|Honeysuckle (Lobby Series)|$17|https://spirecenter.org/event/spire-lobby-series-honeysuckle/
+2027-04-23|8:00 PM|Roomful of Blues|$44.65-$49.15|https://spirecenter.org/event/roomful-of-blues/
+2027-04-25|3:00 PM|Billy Buss & The Funk Authority|$40-$44|https://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-authority/
+2027-05-02|2:00 PM|Sunday Funday with the Shady Roosters||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-6/
+2027-05-15|8:00 PM|Shelby Means & High Horse|$35.65-$39.15|https://spirecenter.org/event/shelby-means-high-horse-co-billing/
+2027-05-22|8:00 PM|The Janis Joplin Experience|$44.65-$49.15|https://spirecenter.org/event/the-janis-joplin-experience/

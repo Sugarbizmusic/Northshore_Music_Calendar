@@ -1,0 +1,141 @@
+#pm_flask|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2026-12-23||Cozy Throne, Two Minutes Out, and Peach Hat||https://songkick.com/concerts/43566168-cozy-throne-at-flask-lounge
+#pm_state|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2026-12-31||Kitchen Dwellers||https://songkick.com/concerts/43363058-kitchen-dwellers-at-state-theatre
+2027-01-12||Climate Aid - The Black Ram Guitar Festival: James McMurtry, BettySoo, GoldenOak||https://songkick.com/festivals/3815657-climate-aid-the-black-ram-guitar/id/43539370-climate-aid--the-black-ram-guitar-festival-2027
+2027-01-15||Grace Potter and Pokey LaFarge||https://songkick.com/concerts/43510587-grace-potter-at-state-theatre
+2027-02-12||Goldfinger, Zebrahead, Big D And The Kids Table, sullvn||https://songkick.com/concerts/43549742-goldfinger-at-state-theatre
+2027-02-13||The Temptations||https://songkick.com/concerts/43523426-temptations-at-state-theatre
+2027-02-19||Greensky Bluegrass and Clay Street Unit||https://songkick.com/concerts/43487577-greensky-bluegrass-at-state-theatre
+2027-02-25||Sammy Rae & the Friends, August Ponthier||https://songkick.com/concerts/43522034-sammy-rae-and-the-friends-at-state-theatre
+2027-03-01||Cory Wong and Dodie, PREP||https://www.songkick.com/concerts/43441482-cory-wong-at-state-theatre
+2027-03-02||Gaelic Storm||https://www.songkick.com/concerts/43487627-gaelic-storm-at-state-theatre
+2027-03-04||Niko Moon||https://www.songkick.com/concerts/43461363-niko-moon-at-state-theatre
+2027-03-10||The Wood Brothers and Chris Kasper||https://www.songkick.com/concerts/43475058-wood-brothers-at-state-theatre
+2027-03-11||Dropkick Murphys, Spiritual Cramp and The Home Front||https://www.songkick.com/concerts/43438545-dropkick-murphys-at-state-theatre
+2027-03-12||Dark Star Orchestra||https://www.songkick.com/concerts/43577507-dark-star-orchestra-at-state-theatre
+2027-03-13||Dark Star Orchestra||https://www.songkick.com/concerts/43577590-dark-star-orchestra-at-state-theatre
+2027-03-20||DJ Shadow||https://www.songkick.com/concerts/43520714-dj-shadow-at-state-theatre
+2027-03-23||Michelle Branch and Charlotte Sands||https://www.songkick.com/concerts/43373152-michelle-branch-at-state-theatre
+2027-03-24||Elderbrook, Arlo and Rules (UK)||https://www.songkick.com/concerts/43467199-elderbrook-at-state-theatre
+2027-03-26||Passion Pit||https://www.songkick.com/concerts/43563387-passion-pit-at-state-theatre
+2027-04-06||Skillet, Pop Evil, and Autumn Kings||https://www.songkick.com/concerts/43563335-skillet-at-state-theatre
+2027-04-08||Couch, Forager||https://www.songkick.com/concerts/43560834-couch-at-state-theatre
+2027-04-09||Steel Pulse||https://www.songkick.com/concerts/43566504-steel-pulse-at-state-theatre
+2027-04-11||Death Cab for Cutie, SwapMeet||https://www.songkick.com/concerts/43421656-death-cab-for-cutie-at-state-theatre
+2027-04-16||Ty Segall||https://www.songkick.com/concerts/43519352-ty-segall-at-state-theatre
+2027-04-17||The Quasi Kings||https://www.songkick.com/concerts/43585280-quasi-kings-at-state-theatre
+2027-04-19||Bonnie 'Prince' Billy||https://www.songkick.com/concerts/43499244-bonnie-prince-billy-at-state-theatre
+2027-04-20||Bonnie 'Prince' Billy||https://www.songkick.com/concerts/43513989-bonnie-prince-billy-at-state-theatre
+2027-04-21||Bonnie 'Prince' Billy||https://www.songkick.com/concerts/43499245-bonnie-prince-billy-at-state-theatre
+2027-04-23||Cavetown and Dev Lemons||https://www.songkick.com/concerts/43549824-cavetown-at-state-theatre
+2027-04-28||Mat Kearney||https://www.songkick.com/concerts/43484579-mat-kearney-at-state-theatre
+2027-04-30||Hazlett and Anna Hamilton||https://www.songkick.com/concerts/43275777-hazlett-at-state-theatre
+2027-05-01||In This Moment||https://www.songkick.com/concerts/43577738-in-this-moment-at-state-theatre
+2027-05-04||August Burns Red, Currents, Malevolence, Synestia||https://www.songkick.com/concerts/43577613-august-burns-red-at-state-theatre
+2027-05-05||Apocalyptica||https://www.songkick.com/concerts/43554897-apocalyptica-at-state-theatre
+2027-05-13||Firefly||https://www.songkick.com/concerts/43509296-firefly-at-state-theatre
+#pm_home|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2026-12-31||Weakened Friends||https://songkick.com/concerts/43533956-weakened-friends-at-portland-house-of-music-and-events
+2027-01-23||Billy Prine||https://songkick.com/concerts/43490773-billy-prine-at-portland-house-of-music-and-events
+2027-01-28||Steely Dead||https://songkick.com/concerts/43581690-steely-dead-at-portland-house-of-music-and-events
+2027-01-29||Reprise||https://songkick.com/concerts/43534139-reprise-at-portland-house-of-music-and-events
+2027-01-30||Driftwood||https://songkick.com/concerts/43572562-driftwood-at-portland-house-of-music-and-events
+2027-02-05||Bronwyn Keith-Hynes||https://songkick.com/concerts/43449572-bronwyn-keithhynes-at-portland-house-of-music-and-events
+2027-02-13||Amelia Day||https://songkick.com/concerts/43542970-amelia-day-at-portland-house-of-music-and-events
+2027-02-24||Luca Fogale||https://songkick.com/concerts/43534320-luca-fogale-at-portland-house-of-music-and-events
+2027-03-05||Millington||https://www.songkick.com/concerts/43534364-millington-at-portland-house-of-music-and-events
+2027-03-18||Claud||https://www.songkick.com/concerts/43534463-claud-at-portland-house-of-music-and-events
+2027-03-19||The Brothers Comatose||https://www.songkick.com/concerts/43534472-brothers-comatose-at-portland-house-of-music-and-events
+2027-03-23||Doom Gong||https://www.songkick.com/concerts/43581862-doom-gong-at-portland-house-of-music-and-events
+2027-03-31||Evening Elephants||https://www.songkick.com/concerts/43534542-evening-elephants-at-portland-house-of-music-and-events
+2027-04-01||The Slackers||https://www.songkick.com/concerts/43559063-slackers-at-portland-house-of-music-and-events
+2027-04-02||New Translations||https://www.songkick.com/concerts/43581882-new-translations-at-portland-house-of-music-and-events
+2027-04-06||bryan andrews||https://www.songkick.com/concerts/43505178-bryan-andrews-at-portland-house-of-music-and-events
+2027-04-07||The Free Label||https://www.songkick.com/concerts/43570639-free-label-at-portland-house-of-music-and-events
+2027-04-09||Night Zero||https://www.songkick.com/concerts/43573488-night-zero-at-portland-house-of-music-and-events
+2027-04-18||James McMurtry||https://www.songkick.com/concerts/43558281-james-mcmurtry-at-portland-house-of-music-and-events
+2027-04-21||Shadowgrass||https://www.songkick.com/concerts/43534644-shadowgrass-at-portland-house-of-music-and-events
+2027-04-23||Melissa Ferrick||https://www.songkick.com/concerts/43581929-melissa-ferrick-at-portland-house-of-music-and-events
+#pm_space|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-05||Otay:onii, The HIRS Collective and Fed Ash||https://songkick.com/concerts/43533571-otayonii-at-space
+2027-01-23||ERGI, Gloomlurker and Imipolex||https://songkick.com/concerts/43576043-ergi-at-space
+2027-02-26||Mei Semones||https://songkick.com/concerts/43442742-mei-semones-at-space
+2027-02-27||Kodomo, VONDISY||https://www.songkick.com/concerts/43573897-kodomo-at-space
+2027-03-12||Cold Cave||https://www.songkick.com/concerts/43567241-cold-cave-at-space
+2027-03-16||Superchunk, Tanner York||https://www.songkick.com/concerts/43522375-superchunk-at-space
+2027-03-25||Efrim Manuel Menuck, Tashi Dorji, Bloom One Leg One Eye||https://www.songkick.com/concerts/43532799-efrim-manuel-menuck-at-space
+2027-03-26||Cel Genesis||https://www.songkick.com/concerts/43511447-cel-genesis-at-space
+2027-04-20||Bay Ledges||https://www.songkick.com/concerts/43571988-bay-ledges-at-space
+2027-04-24||Marc Ribot||https://www.songkick.com/concerts/43581151-marc-ribot-at-space
+#pm_olsq|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-08||Victor Jones||https://songkick.com/concerts/43537841-victor-jones-at-one-longfellow-square
+2027-01-15||Open the Door for Three||https://songkick.com/concerts/43477311-open-the-door-for-three-at-one-longfellow-square
+2027-01-16||Heather Lynn||https://songkick.com/concerts/43459121-heather-lynn-at-one-longfellow-square
+2027-01-20||Sam Burton||https://songkick.com/concerts/43532983-sam-burton-at-one-longfellow-square
+2027-01-21||January||https://songkick.com/concerts/43568831-january-at-one-longfellow-square
+2027-01-22||Red Skies||https://songkick.com/concerts/43499966-red-skies-at-one-longfellow-square
+2027-01-29||Thomas Charles Clukey||https://songkick.com/concerts/43459122-thomas-charles-clukey-at-one-longfellow-square
+2027-02-06||Sam Grisman Project||https://songkick.com/concerts/43509574-sam-grisman-project-at-one-longfellow-square
+2027-02-11||February||https://songkick.com/concerts/43568847-february-at-one-longfellow-square
+2027-02-13||Antje Duvekot, Seth Glier||https://songkick.com/concerts/43501861-antje-duvekot-at-one-longfellow-square
+2027-02-14||Cat Stevens||https://songkick.com/concerts/43489165-cat-stevens-at-one-longfellow-square
+2027-02-14||The Gabe Dixon Band||https://songkick.com/concerts/43425965-gabe-dixon-band-at-one-longfellow-square
+2027-02-17||Flamy Grant, Sweet Petunia||https://songkick.com/concerts/43579302-flamy-grant-at-one-longfellow-square
+2027-02-24||Frank Viele||https://songkick.com/concerts/43509852-frank-viele-at-one-longfellow-square
+2027-02-26||Griffin House||https://www.songkick.com/concerts/43527045-griffin-house-at-one-longfellow-square
+2027-02-28||Alisa Amador, Andrea Cruz||https://www.songkick.com/concerts/43524545-alisa-amador-at-one-longfellow-square
+2027-03-05||Dar Williams||https://www.songkick.com/concerts/43549434-dar-williams-at-one-longfellow-square
+2027-03-06||Dar Williams||https://www.songkick.com/concerts/43549435-dar-williams-at-one-longfellow-square
+2027-03-18||MARCH (NL)||https://www.songkick.com/concerts/43568850-march-nl-at-one-longfellow-square
+2027-03-21||Jake Swamp and The Pine||https://www.songkick.com/concerts/43552347-jake-swamp-and-the-pine-at-one-longfellow-square
+2027-03-26||Low Cut Connie||https://www.songkick.com/concerts/43549442-low-cut-connie-at-one-longfellow-square
+2027-04-01||Peter Case, Sid Griffin||https://www.songkick.com/concerts/43565956-peter-case-at-one-longfellow-square
+2027-04-02||Soggy Po Boys||https://www.songkick.com/concerts/43581567-soggy-po-boys-at-one-longfellow-square
+2027-04-15||April||https://www.songkick.com/concerts/43584605-april-at-one-longfellow-square
+2027-05-07||The Kingston Trio||https://www.songkick.com/concerts/43567766-kingston-trio-at-one-longfellow-square
+2027-05-13||Trace Bundy, Shelby Means||https://www.songkick.com/concerts/43521263-trace-bundy-at-one-longfellow-square
+#pm_sanford|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-13||Naturally 7||https://songkick.com/concerts/43527476-naturally-7-at-sanford-high-school-performing-arts-center
+#pm_blue|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-21||Dominic Lavoie||https://songkick.com/concerts/43563458-dominic-lavoie-at-blue-portland-maine
+#pm_oxbowlive|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-28||Fireside Collective||https://songkick.com/concerts/43501763-fireside-collective-at-oxbow-live
+2027-04-17||Dylan Chambers||https://www.songkick.com/concerts/43524991-dylan-chambers-at-oxbow-live
+#pm_genos|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-01-29||Covered In Bees, SYTHE, Unabomber (ME), Hemlocks Curse||https://songkick.com/concerts/43580287-covered-in-bees-at-genos-rock-club
+#pm_bayside|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-02-06||Proleter||https://songkick.com/concerts/43439800-proleter-at-bayside-bowl
+2027-02-06||Kalen and C-Dot 416||https://songkick.com/concerts/43534910-kalen-at-bayside-bowl
+2027-03-27||Vapors of Morphine||https://www.songkick.com/concerts/43552173-vapors-of-morphine-at-bayside-bowl
+#pm_madrids|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-02-12||WonkyWilla||https://songkick.com/concerts/43527867-wonkywilla-at-live-at-madrids
+2027-03-06||Richy Mitch & The Coal Miners||https://www.songkick.com/concerts/43523562-richy-mitch-and-the-coal-miners-at-live-at-madrids
+2027-03-26||Marcy Playground||https://www.songkick.com/concerts/43543422-marcy-playground-at-live-at-madrids
+2027-04-10||lespecial||https://www.songkick.com/concerts/43577724-lespecial-at-live-at-madrids
+2027-04-18||Racing Mount Pleasant and Dutch Interior||https://www.songkick.com/concerts/43523415-racing-mount-pleasant-at-live-at-madrids
+#pm_oxbow|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-02-26||Dame Atlas||https://www.songkick.com/concerts/43378615-dame-atlas-at-oxbow-blending-and-bottling
+2027-04-01||Ninth Key||https://www.songkick.com/concerts/43568133-ninth-key-at-oxbow-blending-and-bottling
+#pm_aura|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-02-27||Yoke Lore||https://www.songkick.com/concerts/43549701-yoke-lore-at-aura
+2027-03-03||Pepper||https://www.songkick.com/concerts/43496596-pepper-at-aura
+2027-03-05||Spafford||https://www.songkick.com/concerts/43580952-spafford-at-aura
+2027-03-06||Adam Doleac||https://www.songkick.com/concerts/43566947-adam-doleac-at-aura
+2027-03-12||The Funeral Portrait, Archers, CREEPER, If Not for Me, FKA Rayne||https://www.songkick.com/concerts/43511273-funeral-portrait-at-aura
+2027-03-19||Corey Kent||https://www.songkick.com/concerts/43405249-corey-kent-at-aura
+2027-04-01||The Record Company||https://www.songkick.com/concerts/43549786-record-company-at-aura
+2027-04-02||Dirty Deeds||https://www.songkick.com/concerts/43443844-dirty-deeds-at-aura
+2027-04-03||Josh Ross||https://www.songkick.com/concerts/43547439-josh-ross-at-aura
+2027-04-16||The Knocks||https://www.songkick.com/concerts/43419333-knocks-at-aura
+#pm_sopofcc|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-03-04||Roger Eno||https://www.songkick.com/concerts/43532106-roger-eno-at-first-congregational-church-ucc
+#pm_merrill|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-03-21||The Rock Orchestra By Candlelight||https://www.songkick.com/concerts/43506583-rock-orchestra-by-candlelight-at-merrill-auditorium-portland-city-hall
+2027-04-10||Scott Bradlee's Postmodern Jukebox||https://www.songkick.com/concerts/43505182-scott-bradlees-postmodern-jukebox-at-merrill-auditorium-portland-city-hall
+#pm_cia|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-04-08||MercyMe and Ben Fuller||https://www.songkick.com/concerts/43469416-mercyme-at-cross-insurance-arena
+2027-04-29||Jon Pardi, The Wilder Blue, and George Birge||https://www.songkick.com/concerts/43560449-jon-pardi-at-cross-insurance-arena
+2027-04-30||for KING + COUNTRY||https://www.songkick.com/concerts/43569694-for-king-country-at-cross-insurance-arena
+#pm_zero|https://www.songkick.com/metro-areas/24590-us-portland (Songkick Portland ME page, read 2026-12-21)
+2027-04-30||Zephyr Love||https://www.songkick.com/concerts/43504951-zephyr-love-at-zero-bar-and-grille

@@ -58,14 +58,31 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - The Press Room, Portsmouth — https://www.pressroomnh.com/calendar — fetch; some shows only in Instagram promos.
 - The Stone Church, Newmarket — https://stonechurchrocks.com/newmarket-the-stone-church-music-club-events — fetch (long page, read with offset). Weekly series capped at about one month out.
 - Jimmy's Jazz & Blues Club, Portsmouth — https://jimmysoncongress.com/tickets/ — fetch.
+- Tupelo Music Hall, Derry (added 2026-12-21) — AXS venue page https://www.axs.com/venues/134090/tupelo-music-hall-derry-tickets — fetch, plus ?page=2. Clean list with times; event links are AXS pages.
+- The Music Hall + Lounge, Portsmouth (added 2026-12-21) — https://www.themusichall.org/calendar/ — fetch; shows one month at a time. Keep concerts in the Historic Theater, the Lounge and the Members Club; skip films, talks, comedy, theater, bingo.
+- The Word Barn, Exeter (added 2026-12-21) — https://www.thewordbarn.com/music — fetch; no times or prices shown. Some event links carry the wrong year; go by the listed date. Skip open jams and story hours.
+- Hampton Beach Casino Ballroom, Hampton (added 2026-12-21) — https://www.casinoballroom.com/tickets-events.php — fetch; season runs April to October; list has a Load More button (first batch only via fetch). Skip comedy.
 
 ## Metro South
 - The Square Root, Roslindale (added 2026-12-17; owner put it in Metro South) — https://bostonshows.org/venues/square-root.html — no prices shown. Skip the Old Time Players session and Song Party.
 - Soundcheck Studios, Pembroke — https://www.soundcheck-studios.com/shows — fetch (no times shown).
+- Spire Center for Performing Arts, Plymouth (added 2026-12-21) — https://spirecenter.org/events/ — fetch; full list with times and prices. Keep the Lobby Series and Sunday Serenades; skip comedy.
+- Six String Grill & Stage, Foxborough (added 2026-12-21) — Ticketmaster venue page https://www.ticketmaster.com/six-string-grill-and-stage-tickets-foxborough/venue/339021 — fetch, plus ?page=1. Skip line dancing, hoedowns, DJ nights and the generic New Year's Eve Bash.
+- Narrows Center for the Arts, Fall River (added 2026-12-21) — Songkick venue page https://songkick.com/venues/2832-narrows-center-for-the-arts and its /calendar — fetch both (stored copies lag; merge). Own site narrowscenter.org not yet read.
+- South Shore Music Circus, Cohasset (added 2026-12-21) — https://themusiccircus.org/events/ — fetch; summer tent, no years shown. Keep only events whose link says south-shore-music-circus; the music-circus-productions ones play elsewhere.
+- The Fallout Shelter, Norwood (added 2026-12-21) — no own calendar; Songkick venue page https://www.songkick.com/venues/3138599-fallout-shelter showed nothing upcoming. Shows sometimes appear on Patch's Norwood calendar. Nothing added yet.
 
 ## MetroWest
 - Sanctuary, Maynard — https://www.sanctuarymaynard.com/concerts/ — fetch.
 - Electric Haze, Worcester — https://www.thehaze.com/calendar/ — browser; wait for the widget, press Load More until it stops.
+- Dante's at Firefly's BBQ, Marlborough (added 2026-12-21) — https://www.fireflysbbq.com/dantes — fetch; schedule with times and cover; no years shown (dates after December are next year).
+- The Bull Run, Shirley (added 2026-12-21) — https://tickets.bullrunrestaurant.com/ — BROWSER (loads by script); the page is very long, so read only the event headings and the date line under each (format M-D-YYYY). Skip comedy, dueling pianos, mediums, murder mysteries, brunch and classes.
+- The Palladium, Worcester (added 2026-12-21) — AXS venue page https://www.axs.com/venues/101528/palladium-worcester-worcester-tickets — fetch, plus ?page=2 and ?page=3. Skip raves, DJ and dance parties, Emo Night, Bingo Loco and theme nights.
+- Off the Rails, Worcester (added 2026-12-21) — AXS venue page https://www.axs.com/venues/130912/off-the-rails-worcester-tickets — fetch (also on Songkick venue 4410348).
+
+## Maine
+- Songkick Portland page (added 2026-12-21) — https://www.songkick.com/metro-areas/24590-us-portland — fetch, then ?page=2, ?page=3, ?page=4 (about 50 a page). Keep only Portland, South Portland and towns south of Portland (Sanford, Biddeford, Saco, Kittery, York and so on); skip Lewiston, Bangor, Orono, Camden, Gardiner. Each venue gets its own key (pm_state, pm_home, pm_aura, pm_space, pm_olsq, pm_blue, pm_genos, pm_oxbow, pm_oxbowlive, pm_bayside, pm_madrids, pm_merrill, pm_cia, pm_flask, pm_zero, pm_sopofcc, pm_sanford); add a key in build.py V for a new venue. No times are shown. Skip comedians, drag shows, party nights (AURA NYE) and EDM DJ sets; DJ Shadow was kept as a concert. Drop duplicate listings of the same show.
+- Vinegar Hill Music Theatre, Arundel (added 2026-12-21) — https://vinegarhillmusictheatre1.thundertix.com/events — fetch; full season with times and advance/door prices. Skip comedy. (Also appears on the Songkick Portland page; keep it under vinegarhill only.)
 
 ## Also
 - bostonshows.org (added 2026-12-17) — listings for most Boston clubs. Only the venues picked are scanned (see Boston section).
@@ -133,7 +150,9 @@ Where each venue's shows live (one section per venue, header #key|source page):
 - raw10.txt: chianti, longboards
 - raw11.txt: beehive, capones, roadrunner, sinclair, brighton, mgm, wallysnh, blueocean
 - raw12.txt: deepcuts, faces, aeronaut, jungle, regattabar, scullers, burren, lizard, cantab, citywinery, lilypad, bebop, paradise, squareroot, wallyscafe
-A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: Metro North, Boston, NH, Metro South, MetroWest. Never touch promos.json in a scan: it holds the owner's promoted events. (Renamed from North Shore and South Shore on 2026-12-20 at the owner's request; always use these labels.)
+- raw13.txt: tupelo, musichallnh, wordbarn, casino, vinegarhill, dantes, bullrun, palladium, offtherails, narrows, sixstring, circus, spire (fallout has no section until it lists shows)
+- raw14.txt: the Songkick Portland venues (pm_* keys)
+A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: Metro North, Boston, NH, Maine, Metro South, MetroWest. Never touch promos.json in a scan: it holds the owner's promoted events. (Renamed from North Shore and South Shore on 2026-12-20 at the owner's request; always use these labels.)
 
 Raw line format: date|time|title|price|url
 - date YYYY-MM-DD; time like 8:00 PM (blank if unknown); title as the venue lists it, headliner first; price as shown (blank if none); url = the show's own page (blank to use the venue page).
