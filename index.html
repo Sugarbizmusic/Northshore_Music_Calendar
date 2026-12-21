@@ -19,7 +19,8 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 .wrap{max-width:1000px;margin:0 auto;position:relative}
 header{padding:26px 16px 14px}
-.brand{display:flex;align-items:center;gap:16px;margin:0 56px 12px 0}
+.brand{display:flex;align-items:center;gap:16px;margin:0 0 12px}
+.brand h1{margin-right:56px}.sub span{white-space:nowrap}
 .brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
 h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
 h1 span{display:block}h1 .hl{color:var(--hot)}
@@ -96,7 +97,8 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .pph button{padding:0;border:0;background:var(--card2);overflow:hidden;cursor:zoom-in;color:var(--dim);font:600 12px Archivo,sans-serif;min-height:0}
 .pph img{width:100%;height:100%;object-fit:cover;display:block}
 .promo .heart,.evth .heart{color:var(--promo)}.promo .heart[aria-pressed=true] svg,.evth .heart[aria-pressed=true] svg{fill:var(--promo)}
-.show.promo.s{box-shadow:inset 0 0 0 3px var(--heart)}
+.show.promo.s{box-shadow:none}.show.promo.s::after{content:"";position:absolute;inset:0;border:3px solid var(--heart);border-radius:3px;pointer-events:none;z-index:4}
+.plink.prest{text-decoration:none}a.blink,a.vlink,a.tlink,a.plink{display:inline}
 @media(max-width:1100px){.show.promo{grid-template-columns:190px minmax(0,1fr);grid-template-areas:"th hd" "th bt" "ph ph"}.pph{grid-template-columns:repeat(4,1fr);grid-template-rows:auto}.pph button{aspect-ratio:1}.pth{min-height:0}.pbt{grid-template-columns:minmax(0,1fr)}.phd{padding-right:58px}}
 @media(max-width:640px){
 .show.promo{grid-template-columns:minmax(0,1fr) minmax(0,38%);grid-template-areas:"hd th" "dt dt" "bt bt" "ph ph";min-height:0;border-left-width:6px}
@@ -148,7 +150,7 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .desc{order:2;display:flex;gap:clamp(16px,3vw,30px);align-items:flex-start;margin:40px 0 0}
 .desc .dbadge{position:static;flex:none;width:92px;padding:10px 0 12px;font-size:17px;border-radius:12px}
 .desc .dbadge strong{font-size:38px}
-.desc .details{margin:0;font-size:clamp(20px,3.4vw,32px);line-height:1.45;white-space:pre-wrap;max-width:none}
+.desc .details{margin:0;font-size:clamp(18px,3.2vw,24px);line-height:1.45;white-space:pre-wrap;max-width:none}
 .pgal{order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:44px 0 0}
 .pgal button{aspect-ratio:1;padding:0;border:0;background:var(--card2);overflow:hidden;cursor:zoom-in;color:var(--dim);font:600 14px Archivo,sans-serif}
 .pgal img{width:100%;height:100%;object-fit:cover;display:block}
@@ -157,7 +159,7 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .ev{margin-top:22px}.evhead{flex-direction:column;gap:0}
 .evtext{order:1;width:100%}.evth{order:2;width:calc(100% + 32px);height:auto;aspect-ratio:1;margin:20px -16px 0}.evth .thumb{border-radius:0}
 .ev h2{font-size:clamp(28px,8.5vw,40px);margin-bottom:12px}.ev h2 .blink{text-decoration-thickness:2px;text-underline-offset:4px}
-.evmeta>.dbadge{display:grid;position:static;width:50px;font-size:11px;border-radius:8px}.evmeta>.dbadge strong{font-size:21px}
+.evmeta>.dbadge{display:grid;position:static;flex:none;width:60px;padding:6px 0 7px;font-size:12px;border-radius:9px}.evmeta>.dbadge strong{font-size:24px}
 .ev .where{order:1;margin:0;font-size:17px}.ev .when{order:2;color:var(--mute);font-size:16px;font-weight:600}
 .desc{order:1;margin:22px 0 0}.desc .dbadge{display:none}.desc .details{font-size:22px}
 .ev .btns{order:2;flex-direction:column;gap:12px;margin:26px 0 0}.eb{min-height:44px;font-size:13px}
@@ -286,12 +288,13 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <dialog class="im" id="im" aria-labelledby="imh"><button type="button" class="vclose" id="imclose" aria-label="Close">×</button><h3 id="imh"></h3><div id="imb"></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <dialog class="vmodal" id="vmodal" aria-label="Event video"><button type="button" class="vclose" id="vclose" aria-label="Close video">×</button><div class="vbox" id="vbox"></div></dialog>
-<footer id="about"><div class="wrap">Pick a day at the top to start the list there, use the arrows to jump a month, or pick a region to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings are promoted events; tap More info for the event page with photos, video, tickets and Save to calendar. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
+<footer id="about"><div class="wrap" id="aboutp" hidden>This is a promoted listing. Want your band’s show featured like this, with photos, video and ticket links? Email <span id="pemail"></span> to promote your event. Promoting a show is free for now.</div><div class="wrap" id="aboutl">Pick a day at the top to start the list there, use the arrows to jump a month, or pick a region to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings are promoted events; tap More info for the event page with photos, video, tickets and Save to calendar. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const inClaude=!!self.claude?.use;
+const PROMO_EMAIL=''; // set the promo inbox here; until then the footer shows a placeholder
 const BASE=['Metro North','Boston','NH','Metro South','MetroWest'];
 const PREGS=[...BASE,'Maine'];
 const RC={'Metro North':'--mn','Boston':'--bos','NH':'--nh','Metro South':'--ms','MetroWest':'--mw','Maine':'--me'};
@@ -347,7 +350,7 @@ function tixInfo(p){
  if(type==='online'&&okUrl(p.tix))return {type,label:'Purchase tickets',txt:pr,url:p.tix};
  return {type:'none',label:'',txt:pr};
 }
-const priceTxt=p=>[tixInfo(p).txt,p.pnote].filter(Boolean).join(' · ');
+const priceTxt=p=>{const t=tixInfo(p).txt,n=String(p.pnote||'').trim();return [t,n&&!(t&&(n.toLowerCase()===t.toLowerCase()||(/free/i.test(t)&&/^free!?$/i.test(n))))?n:''].filter(Boolean).join(' · ')};
 const timeRange=p=>p.time?(p.end?`${p.time}–${p.end}`:p.time):'';
 const promoRow=p=>[p.date,timeRange(p),p.venue,p.town||'',p.region||'',p.title,priceTxt(p),tixInfo(p).url||'',0,'',p.band||p.title,okUrl(p.social)?p.social:'',okUrl(p.social)?'other':'',p.id];
 const norm=s=>String(s||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
@@ -385,13 +388,13 @@ function act(r,multi,saved){
  const body=stt?name+`<span class="rest">${esc(rest)}</span>`:`${esc(r[5])} <span class="rest">· </span>${name}`;
  return `<div class="title">${multi&&r[1]?`<span class="at">${esc(r[1])}</span>`:''}${body}${isMine(r)?'<span class="tag">Your band</span>':''}${saved?'<span class="tag sv">Saved</span>':''}</div>`;
 }
-const titleHtml=(p,id)=>{const b=p.band||'',t=p.title;if(b&&t.toLowerCase().startsWith(b.toLowerCase()))return `<button type="button" class="blink" data-band="${esc(b)}">${esc(t.slice(0,b.length))}</button><button type="button" class="plink rest" data-p="${id}">${esc(t.slice(b.length))}</button>`;return `<button type="button" class="plink" data-p="${id}">${esc(t)}</button>`};
+const titleHtml=(p,id)=>{const b=p.band||'',t=p.title;if(b&&t.toLowerCase().startsWith(b.toLowerCase()))return `<a class="blink" href="#band-${slug(b)}" data-band="${esc(b)}">${esc(t.slice(0,b.length))}</a><a class="plink prest" href="#promo-${id}" data-p="${id}">${esc(t.slice(b.length))}</a>`;return `<a class="plink" href="#promo-${id}" data-p="${id}">${esc(t)}</a>`};
 function promoCard(r){
  const p=P[r[13]],k=skey(r),on=SAVED.has(k),yt=ytId(p.yt),id=esc(r[13]),imgs=pImgs(p),ti=tixInfo(p);
  const btns=[`<button type="button" class="pb gold o1" data-p="${id}">More info</button>`,okUrl(p.social)?`<a class="pb o3" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',tixBtn(p,'pb gold o2'),yt?`<a class="pb vid o4" href="${ytWatch(yt)}" target="_blank" rel="noopener" data-yt="${yt}">View video</a>`:''].filter(Boolean).join('');
  const photos=imgs.length?`<div class="pph">${imgs.map((u,i)=>`<button type="button" data-lb="${id}" data-i="${i}" aria-label="Open photo ${i+1} of ${esc(r[5])}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
  const tr=timeRange(p),pt=priceTxt(p);
- return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><button type="button" class="vlink" data-venue="${esc(r[2])}">${esc(r[2])}</button>${r[3]?`, <button type="button" class="tlink" data-town="${esc(r[3])}">${esc(r[3])}</button>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
+ return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><a class="vlink" href="#venue-${slug(r[2])}" data-venue="${esc(r[2])}">${esc(r[2])}</a>${r[3]?`, <a class="tlink" href="#town-${slug(r[3])}" data-town="${esc(r[3])}">${esc(r[3])}</a>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
 }
 function card(g){
  const f=g[0];if(f[13])return promoCard(f);
@@ -442,7 +445,7 @@ function chips(){
  ch.scrollLeft=0;$('back').hidden=!(town||mode);
  $('townh').hidden=!head;$('townh').innerHTML=head?`<span>${esc(head)}</span>${link}`:'';
  $('row2').hidden=mode==='promo'||mode==='admin';$('venue').hidden=mode==='venue';
- $('admin').hidden=mode!=='admin';$('days').hidden=$('mnav').hidden=mode==='promo'||mode==='admin';
+ $('admin').hidden=mode!=='admin';$('aboutp').hidden=mode!=='promo';$('aboutl').hidden=mode==='promo';$('days').hidden=$('mnav').hidden=mode==='promo'||mode==='admin';
  bandPanel();
 }
 function myBtn(b){
@@ -531,7 +534,7 @@ function renderPromo(){
  const btns=[tixBtn(p,'eb gold'),okUrl(p.social)?`<a class="eb" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',vs?`<a class="eb" href="${esc(vs)}" target="_blank" rel="noopener">View venue website</a>`:'',`<button type="button" class="eb" data-cal="${id}">Save to calendar</button>`,`<button type="button" class="eb" data-share="${id}">Share</button>`].join('');
  const gal=imgs.length?`<div class="pgal">${imgs.map((u,i)=>`<button type="button" data-lb="${id}" data-i="${i}" aria-label="Open photo ${i+1} of ${imgs.length}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
  const video=yt?(inClaude?`<a class="yt" href="${ytWatch(yt)}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>`:`<button type="button" class="yt" id="ytbtn" data-yt="${yt}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" alt="" data-hq="${yt}"><span></span></button>`):'';
- const where=`<button type="button" class="vlink" data-venue="${esc(p.venue)}">${esc(p.venue)}</button>${p.town?`, <button type="button" class="tlink" data-town="${esc(p.town)}">${esc(p.town)}</button>`:''}${r[6]?' · '+esc(r[6]):''}`;
+ const where=`<a class="vlink" href="#venue-${slug(p.venue)}" data-venue="${esc(p.venue)}">${esc(p.venue)}</a>${p.town?`, <a class="tlink" href="#town-${slug(p.town)}" data-town="${esc(p.town)}">${esc(p.town)}</a>`:''}${r[6]?' · '+esc(r[6]):''}`;
  $('list').innerHTML=`<article class="ev">
  <div class="evhead"><div class="evth">${thumbHtml(p)}<button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(p.title)}">${HEART}</button></div><div class="evtext" id="evtext"><h2>${titleHtml(p,id)}</h2>
  <div class="evmeta">${badge(p.date)}<div><div class="when">${esc(when)}</div><div class="where">${where}</div></div></div></div></div>
@@ -687,7 +690,7 @@ $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 const jumpMon=n=>{smon=addMon(smon||mkey(today),n);day=smon===mkey(today)?'':smon+'-01';shown=40;render()};
 $('mprev').addEventListener('click',()=>jumpMon(-1));$('mnext').addEventListener('click',()=>jumpMon(1));
 $('back').addEventListener('click',()=>{if(spots.length)history.back();else{clearHash();route()}});
-$('list').addEventListener('click',e=>{const h=e.target.closest('.heart');if(h){toggleSave(h.dataset.k);return}
+$('list').addEventListener('click',e=>{if(e.target.closest('a[data-venue],a[data-town],a[data-band],a[data-p]'))e.preventDefault();const h=e.target.closest('.heart');if(h){toggleSave(h.dataset.k);return}
  const sv=e.target.closest('#psavebtn');if(sv){toggleSave(sv.dataset.k);return}
  const y=e.target.closest('#ytbtn');if(y){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${y.dataset.yt}?autoplay=1`;f.title='Event video';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;y.replaceChildren(f);y.removeAttribute('id');return}
  const vb=e.target.closest('a.pb.vid');if(vb){if(wideScreen()&&!inClaude){e.preventDefault();lastFocus=vb;openVideo(vb.dataset.yt)}return}
@@ -751,11 +754,12 @@ $('venue').addEventListener('change',e=>{ven=e.target.value;shown=40;if(!town){s
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();shown=40;render()});
 $('more').addEventListener('click',()=>{shown+=60;render()});
 addEventListener('hashchange',route);
+$('pemail').innerHTML=/^[^@\s<>"']+@[^@\s<>"']+\.[a-z]{2,}$/i.test(PROMO_EMAIL)?`<a href="mailto:${PROMO_EMAIL}">${PROMO_EMAIL}</a>`:'[promo email address coming soon]';
 const getPub=fetch('promos.json').then(r=>r.ok?r.json():[]).then(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[]).catch(()=>[]);
 Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
  base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();
  const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
- $('upd').innerHTML=`Eastern Mass and New Hampshire · ${new Set(base.map(r=>r[2])).size} venues · updated <b>${esc(u)}</b>`;
+ $('upd').innerHTML=`<span>Eastern Mass and New Hampshire</span> · <span>${new Set(base.map(r=>r[2])).size} venues</span> · <span>updated <b>${esc(u)}</b></span>`;
  route()}).catch(()=>{$('upd').textContent='The show list could not load. Try reloading the page.'});
 }
 </script>
