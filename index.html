@@ -21,7 +21,10 @@ a{color:inherit}
 header{padding:26px 16px 14px}
 .brand{display:flex;align-items:center;gap:16px;margin:0 0 12px}
 .brand h1{margin-right:56px;cursor:pointer}.home{flex:none;display:block;line-height:0}.sub span{white-space:nowrap}.sub .tagl{white-space:normal}
-@media(max-width:640px){.sub .tagl{display:block;margin-bottom:2px}.sub .dot{display:none}.sub span:not(.tagl){display:block}.sub br{display:none}}
+@media(max-width:640px){.sub .tagl{display:block;margin-bottom:2px}.sub span:not(.tagl){display:block}.sub span.dot.dot{display:none}.sub br{display:none}.brand{align-items:flex-start}}
+.mini{position:fixed;top:0;left:0;right:0;z-index:8;background:var(--bg);padding:10px 16px}.mini[hidden]{display:none}.mini .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mhome{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;min-width:0}.mhome img{width:44px;height:44px;flex:none}.mhome span{font:26px/1 "Archivo Black",Archivo,sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}.mhome b{color:var(--hot);font-weight:inherit}
+.mini .mmb{position:static;flex:none}body.minion .bar{top:64px}.menu.fixed{position:fixed;top:60px;right:max(16px,calc((100vw - 1000px)/2))}
 .brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
 h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
 h1 span{display:block}h1 .hl{color:var(--hot)}
@@ -233,6 +236,7 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <div class="mnav" id="mnav"><button type="button" id="mprev" aria-label="Previous month">‹</button><span id="mlabel"></span><button type="button" id="mnext" aria-label="Next month">›</button></div>
 <div class="days" id="days" role="group" aria-label="Start the list from a day"></div>
 </div></header>
+<div class="mini" id="mini" hidden><div class="wrap"><a href="#" class="mhome" id="mhome" aria-label="Route 1 Live home"><img src="logo.png" alt="" width="44" height="44"><span>Route 1 <b>Live</b></span></a><button type="button" class="menubtn mmb" id="mmb" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div>
 <div class="bar" id="bar"><div class="wrap">
 <div class="top"><button type="button" class="back" id="back" hidden>← Back</button><div class="chips" id="chips" role="group" aria-label="Filter"></div></div>
 <div class="row2" id="row2">
@@ -581,9 +585,10 @@ function sharePromo(p){const url=pubUrl(p);const text=`${p.title} · ${dayLabel(
  if(!inClaude&&navigator.share){navigator.share({title:p.title,text,url}).catch(()=>{});return}
  try{navigator.clipboard.writeText(url?text+'\n'+url:text).then(()=>toast(url?'Link copied':'Event details copied'),()=>toast('Couldn’t copy'))}catch(e){toast('Couldn’t copy')}}
 /* ---------- menu ---------- */
-const menu=$('menu'),mb=$('menubtn');
-const setMenu=o=>{menu.hidden=!o;mb.setAttribute('aria-expanded',o);if(o)menu.querySelector('button').focus()};
-mb.addEventListener('click',e=>{e.stopPropagation();setMenu(menu.hidden)});
+const menu=$('menu'),mb0=$('menubtn'),mmb=$('mmb');let mb=mb0;
+const setMenu=o=>{menu.hidden=!o;menu.classList.toggle('fixed',mb===mmb);mb0.setAttribute('aria-expanded',o&&mb===mb0);mmb.setAttribute('aria-expanded',o&&mb===mmb);if(o)menu.querySelector('button').focus()};
+for(const b of [mb0,mmb])b.addEventListener('click',e=>{e.stopPropagation();const open=menu.hidden||mb!==b;mb=b;setMenu(open)});
+{const mini=$('mini'),br=document.querySelector('.brand');const upd=()=>{const on=br.getBoundingClientRect().bottom<0;if(on===!mini.hidden)return;mini.hidden=!on;document.body.classList.toggle('minion',on);if(!on&&mb===mmb&&!menu.hidden)setMenu(false)};addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);mb.focus()}});
 menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMenu(false);const m=b.dataset.m;spots.length=0;
@@ -687,7 +692,7 @@ $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();shown=
 $('more').addEventListener('click',()=>{shown+=60;render()});
 addEventListener('hashchange',route);
 const goHome=e=>{e?.preventDefault?.();spots.length=0;town='';mode='';day='';smon='';q='';$('q').value='';ven=st.ven||'';clearHash();route();window.scrollTo(0,0)};
-$('home').addEventListener('click',goHome);document.querySelector('.brand h1').addEventListener('click',goHome);
+$('home').addEventListener('click',goHome);$('mhome').addEventListener('click',goHome);document.querySelector('.brand h1').addEventListener('click',goHome);
 $('pemail').innerHTML=/^[^@\s<>"']+@[^@\s<>"']+\.[a-z]{2,}$/i.test(PROMO_EMAIL)?`<a href="mailto:${PROMO_EMAIL}">${PROMO_EMAIL}</a>`:'[promo email address coming soon]';
 const getPub=fetch('promos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[]).catch(()=>[]);
 Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
