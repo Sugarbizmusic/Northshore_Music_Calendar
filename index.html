@@ -20,7 +20,8 @@ a{color:inherit}
 .wrap{max-width:1000px;margin:0 auto;position:relative}
 header{padding:26px 16px 14px}
 .brand{display:flex;align-items:center;gap:16px;margin:0 0 12px}
-.brand h1{margin-right:56px;cursor:pointer}.home{flex:none;display:block;line-height:0}.sub span{white-space:nowrap}
+.brand h1{margin-right:56px;cursor:pointer}.home{flex:none;display:block;line-height:0}.sub span{white-space:nowrap}.sub .tagl{white-space:normal}
+@media(max-width:640px){.sub .tagl{display:block;margin-bottom:2px}.sub .dot{display:none}.sub span:not(.tagl){display:block}.sub br{display:none}}
 .brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
 h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
 h1 span{display:block}h1 .hl{color:var(--hot)}
@@ -692,7 +693,7 @@ const getPub=fetch('promos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).t
 Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
  base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();
  const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
- $('upd').innerHTML=`<span class="tagl">Eastern MA and Southern NH/ME Music Calendar</span><br><span>${new Set(base.map(r=>r[2])).size} venues</span> · <span>updated <b>${esc(u)}</b></span>`;
+ $('upd').innerHTML=`<span class="tagl">Eastern MA and Southern NH/ME Music Calendar</span><br><span>${new Set(base.map(r=>r[2])).size} venues</span><span class="dot"> · </span><span>updated <b>${esc(u)}</b></span>`;
  route()}).catch(()=>{$('upd').textContent='The show list could not load. Try reloading the page.'});
 }
 </script>
