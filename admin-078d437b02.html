@@ -325,8 +325,8 @@ $('pform').addEventListener('submit',e=>{e.preventDefault();
  if(miss.length){$('pmsg').textContent='Add the '+miss.join(', ')+' first.';$('p_'+miss[0]).focus();return}
  if(v.tixtype==='online'&&!v.tix){$('pmsg').textContent='Add the ticket link, or pick another ticket option.';$('p_tix').focus();return}
  if(v.tixtype!=='online')v.tix='';if(v.tixtype==='free'||v.tixtype==='none')v.price=v.tixtype==='none'?v.price:'';
- const bad=[['thumb','Thumbnail'],['yt','YouTube'],['social','Social'],['tix','Ticket'],['vsite','Venue website']].filter(([f])=>v[f]&&!okUrl(v[f])).map(x=>x[1]);
- if(imgs.some(u=>!okUrl(u)))bad.push('Photo');
+ const bad=[['thumb','Thumbnail'],['yt','YouTube'],['social','Social'],['tix','Ticket'],['vsite','Venue website']].filter(([f])=>v[f]&&!(f==='thumb'?imgUrl(v[f]):okUrl(v[f]))).map(x=>x[1]);
+ if(imgs.some(u=>!imgUrl(u)))bad.push('Photo');
  if(bad.length){$('pmsg').textContent=bad.join(', ')+' link'+(bad.length>1?'s need':' needs')+' to start with https://';return}
  if(v.yt&&!ytId(v.yt)){$('pmsg').textContent='That YouTube link doesn’t look like a video link.';$('p_yt').focus();return}
  const p={id:editing||'p'+Date.now().toString(36),...v,time:to12(v.time),end:to12(v.end),imgs,added:editing?(LOCALP.find(x=>x.id===editing)?.added||new Date().toISOString()):new Date().toISOString()};
@@ -345,7 +345,9 @@ $('pcopy').addEventListener('click',()=>{const txt=JSON.stringify(LOCALP,null,1)
  try{navigator.clipboard.writeText(txt).then(()=>{$('pcopymsg').textContent='Copied. Send it to Claude to put these promos on the public page for everyone.'},show)}catch(err){show()}});
 
 renderAdmin();
-fetch('promos.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{a=Array.isArray(a)?a:[];$('publist').innerHTML=a.length?a.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}</small></div><a class="cancel" style="display:inline-flex;align-items:center;text-decoration:none" href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">View</a></div>`).join(''):'<p>No public promos yet.</p>'}).catch(()=>{$('publist').innerHTML='<p>The public promo list could not load.</p>'});
+let PUB=[];
+$('publist').addEventListener('click',e=>{const b=e.target.closest('[data-pedit]');if(!b)return;const p=LOCALP.find(x=>x.id===b.dataset.pedit)||PUB.find(x=>x.id===b.dataset.pedit);if(p){openForm(p);$('admin').scrollIntoView()}});
+fetch('promos.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{PUB=(Array.isArray(a)?a:[]).filter(p=>p&&typeof p.id==='string');$('publist').innerHTML=PUB.length?PUB.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}${LOCALP.some(x=>x.id===p.id)?' · edited in this browser':''}</small></div><a class="cancel" style="display:inline-flex;align-items:center;text-decoration:none" href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">View</a><button type="button" data-pedit="${esc(p.id)}">Edit</button></div>`).join(''):'<p>No public promos yet.</p>'}).catch(()=>{$('publist').innerHTML='<p>The public promo list could not load.</p>'});
 }
 </script>
 </body>
