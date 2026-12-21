@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Route 1 Live</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0c">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
 <style>
@@ -15,7 +19,9 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 .wrap{max-width:1000px;margin:0 auto;position:relative}
 header{padding:26px 16px 14px}
-h1{font:clamp(44px,13vw,76px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 56px 10px 0;text-transform:uppercase;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:16px;margin:0 56px 12px 0}
+.brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
+h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
 h1 span{display:block}h1 .hl{color:var(--hot)}
 .sub{color:var(--mute);margin:0;font-size:14px}.sub b{color:var(--ink)}
 .menubtn{position:absolute;top:0;right:0;width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
@@ -25,10 +31,16 @@ h1 span{display:block}h1 .hl{color:var(--hot)}
 .menu button:hover{background:var(--card)}
 .menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
 .menu .adm{color:var(--promo)}
-.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:16px 0 0;padding-bottom:2px}
+.mnav{display:flex;align-items:center;gap:8px;margin:16px 0 0}
+.mnav span{font:18px "Archivo Black",sans-serif;text-transform:uppercase;min-width:9.5em;text-align:center}
+.mnav button{width:44px;height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 24px/1 Archivo,sans-serif;cursor:pointer}
+.mnav button:disabled{opacity:.3;cursor:default}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px 0 0;padding-bottom:2px}
+.days .today{width:76px}.days .today strong{font-size:17px;line-height:1.7}
 .days button{flex:none;width:62px;padding:8px 0 7px;border:0;border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;display:grid;justify-items:center;font-family:Archivo,sans-serif}
-.days b{font:700 11px Archivo,sans-serif;color:var(--mute)}
-.days strong{font:24px/1.1 "Archivo Black",sans-serif}
+.days b{font:700 11px Archivo,sans-serif;color:#7d7d86}
+.days strong{font:24px/1.1 "Archivo Black",sans-serif;color:#7d7d86}
+.days .we b,.days .we strong,.days .today strong{color:#fff}
 .days small{font-size:11px;color:var(--dim)}
 .days button[aria-pressed=true]{background:var(--hot)}
 .days button[aria-pressed=true] b,.days button[aria-pressed=true] small{color:#fff}
@@ -65,8 +77,19 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .heart{position:absolute;top:6px;right:4px;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;cursor:pointer;color:var(--dim);border-radius:20px;padding:0}
 .heart svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 .heart[aria-pressed=true]{color:var(--heart)}.heart[aria-pressed=true] svg{fill:var(--heart)}
-.show.promo{grid-template-columns:72px minmax(0,1fr);gap:4px 14px;border-left-color:var(--promo);background:linear-gradient(90deg,#2a2208,var(--card) 70%);box-shadow:inset 0 0 0 1.5px #ffc53155}
-.show.promo .thumb{grid-row:1/4}
+.show.promo{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px 18px;padding:18px 56px 18px 20px;border-left-color:var(--promo);background:linear-gradient(90deg,#2a2208,var(--card) 70%);box-shadow:inset 0 0 0 1.5px #ffc53166}
+.pmain{display:flex;gap:18px;align-items:center}
+.pmain .thumb{width:132px;height:132px;flex:none;border-radius:12px;font-size:36px}
+.pbody{display:grid;gap:4px;flex:1}
+.pbody .title{font-size:21px}
+.pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.pb{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:8px;border:0;font:700 13px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;cursor:pointer;background:var(--hot);color:#fff}
+.pb.info{background:var(--promo);color:#1a1300}
+.pphotos{display:flex;gap:6px}
+.pphotos button{flex:none;width:118px;height:118px;padding:0;border:0;border-radius:6px;overflow:hidden;background:var(--card2);cursor:pointer;color:var(--dim);font:600 12px Archivo,sans-serif}
+.pphotos img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:1000px){.show.promo{grid-template-columns:minmax(0,1fr)}.pphotos{overflow-x:auto;scrollbar-width:none}.pphotos button{width:96px;height:96px}}
+@media(max-width:520px){.pmain{align-items:flex-start}.pmain .thumb{width:104px;height:104px}.pbody .title{font-size:19px}.show.promo{padding:16px 48px 16px 16px}}
 .thumb{width:72px;height:72px;border-radius:8px;object-fit:cover;background:var(--card2);display:grid;place-items:center;font:22px "Archivo Black",sans-serif;color:var(--promo);overflow:hidden}
 .site,.mybtn,.buy,.ghost{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.03em;border-radius:20px;padding:0 16px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
 .site{color:#fff;background:var(--hot);border:0}
@@ -88,18 +111,29 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .acts2{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .msg{margin:10px 0 0;font-size:14px}
 /* promo page */
-.ev{margin-top:18px}
-.ev .kicker{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.ev h2{font:clamp(30px,8vw,48px)/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:12px 0 6px}
-.ev .when{font:700 16px Archivo,sans-serif;color:var(--promo);text-transform:uppercase}
-.ev .where{color:var(--mute);margin:2px 0 14px}
-.ev .btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
-.car{position:relative;margin:0 -16px}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:0}
-.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:4/3;background:var(--card2);display:grid;place-items:center;color:var(--dim);font:700 15px Archivo,sans-serif;overflow:hidden}
+.ev{margin-top:28px}
+.evhead{display:flex;gap:clamp(16px,3vw,28px);align-items:flex-start}
+.evhead .thumb{flex:none;width:var(--ts,140px);height:var(--ts,140px);border-radius:14px;font-size:44px}
+.evtext{flex:1}
+.ev h2{font:clamp(32px,7vw,60px)/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:0 0 14px}
+.ev .when{font:700 clamp(18px,3.4vw,22px)/1.35 Archivo,sans-serif;color:var(--promo);text-transform:uppercase}
+.ev .where{color:var(--mute);font-size:clamp(18px,3.2vw,21px);line-height:1.45;margin:6px 0 0}
+.ev .btns{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.ev .details{font-size:clamp(18px,3vw,20px);line-height:1.7;margin:30px 0 0}
+.ev section{margin-top:40px}
+.car{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px;padding:0 19%}
+.slide{flex:0 0 62%;scroll-snap-align:center;aspect-ratio:4/3;background:var(--card2);display:grid;place-items:center;color:var(--dim);font:700 15px Archivo,sans-serif;overflow:hidden;border-radius:10px;opacity:.35;transform:scale(.86);transition:opacity .25s,transform .25s}
+.slide.on{opacity:1;transform:none}
 .slide img{width:100%;height:100%;object-fit:cover;display:block}
-.cnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:22px;border:0;background:#000b;color:#fff;font:700 22px Archivo,sans-serif;cursor:pointer}
-.cnav.p{left:10px}.cnav.n{right:10px}
+.cnav{position:absolute;top:50%;transform:translateY(-50%);width:60px;height:60px;border-radius:30px;border:2px solid #fff6;background:#000c;color:#fff;font:700 38px/1 Archivo,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 4px}
+.cnav:disabled{opacity:.25;cursor:default}
+.cnav.p{left:4px}.cnav.n{right:4px}
+@media(max-width:600px){.track{padding:0 12%}.slide{flex-basis:76%}.cnav{width:48px;height:48px;font-size:30px}}
+dialog.vmodal{width:min(960px,94vw);padding:0;border:0;border-radius:12px;background:#000;color:#fff}
+dialog.vmodal::backdrop{background:#000d}
+.vmodal .vbox{aspect-ratio:16/9}.vmodal iframe{width:100%;height:100%;border:0;display:block}
+.vclose{position:absolute;top:8px;right:8px;z-index:2;width:44px;height:44px;border-radius:22px;border:0;background:#000b;color:#fff;font:700 24px Archivo,sans-serif;cursor:pointer}
 .dots{display:flex;justify-content:center;gap:8px;margin:10px 0 0}
 .dots button{width:12px;height:12px;border-radius:6px;border:0;background:var(--line);padding:0;cursor:pointer}
 .dots button[aria-current=true]{background:var(--promo);width:26px}
@@ -127,7 +161,7 @@ legend{font:600 14px Archivo,sans-serif;color:var(--mute);padding:0 4px}
 .prow button.del{color:var(--hot)}
 footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px solid var(--line)}
 @media(max-width:520px){.row2,.fgrid{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.slide{transition:none}}
 </style>
 </head>
 <body>
@@ -142,9 +176,10 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <hr>
 <button type="button" data-m="admin" class="adm">Admin</button>
 </nav>
-<h1><span>Route 1</span><span class="hl">Live</span></h1>
-<p class="sub" id="upd">Loading shows…</p>
-<div class="days" id="days" role="group" aria-label="Pick a day"></div>
+<div class="brand"><img src="logo.png" alt="" width="140" height="140"><div><h1><span>Route 1</span><span class="hl">Live</span></h1>
+<p class="sub" id="upd">Loading shows…</p></div></div>
+<div class="mnav" id="mnav"><button type="button" id="mprev" aria-label="Previous month">‹</button><span id="mlabel"></span><button type="button" id="mnext" aria-label="Next month">›</button></div>
+<div class="days" id="days" role="group" aria-label="Start the list from a day"></div>
 </div></header>
 <div class="bar" id="bar"><div class="wrap">
 <div class="top"><button type="button" class="back" id="back" hidden>← Back</button><div class="chips" id="chips" role="group" aria-label="Filter"></div></div>
@@ -195,7 +230,8 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <div id="list"></div>
 <button class="more" id="more" hidden>Show more dates</button>
 </div></main>
-<footer id="about"><div class="wrap">Pick a day at the top, or a region, to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings are promoted events; tap one for its own page with photos, video and ticket links. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
+<dialog class="vmodal" id="vmodal" aria-label="Event video"><button type="button" class="vclose" id="vclose" aria-label="Close video">×</button><div class="vbox" id="vbox"></div></dialog>
+<footer id="about"><div class="wrap">Pick a day at the top to start the list there, use the arrows to jump a month, or pick a region to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings are promoted events; tap one for its own page with photos, video and ticket links. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -244,6 +280,8 @@ const imgUrl=u=>{if(!okUrl(u))return '';u=u.trim();
  if(/^https:\/\/www\.dropbox\.com\//.test(u))return u.replace(/([?&])dl=0/,'$1raw=1');
  return u};
 const ytId=u=>{if(!okUrl(u))return '';const m=/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/.exec(u);return m?m[1]:''};
+const socialLabel=u=>{const h=(/^https:\/\/([^/?#]+)/.exec(u||'')||[])[1]||'';return /instagram/i.test(h)?'View Instagram':/facebook|fb\.com/i.test(h)?'View Facebook':/tiktok/i.test(h)?'View TikTok':/youtu/i.test(h)?'View YouTube':/(^|\.)(x|twitter)\.com$/i.test(h)?'View X':/bandcamp/i.test(h)?'View Bandcamp':/spotify/i.test(h)?'Listen on Spotify':/soundcloud/i.test(h)?'View SoundCloud':/linktr\.ee/i.test(h)?'View links':'View website'};
+const ytWatch=id=>`https://www.youtube.com/watch?v=${id}`;
 const to12=v=>{const m=/^(\d{1,2}):(\d{2})/.exec(v||'');if(!m)return '';const h=+m[1];return `${h%12||12}:${m[2]} ${h<12?'AM':'PM'}`};
 const to24=v=>{const m=/(\d+):(\d+)\s*(AM|PM)/i.exec(v||'');if(!m)return '';const h=m[1]%12+(/p/i.test(m[3])?12:0);return String(h).padStart(2,'0')+':'+m[2]};
 const promoRow=p=>[p.date,p.time||'',p.venue,p.town||'',p.region||'',p.title,p.price||'',okUrl(p.tix)?p.tix:'',0,'',p.band||p.title,okUrl(p.social)?p.social:'',okUrl(p.social)?'other':'',p.id];
@@ -267,8 +305,11 @@ function act(r,multi,saved){
  return `<div class="title">${multi&&r[1]?`<span class="at">${esc(r[1])}</span>`:''}${body}${isMine(r)?'<span class="tag">Your band</span>':''}${saved?'<span class="tag sv">Saved</span>':''}</div>`;
 }
 function promoCard(r){
- const p=P[r[13]],k=skey(r),on=SAVED.has(k);
- return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button>${thumbHtml(p)}<div><span class="tag pr">Promoted</span>${on?'<span class="tag sv">Saved</span>':''}</div><div class="time">${esc(r[1]||'Time TBA')}</div><div class="acts"><div class="title"><button type="button" class="plink" data-p="${esc(r[13])}">${esc(r[5])}</button></div><div class="meta"><button type="button" class="vlink" data-venue="${esc(r[2])}">${esc(r[2])}</button>${r[3]?`, <button type="button" class="tlink" data-town="${esc(r[3])}">${esc(r[3])}</button>`:''}${r[6]?' · '+esc(r[6]):''}</div></div></div>`;
+ const p=P[r[13]],k=skey(r),on=SAVED.has(k),yt=ytId(p.yt);
+ const imgs=(p.imgs||[]).map(imgUrl).filter(Boolean).slice(0,5);
+ const btns=`<button type="button" class="pb info" data-p="${esc(r[13])}">Event info</button>${okUrl(p.social)?`<a class="pb" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:''}${yt?`<a class="pb vid" href="${ytWatch(yt)}" target="_blank" rel="noopener" data-yt="${yt}">Watch video</a>`:''}`;
+ const photos=imgs.length?`<div class="pphotos">${imgs.map((u,i)=>`<button type="button" data-p="${esc(r[13])}" data-i="${i}" aria-label="Open photo ${i+1} of ${esc(r[5])}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
+ return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pmain">${thumbHtml(p)}<div class="pbody"><div class="pbtns">${btns}</div><div class="time">${esc(r[1]||'Time TBA')}${on?'<span class="tag sv">Saved</span>':''}</div><div class="title"><button type="button" class="plink" data-p="${esc(r[13])}">${esc(r[5])}</button></div><div class="meta"><button type="button" class="vlink" data-venue="${esc(r[2])}">${esc(r[2])}</button>${r[3]?`, <button type="button" class="tlink" data-town="${esc(r[3])}">${esc(r[3])}</button>`:''}${r[6]?' · '+esc(r[6]):''}</div></div></div>${photos}</div>`;
 }
 function card(g){
  const f=g[0];if(f[13])return promoCard(f);
@@ -319,7 +360,7 @@ function chips(){
  ch.scrollLeft=0;$('back').hidden=!(town||mode);
  $('townh').hidden=!head;$('townh').innerHTML=head?`<span>${esc(head)}</span>${link}`:'';
  $('row2').hidden=mode==='promo'||mode==='admin';$('venue').hidden=mode==='venue';
- $('admin').hidden=mode!=='admin';$('days').hidden=mode==='promo'||mode==='admin';
+ $('admin').hidden=mode!=='admin';$('days').hidden=$('mnav').hidden=mode==='promo'||mode==='admin';
  bandPanel();
 }
 function myBtn(b){
@@ -363,32 +404,44 @@ $('bands').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.rm){const n=b.dataset.rm;EXTRA=EXTRA.filter(x=>x!==n);keepBands();setBand(n,false);bmsg=`Removed ${n}.`;bandPanel();venues();render();$('addopen')?.focus()}
 });
 function venues(){const vs=[...new Set(rows.filter(inReg).map(r=>r[2]))].sort();if(ven&&!vs.includes(ven))ven='';$('venue').innerHTML=`<option value="">All venues</option>`+vs.map(v=>`<option${v===ven?' selected':''}>${esc(v)}</option>`).join('')}
+let smon='';
+const mkey=s=>s.slice(0,7);
+const addMon=(m,n)=>{const[a,b]=m.split('-').map(Number);const d=new Date(a,b-1+n,1);return ymd(d).slice(0,7)};
 function dayStrip(up){
  const el=$('days');if(el.hidden)return;
  const cnt={};for(const r of up)if(inReg(r))cnt[r[0]]=(cnt[r[0]]||0)+1;
- const out=[];for(let i=0;i<14;i++){const d=new Date(t.getFullYear(),t.getMonth(),t.getDate()+i),k=ymd(d);
-  out.push(`<button type="button" data-d="${k}" aria-pressed="${k===day}" aria-label="${esc(dayLabel(k))}, ${cnt[k]||0} shows"><b>${i===0?'TODAY':d.toLocaleDateString('en-US',{weekday:'short'}).toUpperCase()}</b><strong>${d.getDate()}</strong><small>${cnt[k]||0} show${cnt[k]===1?'':'s'}</small></button>`)}
+ const last=up.length?mkey(up.reduce((a,r)=>r[0]>a?r[0]:a,today)):mkey(today);
+ if(!smon)smon=mkey(day||today);
+ if(smon<mkey(today))smon=mkey(today);if(smon>last)smon=last;
+ const[a,b]=smon.split('-').map(Number),first=smon===mkey(today)?t.getDate():1,end=new Date(a,b,0).getDate();
+ $('mlabel').textContent=new Date(a,b-1,1).toLocaleDateString('en-US',{month:'long',year:'numeric'});
+ $('mprev').disabled=smon<=mkey(today);$('mnext').disabled=smon>=last;
+ const out=[`<button type="button" class="today" data-d="" aria-pressed="${!day}" aria-label="Today, ${cnt[today]||0} shows"><b>START</b><strong>Today</strong><small>${cnt[today]||0} show${cnt[today]===1?'':'s'}</small></button>`];
+ for(let i=first;i<=end;i++){const d=new Date(a,b-1,i),k=ymd(d);if(k===today)continue;const wd=d.getDay(),we=wd===0||wd>=4;
+  out.push(`<button type="button" class="${we?'we':''}" data-d="${k}" aria-pressed="${k===day}" aria-label="${esc(dayLabel(k))}, ${cnt[k]||0} shows"><b>${d.toLocaleDateString('en-US',{weekday:'short'}).toUpperCase()}</b><strong>${i}</strong><small>${cnt[k]||0} show${cnt[k]===1?'':'s'}</small></button>`)}
  el.innerHTML=out.join('');
+ const on=el.querySelector('[aria-pressed=true]');if(on&&on.dataset.d)el.scrollLeft=Math.max(0,on.offsetLeft-el.offsetLeft-80);else el.scrollLeft=0;
 }
 function render(){
  if(mode==='promo'){renderPromo();return}
  if(mode==='admin'){$('list').innerHTML='';$('count').textContent='';$('more').hidden=true;renderAdmin();return}
  const up=rows.filter(r=>r[0]>=today);
  dayStrip(up);
- const f=up.filter(r=>inReg(r)&&(!day||r[0]===day)&&(!ven||r[2]===ven)&&(!q||(r[5]+' '+r[2]+' '+r[10]).toLowerCase().includes(q)));
+ const f=up.filter(r=>inReg(r)&&(!day||r[0]>=day)&&(!ven||r[2]===ven)&&(!q||(r[5]+' '+r[2]+' '+r[10]).toLowerCase().includes(q)));
  const groups=[],idx={};
  for(const r of f){const k=r[13]?'p|'+r[13]:r[0]+'|'+r[2];if(!(k in idx)){idx[k]=groups.length;groups.push([])}groups[idx[k]].push(r)}
  groups.forEach(g=>g.sort((a,b)=>tk(a[1])-tk(b[1])));
  groups.sort((a,b)=>a[0][0]<b[0][0]?-1:a[0][0]>b[0][0]?1:(!!b[0][13]-!!a[0][13])||tk(a[0][1])-tk(b[0][1]));
  const miss=!town&&!mode&&reg==='My bands'?[...BANDS.filter(([b,ms])=>!up.some(r=>r[8]&&ms.some(m=>r[5].toLowerCase().includes(m)))).map(b=>b[0]),...EXTRA.filter(b=>!up.some(r=>r[5].toLowerCase().includes(b.toLowerCase())))]:[];
  const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg==='Promoted'?' promoted':reg!=='All'?' in '+reg:'';
- $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${day?' on '+dayLabel(day):''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
+ $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${day?' from '+dayLabel(day):''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
  let html='',last='';
- for(const g of groups.slice(0,shown)){if(g[0][0]!==last){html+=`<h3>${day&&g[0][0]===today?'Today · ':''}${esc(dayLabel(g[0][0]))}</h3>`;last=g[0][0]}html+=card(g)}
+ for(const g of groups.slice(0,shown)){if(g[0][0]!==last){html+=`<h3>${g[0][0]===today?'Today · ':''}${esc(dayLabel(g[0][0]))}</h3>`;last=g[0][0]}html+=card(g)}
  $('list').innerHTML=html||`<p>${reg==='Promoted'&&!day?'No promoted events yet.':'No shows match these filters.'}</p>`;
  $('more').hidden=groups.length<=shown;
 }
 /* ---------- promo page ---------- */
+let pendSlide=0;
 function renderPromo(){
  const p=P[focus];$('count').textContent='';$('more').hidden=true;
  if(!p){$('list').innerHTML='<p>This promoted event isn’t on this device or the page any more.</p>';return}
@@ -396,25 +449,45 @@ function renderPromo(){
  const imgs=(p.imgs||[]).map(imgUrl).filter(Boolean).slice(0,5);
  const yt=ytId(p.yt);
  const when=dayLabel(p.date)+(p.time?' · '+p.time:'');
- const car=imgs.length?`<div class="car" id="car"><div class="track" id="track" tabindex="0" aria-label="Photos, use the arrow keys">${imgs.map((u,i)=>`<div class="slide"><img src="${esc(u)}" alt="Photo ${i+1} of ${imgs.length}" loading="${i?'lazy':'eager'}"></div>`).join('')}</div>${imgs.length>1?`<button type="button" class="cnav p" data-c="-1" aria-label="Previous photo">‹</button><button type="button" class="cnav n" data-c="1" aria-label="Next photo">›</button>`:''}</div>${imgs.length>1?`<div class="dots" id="dots">${imgs.map((u,i)=>`<button type="button" data-i="${i}" aria-label="Photo ${i+1}" aria-current="${i===0}"></button>`).join('')}</div>`:''}`:'';
- const video=yt?(inClaude?`<a class="yt" href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>`:`<button type="button" class="yt" id="ytbtn" data-yt="${yt}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt=""><span></span></button>`):'';
- const btns=[okUrl(p.tix)?`<a class="buy" href="${esc(p.tix)}" target="_blank" rel="noopener">Buy tickets</a>`:'',okUrl(p.social)?`<a class="ghost" href="${esc(p.social)}" target="_blank" rel="noopener">${/instagram/i.test(p.social)?'Instagram':/facebook/i.test(p.social)?'Facebook':/tiktok/i.test(p.social)?'TikTok':'Follow'}</a>`:'',`<button type="button" class="ghost" id="psavebtn" data-k="${esc(k)}" aria-pressed="${on}">${on?'♥ Saved':'♡ Save'}</button>`].join('');
+ const car=imgs.length?`<section aria-label="Photos"><div class="car" id="car"><div class="track" id="track" tabindex="0" aria-label="Photos, use the arrow keys">${imgs.map((u,i)=>`<div class="slide${i?'':' on'}"><img src="${esc(u)}" alt="Photo ${i+1} of ${imgs.length}" loading="${i?'lazy':'eager'}"></div>`).join('')}</div>${imgs.length>1?`<button type="button" class="cnav p" data-c="-1" aria-label="Previous photo">‹</button><button type="button" class="cnav n" data-c="1" aria-label="Next photo">›</button>`:''}</div>${imgs.length>1?`<div class="dots" id="dots">${imgs.map((u,i)=>`<button type="button" data-i="${i}" aria-label="Photo ${i+1}" aria-current="${i===0}"></button>`).join('')}</div>`:''}</section>`:'';
+ const video=yt?`<section aria-label="Video">${inClaude?`<a class="yt" href="${ytWatch(yt)}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>`:`<button type="button" class="yt" id="ytbtn" data-yt="${yt}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt=""><span></span></button>`}</section>`:'';
+ const btns=[okUrl(p.tix)?`<a class="buy" href="${esc(p.tix)}" target="_blank" rel="noopener">Buy tickets</a>`:'',okUrl(p.social)?`<a class="ghost" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',`<button type="button" class="ghost" id="psavebtn" data-k="${esc(k)}" aria-pressed="${on}">${on?'♥ Saved':'♡ Save'}</button>`].join('');
  $('list').innerHTML=`<article class="ev">
- ${car}
- <div class="kicker" style="margin-top:16px">${thumbHtml(p)}<span class="tag pr">Promoted</span></div>
- <h2>${esc(p.title)}</h2>
+ <div class="evhead">${thumbHtml(p)}<div class="evtext" id="evtext"><h2>${esc(p.title)}</h2>
  <div class="when">${esc(when)}</div>
- <div class="where"><button type="button" class="vlink" data-venue="${esc(p.venue)}">${esc(p.venue)}</button>${p.town?`, <button type="button" class="tlink" data-town="${esc(p.town)}">${esc(p.town)}</button>`:''}${p.price?' · '+esc(p.price):''}${p.band&&p.band!==p.title?` · <button type="button" class="blink" data-band="${esc(p.band)}">${esc(p.band)}</button>`:''}</div>
+ <div class="where"><button type="button" class="vlink" data-venue="${esc(p.venue)}">${esc(p.venue)}</button>${p.town?`, <button type="button" class="tlink" data-town="${esc(p.town)}">${esc(p.town)}</button>`:''}${p.price?' · '+esc(p.price):''}${p.band&&p.band!==p.title?`<br><button type="button" class="blink" data-band="${esc(p.band)}">${esc(p.band)}</button>`:''}</div></div></div>
  <div class="btns">${btns}</div>
  ${p.details?`<div class="details">${esc(p.details)}</div>`:''}
+ ${car}
  ${video}
  ${inClaude&&(imgs.length||yt||p.thumb)?'<p class="note">This preview can’t load outside photos or video, so they show on the public page.</p>':''}
  </article>`;
+ sizeThumb();
+ const i=pendSlide;pendSlide=0;if(i)requestAnimationFrame(()=>carGo(i,true));
 }
-function carGo(i){const tr=$('track');if(!tr)return;const n=tr.children.length;i=Math.max(0,Math.min(n-1,i));tr.children[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest',inline:'center'})}
-const carIdx=()=>{const tr=$('track');return tr?Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth)):0};
-document.addEventListener('scroll',e=>{if(e.target.id!=='track')return;const i=carIdx();document.querySelectorAll('#dots button').forEach((b,j)=>b.setAttribute('aria-current',j===i))},true);
+function sizeThumb(){const tx=$('evtext'),hd=tx?.closest('.evhead');if(!tx)return;
+ const th=hd.querySelector('.thumb');th.style.display='none';const h=tx.offsetHeight;th.style.display='';
+ const w=hd.clientWidth;hd.style.setProperty('--ts',Math.round(Math.max(88,Math.min(h||140,w*.38,300)))+'px')}
+addEventListener('resize',()=>{if(mode==='promo')sizeThumb()});
+function carGo(i,instant){const tr=$('track');if(!tr)return;const n=tr.children.length;i=Math.max(0,Math.min(n-1,i));const sl=tr.children[i];
+ const left=sl.offsetLeft-(tr.clientWidth-sl.offsetWidth)/2;
+ const sm=!instant&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+ if(tr.scrollTo)tr.scrollTo({left,behavior:sm?'smooth':'auto'});else tr.scrollLeft=left;carMark(i)}
+const carIdx=()=>{const tr=$('track');if(!tr)return 0;const c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;[...tr.children].forEach((s,i)=>{const d=Math.abs(s.offsetLeft+s.offsetWidth/2-c);if(d<bd){bd=d;b=i}});return b};
+function carMark(i){const tr=$('track');if(!tr)return;[...tr.children].forEach((s,j)=>s.classList.toggle('on',j===i));document.querySelectorAll('#dots button').forEach((b,j)=>b.setAttribute('aria-current',j===i));
+ const p=document.querySelector('.cnav.p'),n=document.querySelector('.cnav.n');if(p)p.disabled=i===0;if(n)n.disabled=i===tr.children.length-1}
+let carT=0;document.addEventListener('scroll',e=>{if(e.target.id!=='track')return;clearTimeout(carT);carT=setTimeout(()=>carMark(carIdx()),60)},true);
 document.addEventListener('keydown',e=>{if(e.target.id!=='track')return;if(e.key==='ArrowRight'){e.preventDefault();carGo(carIdx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();carGo(carIdx()-1)}});
+/* ---------- video modal ---------- */
+const vm=$('vmodal');
+const wideScreen=()=>matchMedia('(min-width:700px) and (pointer:fine)').matches;
+function openVideo(id){$('vbox').innerHTML='';const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1`;f.title='Event video';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;$('vbox').append(f);
+ if(vm.showModal)vm.showModal();else vm.setAttribute('open','');$('vclose').focus()}
+function closeVideo(){if(vm.close)vm.close();else vm.removeAttribute('open')}
+vm.addEventListener('close',()=>{$('vbox').innerHTML='';lastVid?.focus()});
+vm.addEventListener('click',e=>{if(e.target===vm)closeVideo()});
+$('vclose').addEventListener('click',closeVideo);
+let lastVid=null;
 /* ---------- admin ---------- */
 let editing='';
 $('p_region').innerHTML=PREGS.map(x=>`<option>${esc(x)}</option>`).join('');
@@ -463,7 +536,7 @@ const setMenu=o=>{menu.hidden=!o;mb.setAttribute('aria-expanded',o);if(o)menu.qu
 mb.addEventListener('click',e=>{e.stopPropagation();setMenu(menu.hidden)});
 document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);mb.focus()}});
-menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMenu(false);const m=b.dataset.m;
+menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMenu(false);const m=b.dataset.m;spots.length=0;
  if(m==='admin'){location.hash='admin';return}
  if(m==='about'){$('about').scrollIntoView();return}
  clearHash();reg=m==='all'?'All':m;day='';shown=40;save();route();$('bar').scrollIntoView()});
@@ -477,10 +550,13 @@ function route(){
  else if(h.startsWith('venue-')){focus=[...new Set(rows.map(r=>r[2]))].find(v=>'venue-'+slug(v)===h)||'';if(focus)mode='venue'}
  else if(h.startsWith('band-')){focus=[...new Set(rows.map(r=>r[10]))].find(v=>'band-'+slug(v)===h)||'';if(focus)mode='band'}
  ven='';if(!town&&!mode)ven=st.ven||'';
- shown=40;chips();venues();render();
+ const sp=spots.length&&spots[spots.length-1].h===location.hash?spots.pop():null;
+ shown=sp?sp.shown:40;chips();venues();render();
+ if(sp)requestAnimationFrame(()=>window.scrollTo(0,sp.y));
 }
+const spots=[];
 const clearHash=()=>history.replaceState(null,'',location.pathname+location.search);
-const go=(k,x,raw)=>{location.hash=k+'-'+(raw?x:slug(x));window.scrollTo(0,0)};
+const go=(k,x,raw)=>{const h='#'+k+'-'+(raw?x:slug(x));if(h===location.hash)return;spots.push({h:location.hash,y:window.scrollY,shown});if(spots.length>30)spots.shift();location.hash=h;window.scrollTo(0,0)};
 const goTown=x=>go('town',x);
 $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.t){goTown(b.dataset.t);return}
@@ -488,14 +564,18 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.b){go('band',b.dataset.b);return}
  if(b.dataset.p){go('promo',b.dataset.p,true);return}
  reg=b.dataset.r;shown=40;save();chips();venues();render()});
-$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=day===b.dataset.d?'':b.dataset.d;shown=40;render();$('days').querySelector(`[data-d="${b.dataset.d}"]`)?.focus()});
-$('back').addEventListener('click',()=>{clearHash();route()});
+$('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=b.dataset.d;if(!day)smon='';shown=40;render();$('days').querySelector(`[data-d="${b.dataset.d}"]`)?.focus()});
+const jumpMon=n=>{smon=addMon(smon||mkey(today),n);day=smon===mkey(today)?'':smon+'-01';shown=40;render()};
+$('mprev').addEventListener('click',()=>jumpMon(-1));$('mnext').addEventListener('click',()=>jumpMon(1));
+$('back').addEventListener('click',()=>{if(spots.length)history.back();else{clearHash();route()}});
 $('list').addEventListener('click',e=>{const h=e.target.closest('.heart');if(h){toggleSave(h.dataset.k);return}
  const sv=e.target.closest('#psavebtn');if(sv){toggleSave(sv.dataset.k);return}
  const c=e.target.closest('.cnav');if(c){carGo(carIdx()+ +c.dataset.c);return}
  const d=e.target.closest('#dots button');if(d){carGo(+d.dataset.i);return}
  const y=e.target.closest('#ytbtn');if(y){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${y.dataset.yt}?autoplay=1`;f.title='Event video';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;y.replaceChildren(f);y.removeAttribute('id');return}
- const p=e.target.closest('.plink');if(p){go('promo',p.dataset.p,true);return}
+ const vb=e.target.closest('a.pb.vid');if(vb){if(wideScreen()&&!inClaude){e.preventDefault();lastVid=vb;openVideo(vb.dataset.yt)}return}
+ const ph=e.target.closest('.pphotos button');if(ph){pendSlide=+ph.dataset.i;go('promo',ph.dataset.p,true);return}
+ const p=e.target.closest('.plink,.pb.info');if(p){go('promo',p.dataset.p,true);return}
  const t2=e.target.closest('.tlink');if(t2){goTown(t2.dataset.town);return}
  const v=e.target.closest('.vlink');if(v){go('venue',v.dataset.venue);return}
  const b=e.target.closest('.blink');if(b)go('band',b.dataset.band)});
