@@ -1,4 +1,4 @@
-# North Shore Music Calendar: sources (first scan 2026-12-17)
+# Route 1 Live (formerly North Shore Music Calendar): sources (first scan 2026-12-17)
 
 Read each page with a plain web fetch, and use a real browser where noted (some pages load by script). Never sign in.
 Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, bingo, run club, closures).
@@ -133,7 +133,7 @@ Where each venue's shows live (one section per venue, header #key|source page):
 - raw10.txt: chianti, longboards
 - raw11.txt: beehive, capones, roadrunner, sinclair, brighton, mgm, wallysnh, blueocean
 - raw12.txt: deepcuts, faces, aeronaut, jungle, regattabar, scullers, burren, lizard, cantab, citywinery, lilypad, bebop, paradise, squareroot, wallyscafe
-A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: Metro North, Boston, NH, Metro South, MetroWest. (Renamed from North Shore and South Shore on 2026-12-20 at the owner's request; always use these labels.)
+A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: Metro North, Boston, NH, Metro South, MetroWest. Never touch promos.json in a scan: it holds the owner's promoted events. (Renamed from North Shore and South Shore on 2026-12-20 at the owner's request; always use these labels.)
 
 Raw line format: date|time|title|price|url
 - date YYYY-MM-DD; time like 8:00 PM (blank if unknown); title as the venue lists it, headliner first; price as shown (blank if none); url = the show's own page (blank to use the venue page).

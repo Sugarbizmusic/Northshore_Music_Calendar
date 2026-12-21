@@ -1,4 +1,6 @@
-# North Shore Music Calendar
+# Route 1 Live
+
+(Formerly North Shore Music Calendar.)
 
 A one-page calendar of upcoming live music at clubs, breweries and bars around eastern Massachusetts (Metro North, Boston, Metro South, MetroWest) and New Hampshire.
 
@@ -19,3 +21,7 @@ Filter by region, venue, town or tracked band, search by band name, and tap a to
 Every step of an update, including how to read each venue's site and how to push, is in `SOURCES.md` under "How a scheduled run works". In short: rescan into `data/raw/`, run `python3 scripts/build.py`, then pull, keep the `CNAME` file, commit and push.
 
 Prices and times can change, so check the venue's page before you go.
+
+## Promoted events
+
+promos.json holds promoted events shown to everyone (gold listings with their own event page: thumbnail, details, up to 5 photos, YouTube video, social and ticket links). Promos added from the page's Admin menu stay in that browser until they are copied into promos.json. Scans never change promos.json.
