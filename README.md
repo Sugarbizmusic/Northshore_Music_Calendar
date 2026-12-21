@@ -24,4 +24,4 @@ Prices and times can change, so check the venue's page before you go.
 
 ## Promoted events
 
-promos.json holds promoted events shown to everyone (gold listings with their own event page: thumbnail, details, up to 5 photos, YouTube video, social and ticket links). Promos added from the page's Admin menu stay in that browser until they are copied into promos.json. Scans never change promos.json.
+promos.json holds promoted events shown to everyone (gold listings with their own event page: thumbnail, details, up to 4 photos, YouTube video, social, venue and ticket buttons, Save to calendar and Share). A promo hides the regular listing for the same band on the same day. Promos added from the page's Admin menu stay in that browser until they are copied into promos.json. Scans never change promos.json.
