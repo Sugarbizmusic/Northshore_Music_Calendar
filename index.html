@@ -326,10 +326,12 @@ function tixInfo(p){
 }
 const priceTxt=p=>{const t=tixInfo(p).txt,n=String(p.pnote||'').trim();return [t,n&&!(t&&(n.toLowerCase()===t.toLowerCase()||(/free/i.test(t)&&/^free!?$/i.test(n))))?n:''].filter(Boolean).join(' · ')};
 const timeRange=p=>p.time?(p.end?`${p.time}–${p.end}`:p.time):'';
-const promoRow=p=>[p.date,timeRange(p),p.venue,p.town||'',p.region||'',p.title,priceTxt(p),tixInfo(p).url||'',0,'',p.band||p.title,okUrl(p.social)?p.social:'',okUrl(p.social)?'other':'',p.id];
+const canonV=p=>{const t=norm(p.town);const r=base.find(r=>(!t||norm(r[3])===t)&&vsame(r[2],p.venue));return r?r[2]:p.venue};
+const promoRow=p=>[p.date,timeRange(p),canonV(p),p.town||'',p.region||'',p.title,priceTxt(p),tixInfo(p).url||'',0,'',p.band||p.title,okUrl(p.social)?p.social:'',okUrl(p.social)?'other':'',p.id];
 const norm=s=>String(s||'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
 const VSTOP=new Set(['the','brewing','brewery','company','co','bar','lounge','restaurant','pub','tavern','music','hall','club','and','grill','taproom','cafe']);
-const vkey=s=>norm(s).split(' ').filter(w=>w&&!VSTOP.has(w)).join(' ');
+const VNICK={nbpt:'newburyport'};
+const vkey=s=>norm(s).split(' ').map(w=>VNICK[w]||w).filter(w=>w&&!VSTOP.has(w)).join(' ');
 const vsame=(a,b)=>{a=vkey(a);b=vkey(b);return !!a&&!!b&&(a===b||a.includes(b)||b.includes(a))};
 function dupOf(r,p){
  if(r[0]!==p.date)return false;
@@ -348,7 +350,7 @@ function mergePromos(){
  rows=[...base.filter(r=>!ps.some(p=>dupOf(r,p))),...ps.map(promoRow)];
 }
 const pImgs=p=>(p.imgs||[]).map(imgUrl).filter(Boolean).slice(0,4);
-const venueSite=p=>okUrl(p.vsite)?p.vsite:((base.find(r=>r[2]===p.venue&&/^https:\/\//.test(r[9]||''))||[])[9]||'');
+const venueSite=p=>okUrl(p.vsite)?p.vsite:((base.find(r=>r[2]===canonV(p)&&/^https:\/\//.test(r[9]||''))||[])[9]||'');
 const badge=d=>{const x=pd(d);return `<span class="dbadge" aria-hidden="true">${x.toLocaleDateString('en-US',{weekday:'short'})}<strong>${x.getDate()}</strong>${x.toLocaleDateString('en-US',{month:'short'})}</span>`};
 const tixBtn=(p,cls)=>{const ti=tixInfo(p);if(ti.type==='none')return '';return ti.url?`<a class="${cls}" href="${esc(ti.url)}" target="_blank" rel="noopener">${ti.label}</a>`:`<button type="button" class="${cls}" data-tinfo="${esc(p.id)}">${esc(ti.label)}</button>`};
 const initials=s=>String(s||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
@@ -371,7 +373,7 @@ function promoCard(r){
  const btns=[`<button type="button" class="pb gold o1" data-p="${id}">More info</button>`,okUrl(p.social)?`<a class="pb o3" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',tixBtn(p,'pb gold o2'),yt?`<a class="pb vid o4" href="${ytWatch(yt)}" target="_blank" rel="noopener" data-yt="${yt}">View video</a>`:''].filter(Boolean).join('');
  const photos=imgs.length?`<div class="pph">${imgs.map((u,i)=>`<button type="button" data-lb="${id}" data-i="${i}" aria-label="Open photo ${i+1} of ${esc(r[5])}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
  const tr=timeRange(p),pt=priceTxt(p);
- return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><a class="vlink" href="#venue-${slug(r[2])}" data-venue="${esc(r[2])}">${esc(r[2])}</a>${r[3]?`, <a class="tlink" href="#town-${slug(r[3])}" data-town="${esc(r[3])}">${esc(r[3])}</a>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
+ return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><a class="vlink" href="#venue-${slug(r[2])}" data-venue="${esc(r[2])}">${esc(p.venue||r[2])}</a>${r[3]?`, <a class="tlink" href="#town-${slug(r[3])}" data-town="${esc(r[3])}">${esc(r[3])}</a>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
 }
 function card(g){
  const f=g[0];if(f[13])return promoCard(f);
@@ -508,7 +510,7 @@ function renderPromo(){
  const btns=[tixBtn(p,'eb gold'),okUrl(p.social)?`<a class="eb" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',vs?`<a class="eb" href="${esc(vs)}" target="_blank" rel="noopener">View venue website</a>`:'',`<button type="button" class="eb" data-cal="${id}">Save to calendar</button>`,`<button type="button" class="eb" data-share="${id}">Share</button>`].join('');
  const gal=imgs.length?`<div class="pgal">${imgs.map((u,i)=>`<button type="button" data-lb="${id}" data-i="${i}" aria-label="Open photo ${i+1} of ${imgs.length}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
  const video=yt?(inClaude?`<a class="yt" href="${ytWatch(yt)}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>`:`<button type="button" class="yt" id="ytbtn" data-yt="${yt}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" alt="" data-hq="${yt}"><span></span></button>`):'';
- const where=`<a class="vlink" href="#venue-${slug(p.venue)}" data-venue="${esc(p.venue)}">${esc(p.venue)}</a>${p.town?`, <a class="tlink" href="#town-${slug(p.town)}" data-town="${esc(p.town)}">${esc(p.town)}</a>`:''}${r[6]?' · '+esc(r[6]):''}`;
+ const where=`<a class="vlink" href="#venue-${slug(canonV(p))}" data-venue="${esc(canonV(p))}">${esc(p.venue)}</a>${p.town?`, <a class="tlink" href="#town-${slug(p.town)}" data-town="${esc(p.town)}">${esc(p.town)}</a>`:''}${r[6]?' · '+esc(r[6]):''}`;
  $('list').innerHTML=`<article class="ev">
  <div class="evhead"><div class="evth">${thumbHtml(p)}<button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(p.title)}">${HEART}</button></div><div class="evtext" id="evtext"><h2>${titleHtml(p,id)}</h2>
  <div class="evmeta">${badge(p.date)}<div><div class="when">${esc(when)}</div><div class="where">${where}</div></div></div></div></div>
@@ -686,7 +688,7 @@ addEventListener('hashchange',route);
 const goHome=e=>{e?.preventDefault?.();spots.length=0;town='';mode='';day='';smon='';q='';$('q').value='';ven=st.ven||'';clearHash();route();window.scrollTo(0,0)};
 $('home').addEventListener('click',goHome);document.querySelector('.brand h1').addEventListener('click',goHome);
 $('pemail').innerHTML=/^[^@\s<>"']+@[^@\s<>"']+\.[a-z]{2,}$/i.test(PROMO_EMAIL)?`<a href="mailto:${PROMO_EMAIL}">${PROMO_EMAIL}</a>`:'[promo email address coming soon]';
-const getPub=fetch('promos.json').then(r=>r.ok?r.json():[]).then(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[]).catch(()=>[]);
+const getPub=fetch('promos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[]).catch(()=>[]);
 Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
  base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();
  const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
