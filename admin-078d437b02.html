@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Route 1 Live admin</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--card:#16161a;--card2:#1f1f24;--ink:#fff;--mute:#a5a5ad;--dim:#76767e;--line:#2c2c32;--hot:#ff3d6e;--promo:#ffc531;--heart:#4cd987;--mn:#ff5a1f;--bos:#3b82f6;--nh:#22c55e;--ms:#a855f7;--mw:#eab308;--me:#14b8a6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;position:relative}
+header{padding:26px 16px 14px}
+.brand{display:flex;align-items:center;gap:16px;margin:0 0 12px}
+.brand h1{margin-right:56px}.sub span{white-space:nowrap}
+.brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
+h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
+h1 span{display:block}h1 .hl{color:var(--hot)}
+.sub{color:var(--mute);margin:0;font-size:14px}.sub b{color:var(--ink)}
+.menubtn{position:absolute;top:0;right:0;width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.menubtn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.menu{position:absolute;top:52px;right:0;z-index:20;width:min(260px,86vw);background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 18px 40px #000a}
+.menu button{display:block;width:100%;text-align:left;min-height:44px;padding:0 14px;border:0;border-radius:10px;background:none;color:var(--ink);font:600 16px Archivo,sans-serif;cursor:pointer}
+.menu button:hover{background:var(--card)}
+.menu hr{border:0;border-top:1px solid var(--line);margin:6px 4px}
+.menu .adm{color:var(--promo)}
+.mnav{display:flex;align-items:center;gap:8px;margin:16px 0 0}
+.mnav span{font:18px "Archivo Black",sans-serif;text-transform:uppercase;min-width:9.5em;text-align:center}
+.mnav button{width:44px;height:44px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 24px/1 Archivo,sans-serif;cursor:pointer}
+.mnav button:disabled{opacity:.3;cursor:default}
+.days{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px 0 0;padding-bottom:2px}
+.days .today{width:76px;position:sticky;left:0;z-index:1;box-shadow:10px 0 10px -6px #000}.days .today strong{font-size:17px;line-height:1.7}
+.days button{flex:none;width:62px;padding:8px 0 7px;border:0;border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer;display:grid;justify-items:center;font-family:Archivo,sans-serif}
+.days b{font:700 11px Archivo,sans-serif;color:#c2c2c9}
+.days strong{font:24px/1.1 "Archivo Black",sans-serif;color:#c2c2c9}
+.days .we b,.days .we strong,.days .today strong{color:#fff}
+.days small{font-size:11px;color:var(--dim)}
+.days button[aria-pressed=true]{background:var(--hot)}
+.days button[aria-pressed=true] b,.days button[aria-pressed=true] small{color:#fff}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.top{display:flex;gap:8px;align-items:flex-start}
+.back{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:var(--ink);color:var(--bg);font:700 15px Archivo,sans-serif;cursor:pointer}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;flex:1}
+.chips button{flex:none;min-height:40px;padding:0 15px;border-radius:20px;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.chips button[style]{border-color:var(--rc)}
+.chips button[style][aria-pressed=true]{background:var(--rc);border-color:var(--rc);color:#fff}
+.chips button[data-r=MetroWest][aria-pressed=true],.chips button[data-r=NH][aria-pressed=true],.chips button[data-r=Maine][aria-pressed=true]{color:#111}
+.chips.two{display:grid;gap:8px;overflow:visible;padding-bottom:0}
+.crow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
+select,input,textarea{width:100%;min-height:44px;font:16px Archivo,sans-serif;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+textarea{padding:10px 12px;min-height:110px;resize:vertical}
+main{padding:0 16px 48px}
+h2.town{font:28px/1.1 "Archivo Black",sans-serif;margin:20px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;text-transform:uppercase}
+h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);text-transform:uppercase;letter-spacing:.02em}
+.show{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:2px;background:var(--card);border-radius:6px;padding:12px 48px 12px 16px;margin:8px 0;border-left:5px solid var(--rc,var(--dim))}
+.show.t{box-shadow:inset 0 0 0 2px var(--hot)}
+.show.s{box-shadow:inset 0 0 0 2px var(--heart)}
+.show.t.s{box-shadow:inset 0 0 0 2px var(--hot),inset 0 0 0 4px var(--heart)}
+.time{font-weight:700;color:var(--hot);font-size:14px;text-transform:uppercase}
+.acts{display:grid;gap:4px}
+.title{font:17px/1.25 "Archivo Black",Archivo,sans-serif;text-transform:uppercase}
+.title .rest{font-family:Archivo,sans-serif;font-weight:700;text-transform:none;color:var(--mute);font-size:15px}
+.title .at{font:600 13px Archivo,sans-serif;color:var(--hot);margin-right:6px}
+.meta{color:var(--mute);font-size:14px;margin-top:2px}
+.meta a{color:var(--ink);font-weight:600;text-underline-offset:3px}
+.blink,.vlink,.tlink,.plink{background:none;border:0;padding:0;font:inherit;color:inherit;text-transform:inherit;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--dim);text-underline-offset:3px}
+.vlink{color:var(--ink);font-weight:600}.vname{color:var(--ink);font-weight:600}.tlink{color:var(--mute)}
+.tag{display:inline-block;background:var(--hot);color:#fff;font:700 11px Archivo,sans-serif;border-radius:5px;padding:2px 7px;margin-left:6px;vertical-align:3px;text-transform:uppercase;letter-spacing:.03em}
+.tag.sv{background:var(--heart);color:#062814}
+.tag.pr{background:var(--promo);color:#1a1300;margin:0 0 4px}
+.heart{position:absolute;top:10px;right:10px;z-index:3;width:32px;height:32px;display:grid;place-items:center;border:1.5px solid currentColor;background:#000;cursor:pointer;color:#9a9aa2;border-radius:50%;padding:0}
+.heart svg{width:17px;height:17px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.heart[aria-pressed=true]{color:var(--heart)}.heart[aria-pressed=true] svg{fill:var(--heart)}
+.show.promo{display:grid;grid-template-columns:240px minmax(0,1fr) 244px;grid-template-areas:"th hd ph" "th bt ph";grid-template-rows:auto 1fr;gap:0;padding:0;border:2px solid var(--promo);border-left-width:7px;border-radius:6px;overflow:hidden;background:#15140f;min-height:240px}
+.pth{grid-area:th;position:relative;background:#000;min-height:240px}
+.pth .thumb{position:absolute;inset:0;width:100%;height:100%;border-radius:0;font-size:56px}
+.dbadge{position:absolute;top:18px;right:-30px;z-index:2;background:var(--hot);color:#fff;border-radius:8px;width:60px;padding:5px 0 6px;display:grid;justify-items:center;line-height:1;font:700 12px Archivo,sans-serif;text-transform:uppercase}
+.dbadge strong{font:26px/1.05 "Archivo Black",sans-serif}
+.phd{grid-area:hd;padding:22px 20px 0 52px;display:grid;gap:4px}
+.phd .title{font-size:26px;line-height:1.1}
+.plink.rest{text-decoration:none}
+.phd .meta{color:var(--mute);font-size:17px;margin:2px 0 0}.phd .meta .vlink{color:var(--ink)}.phd .meta b,.pdate b{color:var(--ink);font-weight:700}
+.phd .when{color:var(--mute);font:600 15px Archivo,sans-serif;text-transform:uppercase}
+.pdate{grid-area:dt;display:none}
+.pbt{grid-area:bt;padding:16px 20px 22px 52px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:end}
+.pdesc{margin:0;font-size:14px;line-height:1.45;color:#ddd;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.pbtns{display:grid;grid-template-columns:repeat(2,160px);gap:10px}
+.pb{display:flex;align-items:center;justify-content:center;text-align:center;min-height:34px;padding:2px 10px;border-radius:17px;border:1.5px solid #fff;background:none;color:#fff;font:800 12px/1.15 Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer}
+.pb.gold{background:var(--promo);border-color:var(--promo);color:#1a1300}
+.pph{grid-area:ph;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.pph button{padding:0;border:0;background:var(--card2);overflow:hidden;cursor:zoom-in;color:var(--dim);font:600 12px Archivo,sans-serif;min-height:0}
+.pph img{width:100%;height:100%;object-fit:cover;display:block}
+.promo .heart,.evth .heart{color:var(--promo)}.promo .heart[aria-pressed=true],.evth .heart[aria-pressed=true]{color:var(--heart)}.promo .heart[aria-pressed=true] svg,.evth .heart[aria-pressed=true] svg{fill:var(--heart)}
+.show.promo.s{box-shadow:none}.show.promo.s::after{content:"";position:absolute;inset:0;border:3px solid var(--heart);border-radius:3px;pointer-events:none;z-index:4}
+.plink.prest{text-decoration:none}a.blink,a.vlink,a.tlink,a.plink{display:inline}
+@media(max-width:1100px){.show.promo{grid-template-columns:190px minmax(0,1fr);grid-template-areas:"th hd" "th bt" "ph ph"}.pph{grid-template-columns:repeat(4,1fr);grid-template-rows:auto}.pph button{aspect-ratio:1}.pth{min-height:0}.pbt{grid-template-columns:minmax(0,1fr)}.phd{padding-right:58px}}
+@media(max-width:640px){
+.show.promo{grid-template-columns:minmax(0,1fr) minmax(0,38%);grid-template-areas:"hd th" "dt dt" "bt bt" "ph ph";min-height:0;border-left-width:6px}
+.show.promo>.heart{top:6px;right:6px}
+.pth{margin:14px 14px 0 0;aspect-ratio:1;min-height:0;border:1px solid #333}.pth .dbadge{display:none}
+.phd{padding:18px 12px 0 18px;align-content:start}.phd .title{font-size:21px}.phd .meta{font-size:16px}.phd .meta .pr,.phd .when{display:none}
+.pdate{display:flex;gap:14px;align-items:center;padding:18px 14px 0;color:var(--mute);font:600 16px/1.3 Archivo,sans-serif;text-transform:uppercase}
+.pdate .dbadge{position:static;flex:none;width:58px;font-size:12px;border-radius:10px}.pdate .dbadge strong{font-size:24px}
+.pbt{padding:18px 14px;grid-template-columns:minmax(0,1fr)}.pdesc{display:none}
+.pbtns{grid-template-columns:minmax(0,1fr);gap:12px}.pbtns .pb{min-height:44px;border-radius:22px;font-size:13px}
+.pbtns .o1{order:1}.pbtns .o2{order:2}.pbtns .o3{order:3}.pbtns .o4{order:4}
+.pph{grid-template-columns:repeat(4,1fr)}}
+.thumb{width:72px;height:72px;border-radius:8px;object-fit:cover;background:var(--card2);display:grid;place-items:center;font:22px "Archivo Black",sans-serif;color:var(--promo);overflow:hidden}
+.site,.mybtn,.buy,.ghost{font:700 14px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.03em;border-radius:20px;padding:0 16px;min-height:40px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.site{color:#fff;background:var(--hot);border:0}
+.mybtn{color:var(--ink);background:none;border:2px solid var(--ink)}
+.mybtn.in{color:#062814;background:var(--heart);border-color:var(--heart)}
+.buy{background:var(--promo);color:#1a1300;border:0;font-size:16px;min-height:48px;padding:0 22px}
+.ghost{background:none;color:var(--ink);border:2px solid var(--line)}
+.savenote{font-size:13px;color:var(--mute);margin:4px 0 0}
+.count{color:var(--mute);font-size:14px;margin:14px 0 0}
+.more{display:block;margin:18px auto;min-height:44px;padding:0 22px;border-radius:22px;border:0;background:var(--hot);color:#fff;font:700 16px Archivo,sans-serif;cursor:pointer}
+.bands,.panel{margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.bands p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+.bands .bl{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.bands .bt{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:2px 4px 2px 10px;font-size:14px;font-weight:600}
+.bands .bt.fixed{padding-right:10px}
+.bands .rm{border:0;background:none;color:var(--mute);font:700 16px Archivo,sans-serif;width:28px;height:28px;border-radius:14px;cursor:pointer}
+.go,.addb{min-height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--hot);color:#fff;font:700 15px Archivo,sans-serif;cursor:pointer}
+.cancel{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.acts2{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.msg{margin:10px 0 0;font-size:14px}
+/* promo page */
+.ev{margin-top:30px}
+.evhead{display:flex;gap:clamp(16px,3vw,34px);align-items:flex-start}
+.evth{position:relative;flex:none;width:var(--ts,200px);height:var(--ts,200px)}
+.evth .thumb{width:100%;height:100%;border-radius:14px;font-size:56px;background:#000}
+.evtext{flex:1}
+.ev h2{font:clamp(30px,7vw,64px)/1 "Archivo Black",sans-serif;text-transform:uppercase;margin:0 0 18px}
+.ev h2 .blink{text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:#fff}
+.evmeta{display:flex;gap:14px;align-items:flex-start}.evmeta>.dbadge{display:none}
+.evmeta>div{display:flex;flex-direction:column}
+.ev .when{order:1;font:700 clamp(18px,3.4vw,26px)/1.3 Archivo,sans-serif;color:var(--promo);text-transform:uppercase}
+.ev .where{order:2;color:var(--mute);font-size:clamp(18px,3.2vw,24px);line-height:1.45;margin:8px 0 0}.ev .where .vlink{color:var(--ink)}
+.evbody{display:flex;flex-direction:column}
+.ev .btns{order:1;display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 0}
+.eb{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:23px;border:2px solid #fff;background:none;color:#fff;font:800 15px Archivo,sans-serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;cursor:pointer}
+.eb.gold{background:var(--promo);border-color:var(--promo);color:#1a1300}
+.desc{order:2;display:flex;gap:clamp(16px,3vw,30px);align-items:flex-start;margin:40px 0 0}
+.desc .dbadge{position:static;flex:none;width:92px;padding:10px 0 12px;font-size:17px;border-radius:12px}
+.desc .dbadge strong{font-size:38px}
+.desc .details{margin:0;font-size:clamp(18px,3.2vw,24px);line-height:1.45;white-space:pre-wrap;max-width:none}
+.pgal{order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:44px 0 0}
+.pgal button{aspect-ratio:1;padding:0;border:0;background:var(--card2);overflow:hidden;cursor:zoom-in;color:var(--dim);font:600 14px Archivo,sans-serif}
+.pgal img{width:100%;height:100%;object-fit:cover;display:block}
+.evbody .yt{order:4;margin:18px 0 0;border-radius:8px}.evbody .note{order:5}
+@media(max-width:640px){
+.ev{margin-top:22px}.evhead{flex-direction:column;gap:0}
+.evtext{order:1;width:100%}.evth{order:2;width:calc(100% + 32px);height:auto;aspect-ratio:1;margin:20px -16px 0}.evth .thumb{border-radius:0}
+.ev h2{font-size:clamp(28px,8.5vw,40px);margin-bottom:12px}.ev h2 .blink{text-decoration-thickness:2px;text-underline-offset:4px}
+.evmeta>.dbadge{display:grid;position:static;flex:none;width:60px;padding:6px 0 7px;font-size:12px;border-radius:9px}.evmeta>.dbadge strong{font-size:24px}
+.ev .where{order:1;margin:0;font-size:17px}.ev .when{order:2;color:var(--mute);font-size:16px;font-weight:600}
+.desc{order:1;margin:22px 0 0}.desc .dbadge{display:none}.desc .details{font-size:22px}
+.ev .btns{order:2;flex-direction:column;gap:12px;margin:26px 0 0}.eb{min-height:44px;font-size:13px}
+.pgal{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:34px}}
+dialog.lb{width:100vw;height:100vh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#000e;color:#fff}
+dialog.lb::backdrop{background:#000c}
+.lb img{position:absolute;inset:60px 80px;width:calc(100% - 160px);height:calc(100% - 120px);object-fit:contain}
+.lbnav{position:absolute;top:50%;transform:translateY(-50%);width:64px;height:64px;border-radius:32px;border:2px solid #fff8;background:#000a;color:#fff;font:700 40px/1 Archivo,sans-serif;cursor:pointer;padding:0 0 5px;z-index:2}
+.lbnav.p{left:10px}.lbnav.n{right:10px}
+.lbc{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:600 15px Archivo,sans-serif;color:#ccc;margin:0}
+@media(max-width:640px){.lb img{inset:60px 8px;width:calc(100% - 16px)}.lbnav{width:52px;height:52px;font-size:32px;top:auto;bottom:40px;transform:none}}
+dialog.im{width:min(440px,90vw);padding:28px 24px 24px;border:2px solid var(--promo);border-radius:14px;background:var(--card2);color:var(--ink)}
+dialog.im::backdrop{background:#000b}
+.im h3{margin:0 40px 10px 0;color:var(--promo);font-size:20px}.im p{margin:0;font-size:17px;line-height:1.55}
+.im .vclose{top:10px;right:10px}
+.cals{display:grid;gap:8px;margin-top:14px}
+.cals a,.cals button{display:flex;align-items:center;min-height:48px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:700 16px Archivo,sans-serif;text-decoration:none;cursor:pointer;text-align:left}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:24px;font:700 15px Archivo,sans-serif}
+dialog.vmodal{width:min(960px,94vw);padding:0;border:0;border-radius:12px;background:#000;color:#fff}
+dialog.vmodal::backdrop{background:#000d}
+.vmodal .vbox{aspect-ratio:16/9}.vmodal iframe{width:100%;height:100%;border:0;display:block}
+.vclose{position:absolute;top:8px;right:8px;z-index:2;width:44px;height:44px;border-radius:22px;border:0;background:#000b;color:#fff;font:700 24px Archivo,sans-serif;cursor:pointer}
+.dots{display:flex;justify-content:center;gap:8px;margin:10px 0 0}
+.dots button{width:12px;height:12px;border-radius:6px;border:0;background:var(--line);padding:0;cursor:pointer}
+.dots button[aria-current=true]{background:var(--promo);width:26px}
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:10px;overflow:hidden;background:var(--card2);padding:0;cursor:pointer;margin:18px 0 0;color:#fff;text-decoration:none}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt span{position:absolute;inset:0;display:grid;place-items:center;font:700 15px Archivo,sans-serif}
+.yt span::before{content:"";width:68px;height:48px;border-radius:12px;background:#f00 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center/28px no-repeat;display:block}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+.details{white-space:pre-wrap;font-size:17px;line-height:1.6;margin:20px 0 0;max-width:68ch}
+.note{font-size:13px;color:var(--dim);margin:10px 0 0}
+/* admin */
+.admin h2{font:24px "Archivo Black",sans-serif;margin:0 0 6px;text-transform:uppercase}
+.admin p{color:var(--mute);margin:0 0 12px;font-size:14px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.fgrid .w{grid-column:1/-1}
+label{display:grid;gap:5px;font:600 14px Archivo,sans-serif;color:var(--mute)}
+label i{font-style:normal;color:var(--hot)}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:10px 12px 12px;margin:0;display:grid;gap:8px}
+legend{font:600 14px Archivo,sans-serif;color:var(--mute);padding:0 4px}
+.plist{display:grid;gap:8px;margin:14px 0 0}
+.prow{display:flex;gap:10px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px}
+.prow .thumb{width:48px;height:48px;font-size:16px;flex:none}
+.prow div{flex:1}.prow b{display:block;line-height:1.2}.prow small{color:var(--mute)}
+.prow button{flex:none;min-height:40px;padding:0 12px;border-radius:20px;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer}
+.prow button.del{color:var(--hot)}
+footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px solid var(--line)}
+@media(max-width:520px){.row2,.fgrid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.slide{transition:none}}
+
+.ahead{display:flex;align-items:center;gap:14px;padding:22px 16px 6px}.ahead img{width:64px;height:auto}.ahead h1{font-size:30px;margin:0}.ahead a{color:var(--mute);font-size:14px}
+.pubp{margin-top:22px}.pubp h3{margin-top:0}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="ahead"><img src="logo.png" alt=""><div><h1>Route 1 Live admin</h1><a href="./">Open the calendar</a></div></div></div>
+<main><div class="wrap">
+<section class="panel admin" id="admin" aria-label="Admin">
+<h2>Promos</h2>
+<p>Promoted events get a gold highlight, a square thumbnail and their own event page. Use web links or Google Drive share links for pictures. Promos you add here are saved in this browser and show on the calendar in this browser right away. To make them public, tap Copy promos and send the text to Claude.</p>
+<button type="button" class="go" id="addpromo">+ Add promo</button>
+<form id="pform" hidden novalidate>
+<div class="fgrid" style="margin-top:14px">
+<label class="w">Event title <i>required</i><input id="p_title" required placeholder="Sugar Business album release"></label>
+<label>Band or act<input id="p_band" placeholder="Sugar Business"></label>
+<label>Date <i>required</i><input id="p_date" type="date" required></label>
+<label>Start time<input id="p_time" type="time"></label>
+<label>End time<input id="p_end" type="time"></label>
+<label>Price note, shown in the listing<input id="p_pnote" placeholder="21+ · or leave blank"></label>
+<label>Venue <i>required</i><input id="p_venue" required placeholder="NBPT Brewing"></label>
+<label>Town<input id="p_town" placeholder="Newburyport"></label>
+<label>Region<select id="p_region"></select></label>
+<label>Venue website<input id="p_vsite" type="url" inputmode="url" placeholder="https://"></label>
+<label>Thumbnail, square image link<input id="p_thumb" type="url" inputmode="url" placeholder="https://"></label>
+<label class="w">Description<textarea id="p_details" placeholder="What's happening, who's opening, doors, parking…"></textarea></label>
+<label>YouTube link<input id="p_yt" type="url" inputmode="url" placeholder="https://youtu.be/…"></label>
+<label>Band social link<input id="p_social" type="url" inputmode="url" placeholder="https://instagram.com/…"></label>
+<fieldset class="w"><legend>Tickets</legend>
+<label>How do people get in?<select id="p_tixtype"><option value="online">Tickets sold online</option><option value="free">Free show</option><option value="door">Pay at the door</option><option value="none">No ticket info</option></select></label>
+<label id="l_price">Ticket price<input id="p_price" placeholder="$15"></label>
+<label id="l_tix">Ticket link<input id="p_tix" type="url" inputmode="url" placeholder="https://"></label>
+<p class="msg" id="tixprev" style="margin:0"></p>
+</fieldset>
+<fieldset class="w"><legend>Photos, up to 4 image links</legend>
+<input id="p_img1" type="url" inputmode="url" aria-label="Photo 1 link" placeholder="Photo 1 https://">
+<input id="p_img2" type="url" inputmode="url" aria-label="Photo 2 link" placeholder="Photo 2 https://">
+<input id="p_img3" type="url" inputmode="url" aria-label="Photo 3 link" placeholder="Photo 3 https://">
+<input id="p_img4" type="url" inputmode="url" aria-label="Photo 4 link" placeholder="Photo 4 https://">
+</fieldset>
+</div>
+<div class="acts2"><button type="submit" class="go" id="psave">Add promo</button><button type="button" class="cancel" id="pcancel">Cancel</button></div>
+<p class="msg" id="pmsg" role="status"></p>
+</form>
+<div class="plist" id="plist"></div>
+<div class="acts2"><button type="button" class="cancel" id="pcopy" hidden>Copy promos for the public page</button></div>
+<p class="msg" id="pcopymsg" role="status"></p>
+<textarea id="pjson" readonly hidden aria-label="Promos as text"></textarea>
+</section>
+<section class="panel pubp" aria-label="Public promos"><h3>Already public</h3><div class="plist" id="publist"><p>Loading…</p></div></section>
+</div></main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BASE=['Metro North','Boston','NH','Metro South','MetroWest'];
+const PREGS=[...BASE,'Maine'];
+const ls=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(e){return d}};
+const lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const t=new Date();const today=ymd(t);
+const dayLabel=s=>pd(s).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:pd(s).getFullYear()!==t.getFullYear()?'numeric':undefined});
+let LOCALP=(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[])(ls('nsmc-promos',[]));
+const okUrl=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/i.test(u.trim());
+const imgUrl=u=>{if(typeof u==='string'&&/^promo-img\/[\w.-]+\.(jpe?g|png|webp|gif)$/i.test(u.trim()))return u.trim();if(!okUrl(u))return '';u=u.trim();
+ const m=/^https:\/\/(drive|docs)\.google\.com\/.*(?:\/d\/|[?&]id=)([\w-]{20,})/.exec(u);if(m)return `https://drive.google.com/thumbnail?id=${m[2]}&sz=w1600`;
+ if(/^https:\/\/www\.dropbox\.com\//.test(u))return u.replace(/([?&])dl=0/,'$1raw=1');
+ return u};
+const ytId=u=>{if(!okUrl(u))return '';const m=/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/.exec(u);return m?m[1]:''};
+const to12=v=>{const m=/^(\d{1,2}):(\d{2})/.exec(v||'');if(!m)return '';const h=+m[1];return `${h%12||12}:${m[2]} ${h<12?'AM':'PM'}`};
+const to24=v=>{const m=/(\d+):(\d+)\s*(AM|PM)/i.exec(v||'');if(!m)return '';const h=m[1]%12+(/p/i.test(m[3])?12:0);return String(h).padStart(2,'0')+':'+m[2]};
+function tixInfo(p){
+ const pr=String(p.price||'').trim(),type=p.tixtype||(/free/i.test(pr)?'free':okUrl(p.tix)?'online':pr?'door':'none');
+ if(type==='free')return {type,label:'Free show',txt:'FREE'};
+ if(type==='door')return {type,label:pr?`Tickets ${pr} at the door`:'Tickets at the door',txt:pr?pr+' at the door':'Tickets at the door',pr};
+ if(type==='online'&&okUrl(p.tix))return {type,label:'Purchase tickets',txt:pr,url:p.tix};
+ return {type:'none',label:'',txt:pr};
+}
+
+const initials=s=>String(s||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
+const thumbHtml=(p,cls='thumb')=>{const u=imgUrl(p.thumb)||imgUrl((p.imgs||[])[0]);return u?`<img class="${cls}" src="${esc(u)}" alt="" loading="lazy" data-fb="${esc(initials(p.band||p.title))}">`:`<span class="${cls}" aria-hidden="true">${esc(initials(p.band||p.title))}</span>`};
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||im.dataset.fb===undefined)return;const s=document.createElement('span');s.className=im.className;s.textContent=im.dataset.fb;im.replaceWith(s)},true);
+/* ---------- admin ---------- */
+let editing='';
+$('p_region').innerHTML=PREGS.map(x=>`<option>${esc(x)}</option>`).join('');
+const PF=['title','band','price','pnote','date','time','end','venue','town','region','vsite','thumb','details','yt','social','tix','tixtype'];
+function renderAdmin(){
+ const ps=[...LOCALP].sort((a,b)=>a.date<b.date?-1:1);
+ $('plist').innerHTML=ps.length?ps.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}${p.date<today?' · past':''}</small></div><button type="button" data-open="${esc(p.id)}">View</button><button type="button" data-edit="${esc(p.id)}">Edit</button><button type="button" class="del" data-del="${esc(p.id)}">Delete</button></div>`).join(''):'<p>No promos added yet.</p>';
+ $('pcopy').hidden=!ps.length;
+}
+function openForm(p){
+ editing=p?p.id:'';$('pform').hidden=false;$('addpromo').hidden=true;$('pmsg').textContent='';
+ for(const f of PF){const el=$('p_'+f);el.value=p?(f==='time'||f==='end'?to24(p[f]):f==='tixtype'?tixInfo(p).type:p[f]||''):f==='region'?'Metro North':f==='tixtype'?'online':''}
+ if(p&&tixInfo(p).type==='free'&&/^free$/i.test(p.price||''))$('p_price').value='';
+ tixForm();
+ for(let i=1;i<=4;i++)$('p_img'+i).value=p&&p.imgs?p.imgs[i-1]||'':'';
+ $('psave').textContent=p?'Save changes':'Add promo';
+ $('p_title').focus();
+}
+function closeForm(){$('pform').hidden=true;$('addpromo').hidden=false;editing='';$('pform').reset();$('addpromo').focus()}
+function tixForm(){const t=$('p_tixtype').value;$('l_price').hidden=!(t==='online'||t==='door');$('l_tix').hidden=t!=='online';
+ const ti=tixInfo({tixtype:t,price:$('p_price').value.trim(),tix:'https://x'});$('tixprev').textContent=ti.label?`The button will say “${ti.label}”.`:'No ticket button will show.'}
+$('p_tixtype').addEventListener('change',tixForm);$('p_price').addEventListener('input',tixForm);
+$('addpromo').addEventListener('click',()=>openForm(null));
+$('pcancel').addEventListener('click',closeForm);
+$('pform').addEventListener('submit',e=>{e.preventDefault();
+ const v={};for(const f of PF)v[f]=$('p_'+f).value.trim();
+ const imgs=[1,2,3,4].map(i=>$('p_img'+i).value.trim()).filter(Boolean);
+ const miss=['title','date','venue'].filter(f=>!v[f]);
+ if(miss.length){$('pmsg').textContent='Add the '+miss.join(', ')+' first.';$('p_'+miss[0]).focus();return}
+ if(v.tixtype==='online'&&!v.tix){$('pmsg').textContent='Add the ticket link, or pick another ticket option.';$('p_tix').focus();return}
+ if(v.tixtype!=='online')v.tix='';if(v.tixtype==='free'||v.tixtype==='none')v.price=v.tixtype==='none'?v.price:'';
+ const bad=[['thumb','Thumbnail'],['yt','YouTube'],['social','Social'],['tix','Ticket'],['vsite','Venue website']].filter(([f])=>v[f]&&!okUrl(v[f])).map(x=>x[1]);
+ if(imgs.some(u=>!okUrl(u)))bad.push('Photo');
+ if(bad.length){$('pmsg').textContent=bad.join(', ')+' link'+(bad.length>1?'s need':' needs')+' to start with https://';return}
+ if(v.yt&&!ytId(v.yt)){$('pmsg').textContent='That YouTube link doesn’t look like a video link.';$('p_yt').focus();return}
+ const p={id:editing||'p'+Date.now().toString(36),...v,time:to12(v.time),end:to12(v.end),imgs,added:editing?(LOCALP.find(x=>x.id===editing)?.added||new Date().toISOString()):new Date().toISOString()};
+ LOCALP=[...LOCALP.filter(x=>x.id!==p.id),p];lset('nsmc-promos',LOCALP);
+ $('pform').reset();$('pform').hidden=true;$('addpromo').hidden=false;editing='';renderAdmin();
+ $('pcopymsg').innerHTML=`Saved “${esc(p.title)}”. <a href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">See it on the calendar</a>. Tap Copy promos and send the text to Claude to make it public.`;$('addpromo').focus();
+});
+$('plist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.open){window.open('./#promo-'+b.dataset.open,'_blank','noopener');return}
+ if(b.dataset.edit){openForm(LOCALP.find(p=>p.id===b.dataset.edit));return}
+ if(b.dataset.del){if(b.dataset.sure!=='1'){b.dataset.sure='1';b.textContent='Tap again to delete';return}
+  LOCALP=LOCALP.filter(p=>p.id!==b.dataset.del);lset('nsmc-promos',LOCALP);renderAdmin();$('addpromo').focus()}
+});
+$('pcopy').addEventListener('click',()=>{const txt=JSON.stringify(LOCALP,null,1);
+ const show=()=>{$('pjson').hidden=false;$('pjson').value=txt;$('pjson').select();$('pcopymsg').textContent='Copy the text below and send it to Claude to put these promos on the public page.'};
+ try{navigator.clipboard.writeText(txt).then(()=>{$('pcopymsg').textContent='Copied. Send it to Claude to put these promos on the public page for everyone.'},show)}catch(err){show()}});
+
+renderAdmin();
+fetch('promos.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(a=>{a=Array.isArray(a)?a:[];$('publist').innerHTML=a.length?a.map(p=>`<div class="prow">${thumbHtml(p)}<div><b>${esc(p.title)}</b><small>${esc(dayLabel(p.date))} · ${esc(p.venue)}</small></div><a class="cancel" style="display:inline-flex;align-items:center;text-decoration:none" href="./#promo-${esc(p.id)}" target="_blank" rel="noopener">View</a></div>`).join(''):'<p>No public promos yet.</p>'}).catch(()=>{$('publist').innerHTML='<p>The public promo list could not load.</p>'});
+}
+</script>
+</body>
+</html>
