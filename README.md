@@ -1,6 +1,6 @@
 # North Shore Music Calendar
 
-A one-page calendar of upcoming live music at clubs, breweries and bars around the North Shore of Massachusetts, with Boston, New Hampshire, the South Shore and MetroWest alongside.
+A one-page calendar of upcoming live music at clubs, breweries and bars around eastern Massachusetts (Metro North, Boston, Metro South, MetroWest) and New Hampshire.
 
 Filter by region, venue, town or tracked band, search by band name, and tap a town, venue or band to see just its shows. Tap the heart on a show to save it (saves stay in your own browser).
 

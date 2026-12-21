@@ -3,9 +3,9 @@
 Read each page with a plain web fetch, and use a real browser where noted (some pages load by script). Never sign in.
 Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, bingo, run club, closures).
 
-## North Shore
-- Deep Cuts, Medford (added 2026-12-17; owner put it in North Shore) — https://bostonshows.org/venues/deep-cuts.html — fetch; tickets are DICE pages; times are doors.
-- Faces Brewing, Malden (added 2026-12-17; North Shore) — https://bostonshows.org/venues/faces-brewing.html — fetch; few shows listed.
+## Metro North
+- Deep Cuts, Medford (added 2026-12-17; owner put it in Metro North) — https://bostonshows.org/venues/deep-cuts.html — fetch; tickets are DICE pages; times are doors.
+- Faces Brewing, Malden (added 2026-12-17; Metro North) — https://bostonshows.org/venues/faces-brewing.html — fetch; few shows listed.
 - Decklyn's, Gloucester (added 2026-12-17) — https://www.decklyns.com/music — fetch. Seasonal: the site said CLOSED FOR THE SEASON on 12/17 and its last show was Sept 27. Funbucket and Skunk Sessions played there in 2026, so check every scan from spring on.
 - Drift, Gloucester (3 Main St) (added 2026-12-17) — no website or schedule found; https://discovergloucester.com/directory/drift/ only says it has live music. Old shows were on Bandsintown and allevents. Search "Drift Gloucester" on Bandsintown each scan. Nothing added yet.
 - Blue Ocean Music Hall, Salisbury (added 2026-12-17) — https://www.blueoceanhall.com/calendar/ — fetch; the last page (/calendar/page/5/ on 12/17) lists everything; long, read with offset. Skip comedy, hypnotist, drag and DJ nights.
@@ -59,8 +59,8 @@ Leave out non-music events (trivia, darts, karaoke, comedy, theater, DJ nights, 
 - The Stone Church, Newmarket — https://stonechurchrocks.com/newmarket-the-stone-church-music-club-events — fetch (long page, read with offset). Weekly series capped at about one month out.
 - Jimmy's Jazz & Blues Club, Portsmouth — https://jimmysoncongress.com/tickets/ — fetch.
 
-## South Shore
-- The Square Root, Roslindale (added 2026-12-17; owner put it in South Shore) — https://bostonshows.org/venues/square-root.html — no prices shown. Skip the Old Time Players session and Song Party.
+## Metro South
+- The Square Root, Roslindale (added 2026-12-17; owner put it in Metro South) — https://bostonshows.org/venues/square-root.html — no prices shown. Skip the Old Time Players session and Song Party.
 - Soundcheck Studios, Pembroke — https://www.soundcheck-studios.com/shows — fetch (no times shown).
 
 ## MetroWest
@@ -96,7 +96,7 @@ Tracking lives in build.py TRACKS (display name -> words to match anywhere in a 
 - Space Moose: Facebook (p/Space-Moose-61556827537755).
 - Funbucket: Facebook Funbucketband. The Instagram funbucketkustoms is a different business.
 - Dwayne Haggins (also spelled "Dwayne Haskins"): Boston blues guitarist; only a SoundCloud page found (dhaggss), no Instagram or Facebook.
-Method for band links (every scan, about 30 bands per scan, North Shore acts first): web search restricted to instagram.com and facebook.com for "<band> band <town or region>"; prefer Instagram, then Facebook, then the band's own site or SoundCloud. When a name fits more than one act, pick the New England one and write the doubt here. Never sign in to read a page. Add each find to band_links.json with kind instagram, facebook or other.
+Method for band links (every scan, about 30 bands per scan, Metro North acts first): web search restricted to instagram.com and facebook.com for "<band> band <town or region>"; prefer Instagram, then Facebook, then the band's own site or SoundCloud. When a name fits more than one act, pick the New England one and write the doubt here. Never sign in to read a page. Add each find to band_links.json with kind instagram, facebook or other.
 
 ## Saved shows (hearts)
 - Each listing has a heart and there is a "Saved" filter button. Saves are kept in the visitor's own browser (localStorage key nsmc-saved), keyed by date + "_" + slug(venue name), so keep venue names unchanged in scripts/build.py or old saves stop matching.
@@ -116,7 +116,7 @@ A run needs nothing outside this repository. Work in a fresh clone (or git pull 
 2. Read the SOSS calendar in a browser (see Also) for Chianti and Longboards. Read The Rhumb Line's calendar in a browser (the address of its calendar is given in the run's own instructions, not here). Search Bandsintown for Drift, and check Decklyn's from spring on.
 3. Keep data/raw/raw9.txt (the band's own date list) as it is unless the band's own list changes.
 4. Tracked bands: search each tracked band (list above; the match words are TRACKS in scripts/build.py) for new public dates at venues not scanned here. A tracked band's show at a scanned venue is picked up automatically from the title.
-5. Band links: look up about 30 bands per run that still have a search link, North Shore acts first (run the snippet below to list them), using the method above. Add only links you are confident about to data/band_links.json, keyed by the exact band name the page shows. Note doubtful matches under "Band link notes" below instead.
+5. Band links: look up about 30 bands per run that still have a search link, Metro North acts first (run the snippet below to list them), using the method above. Add only links you are confident about to data/band_links.json, keyed by the exact band name the page shows. Note doubtful matches under "Band link notes" below instead.
 6. Run python3 scripts/build.py. It prints the show count, writes shows.json and data/shows-full.json, and stamps today's date.
 7. Push as described under "Pushing" below.
 
@@ -133,14 +133,14 @@ Where each venue's shows live (one section per venue, header #key|source page):
 - raw10.txt: chianti, longboards
 - raw11.txt: beehive, capones, roadrunner, sinclair, brighton, mgm, wallysnh, blueocean
 - raw12.txt: deepcuts, faces, aeronaut, jungle, regattabar, scullers, burren, lizard, cantab, citywinery, lilypad, bebop, paradise, squareroot, wallyscafe
-A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: North Shore, Boston, NH, South Shore, MetroWest.
+A new venue needs a row in V in scripts/build.py (key: name, town, region, schedule page), a section in a raw file, and its town in the GEO list in index.html if the town is new. Regions: Metro North, Boston, NH, Metro South, MetroWest. (Renamed from North Shore and South Shore on 2026-12-20 at the owner's request; always use these labels.)
 
 Raw line format: date|time|title|price|url
 - date YYYY-MM-DD; time like 8:00 PM (blank if unknown); title as the venue lists it, headliner first; price as shown (blank if none); url = the show's own page (blank to use the venue page).
 - Leave out non-music events: trivia, karaoke, comedy, drag, theater, kids' shows, DJ and dance parties, open mics, recurring jams and sessions (keep named jazz nights at The Lilypad).
 
 List the bands that still need a link (run from the repository root):
-    python3 -c "import json,collections;d=json.load(open('data/shows-full.json'));c=collections.Counter(s['band'] for s in d['shows'] if s['band_link_kind']=='search' and s['region']=='North Shore');print('\n'.join(b for b,_ in c.most_common(40)))"
+    python3 -c "import json,collections;d=json.load(open('data/shows-full.json'));c=collections.Counter(s['band'] for s in d['shows'] if s['band_link_kind']=='search' and s['region']=='Metro North');print('\n'.join(b for b,_ in c.most_common(40)))"
 
 ## Band link notes (2026-12-17 scan)
 - Searched but not added (several acts share the name, or no clear New England page): Dave Sags Blues Party, Matt Rich, The Carnivals, The Bordellos, John Troy, Jim & Tonic, The Cormorants, Mostly Young, Dexter Handy Organ Trio, Eyehategod, HardTop Funk, Mojo Slim, The Better Things, Aruda Brothers, Allegra & the Daydreamers, Groove Therapy, Alex Anthony, Jetti Trio, Steve Dennis. Try them again with the town in the search.
