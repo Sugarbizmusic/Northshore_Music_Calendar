@@ -52,6 +52,10 @@ h1 span{display:block}h1 .hl{color:var(--hot)}
 .chips button{flex:none;min-height:40px;padding:0 15px;border-radius:20px;border:1.5px solid var(--line);background:none;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#fff}
 .chips button[style]{border-color:var(--rc)}
+.chips button[style][aria-pressed=true]{background:var(--rc);border-color:var(--rc);color:#fff}
+.chips button[data-r=MetroWest][aria-pressed=true],.chips button[data-r=NH][aria-pressed=true],.chips button[data-r=Maine][aria-pressed=true]{color:#111}
+.chips.two{display:grid;gap:8px;overflow:visible;padding-bottom:0}
+.crow{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:4px}
 select,input,textarea{width:100%;min-height:44px;font:16px Archivo,sans-serif;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
 textarea{padding:10px 12px;min-height:110px;resize:vertical}
@@ -74,8 +78,8 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .tag{display:inline-block;background:var(--hot);color:#fff;font:700 11px Archivo,sans-serif;border-radius:5px;padding:2px 7px;margin-left:6px;vertical-align:3px;text-transform:uppercase;letter-spacing:.03em}
 .tag.sv{background:var(--heart);color:#062814}
 .tag.pr{background:var(--promo);color:#1a1300;margin:0 0 4px}
-.heart{position:absolute;top:8px;right:8px;z-index:3;width:40px;height:40px;display:grid;place-items:center;border:1.5px solid currentColor;background:#000;cursor:pointer;color:#9a9aa2;border-radius:50%;padding:0}
-.heart svg{width:22px;height:22px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.heart{position:absolute;top:10px;right:10px;z-index:3;width:32px;height:32px;display:grid;place-items:center;border:1.5px solid currentColor;background:#000;cursor:pointer;color:#9a9aa2;border-radius:50%;padding:0}
+.heart svg{width:17px;height:17px;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
 .heart[aria-pressed=true]{color:var(--heart)}.heart[aria-pressed=true] svg{fill:var(--heart)}
 .show.promo{display:grid;grid-template-columns:240px minmax(0,1fr) 244px;grid-template-areas:"th hd ph" "th bt ph";grid-template-rows:auto 1fr;gap:0;padding:0;border:2px solid var(--promo);border-left-width:7px;border-radius:6px;overflow:hidden;background:#15140f;min-height:240px}
 .pth{grid-area:th;position:relative;background:#000;min-height:240px}
@@ -96,7 +100,7 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .pph{grid-area:ph;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
 .pph button{padding:0;border:0;background:var(--card2);overflow:hidden;cursor:zoom-in;color:var(--dim);font:600 12px Archivo,sans-serif;min-height:0}
 .pph img{width:100%;height:100%;object-fit:cover;display:block}
-.promo .heart,.evth .heart{color:var(--promo)}.promo .heart[aria-pressed=true] svg,.evth .heart[aria-pressed=true] svg{fill:var(--promo)}
+.promo .heart,.evth .heart{color:var(--promo)}.promo .heart[aria-pressed=true],.evth .heart[aria-pressed=true]{color:var(--heart)}.promo .heart[aria-pressed=true] svg,.evth .heart[aria-pressed=true] svg{fill:var(--heart)}
 .show.promo.s{box-shadow:none}.show.promo.s::after{content:"";position:absolute;inset:0;border:3px solid var(--heart);border-radius:3px;pointer-events:none;z-index:4}
 .plink.prest{text-decoration:none}a.blink,a.vlink,a.tlink,a.plink{display:inline}
 @media(max-width:1100px){.show.promo{grid-template-columns:190px minmax(0,1fr);grid-template-areas:"th hd" "th bt" "ph ph"}.pph{grid-template-columns:repeat(4,1fr);grid-template-rows:auto}.pph button{aspect-ratio:1}.pth{min-height:0}.pbt{grid-template-columns:minmax(0,1fr)}.phd{padding-right:58px}}
@@ -310,13 +314,16 @@ const isMine=r=>!!r[8]||EXTRA.some(b=>r[5].toLowerCase().includes(b.toLowerCase(
 let bdb=null,bconfirmed=false,adding=false,bmsg='';const bpend=new Map();
 let base=[],rows=[],reg='All',ven='',q='',shown=40,town='',day='';
 const st=ls('nsmc',{});
-const REGS=()=>{const ex=[...new Set(rows.map(r=>r[4]))].filter(x=>x&&!BASE.includes(x));return ['All','My bands','Saved',...BASE,...ex]};
+const RORDER=['Boston','Metro North','Metro South','MetroWest','NH','Maine'];
+const RLAB={'MetroWest':'Metro West','NH':'South NH','Maine':'South ME'};const rl=x=>RLAB[x]||x;
+const REGS=()=>{const ex=[...new Set(rows.map(r=>r[4]))].filter(x=>x&&!RORDER.includes(x));return [['All',...RORDER,...ex],['Saved','My bands']]};
 reg=OLDREG[st.reg]||st.reg||'All';ven=st.ven||'';
 let SAVED=new Set(ls('nsmc-saved',[]));
 let sdb=null,sconfirmed=false;const spend=new Map();
 const skey=r=>r[13]?'p_'+r[13]:r[0]+'_'+slug(r[2]);
 const keepLocal=()=>lset('nsmc-saved',[...SAVED]);
-const save=()=>lset('nsmc',{reg,ven});
+let pdb=null,regTouched=false,prefLoaded=false;
+const save=()=>{lset('nsmc',{reg,ven});if(pdb)pdb.doc('view').set({reg,ven:ven||'',at:new Date().toISOString()}).catch(()=>{})};
 const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const t=new Date();const today=ymd(t);
@@ -403,7 +410,7 @@ function card(g){
  const prices=[...new Set(g.map(r=>r[6]).filter(Boolean))].join(' / ');
  const k=skey(f),on=SAVED.has(k);
  const vbtn=mode==='venue'?`<span class="vname">${esc(f[2])}</span>`:`<button type="button" class="vlink" data-venue="${esc(f[2])}">${esc(f[2])}</button>`;
- return `<div class="show${g.some(isMine)?' t':''}${on?' s':''}" style="--rc:var(${RC[f[4]]||'--dim'})" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(f[2])} on ${esc(f[0])}">${HEART}</button><div class="time">${esc(f[1]||'Time TBA')}</div><div class="acts">${g.map((r,i)=>act(r,g.length>1,on&&i===0)).join('')}</div><div class="meta">${vbtn}, <button type="button" class="tlink" data-town="${esc(f[3])}">${esc(f[3])}</button>${showReg?' · '+esc(f[4]):''}${prices?' · '+esc(prices):''}${ev?` · <a href="${esc(ev[7])}" target="_blank" rel="noopener">Show page</a>`:''}</div></div>`;
+ return `<div class="show${g.some(isMine)?' t':''}${on?' s':''}" style="--rc:var(${RC[f[4]]||'--dim'})" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(f[2])} on ${esc(f[0])}">${HEART}</button><div class="time">${esc(f[1]||'Time TBA')}</div><div class="acts">${g.map((r,i)=>act(r,g.length>1,on&&i===0)).join('')}</div><div class="meta">${vbtn}, <button type="button" class="tlink" data-town="${esc(f[3])}">${esc(f[3])}</button>${showReg?' · '+esc(rl(f[4])):''}${prices?' · '+esc(prices):''}${ev?` · <a href="${esc(ev[7])}" target="_blank" rel="noopener">Show page</a>`:''}</div></div>`;
 }
 const vtown=v=>(rows.find(r=>r[2]===v)||[])[3];
 function focusChips(){
@@ -439,10 +446,10 @@ function chips(){
    if(/^https:\/\//.test(u||''))link=`<a class="site" href="${esc(u)}" target="_blank" rel="noopener">${lab}</a>`}
   if(mode==='band')link+=myBtn(focus);
  }else{
-  ch.innerHTML=REGS().map(x=>`<button type="button" data-r="${esc(x)}" aria-pressed="${x===reg}"${RC[x]?` style="--rc:var(${RC[x]})"`:''}>${esc(x)}</button>`).join('');
-  ch.setAttribute('aria-label','Region');head=reg==='All'?'':reg==='Promoted'?'Promoted events':reg;
+  ch.innerHTML=REGS().map(row=>`<div class="crow">${row.map(x=>`<button type="button" data-r="${esc(x)}" aria-pressed="${x===reg}"${RC[x]?` style="--rc:var(${RC[x]})"`:''}>${esc(rl(x))}</button>`).join('')}</div>`).join('');
+  ch.setAttribute('aria-label','Region');head=reg==='All'?'':reg==='Promoted'?'Promoted events':rl(reg);
  }
- ch.scrollLeft=0;$('back').hidden=!(town||mode);
+ ch.classList.toggle('two',!town&&!mode);ch.scrollLeft=0;$('back').hidden=!(town||mode);
  $('townh').hidden=!head;$('townh').innerHTML=head?`<span>${esc(head)}</span>${link}`:'';
  $('row2').hidden=mode==='promo'||mode==='admin';$('venue').hidden=mode==='venue';
  $('admin').hidden=mode!=='admin';$('aboutp').hidden=mode!=='promo';$('aboutl').hidden=mode==='promo';$('days').hidden=$('mnav').hidden=mode==='promo'||mode==='admin';
@@ -518,7 +525,7 @@ function render(){
  groups.forEach(g=>g.sort((a,b)=>tk(a[1])-tk(b[1])));
  groups.sort((a,b)=>a[0][0]<b[0][0]?-1:a[0][0]>b[0][0]?1:(!!b[0][13]-!!a[0][13])||tk(a[0][1])-tk(b[0][1]));
  const miss=!town&&!mode&&reg==='My bands'?[...BANDS.filter(([b,ms])=>!up.some(r=>r[8]&&ms.some(m=>r[5].toLowerCase().includes(m)))).map(b=>b[0]),...EXTRA.filter(b=>!up.some(r=>r[5].toLowerCase().includes(b.toLowerCase())))]:[];
- const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg==='Promoted'?' promoted':reg!=='All'?' in '+reg:'';
+ const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg==='Promoted'?' promoted':reg!=='All'?' in '+rl(reg):'';
  $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${day?' from '+dayLabel(day):''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
  let html='',last='';
  for(const g of groups.slice(0,shown)){if(g[0][0]!==last){html+=`<h3>${g[0][0]===today?'Today · ':''}${esc(dayLabel(g[0][0]))}</h3>`;last=g[0][0]}html+=card(g)}
@@ -661,7 +668,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMe
 menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setMenu(false);const m=b.dataset.m;spots.length=0;
  if(m==='admin'){location.hash='admin';return}
  if(m==='about'){$('about').scrollIntoView();return}
- clearHash();reg=m==='all'?'All':m;day='';shown=40;save();route();$('bar').scrollIntoView()});
+ clearHash();reg=m==='all'?'All':m;regTouched=true;day='';shown=40;save();route();$('bar').scrollIntoView()});
 /* ---------- routing ---------- */
 function route(){
  const h=location.hash.slice(1);
@@ -685,7 +692,7 @@ $('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
  if(b.dataset.v){go('venue',b.dataset.v);return}
  if(b.dataset.b){go('band',b.dataset.b);return}
  if(b.dataset.p){go('promo',b.dataset.p,true);return}
- reg=b.dataset.r;shown=40;save();chips();venues();render()});
+ reg=b.dataset.r;regTouched=true;shown=40;save();chips();venues();render()});
 $('days').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;day=b.dataset.d;if(!day)smon='';shown=40;render();$('days').querySelector(`[data-d="${b.dataset.d}"]`)?.focus()});
 const jumpMon=n=>{smon=addMon(smon||mkey(today),n);day=smon===mkey(today)?'':smon+'-01';shown=40;render()};
 $('mprev').addEventListener('click',()=>jumpMon(-1));$('mnext').addEventListener('click',()=>jumpMon(1));
@@ -732,6 +739,11 @@ function toggleSave(k){
   if(!db||!id){note.textContent='Saved shows are kept on this device only.';return}
   sdb=db.collection('data/users/'+id);
   bdb=db.collection('data/users/'+id+'/lists/bands');
+  pdb=db.collection('data/users/'+id+'/lists/prefs');
+  pdb.onSnapshot(snap=>{if(snap.metadata.fromCache||prefLoaded)return;prefLoaded=true;
+   const d=snap.docs.find(x=>x.id==='view')?.data();if(!d||regTouched||typeof d.reg!=='string')return;
+   const r=OLDREG[d.reg]||d.reg;if(r===reg||!(REGS().flat().includes(r)||r==='Promoted'))return;
+   reg=r;if(typeof d.ven==='string')ven=d.ven;lset('nsmc',{reg,ven});if(!town&&!mode){shown=40;chips();venues();render()}},()=>{});
   bdb.onSnapshot(snap=>{
    if(snap.metadata.fromCache&&!bconfirmed)return;
    const was=bconfirmed;
