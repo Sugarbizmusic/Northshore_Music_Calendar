@@ -308,9 +308,16 @@ const GEO={Beverly:[42.558,-70.88],Salem:[42.519,-70.896],Gloucester:[42.616,-70
 const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-');
 const ls=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(e){return d}};
 const lset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let EXTRA=(a=>Array.isArray(a)?a.filter(x=>typeof x==='string'):[])(ls('nsmc-bands',[]));
+const ALIAS=Object.fromEntries(BANDS.map(([n,ms])=>[n.toLowerCase(),ms]));
+const terms=b=>ALIAS[b.toLowerCase()]||[b.toLowerCase()];
+const hits=(r,b)=>{const t=(r[5]+' '+r[10]).toLowerCase();return terms(b).some(x=>t.includes(x))};
+const DEFAULT_BANDS=['Sugar Business'];
+const hadBands=(()=>{try{return localStorage.getItem('nsmc-bands')!==null}catch(e){return false}})();
+let EXTRA=hadBands?(a=>Array.isArray(a)?a.filter(x=>typeof x==='string'):[])(ls('nsmc-bands',[])):[...DEFAULT_BANDS];
+if(hadBands&&!ls('nsmc-bands-v2',0))EXTRA=[...new Set([...BANDS.map(b=>b[0]),...EXTRA])];
+try{localStorage.setItem('nsmc-bands',JSON.stringify(EXTRA));localStorage.setItem('nsmc-bands-v2','1')}catch(e){}
 const keepBands=()=>lset('nsmc-bands',EXTRA);
-const isMine=r=>!!r[8]||EXTRA.some(b=>r[5].toLowerCase().includes(b.toLowerCase()));
+const isMine=r=>EXTRA.some(b=>hits(r,b));
 let bdb=null,bconfirmed=false,adding=false,bmsg='';const bpend=new Map();
 let base=[],rows=[],reg='All',ven='',q='',shown=40,town='',day='';
 const st=ls('nsmc',{});
@@ -456,8 +463,7 @@ function chips(){
  bandPanel();
 }
 function myBtn(b){
- const fixed=rows.some(r=>r[10]===b&&r[8]),added=EXTRA.some(x=>x.toLowerCase()===b.toLowerCase());
- if(fixed)return `<span class="mybtn in">✓ In My Bands</span>`;
+ const added=EXTRA.some(x=>x.toLowerCase()===b.toLowerCase());
  return added?`<button type="button" class="mybtn in" id="mytoggle" data-b="${esc(b)}" aria-pressed="true">✓ In My Bands · Remove</button>`:`<button type="button" class="mybtn" id="mytoggle" data-b="${esc(b)}" aria-pressed="false">+ Add to My Bands</button>`;
 }
 function refreshHead(){if(mode==='band'){chips();render();$('mytoggle')?.focus()}}
@@ -467,7 +473,7 @@ $('townh').addEventListener('click',e=>{const b=e.target.closest('#mytoggle');if
  refreshHead()});
 function bandPanel(){
  const el=$('bands'),on=!town&&!mode&&reg==='My bands';el.hidden=!on;if(!on)return;
- const fixed=BANDS.map(b=>`<span class="bt fixed">${esc(b[0])}</span>`).join('');
+ const fixed=EXTRA.length?'':'<span class="bt fixed">No bands yet</span>';
  const extra=EXTRA.map(b=>`<span class="bt">${esc(b)}<button type="button" class="rm" data-rm="${esc(b)}" aria-label="Remove ${esc(b)}">×</button></span>`).join('');
  el.innerHTML=`<p>Your bands</p><div class="bl">${fixed}${extra}</div>`+(adding?`<label for="newbands"><p>Type band names, separated by commas or on separate lines.</p></label><textarea id="newbands" placeholder="Band one, Band two"></textarea><div class="acts2"><button type="button" class="go" id="addgo">Add to my bands</button><button type="button" class="cancel" id="addcancel">Cancel</button></div>`:`<button type="button" class="addb" id="addopen">+ Add bands</button>`)+(bmsg?`<p class="msg" role="status">${esc(bmsg)}</p>`:'');
  if(adding){const ta=$('newbands');if(ta)ta.focus()}
@@ -480,7 +486,7 @@ async function bwrite(b,want){
 }
 function setBand(b,want){if(bconfirmed)bwrite(b,want);else bpend.set(b,want)}
 function addBands(text){
- const have=new Set([...BANDS.map(b=>b[0]),...EXTRA].map(x=>x.toLowerCase()));
+ const have=new Set(EXTRA.map(x=>x.toLowerCase()));
  const add=[];
  for(let n of text.split(/[,\n\r]+/)){n=n.trim().replace(/\s+/g,' ').slice(0,80);if(n.length<2||have.has(n.toLowerCase()))continue;have.add(n.toLowerCase());add.push(n)}
  if(!add.length){bmsg='No new band names to add.';return}
@@ -524,7 +530,7 @@ function render(){
  for(const r of f){const k=r[13]?'p|'+r[13]:r[0]+'|'+r[2];if(!(k in idx)){idx[k]=groups.length;groups.push([])}groups[idx[k]].push(r)}
  groups.forEach(g=>g.sort((a,b)=>tk(a[1])-tk(b[1])));
  groups.sort((a,b)=>a[0][0]<b[0][0]?-1:a[0][0]>b[0][0]?1:(!!b[0][13]-!!a[0][13])||tk(a[0][1])-tk(b[0][1]));
- const miss=!town&&!mode&&reg==='My bands'?[...BANDS.filter(([b,ms])=>!up.some(r=>r[8]&&ms.some(m=>r[5].toLowerCase().includes(m)))).map(b=>b[0]),...EXTRA.filter(b=>!up.some(r=>r[5].toLowerCase().includes(b.toLowerCase())))]:[];
+ const miss=!town&&!mode&&reg==='My bands'?EXTRA.filter(b=>!up.some(r=>hits(r,b))):[];
  const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg==='Promoted'?' promoted':reg!=='All'?' in '+rl(reg):'';
  $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${day?' from '+dayLabel(day):''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
  let html='',last='';
@@ -748,6 +754,7 @@ function toggleSave(k){
    if(snap.metadata.fromCache&&!bconfirmed)return;
    const was=bconfirmed;
    EXTRA=snap.docs.map(d=>d.data().name).filter(x=>typeof x==='string');
+   if(!was&&!snap.docs.some(d=>d.id==='_v2')){for(const b of BANDS.map(x=>x[0]))if(!EXTRA.includes(b)){EXTRA.push(b);bwrite(b,true)}bdb.doc('_v2').set({v:2}).catch(()=>{})}
    if(!was){bconfirmed=true;for(const [b,v] of bpend){if(v){if(!EXTRA.includes(b))EXTRA.push(b)}else EXTRA=EXTRA.filter(x=>x!==b);bwrite(b,v)}bpend.clear()}
    keepBands();if(mode==='band')chips();else if(!adding)bandPanel();venues();render();
   },()=>{});
