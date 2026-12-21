@@ -1,0 +1,21 @@
+# Route 1 Live
+
+> Route 1 Live (https://route1live.sugarbizmusic.com/) is a free live-music calendar for eastern Massachusetts, southern New Hampshire and southern Maine. It lists upcoming shows at clubs, breweries, bars and music halls, and is updated twice a week from each venue's own listings.
+
+## What it covers
+
+- Regions: Boston, Metro North (north of Boston, including the North Shore), Metro South (south of Boston, including the South Shore), Metro West, South NH (southern New Hampshire, including the Seacoast) and South ME (southern Maine).
+- About 70 venues, from small bars and breweries to larger rooms.
+- Each listing gives the date, start time, band or event, venue, town, region and, when the venue posts it, price and a link to the venue's show page.
+- Promoted events are featured listings with their own page, photos, video and ticket details.
+
+## Data
+
+- [Upcoming shows](https://route1live.sugarbizmusic.com/shows.json): JSON with "updated" (date of the last scan) and "rows". Each row is [date (YYYY-MM-DD), time, venue, town, region, title, price, show page URL, tracked flag, venue URL, band, band social URL, social kind, promo id].
+- [Promoted events](https://route1live.sugarbizmusic.com/promos.json): JSON list of featured events with title, band, date, time, venue, town, region, details, photos and ticket info. Each one has a page at https://route1live.sugarbizmusic.com/#promo-<id>.
+
+## Notes
+
+- Times are local Eastern time.
+- Prices and times can change, so check the venue's own page before going.
+- Bands and venues who want a featured listing can email sugarbizmusic@gmail.com.

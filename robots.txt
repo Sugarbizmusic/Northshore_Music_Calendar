@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://route1live.sugarbizmusic.com/sitemap.xml

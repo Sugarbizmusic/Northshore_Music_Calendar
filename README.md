@@ -16,6 +16,12 @@ Filter by region, venue, town or tracked band, search by band name, and tap a to
 - `scripts/build.py`: rebuilds both JSON files from `data/raw/`.
 - `SOURCES.md`: which venues are scanned, how to read each site, and notes on tracked bands.
 
+## Search and sharing
+
+- `index.html` carries the title, description, canonical address, Open Graph and Twitter card tags, and schema.org data (WebSite, Organization, and MusicEvent entries for promos and the next 60 shows, added when the page loads).
+- `og-image.png` is the share picture. `robots.txt`, `sitemap.xml` and `llms.txt` describe the site for search and AI crawlers; `scripts/build.py` refreshes the sitemap date on each scan.
+- The admin page is marked noindex and is not listed in the sitemap or robots.txt.
+
 ## Updating
 
 Every step of an update, including how to read each venue's site and how to push, is in `SOURCES.md` under "How a scheduled run works". In short: rescan into `data/raw/`, run `python3 scripts/build.py`, then pull, keep the `CNAME` file, commit and push.

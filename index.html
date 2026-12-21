@@ -3,7 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Route 1 Live</title>
+<title>Route 1 Live · Live Music Calendar for Eastern MA, Southern NH and Southern Maine</title>
+<meta name="description" content="Find live music near you. Route 1 Live lists upcoming shows at clubs, breweries and bars across Boston, the North Shore, South Shore, MetroWest, southern New Hampshire and southern Maine, updated twice a week.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://route1live.sugarbizmusic.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Route 1 Live">
+<meta property="og:url" content="https://route1live.sugarbizmusic.com/">
+<meta property="og:title" content="Route 1 Live · Live music calendar">
+<meta property="og:description" content="Upcoming live music at clubs, breweries and bars across eastern Massachusetts, southern New Hampshire and southern Maine.">
+<meta property="og:image" content="https://route1live.sugarbizmusic.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Route 1 Live logo: a route shield with sound bars and the word Live">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Route 1 Live · Live music calendar">
+<meta name="twitter:description" content="Upcoming live music across eastern Massachusetts, southern New Hampshire and southern Maine.">
+<meta name="twitter:image" content="https://route1live.sugarbizmusic.com/og-image.png">
+<meta name="geo.region" content="US-MA">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://route1live.sugarbizmusic.com/#website","url":"https://route1live.sugarbizmusic.com/","name":"Route 1 Live","alternateName":"Route 1 Live Music Calendar","description":"Find live music near you. Route 1 Live lists upcoming shows at clubs, breweries and bars across Boston, the North Shore, South Shore, MetroWest, southern New Hampshire and southern Maine, updated twice a week.","inLanguage":"en-US","publisher":{"@id":"https://route1live.sugarbizmusic.com/#org"}},{"@type":"Organization","@id":"https://route1live.sugarbizmusic.com/#org","name":"Route 1 Live","url":"https://route1live.sugarbizmusic.com/","logo":"https://route1live.sugarbizmusic.com/logo-v2.png","email":"sugarbizmusic@gmail.com","areaServed":["Eastern Massachusetts","Southern New Hampshire","Southern Maine"]}]}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32-v3.png">
 <link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
 <link rel="manifest" href="manifest.webmanifest?v=3">
@@ -232,7 +251,7 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <button type="button" data-m="about">How this calendar works</button>
 </nav>
 <div class="brand"><a href="#" id="home" class="home" aria-label="Route 1 Live home"><img src="logo-v2.png" alt="" width="140" height="140"></a><div><h1><span>Route 1</span><span class="hl">Live</span></h1>
-<p class="sub" id="upd">Loading shows…</p></div></div>
+<p class="sub" id="upd"><span class="tagl">Eastern MA and Southern NH/ME Music Calendar</span></p></div></div>
 <div class="mnav" id="mnav"><button type="button" id="mprev" aria-label="Previous month">‹</button><span id="mlabel"></span><button type="button" id="mnext" aria-label="Next month">›</button></div>
 <div class="days" id="days" role="group" aria-label="Start the list from a day"></div>
 </div></header>
@@ -694,9 +713,27 @@ addEventListener('hashchange',route);
 const goHome=e=>{e?.preventDefault?.();spots.length=0;town='';mode='';day='';smon='';q='';$('q').value='';ven=st.ven||'';clearHash();route();window.scrollTo(0,0)};
 $('home').addEventListener('click',goHome);$('mhome').addEventListener('click',goHome);document.querySelector('.brand h1').addEventListener('click',goHome);
 $('pemail').innerHTML=/^[^@\s<>"']+@[^@\s<>"']+\.[a-z]{2,}$/i.test(PROMO_EMAIL)?`<a href="mailto:${PROMO_EMAIL}">${PROMO_EMAIL}</a>`:'[promo email address coming soon]';
+const ldTZ=(dt)=>{try{const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',timeZoneName:'shortOffset'}).formatToParts(new Date(dt+'T12:00:00Z')).find(x=>x.type==='timeZoneName').value;const m=/GMT([+-])(\d+)/.exec(p);return m?`${m[1]}${m[2].padStart(2,'0')}:00`:'-05:00'}catch(e){return '-05:00'}};
+const ldStart=(d,t)=>{const m=tk(t);return m===9999?d:`${d}T${String(Math.floor(m/60)).padStart(2,'0')}:${String(m%60).padStart(2,'0')}:00${ldTZ(d)}`};
+const ldState=g=>g==='NH'?'NH':g==='Maine'?'ME':'MA';
+function eventLD(r){
+ const p=r[13]?P[r[13]]:null,price=p?tixInfo(p):null,abs=u=>/^https:\/\//.test(u||'')?u:u?PUBLIC_URL+u:'';
+ const e={"@type":"MusicEvent",name:r[5],startDate:ldStart(r[0],r[1]),eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
+  location:{"@type":"Place",name:r[2],address:{"@type":"PostalAddress",addressLocality:r[3]||undefined,addressRegion:ldState(r[4]),addressCountry:"US"}},
+  performer:{"@type":"MusicGroup",name:r[10]||r[5]},url:p?pubUrl(p):(/^https:\/\//.test(r[7]||'')?r[7]:PUBLIC_URL)};
+ if(p){const im=[imgUrl(p.thumb),...pImgs(p)].filter(Boolean).map(abs);if(im.length)e.image=im;if(p.details)e.description=String(p.details).slice(0,500);if(p.end)e.endDate=ldStart(r[0],p.end)}
+ const pt=String(p?(price.type==='free'?'free':price.pr||p.price||''):r[6]||'');const pm=/\$\s?(\d+(?:\.\d{2})?)/.exec(pt);
+ if(/\bfree\b/i.test(pt)||pm)e.offers={"@type":"Offer",price:pm?pm[1]:"0",priceCurrency:"USD",availability:"https://schema.org/InStock",url:e.url};
+ return e}
+function addEventLD(){
+ const up=rows.filter(r=>r[0]>=today).sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:tk(a[1])-tk(b[1]));
+ const list=[...up.filter(r=>r[13]),...up.filter(r=>!r[13]).slice(0,60)];
+ let el=document.getElementById('ld-events');if(!el){el=document.createElement('script');el.type='application/ld+json';el.id='ld-events';document.head.appendChild(el)}
+ try{el.textContent=JSON.stringify({"@context":"https://schema.org","@type":"ItemList",name:"Upcoming live music on Route 1 Live",itemListElement:list.map((r,i)=>({"@type":"ListItem",position:i+1,item:eventLD(r)}))})}catch(e){}
+}
 const getPub=fetch('promos.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(a=>Array.isArray(a)?a.filter(p=>p&&typeof p.id==='string'):[]).catch(()=>[]);
 Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
- base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();
+ base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();addEventLD();
  const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
  $('upd').innerHTML=`<span class="tagl">Eastern MA and Southern NH/ME Music Calendar</span><br><span>${new Set(base.map(r=>r[2])).size} venues</span><span class="dot"> · </span><span>updated <b>${esc(u)}</b></span>`;
  route()}).catch(()=>{$('upd').textContent='The show list could not load. Try reloading the page.'});

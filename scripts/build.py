@@ -129,3 +129,7 @@ json.dump(dict(scanned_at=SCAN,count=len(shows),shows=shows),open(os.path.join(D
 rows=[[s['date'],s['time'],s['venue'],s['town'],s['region'],s['title'],s['price'],s['event_url'],int(s['tracked']),s['venue_url'],s['band'],s['band_url'],s['band_link_kind']] for s in shows]
 json.dump({'updated':SCAN[:10],'rows':rows},open(os.path.join(ROOT,'shows.json'),'w'),separators=(',',':'))
 print(len(shows), sum(s['tracked'] for s in shows), sum(1 for s in shows if s['event_url']))
+# Keep the sitemap's last-modified date in step with the scan.
+open(os.path.join(ROOT,'sitemap.xml'),'w').write(
+ '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+ f'<url><loc>https://route1live.sugarbizmusic.com/</loc><lastmod>{SCAN[:10]}</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n</urlset>\n')
