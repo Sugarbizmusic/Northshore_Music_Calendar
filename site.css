@@ -1,7 +1,8 @@
 /* Shared top bar and footer for Route 1 Live's standalone pages (promote, submit, privacy, 404). The calendar (index.html) has its own copy of the same look. */
 .sbar{position:sticky;top:0;z-index:10;background:#0b0b0c;border-bottom:1px solid #2c2c32;padding:10px 16px}
 .sbar .swrap{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
-.sbar .mhome{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-width:0}
+.sbar .sback{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:#fff;color:#0b0b0c;font:700 15px Archivo,sans-serif;cursor:pointer;white-space:nowrap}
+.sbar .mhome{margin-right:auto;display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-width:0}
 .sbar .mhome img{width:44px;height:44px;flex:none}
 .sbar .mhome span{font:26px/1 "Archivo Black",Archivo,sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}
 .sbar .mhome b{color:#ff3d6e;font-weight:inherit}
@@ -11,7 +12,7 @@
 .sbar .menu a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;color:#fff;text-decoration:none;font:600 16px Archivo,sans-serif}
 .sbar .menu a:hover{background:#16161a}
 .sbar .menu hr{border:0;border-top:1px solid #2c2c32;margin:6px 4px}
-.sbar a:focus-visible,.sbar button:focus-visible,.sfoot a:focus-visible{outline:3px solid #ff3d6e;outline-offset:2px}
+.sbar .sback:focus-visible,.sbar a:focus-visible,.sbar button:focus-visible,.sfoot a:focus-visible{outline:3px solid #ff3d6e;outline-offset:2px}
 .sfoot{color:#a5a5ad;font-size:13px;padding:8px 16px 36px;border-top:1px solid #2c2c32;margin-top:40px}
 .sfoot .fwrap{max-width:1000px;margin:0 auto}
 .sfoot .fbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:18px;font-size:14px}
@@ -20,3 +21,4 @@
 .sfoot .ver{color:#a5a5ad;margin-left:auto}
 .sfoot .fnote{margin-top:14px}.sfoot .fnote p{margin:0 0 4px;color:#a5a5ad;font-size:13px}
 @media(max-width:640px){.sfoot .fbar{align-items:flex-start}.sfoot .flinks{flex-direction:column;gap:10px}.sfoot .ver{margin-left:0;width:100%}.sbar .mhome span{font-size:22px}}
+@media(max-width:480px){.sbar .mhome span{display:none}}
