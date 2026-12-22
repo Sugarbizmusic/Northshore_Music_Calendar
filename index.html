@@ -27,6 +27,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon-v3.png">
 <link rel="manifest" href="manifest.webmanifest?v=3">
 <meta name="theme-color" content="#0b0b0c">
+<script>window.goatcounter={no_onload:true}</script>
+<script data-goatcounter="https://route1live.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
 <style>
@@ -623,6 +625,29 @@ menu.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
  clearHash();reg=m==='all'?'All':m;regTouched=true;day='';shown=40;save();route();$('bar').scrollIntoView()});
 function showHow(){if($('aboutl').hidden){clearHash();route()}$('aboutl').scrollIntoView()}
 $('fhow').addEventListener('click',e=>{e.preventDefault();showHow()});
+/* ---------- visit and click counts (GoatCounter; no cookies) ---------- */
+(()=>{if(inClaude)return;
+ const ok=()=>!!(window.goatcounter&&window.goatcounter.count);
+ const gc=o=>{if(ok())window.goatcounter.count(o)};
+ const pv=()=>gc({path:location.pathname+location.hash,title:document.title});
+ let n=0;const t=setInterval(()=>{if(ok()){clearInterval(t);pv()}else if(++n>60)clearInterval(t)},250);
+ window.addEventListener('hashchange',pv);
+ document.addEventListener('click',e=>{const el=e.target.closest('a,button');if(!el||!ok())return;
+  const promo=el.closest('.show.promo,article.ev'),href=el.getAttribute('href')||'';let k='';
+  if(el.classList.contains('heart'))k='save';
+  else if(el.dataset.cal)k='calendar';
+  else if(el.dataset.share)k='share';
+  else if(el.dataset.yt||el.id==='ytbtn')k='video';
+  else if(el.dataset.r)k='region '+el.dataset.r;
+  else if(el.dataset.m)k='menu '+el.dataset.m;
+  else if(el.closest('.flinks'))k='footer '+el.textContent.trim().split(':')[0];
+  else if(/^https?:/.test(href)){let h='';try{h=new URL(href).hostname.replace(/^www\./,'')}catch(_){}k='out '+(el.textContent.trim()||'link').slice(0,40)+' '+h}
+  else if(promo&&el.classList.contains('plink'))k='more info';
+  if(!k)return;
+  const pid=promo&&(promo.querySelector('[data-p]')||{dataset:{}}).dataset.p;
+  gc({path:(pid?'promo '+pid+' · ':'')+k,title:k,event:true});
+ },true);
+})();
 /* ---------- routing ---------- */
 function route(){
  const h=location.hash.slice(1);
