@@ -112,6 +112,7 @@ h3{font:15px/1.2 "Archivo Black",sans-serif;margin:28px 0 8px;color:var(--hot);t
 .dbadge strong{font:26px/1.05 "Archivo Black",sans-serif}
 .phd{grid-area:hd;padding:22px 20px 0 52px;display:grid;gap:4px}
 .phd .title{font-size:26px;line-height:1.1}
+.spon{display:inline-block;justify-self:start;width:max-content;background:var(--promo);color:#0b0b0c;font:800 12px/1 Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:3px}.evtext .spon{margin:0 0 8px}
 .plink.rest{text-decoration:none}
 .phd .meta{color:var(--mute);font-size:17px;margin:2px 0 0}.phd .meta .vlink{color:var(--ink)}.phd .meta b,.pdate b{color:var(--ink);font-weight:700}
 .phd .when{color:var(--mute);font:600 15px Archivo,sans-serif;text-transform:uppercase}
@@ -397,7 +398,7 @@ function promoCard(r){
  const btns=[`<button type="button" class="pb gold o1" data-p="${id}">More info</button>`,okUrl(p.social)?`<a class="pb o3" href="${esc(p.social)}" target="_blank" rel="noopener">${socialLabel(p.social)}</a>`:'',tixBtn(p,'pb gold o2'),yt?`<a class="pb vid o4" href="${ytWatch(yt)}" target="_blank" rel="noopener" data-yt="${yt}">View video</a>`:''].filter(Boolean).join('');
  const photos=imgs.length?`<div class="pph">${imgs.map((u,i)=>`<button type="button" data-lb="${id}" data-i="${i}" aria-label="Open photo ${i+1} of ${esc(r[5])}"><img src="${esc(u)}" alt="" loading="lazy" data-fb="Photo ${i+1}"></button>`).join('')}</div>`:'';
  const tr=timeRange(p),pt=priceTxt(p);
- return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><a class="vlink" href="#venue-${slug(r[2])}" data-venue="${esc(r[2])}">${esc(p.venue||r[2])}</a>${r[3]?`, <a class="tlink" href="#town-${slug(r[3])}" data-town="${esc(r[3])}">${esc(r[3])}</a>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
+ return `<div class="show promo${isMine(r)?' t':''}${on?' s':''}" data-k="${esc(k)}"><button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(r[5])}">${HEART}</button><div class="pth">${thumbHtml(p)}${badge(p.date)}</div><div class="phd"><span class="spon">Sponsored</span><div class="title">${titleHtml(p,id)}${on?'<span class="tag sv">Saved</span>':''}</div><div class="meta"><a class="vlink" href="#venue-${slug(r[2])}" data-venue="${esc(r[2])}">${esc(p.venue||r[2])}</a>${r[3]?`, <a class="tlink" href="#town-${slug(r[3])}" data-town="${esc(r[3])}">${esc(r[3])}</a>`:''}${pt?`<span class="pr"> · <b>${esc(pt)}</b></span>`:''}</div><div class="when">${esc(dayLabel(p.date)+(tr?' · '+tr:''))}</div></div><div class="pdate">${badge(p.date)}<div>${esc(dayLabel(p.date))}${tr||pt?`<br>${esc(tr)}${tr&&pt?' • ':''}${pt?`<b>${esc(pt)}</b>`:''}`:''}</div></div><div class="pbt">${p.details?`<p class="pdesc">${esc(p.details)}</p>`:'<span></span>'}<div class="pbtns">${btns}</div></div>${photos}</div>`;
 }
 function card(g){
  const f=g[0];if(f[13])return promoCard(f);
@@ -536,7 +537,7 @@ function renderPromo(){
  const video=yt?(inClaude?`<a class="yt" href="${ytWatch(yt)}" target="_blank" rel="noopener"><span>Watch on YouTube</span></a>`:`<button type="button" class="yt" id="ytbtn" data-yt="${yt}" aria-label="Play video"><img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" alt="" data-hq="${yt}"><span></span></button>`):'';
  const where=`<a class="vlink" href="#venue-${slug(canonV(p))}" data-venue="${esc(canonV(p))}">${esc(p.venue)}</a>${p.town?`, <a class="tlink" href="#town-${slug(p.town)}" data-town="${esc(p.town)}">${esc(p.town)}</a>`:''}${r[6]?' · '+esc(r[6]):''}`;
  $('list').innerHTML=`<article class="ev">
- <div class="evhead"><div class="evth">${thumbHtml(p)}<button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(p.title)}">${HEART}</button></div><div class="evtext" id="evtext"><h2>${titleHtml(p,id)}</h2>
+ <div class="evhead"><div class="evth">${thumbHtml(p)}<button type="button" class="heart" data-k="${esc(k)}" aria-pressed="${on}" aria-label="${on?'Unsave':'Save'} ${esc(p.title)}">${HEART}</button></div><div class="evtext" id="evtext"><span class="spon">Sponsored</span><h2>${titleHtml(p,id)}</h2>
  <div class="evmeta">${badge(p.date)}<div><div class="when">${esc(when)}</div><div class="where">${where}</div></div></div></div></div>
  <div class="evbody">
  <div class="btns">${btns}</div>
