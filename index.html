@@ -771,6 +771,7 @@ Promise.all([fetch('shows.json').then(r=>r.json()),getPub]).then(([d,pub])=>{
  base=d.rows.map(r=>{if(OLDREG[r[4]])r[4]=OLDREG[r[4]];return r});PUBP=pub;mergePromos();addEventLD();
  const u=pd(d.updated).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
  $('upd').innerHTML=`<span class="tagl">Eastern MA and Southern NH/ME Music Calendar</span><br><span>${new Set(base.map(r=>r[2])).size} venues</span><span class="dot"> · </span><span>updated <b>${esc(u)}</b></span>`;
+ {const VW={'all-shows':'All','promoted':'Promoted','saved':'Saved','my-bands':'My bands'},vh=location.hash.slice(1);if(VW[vh]){reg=VW[vh];regTouched=true;save();clearHash()}else if(vh==='how-to-use'){clearHash();route();requestAnimationFrame(()=>$('aboutl').scrollIntoView());return}}
  route()}).catch(()=>{$('upd').textContent='The show list could not load. Try reloading the page.'});
 }
 </script>
