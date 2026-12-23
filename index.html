@@ -40,13 +40,14 @@ a{color:inherit}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 .wrap{max-width:1000px;margin:0 auto;position:relative}
-header{padding:26px 16px 14px}
+header{padding:26px 16px 14px;position:relative;z-index:1}
+.hero-bg{position:absolute;top:0;left:0;right:0;height:560px;z-index:0;pointer-events:none;background:url(header-bg-v1.jpg) 40% 65%/cover no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 110px),transparent);mask-image:linear-gradient(#000 calc(100% - 110px),transparent)}
 .brand{display:flex;align-items:center;gap:16px;margin:0 0 12px}
 .brand h1{margin-right:56px;cursor:pointer}.home{flex:none;display:block;line-height:0}.sub span{white-space:nowrap}.sub .tagl{white-space:normal}
 @media(max-width:640px){.sub .tagl{display:block;margin-bottom:2px}.sub span:not(.tagl){display:block}.sub span.dot.dot{display:none}.sub br{display:none}.brand{align-items:flex-start}}
 .mini{position:fixed;top:0;left:0;right:0;z-index:8;background:var(--bg);padding:10px 16px}.mini[hidden]{display:none}.mini .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mhome{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;min-width:0}.mhome img{width:44px;height:44px;flex:none}.mhome span{font:26px/1 "Archivo Black",Archivo,sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}.mhome b{color:var(--hot);font-weight:inherit}
-.mini .mmb{position:static;flex:none}body.minion .bar{top:64px}.menu.fixed{position:fixed;top:60px;right:max(16px,calc((100vw - 1000px)/2))}
+.mini .mmb{position:static;flex:none}body.minion .bar{top:64px;background:var(--bg)}.menu.fixed{position:fixed;top:60px;right:max(16px,calc((100vw - 1000px)/2))}
 .brand img{width:clamp(96px,24vw,140px);height:auto;flex:none}
 h1{font:clamp(36px,9vw,64px)/.95 "Archivo Black",Archivo,sans-serif;margin:0 0 8px;text-transform:uppercase;letter-spacing:-.01em}
 h1 span{display:block}@media(min-width:641px){h1 span{display:inline}}h1 .hl{color:var(--hot)}
@@ -71,7 +72,7 @@ h1 span{display:block}@media(min-width:641px){h1 span{display:inline}}h1 .hl{col
 .days small{font-size:11px;color:var(--dim)}
 .days button[aria-pressed=true]{background:var(--hot)}
 .days button[aria-pressed=true] b,.days button[aria-pressed=true] small{color:#fff}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+.bar{position:sticky;top:0;z-index:5;background:transparent;border-bottom:1px solid var(--line);padding:10px 16px}
 .top{display:flex;gap:8px;align-items:flex-start}
 .back{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:var(--ink);color:var(--bg);font:700 15px Archivo,sans-serif;cursor:pointer}
 .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none;flex:1}
@@ -252,6 +253,7 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 </style>
 </head>
 <body>
+<div class="hero-bg" id="herobg" aria-hidden="true"></div>
 <header><div class="wrap">
 <button type="button" class="menubtn" id="menubtn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <nav class="menu" id="menu" hidden aria-label="Menu">
@@ -288,7 +290,7 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 <dialog class="im" id="im" aria-labelledby="imh"><button type="button" class="vclose" id="imclose" aria-label="Close">×</button><h3 id="imh"></h3><div id="imb"></div></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <dialog class="vmodal" id="vmodal" aria-label="Event video"><button type="button" class="vclose" id="vclose" aria-label="Close video">×</button><div class="vbox" id="vbox"></div></dialog>
-<footer id="about"><div class="wrap" id="aboutp" hidden>This is a sponsored listing. Want your band’s show featured like this, with photos, video and ticket links? Email <span id="pemail"></span> to promote your event. Promoting a show is free for now.</div><div class="wrap" id="aboutl"><h2 class="howh">How to use</h2>Pick a day at the top to start the list there, use the arrows to jump a month, or pick a region to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings marked Sponsored are paid or featured promotions; tap More info for the event page with photos, video, tickets and Save to calendar. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div><div class="wrap fbar"><a class="flogo" href="/" aria-label="Route 1 Live home"><img src="logo-small-v1.png" alt="" width="40" height="40"></a><nav class="flinks" aria-label="Footer"><a href="privacy.html">Privacy</a><a href="#" id="fhow">How to use</a><a href="submit.html">Submit a show</a><a href="promote.html">Promote your show</a><a href="mailto:sugarbizmusic@gmail.com">Contact: sugarbizmusic@gmail.com</a></nav><nav class="flinks fbrowse" aria-label="Browse"><a href="/regions/">Regions</a><a href="/towns/">Towns</a><a href="/venues/">Venues</a><a href="/bands/">Bands</a><a href="/calendars/">Calendar feeds</a></nav><span class="ver">v1.00</span></div><div class="wrap fnote"><p>Listings come from venue and band websites and are checked twice a week. Times and prices can change, so check with the venue before you go.</p><p>© 2026 Route 1 Live</p></div></footer>
+<footer id="about"><div class="wrap" id="aboutp" hidden>This is a sponsored listing. Want your band’s show featured like this, with photos, video and ticket links? Email <span id="pemail"></span> to promote your event. Promoting a show is free for now.</div><div class="wrap" id="aboutl"><h2 class="howh">How to use</h2>Pick a day at the top to start the list there, use the arrows to jump a month, or pick a region to narrow the list. Tap the heart on a show to save it; the Saved button lists your saved shows. In My bands, "Add bands" adds more bands to follow: type several names at once, with commas or on separate lines, and tap × to remove one you added. Tap a band, venue or town name to see just its shows, with nearby or similar ones in the buttons at the top. Gold listings marked Sponsored are paid or featured promotions; tap More info for the event page with photos, video, tickets and Save to calendar. Trivia, karaoke, comedy and DJ nights are left out. Prices and times can change, so check the venue's page before you go. Some venues only post on Facebook or Instagram, which need a sign-in, so they aren't here yet.</div><div class="wrap fbar"><a class="flogo" href="/" aria-label="Route 1 Live home"><img src="logo-small-v1.png" alt="" width="40" height="40"></a><nav class="flinks" aria-label="Footer"><a href="privacy.html">Privacy</a><a href="#" id="fhow">How to use</a><a href="submit.html">Submit a show</a><a href="promote.html">Promote your show</a><a href="mailto:sugarbizmusic@gmail.com">Contact: sugarbizmusic@gmail.com</a></nav><nav class="flinks fbrowse" aria-label="Browse"><a href="/regions/">Regions</a><a href="/towns/">Towns</a><a href="/venues/">Venues</a><a href="/bands/">Bands</a><a href="/calendars/">Calendar feeds</a></nav><span class="ver">v1.00</span></div><div class="wrap fnote"><p>Listings come from venue and band websites and are checked twice a week. Times and prices can change, so check with the venue before you go.</p><p>Header photo: MassDOT</p><p>© 2026 Route 1 Live</p></div></footer>
 <script>
 {
 const $=i=>document.getElementById(i);
@@ -621,6 +623,7 @@ function sharePromo(p){const url=pubUrl(p);const text=`${p.title} · ${dayLabel(
 const menu=$('menu'),mb0=$('menubtn'),mmb=$('mmb');let mb=mb0;
 const setMenu=o=>{menu.hidden=!o;menu.classList.toggle('fixed',mb===mmb);mb0.setAttribute('aria-expanded',o&&mb===mb0);mmb.setAttribute('aria-expanded',o&&mb===mmb);if(o)menu.querySelector('button').focus()};
 for(const b of [mb0,mmb])b.addEventListener('click',e=>{e.stopPropagation();const open=menu.hidden||mb!==b;mb=b;setMenu(open)});
+{const hb=$('herobg'),hd=document.querySelector('header'),bb=$('bar');const sz=()=>{hb.style.height=(hd.offsetHeight+bb.offsetHeight)+'px'};sz();addEventListener('resize',sz);addEventListener('load',sz);if(self.ResizeObserver){const ro=new ResizeObserver(sz);ro.observe(hd);ro.observe(bb)}}
 {const mini=$('mini'),br=document.querySelector('.brand');const upd=()=>{const on=br.getBoundingClientRect().bottom<0;if(on===!mini.hidden)return;mini.hidden=!on;document.body.classList.toggle('minion',on);if(!on&&mb===mmb&&!menu.hidden)setMenu(false)};addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target))setMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);mb.focus()}});
