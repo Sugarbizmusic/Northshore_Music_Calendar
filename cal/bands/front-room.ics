@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7312dd6bee8b6609cbc3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:Front Room: The Django Cadre
-LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
-END:VEVENT
-BEGIN:VEVENT
 UID:74695cff25bfcdb9236b@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T190000

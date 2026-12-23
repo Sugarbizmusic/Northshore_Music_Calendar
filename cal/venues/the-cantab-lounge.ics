@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cf7c42aedccb7c8908ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T200000
-DTEND;TZID=America/New_York:20261222T230000
-SUMMARY:Perrin Price
-LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:free / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails:
-  https://tunehatch.com/shows/575d2bb0-b61c-4fd3-a38f-807a6c8c125a\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
-URL:https://tunehatch.com/shows/575d2bb0-b61c-4fd3-a38f-807a6c8c125a
-END:VEVENT
-BEGIN:VEVENT
 UID:8e9f9e3c3d188ab95b29@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261226T183000

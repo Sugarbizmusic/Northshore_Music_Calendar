@@ -31,7 +31,7 @@
 <script>window.goatcounter={no_onload:true}</script>
 <script data-goatcounter="https://route1live.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&family=Oswald:wght@500;600&family=Barlow:wght@300;400;500;600;700&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0b0b0c;--card:#16161a;--card2:#1f1f24;--ink:#fff;--mute:#a5a5ad;--dim:#76767e;--line:#2c2c32;--hot:#ff3d6e;--promo:#ffc531;--heart:#4cd987;--mn:#ff5a1f;--bos:#3b82f6;--nh:#22c55e;--ms:#a855f7;--mw:#eab308;--me:#14b8a6}
 *{box-sizing:border-box;min-width:0}
@@ -250,6 +250,29 @@ footer{color:var(--mute);font-size:13px;padding:8px 16px 36px;border-top:1px sol
 @media(max-width:640px){.fbar{align-items:flex-start}.flinks{flex-direction:column;gap:10px}.fbar .ver{margin-left:0;width:100%}}
 @media(max-width:520px){.row2,.fgrid{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.slide{transition:none}}
+
+/* Type (option 5b, Dec 23): Archivo Black stays for the logo title, page headers and dates; listing titles in Oswald; everything else in Barlow. */
+body,select,input,.chips button,.pb,.eb,.menu button,.menu a,.back,.days button,.days b,.go,.addb,.cancel,.more,.site,.mybtn,.buy,.ghost,.tag,.spon,.dbadge,.howh,.cals a,.cals button,.toast,.prow button,label,legend{font-family:Barlow,system-ui,sans-serif}
+body{line-height:1.55;letter-spacing:.005em}
+.title{font:500 21px/1.15 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.035em}
+.title .rest{font-family:Barlow,sans-serif;font-weight:400;letter-spacing:0;text-transform:none}
+.sub{font:300 16px Barlow,sans-serif;letter-spacing:.03em}
+.meta,.phd .meta{font-family:Barlow,sans-serif;font-weight:400;line-height:1.5}
+.time{font-family:Barlow,sans-serif;font-weight:700;letter-spacing:.04em}
+.days b{letter-spacing:.06em}.chips button{font-weight:600}
+.pdesc{font-family:Barlow,sans-serif;line-height:1.55;font-size:14.5px}
+.phd .when,.pdate{font-family:Barlow,sans-serif;letter-spacing:.06em}
+@media(min-width:641px){.phd .title{font-size:29px}.chips button{min-height:32px;padding:0 13px;font-size:13.5px}.pb{min-height:32px;padding:2px 13px;font-size:13.5px;border-radius:16px}.mnav button{width:36px;height:36px;font-size:20px}select,input{min-height:38px;font-size:15px}.menubtn{width:40px;height:40px}.days button{width:58px}.heart{width:28px;height:28px}}
+@media(max-width:640px){.title{font-size:19px}}
+/* Times and date headings take the region color: each listing's time uses its own region; date headings use the region when every listing shown is from one region, pink otherwise. */
+.time,.title .at{color:var(--rc,var(--hot))}
+#list h3{color:var(--hc,var(--hot))}
+/* Saved, my band and sponsored: tinted background and a label instead of a full outline. */
+.show.s,.show.t,.show.t.s{box-shadow:none}.show.promo.s::after,.show.promo.t::after{display:none}.show.promo{border-width:0 0 0 7px}
+.show.s{background:linear-gradient(90deg,#4cd98726,#4cd98708 55%,var(--card))}.show.t{background:linear-gradient(90deg,#ff3d6e26,#ff3d6e08 55%,var(--card))}.show.t.s{background:linear-gradient(90deg,#ff3d6e26,#4cd98714 55%,var(--card))}
+.show.promo{background:linear-gradient(90deg,#ffc53122,#15140f 50%)}
+.show.s .time::after,.show.t .time::after{display:inline-block;margin-left:8px;padding:2px 7px;border-radius:4px;font-size:11px;letter-spacing:.06em;vertical-align:1px;color:#0b0b0c}
+.show.s .time::after{content:"SAVED";background:var(--heart)}.show.t .time::after{content:"MY BAND";background:var(--hot);color:#fff}.show.t.s .time::after{content:"MY BAND · SAVED";background:linear-gradient(90deg,var(--hot),var(--heart));color:#fff}
 </style>
 </head>
 <body>
@@ -536,7 +559,7 @@ function render(){
  const miss=!town&&!mode&&reg==='My bands'?EXTRA.filter(b=>!up.some(r=>hits(r,b))):[];
  const where=town?' in '+town:mode==='venue'?' at '+focus:mode==='band'?' for '+focus:reg==='My bands'?' by your bands':reg==='Saved'?' saved':reg==='Promoted'?' promoted':reg!=='All'?' in '+rl(reg):'';
  $('count').textContent=`${groups.length} listing${groups.length===1?'':'s'}${where}${ven&&mode!=='venue'?' at '+ven:''}${day?' from '+dayLabel(day):''}${miss.length?'. No upcoming dates found yet for '+miss.join(' or ')+'.':''}`;
- let html='',last='';
+ let html='',last='';{const rs=new Set(groups.slice(0,shown).map(g=>g[0][4]));const one=rs.size===1?RC[[...rs][0]]:'';$('list').style.setProperty('--hc',one?`var(${one})`:'var(--hot)')}
  for(const g of groups.slice(0,shown)){if(g[0][0]!==last){html+=`<h3>${g[0][0]===today?'Today · ':''}${esc(dayLabel(g[0][0]))}</h3>`;last=g[0][0]}html+=card(g)}
  $('list').innerHTML=html||`<p>${reg==='Promoted'&&!day?'No promoted events yet.':'No shows match these filters.'}</p>`;
  $('more').hidden=groups.length<=shown;

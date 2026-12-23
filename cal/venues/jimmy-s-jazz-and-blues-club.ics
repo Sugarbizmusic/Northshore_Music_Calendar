@@ -26,34 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1252176cecd4bbf105f9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:Stella Cole
-LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
-DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
- tps://jimmysoncongress.com/event/stella-cole/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route
-  1 Live. Times and prices can change\, so check with the venue before you 
- go.
-URL:https://jimmysoncongress.com/event/stella-cole/
-END:VEVENT
-BEGIN:VEVENT
-UID:7d219c24e7bbd8d7eaa9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T213000
-DTEND;TZID=America/New_York:20261223T003000
-SUMMARY:Stella Cole
-LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
-DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
- tps://jimmysoncongress.com/event/stella-cole-2/\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
-URL:https://jimmysoncongress.com/event/stella-cole-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:2114b0d8e240ff45074e@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T193000

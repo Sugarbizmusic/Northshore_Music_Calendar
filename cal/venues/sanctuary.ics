@@ -26,35 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f00c026b344663a34e70@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T173000
-DTEND;TZID=America/New_York:20261222T203000
-SUMMARY:Johnny Trama & The B3 Kings
-LOCATION:Sanctuary\, Maynard\, MA
-DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
- ctuarymaynard.com/shows/johnny-trama-the-b3-kings-december-22-2026-814039\
- nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
-URL:https://www.sanctuarymaynard.com/shows/johnny-trama-the-b3-kings-decemb
- er-22-2026-814039
-END:VEVENT
-BEGIN:VEVENT
-UID:f0b72dbd8e58ef81bd87@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T200000
-DTEND;TZID=America/New_York:20261222T230000
-SUMMARY:Grateful Tuesdays
-LOCATION:Sanctuary\, Maynard\, MA
-DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
- maynard.com/shows/grateful-tuesdays-december-22-2026-717013\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 L
- ive. Times and prices can change\, so check with the venue before you go.
-URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-december-22-20
- 26-717013
-END:VEVENT
-BEGIN:VEVENT
 UID:551dd253b995b9c136b9@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T173000

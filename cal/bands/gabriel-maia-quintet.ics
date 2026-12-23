@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2b1a9939f5d141f8fba5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:Gabriel Maia Quintet
-LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
-END:VEVENT
-BEGIN:VEVENT
 UID:02ab7316304444cde9b4@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261225T190000

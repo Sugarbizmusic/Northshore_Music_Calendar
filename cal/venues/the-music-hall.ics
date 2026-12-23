@@ -26,32 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:912ca3d794ce6eb31014@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T170000
-DTEND;TZID=America/New_York:20261222T200000
-SUMMARY:Holiday Cheer: Seasonal Songs with Mark Shilansky
-LOCATION:The Music Hall\, Portsmouth\, NH
-DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
- hemusichall.org/events/markshalinsky-mc/\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
-URL:https://www.themusichall.org/events/markshalinsky-mc/
-END:VEVENT
-BEGIN:VEVENT
-UID:cf080bef1c48f2e5b354@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T193000
-DTEND;TZID=America/New_York:20261222T223000
-SUMMARY:A Sinatra Christmas with Rich DiMare and Ron Poster
-LOCATION:The Music Hall\, Portsmouth\, NH
-DESCRIPTION:sold out\nVenue: The Music Hall\, Portsmouth\, NH\nDetails: htt
- ps://www.themusichall.org/events/a-sinatra-christmas/\nMore shows: https:/
- /route1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Li
- ve. Times and prices can change\, so check with the venue before you go.
-URL:https://www.themusichall.org/events/a-sinatra-christmas/
-END:VEVENT
-BEGIN:VEVENT
 UID:bdfef666ec71c981a81a@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T170000

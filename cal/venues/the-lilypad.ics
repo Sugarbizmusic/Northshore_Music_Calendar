@@ -26,33 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:401738690fa2bc214def@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:Bruce Gertz Quartet
-LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
- ils: https://www.lilypadinman.com/home/bruce-gertz-quartet-december\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
-URL:https://www.lilypadinman.com/home/bruce-gertz-quartet-december
-END:VEVENT
-BEGIN:VEVENT
-UID:50c831397a50d31bb488@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T220000
-DTEND;TZID=America/New_York:20261223T010000
-SUMMARY:Day Drooler
-LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
- ttps://www.lilypadinman.com/home/2026/12/22/day-drooler\nMore shows: https
- ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
- e. Times and prices can change\, so check with the venue before you go.
-URL:https://www.lilypadinman.com/home/2026/12/22/day-drooler
-END:VEVENT
-BEGIN:VEVENT
 UID:6428cbe417b2071bd77f@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T201500

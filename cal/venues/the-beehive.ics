@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f9aed176f874d11736a5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Nadia Washington
-LOCATION:The Beehive\, Boston\, MA
-DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
- oston.com/event-details/nadia-washington\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and pr
- ices can change\, so check with the venue before you go.
-URL:https://www.beehiveboston.com/event-details/nadia-washington
-END:VEVENT
-BEGIN:VEVENT
 UID:9d2f4743ff9e658ed308@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261223

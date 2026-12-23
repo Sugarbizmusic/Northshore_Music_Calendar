@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a78dccbfda350d2156f0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T210000
-DTEND;TZID=America/New_York:20261223T000000
-SUMMARY:Oh Kee Pa Orchestra
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-tickets/14806853\n
- More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
-URL:https://www.ticketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-ti
- ckets/14806853
-END:VEVENT
-BEGIN:VEVENT
 UID:2faaa9f77d7af62a8590@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270107

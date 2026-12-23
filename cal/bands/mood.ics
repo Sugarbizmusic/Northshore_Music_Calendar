@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:995737adeb6afee2e774@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T213000
-DTEND;TZID=America/New_York:20261223T003000
-SUMMARY:Mood
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031624\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
-URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
- 4031624
-END:VEVENT
-BEGIN:VEVENT
 UID:43772a69a307e6aa5f72@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261229T213000

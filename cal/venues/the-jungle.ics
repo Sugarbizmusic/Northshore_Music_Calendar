@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:363032c8af02147481c2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T210000
-SUMMARY:U-People\, Maya Ghose\, Sam Welch
-LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: https
- ://www.eventbrite.com/e/u-people-maya-ghose-sam-welch-tickets-200386895599
- 0\nMore shows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
-URL:https://www.eventbrite.com/e/u-people-maya-ghose-sam-welch-tickets-2003
- 868955990
-END:VEVENT
-BEGIN:VEVENT
 UID:1231af8763fbe066c86e@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261227T170000

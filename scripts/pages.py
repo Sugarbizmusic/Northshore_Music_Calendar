@@ -166,10 +166,10 @@ def itemlist(name, ss, cap=100):
     return {"@type": "ItemList", "name": name, "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": event_ld(s)} for i, s in enumerate(ss[:cap])]}
 
 # ---------- html ----------
-CSS = '/pages.css?v=1'
+CSS = '/pages.css?v=2'
 HIDE_PAST = "<script>{const t=new Date(),d=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');document.querySelectorAll('[data-d]').forEach(e=>{if(e.dataset.d<d)e.remove()});document.querySelectorAll('.day').forEach(g=>{if(!g.querySelector('.sh'))g.remove()})}</script>"
 
-def page(path, title, desc, body, ld=None, crumbs_html=''):
+def page(path, title, desc, body, ld=None, crumbs_html='', hc=None):
     canon = f"{SITE}/{path}"
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -187,14 +187,14 @@ def page(path, title, desc, body, ld=None, crumbs_html=''):
 <link rel="apple-touch-icon" href="/apple-touch-icon-v3.png">
 <meta name="theme-color" content="#0b0b0c">
 <script data-goatcounter="https://route1live.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&family=Oswald:wght@500;600&family=Barlow:wght@300;400;500;600;700&display=swap">
 <link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="{CSS}">
 <script src="/site.js" defer></script>
 {ld or ''}
 </head>
 <body>
-<main class="pg">
+<main class="pg"{f' style="--hc:var(--{hc})"' if hc else ''}>
 {crumbs_html}
 {body}
 </main>
@@ -243,6 +243,10 @@ def feed_box(kind, sl, name):
     wc = u.replace('https://', 'webcal://')
     g = 'https://calendar.google.com/calendar/r?cid=' + wc
     return f'''<div class="feed"><b>Add {esc(name)} to your calendar</b><p>New shows appear on their own after each update.</p><p><a class="btn" href="{wc}">Subscribe on iPhone or Mac</a> <a class="btn" href="{esc(g)}" target="_blank" rel="noopener">Add to Google Calendar</a></p><p class="url">Or copy this link into any calendar app: <code>{u}</code></p></div>'''
+
+def one_region(ss):
+    rs = {s['region'] for s in ss}
+    return RG[rs.pop()][4] if len(rs) == 1 else None
 
 def names_list(xs, n=3):
     xs = list(dict.fromkeys(xs))[:n]
@@ -318,7 +322,7 @@ for reg, sl, lab, st, cls, longname in REGIONS:
 <h2>Venues</h2><ul class="chips">{''.join(f'<li><a href="/venues/{VSL[v]}/">{esc(v)} <small>{n}</small></a></li>' for v, n in sorted(venues.items()))}</ul>
 <div id="feed">{feed_box('regions', sl, lab + ' shows')}</div>'''
     ld = ld_block([crumbs(cr), itemlist(f'Live music in {lab}', ss)])
-    write(f'regions/{sl}/index.html', page(f'regions/{sl}/', title, desc, body, ld, crumb_html(cr)))
+    write(f'regions/{sl}/index.html', page(f'regions/{sl}/', title, desc, body, ld, crumb_html(cr), hc=cls))
     write(f'cal/regions/{sl}.ics', ics(f'Route 1 Live: {lab}', f'Live music in {longname}, from Route 1 Live', ss, f'{SITE}/regions/{sl}/'))
     SM.append((f'regions/{sl}/', 'daily', '0.8'))
 
@@ -339,7 +343,7 @@ for t, reg in TOWNS.items():
 <h2>Venues in {esc(t)}</h2><ul class="chips">{''.join(f'<li><a href="/venues/{VSL[v]}/">{esc(v)} <small>{n}</small></a></li>' for v, n in sorted(venues.items()))}</ul>
 {feed_box('regions', rsl, lab + ' shows')}'''
     ld = ld_block([crumbs(cr), itemlist(f'Live music in {t}, {st}', ss)])
-    write(f'towns/{TSL[t]}/index.html', page(f'towns/{TSL[t]}/', title, desc, body, ld, crumb_html(cr)))
+    write(f'towns/{TSL[t]}/index.html', page(f'towns/{TSL[t]}/', title, desc, body, ld, crumb_html(cr), hc=RG[reg][4]))
     SM.append((f'towns/{TSL[t]}/', 'daily', '0.7'))
 
 # venues
@@ -361,7 +365,7 @@ for v, first in VEN.items():
     place_ld = {"@type": "MusicVenue", "name": v, "url": f"{SITE}/venues/{VSL[v]}/", "address": {"@type": "PostalAddress", "addressLocality": t, "addressRegion": st, "addressCountry": "US"}}
     if vurl: place_ld['sameAs'] = vurl
     ld = ld_block([crumbs(cr), place_ld, itemlist(f'Upcoming shows at {v}', ss)])
-    write(f'venues/{VSL[v]}/index.html', page(f'venues/{VSL[v]}/', title, desc, body, ld, crumb_html(cr)))
+    write(f'venues/{VSL[v]}/index.html', page(f'venues/{VSL[v]}/', title, desc, body, ld, crumb_html(cr), hc=cls))
     write(f'cal/venues/{VSL[v]}.ics', ics(f'{v} on Route 1 Live', f'Upcoming live music at {v}, {t}', ss, f'{SITE}/venues/{VSL[v]}/'))
     SM.append((f'venues/{VSL[v]}/', 'daily', '0.7'))
 
@@ -381,7 +385,7 @@ for b, ss in BANDS.items():
 <p class="note">Playing a show that isn't here? <a href="/submit.html">Send us your schedule</a>.</p>
 <div id="feed">{feed_box('bands', sl, b + ' shows')}</div>'''
     ld_objs = [crumbs(cr), {"@type": "MusicGroup", "name": b, "url": f"{SITE}/bands/{sl}/", **({"sameAs": burl} if burl else {})}, itemlist(f'{b} upcoming shows', ss)]
-    write(f'bands/{sl}/index.html', page(f'bands/{sl}/', title, desc, body, ld_block(ld_objs), crumb_html(cr)))
+    write(f'bands/{sl}/index.html', page(f'bands/{sl}/', title, desc, body, ld_block(ld_objs), crumb_html(cr), hc=one_region(ss)))
     write(f'cal/bands/{sl}.ics', ics(f'{b} on Route 1 Live', f'Upcoming {b} shows', ss, f'{SITE}/bands/{sl}/'))
     SM.append((f'bands/{sl}/', 'weekly', '0.5'))
 

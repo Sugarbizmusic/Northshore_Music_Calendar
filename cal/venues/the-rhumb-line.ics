@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ecc584d10dc824a1987@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:Bluegrass night with Joe Wilkins
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:f67ab213753f074431da@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T190000

@@ -41,3 +41,16 @@ h3.r-mn,h3.r-bos,h3.r-nh,h3.r-ms,h3.r-mw,h3.r-me{font:17px "Archivo Black",Archi
 .none,.note,.more{color:var(--mute)}.note a,.more a{color:#fff}
 a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
 @media(max-width:640px){.ti{font-size:16px}.pg{padding:14px 14px 30px}}
+
+/* Type (option 5b, Dec 23): Archivo Black for page headers and dates, Oswald for listing titles, Barlow for everything else. */
+body{font-family:Barlow,system-ui,sans-serif;line-height:1.55;letter-spacing:.005em}
+.ti{font:500 20px/1.15 Oswald,sans-serif;letter-spacing:.035em}
+.lede{font-weight:300;letter-spacing:.02em}
+.tm{font-weight:700;letter-spacing:.04em}
+.chips a,.btn{font-weight:600}
+.sh.r-mn{--rc:var(--mn)}.sh.r-bos{--rc:var(--bos)}.sh.r-nh{--rc:var(--nh)}.sh.r-ms{--rc:var(--ms)}.sh.r-mw{--rc:var(--mw)}.sh.r-me{--rc:var(--me)}
+.tm{color:var(--rc,var(--hot))}
+.day h3{color:var(--hc,var(--hot))}
+.sh.promo{box-shadow:none;background:linear-gradient(90deg,#ffc53122,#15140f 50%);border-left-color:var(--promo)}
+@media(min-width:641px){.chips a{min-height:34px;padding:0 13px;font-size:14px}.btn{min-height:34px;padding:0 14px;font-size:14px}}
+@media(max-width:640px){.ti{font-size:18px}}

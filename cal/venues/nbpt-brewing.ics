@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f85ae6da7237db81c168@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T210000
-SUMMARY:Two Towns Band
-LOCATION:NBPT Brewing\, Newburyport\, MA
-DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
- ptbrewing.com/events-list/two-towns-band\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://www.nbptbrewing.com/events-list/two-towns-band
-END:VEVENT
-BEGIN:VEVENT
 UID:820f313d393f243dc284@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T180000

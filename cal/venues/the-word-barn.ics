@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a6469cb14306564b4599@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:The Orchard Chapel Candlelight Carol Sing
-LOCATION:The Word Barn\, Exeter\, NH
-DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/events/12/22/2026/candlelight-carol-sing\nMore shows: https://ro
- ute1live.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
-URL:https://www.thewordbarn.com/events/12/22/2026/candlelight-carol-sing
-END:VEVENT
-BEGIN:VEVENT
 UID:0a899497cd5e5fadef93@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270119

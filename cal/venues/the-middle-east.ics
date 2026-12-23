@@ -26,51 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c4f862b26019fb052670@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T180000
-DTEND;TZID=America/New_York:20261222T210000
-SUMMARY:Amelia Dyer\, Kurtain Hanger\, Mortal Injury\, Slit\, Outnumbered
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:$17.77\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/amelia-dyer-kurtain-hanger-mortal-middle-east-u
- pstairs-tickets/15075743\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://www.ticketweb.com/event/amelia-dyer-kurtain-hanger-mortal-middl
- e-east-upstairs-tickets/15075743
-END:VEVENT
-BEGIN:VEVENT
-UID:a78dccbfda350d2156f0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T210000
-DTEND;TZID=America/New_York:20261223T000000
-SUMMARY:Oh Kee Pa Orchestra
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-tickets/14806853\n
- More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
-URL:https://www.ticketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-ti
- ckets/14806853
-END:VEVENT
-BEGIN:VEVENT
-UID:995737adeb6afee2e774@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261222T213000
-DTEND;TZID=America/New_York:20261223T003000
-SUMMARY:Mood
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031624\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
-URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
- 4031624
-END:VEVENT
-BEGIN:VEVENT
 UID:843d630518ebe2574de0@route1live.sugarbizmusic.com
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=America/New_York:20261223T190000
