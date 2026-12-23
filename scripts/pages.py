@@ -302,7 +302,7 @@ for d in GENERATED:
 
 SM = []  # (path, changefreq, priority)
 REG_SHOWS = {r[0]: [s for s in shows if s['region'] == r[0]] for r in REGIONS}
-upd_line = f'<p class="upd">Updated {pdate(UPDATED):%B} {pdate(UPDATED).day}, {pdate(UPDATED).year}. Listings come from venue and band websites, checked twice a week.</p>'
+upd_line = f'<p class="upd">Updated {pdate(UPDATED):%B} {pdate(UPDATED).day}, {pdate(UPDATED).year}. Listings come from venue and band websites, checked weekly.</p>'
 
 # regions
 for reg, sl, lab, st, cls, longname in REGIONS:
@@ -311,7 +311,7 @@ for reg, sl, lab, st, cls, longname in REGIONS:
     venues = collections.Counter(s['venue'] for s in ss)
     wk = [s for s in ss if in_weekend(s)]
     title = f'Live music in {lab} this week · Route 1 Live'
-    desc = f'Live music in {longname} tonight, this weekend and beyond: {len(ss)} upcoming shows in {names_list([t for t, _ in towns.most_common()], 4)}. Updated twice a week.'
+    desc = f'Live music in {longname} tonight, this weekend and beyond: {len(ss)} upcoming shows in {names_list([t for t, _ in towns.most_common()], 4)}. Updated weekly.'
     cr = [('Route 1 Live', '/'), ('Regions', '/regions/'), (lab, f'/regions/{sl}/')]
     body = f'''<h1 class="r-{cls}">Live music in {esc(lab)}</h1>
 <p class="lede">Upcoming shows at clubs, breweries and bars across {esc(longname)}.</p>{upd_line}
@@ -333,7 +333,7 @@ for t, reg in TOWNS.items():
     venues = collections.Counter(s['venue'] for s in ss)
     wk = [s for s in ss if in_weekend(s)]
     title = f'Live music in {t}, {st} this week · Route 1 Live'
-    desc = f'Live music in {t}, {st} tonight, this weekend and beyond: {len(ss)} upcoming show{"s" if len(ss) != 1 else ""} at {names_list([v for v, _ in venues.most_common()], 3)}. Updated twice a week.'
+    desc = f'Live music in {t}, {st} tonight, this weekend and beyond: {len(ss)} upcoming show{"s" if len(ss) != 1 else ""} at {names_list([v for v, _ in venues.most_common()], 3)}. Updated weekly.'
     cr = [('Route 1 Live', '/'), (lab, f'/regions/{rsl}/'), (t, f'/towns/{TSL[t]}/')]
     body = f'''<h1 class="r-{RG[reg][4]}">Live music in {esc(t)}, {st}</h1>
 <p class="lede">Upcoming shows in {esc(t)} at {esc(names_list(list(venues), 6))}.</p>{upd_line}
@@ -353,7 +353,7 @@ for v, first in VEN.items():
     t = first['town']; vurl = first['venue_url']
     acts_named = [s['acts'][0] for s in ss if s['acts']]
     title = f'{v}, {t} live music schedule · Route 1 Live'
-    desc = f'Upcoming live music at {v} in {t}, {st}: {len(ss)} show{"s" if len(ss) != 1 else ""}' + (f' including {names_list(acts_named, 3)}' if acts_named else '') + '. Dates, times and prices, updated twice a week.'
+    desc = f'Upcoming live music at {v} in {t}, {st}: {len(ss)} show{"s" if len(ss) != 1 else ""}' + (f' including {names_list(acts_named, 3)}' if acts_named else '') + '. Dates, times and prices, updated weekly.'
     cr = [('Route 1 Live', '/'), (lab, f'/regions/{rsl}/'), (t, f'/towns/{TSL[t]}/'), (v, f'/venues/{VSL[v]}/')]
     others = sorted({s['venue'] for s in shows if s['town'] == t and s['venue'] != v})
     body = f'''<h1 class="r-{cls}">{esc(v)}</h1>

@@ -1,6 +1,6 @@
 # Route 1 Live
 
-> Route 1 Live (https://route1live.sugarbizmusic.com/) is a free live-music calendar for eastern Massachusetts, southern New Hampshire and southern Maine. It lists upcoming shows at clubs, breweries, bars and music halls, and is updated twice a week from each venue's own listings.
+> Route 1 Live (https://route1live.sugarbizmusic.com/) is a free live-music calendar for eastern Massachusetts, southern New Hampshire and southern Maine. It lists upcoming shows at clubs, breweries, bars and music halls, and is updated weekly from each venue's own listings.
 
 ## What it covers
 
