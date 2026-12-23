@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6f524999c7b76f41377e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270501T190000
 DTEND;TZID=America/New_York:20270501T220000
 SUMMARY:Knifeplay\, Superfan
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tickets\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/knifeplay-superfan-1st-may-deep-cuts-medford-tickets\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tick
  ets
 END:VEVENT

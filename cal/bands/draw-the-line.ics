@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b198646848bbe83924f6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:438fe7f1ea95537572ef@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T200000
 DTEND;TZID=America/New_York:20270123T230000
-SUMMARY:Draw the Line (Aerosmith Tribute)
+SUMMARY:Draw the Line
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/draw-the-line-4/\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$25.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/event/draw-the-line-4/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://www.blueoceanhall.com/event/draw-the-line-4/
 END:VEVENT
 END:VCALENDAR

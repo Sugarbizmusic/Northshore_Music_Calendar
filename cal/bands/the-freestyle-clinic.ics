@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:55ff5ce093fdedad1095@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T200000
 DTEND;TZID=America/New_York:20261227T230000
 SUMMARY:The Freestyle Clinic w/ Seti Tzu
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
  icketweb.com/event/the-freestyle-clinic-w-seti-middle-east-cornerbakery-ti
- ckets/14118994\nMore shows: https://route1live.sugarbizmusic.com/venues/th
- e-middle-east/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
+ ckets/14118994?pl=mideastclub&REFID=clientsitewp\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/the-freestyle-clinic-w-seti-middle-east
- -cornerbakery-tickets/14118994
+ -cornerbakery-tickets/14118994?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af2e4a21ececd1b46fe3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270316T200000
 DTEND;TZID=America/New_York:20270316T230000
 SUMMARY:Xavier Ayy
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f
 END:VEVENT
 END:VCALENDAR

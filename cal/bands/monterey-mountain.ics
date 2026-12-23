@@ -27,41 +27,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c7fb87ebe43be2892e30@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:91628669269d25d52417@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1541690e1f731f9dcec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 END:VCALENDAR

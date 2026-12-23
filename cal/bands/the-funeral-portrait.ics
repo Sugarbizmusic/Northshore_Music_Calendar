@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a0caa6d33db65d1fff6c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f731b7bdbcea80c90e73@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270311T173000
 DTEND;TZID=America/New_York:20270311T203000
-SUMMARY:The Funeral Portrait: A Hex On The Nation
+SUMMARY:The Funeral Portrait - A Hex On The Nation
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xGkdSA3R_\nMore s
@@ -42,7 +42,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xG
 END:VEVENT
 BEGIN:VEVENT
 UID:b1d15e9b90b7e2fa1081@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Funeral Portrait\, Archers\, CREEPER\, If Not for Me\, FKA Rayn

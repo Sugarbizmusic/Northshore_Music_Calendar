@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bdfef666ec71c981a81a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:Holiday Cheer: Seasonal Songs with Mark Shilansky
@@ -40,7 +40,7 @@ URL:https://www.themusichall.org/events/markshalinsky-mc/
 END:VEVENT
 BEGIN:VEVENT
 UID:2114b0d8e240ff45074e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T193000
 DTEND;TZID=America/New_York:20261223T223000
 SUMMARY:Warren Wolf's Christmas Vibes
@@ -54,7 +54,7 @@ URL:https://jimmysoncongress.com/event/warren-wolfs-christmas-vibes/
 END:VEVENT
 BEGIN:VEVENT
 UID:d5c47d3158f815042759@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Rob Bellamy & The Rebel Hearts w/ Old Tom
@@ -68,11 +68,24 @@ URL:https://www.pressroomnh.com/event/rob-bellamy-the-rebel-hearts-w-old-to
  m
 END:VEVENT
 BEGIN:VEVENT
-UID:0f80ed0391c1c2d4a0c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:18db78963727c74d56a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261227T000000
+SUMMARY:Vivid
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:d311967a927749ebf58b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T130000
-SUMMARY:Jimmy's Jazz Brunch: Bryan Killough Trio
+SUMMARY:Jimmy’s Jazz Brunch: Bryan Killough Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/\n
@@ -84,7 +97,7 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:dbbee7599d6fc5125b1f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:73 Duster w/ The Jarred Garneau Group
@@ -97,8 +110,21 @@ DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
 URL:https://www.pressroomnh.com/event/73-duster-w-the-jarred-garneau-group
 END:VEVENT
 BEGIN:VEVENT
+UID:13df25f7224d1edce5d5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Celtic Session (downstairs)
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Free\nVenue: The Press Room\, Portsmouth\, NH\nDetails: https:/
+ /www.pressroomnh.com/event/celtic-session-b9d6b\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-press-room/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.pressroomnh.com/event/celtic-session-b9d6b
+END:VEVENT
+BEGIN:VEVENT
 UID:6366fd3cd20d24a1a467@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T220000
 SUMMARY:Local Artist Series: Wake Up Mama
@@ -111,11 +137,39 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/local-artist-series-wake-up-mama/
 END:VEVENT
 BEGIN:VEVENT
-UID:3764da234140d8aaea8d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:dd442dbe87ed85fc2dd5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Honky Tonk Mondays w/ Seldom Playrights
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
+ ressroomnh.com/event/honky-tonk-mondays-w-seldom-playrights-1\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-press-room/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.pressroomnh.com/event/honky-tonk-mondays-w-seldom-playright
+ s-1
+END:VEVENT
+BEGIN:VEVENT
+UID:e9297ed496b0703d95bc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Encore! A Celebration of the Arts Benefiting The Music Hall
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/encore-benefit/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/encore-benefit/
+END:VEVENT
+BEGIN:VEVENT
+UID:134b6dd88451a3e6972f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T220000
-SUMMARY:Jimmy's NYE Party 2026 with BT ALC BIG BAND
+SUMMARY:Jimmy’s NYE Party 2026 with BT ALC BIG BAND
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-nye-2026/\nMore shows: https://rou
@@ -126,22 +180,35 @@ URL:https://jimmysoncongress.com/event/jimmys-nye-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:a1bd9ba6716b2fd7915d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Let It Shine: a NYE Celebration with Not Fade Away Band
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $40 / Door $50\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3593046\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$40\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=35930
+ 46\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3593046
 END:VEVENT
 BEGIN:VEVENT
+UID:dd8a5ca9d245af2a7486@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:NYE Party w/ Fast Times
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:70463b7243a2b05be5ee@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Harrison Goodell – Feed My Fire EP Release Show
@@ -155,8 +222,34 @@ URL:https://www.pressroomnh.com/event/harrison-goodell-feed-my-fire-ep-rele
  ase-show
 END:VEVENT
 BEGIN:VEVENT
+UID:fcc3dbddae1beaee2fe5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270101T210000
+DTEND;TZID=America/New_York:20270102T000000
+SUMMARY:Hawkins French Band
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:c0804ed27df85e904542@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270102T210000
+DTEND;TZID=America/New_York:20270103T000000
+SUMMARY:Inside Out!
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:672b25365772ec97f1a5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:HIGHWAY 95 REVISITED: A Tribute To Bob Dylan feat. The Stray Horses
@@ -171,11 +264,11 @@ URL:https://www.pressroomnh.com/event/highway-95-revisited-a-tribute-to-bob
  -dylan-feat-the-stray-horses-laura-fox
 END:VEVENT
 BEGIN:VEVENT
-UID:5e7ec04ed745e59c41f0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:45508f741f4407d7e303@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T130000
-SUMMARY:Jimmy's Jazz Brunch: Lenny Bradford Trio
+SUMMARY:Jimmy’s Jazz Brunch: Lenny Bradford Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-trio/\n
@@ -187,7 +280,7 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:15d92709bd5497aea913@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Local Artist Series: Crab Shack Band
@@ -200,38 +293,80 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/local-artist-series-crab-shack-band/
 END:VEVENT
 BEGIN:VEVENT
+UID:7caf4cd653cd2dcfc013@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Granite State Blues Society Challenge Winners Bees Deluxe & One Dim
+ e Band
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
+ ressroomnh.com/event/granite-state-blues-society-challenge-winners-the-blu
+ es-express-bees-deluxe-xaz2y\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/the-press-room/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.pressroomnh.com/event/granite-state-blues-society-challenge
+ -winners-the-blues-express-bees-deluxe-xaz2y
+END:VEVENT
+BEGIN:VEVENT
 UID:046aa64ae6123e0721a6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T200000
 DTEND;TZID=America/New_York:20270107T230000
 SUMMARY:Joe Zippo Kelly Memorial Show w/ TREE\, Rebelmatic and Prolieum
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$15 ADV\nVenue: The Stone Church\, Newmarket\, NH\nDetails: htt
- ps://products.spothopperapp.com/checkout?spotId=475961&externalProductId=3
- 726222\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-
- church/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37262
+ 22\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3726222
 END:VEVENT
 BEGIN:VEVENT
+UID:634c6a201c0be02b65f0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:Vance Gilbert
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/vancegilbert27/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/vancegilbert27/
+END:VEVENT
+BEGIN:VEVENT
 UID:1190fd7479ffd2659aa7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:Slacktide with The Form
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3740608\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 Advance / $30 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3740608\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3740608
 END:VEVENT
 BEGIN:VEVENT
+UID:330ecc416f10925265d2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T210000
+DTEND;TZID=America/New_York:20270109T000000
+SUMMARY:Eric Grant Band
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:e1f7332b0e0dfd1df3e7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T160000
 DTEND;TZID=America/New_York:20270109T190000
 SUMMARY:Legends of The Lounge Series: Gabbi Toribio
@@ -246,7 +381,7 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
 END:VEVENT
 BEGIN:VEVENT
 UID:979ea78dd4f181f9bcef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:A Band of Brothers
@@ -259,26 +394,52 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/a-band-of-brothers/
 END:VEVENT
 BEGIN:VEVENT
+UID:5b8e95e780978dda82b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Luke Winslow-King
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/luke-winslow-king/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/luke-winslow-king/
+END:VEVENT
+BEGIN:VEVENT
 UID:c4b11662ee419c2b6089@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:The Bounce & Southside Blues wsg Taylor O'Donnell
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $20 / Door $25\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3640730\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36407
+ 30\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3640730
 END:VEVENT
 BEGIN:VEVENT
-UID:3a36f00f665d3d36c951@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:5f39b5c5a963ac4b20a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T210000
+DTEND;TZID=America/New_York:20270110T000000
+SUMMARY:Chris Gendron
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:274d3008d70272a0ff44@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T130000
-SUMMARY:Jimmy's Jazz Brunch: Paul Heckel Trio
+SUMMARY:Jimmy’s Jazz Brunch: Paul Heckel Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-2/\nM
@@ -289,23 +450,8 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-
  2/
 END:VEVENT
 BEGIN:VEVENT
-UID:a5b70fb0d7ece5a2962e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270110T160000
-DTEND;TZID=America/New_York:20270110T190000
-SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
-LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
- //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
-URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
- ts
-END:VEVENT
-BEGIN:VEVENT
 UID:b476b7b355aca6d2f28f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Local Artist Series: Trouble with 88
@@ -319,7 +465,7 @@ URL:https://jimmysoncongress.com/event/local-artist-series-trouble-with-88/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce5c60bf84b7e6e0851@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T193000
 DTEND;TZID=America/New_York:20270113T223000
 SUMMARY:The Nth Power
@@ -333,7 +479,7 @@ URL:https://jimmysoncongress.com/event/the-nth-power/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c8211313dd93120edd3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
 SUMMARY:The Dirty Dozen Brass Band
@@ -347,22 +493,22 @@ URL:https://jimmysoncongress.com/event/the-dirty-dozen-brass-band/
 END:VEVENT
 BEGIN:VEVENT
 UID:d282857453f0e11ba451@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T200000
 DTEND;TZID=America/New_York:20270114T230000
 SUMMARY:Wake Up Mama: An Allman Brothers Tribute
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $15 / Door $20\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3677248\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36772
+ 48\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3677248
 END:VEVENT
 BEGIN:VEVENT
 UID:d212da24eaf60c6ff795@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T223000
 SUMMARY:Adam Neely x Lau Noah
@@ -375,23 +521,36 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/adam-neely-x-lau-noah/
 END:VEVENT
 BEGIN:VEVENT
+UID:9582360a2769efb4fd20@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:The Ballad of Bob Dylan: The Lives and Music of an American Enigma
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/ballad-of-bob-dylan/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/ballad-of-bob-dylan/
+END:VEVENT
+BEGIN:VEVENT
 UID:ee62affdd9244c38ce8e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:Twice As Hard - A Black Crowes Tribute
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3746027\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 Advance / $25 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3746027\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3746027
 END:VEVENT
 BEGIN:VEVENT
 UID:a4b82120f986fed45513@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:Thunderstruck
@@ -403,8 +562,21 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1493939
 END:VEVENT
 BEGIN:VEVENT
+UID:f49c19b606f44645267f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270115T210000
+DTEND;TZID=America/New_York:20270116T000000
+SUMMARY:Scott Brown & The Diplomats
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:eeba48d0efa7f7504095@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T160000
 DTEND;TZID=America/New_York:20270116T190000
 SUMMARY:Legends of The Lounge Series: Cam Martin
@@ -419,21 +591,21 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
 END:VEVENT
 BEGIN:VEVENT
 UID:8f1d703d2f9ea5562124@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Messer Chups with Nicky Diamonds
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$22 ADV / $27 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://app.opendate.io/e/messer-chups-january-16-2027-796017\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:$22 ADV/ $27 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://app.opendate.io/e/messer-chups-january-16-2027-796017\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://app.opendate.io/e/messer-chups-january-16-2027-796017
 END:VEVENT
 BEGIN:VEVENT
 UID:339185c32c192dece7fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Roomful of Blues
@@ -445,23 +617,78 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1493916
 END:VEVENT
 BEGIN:VEVENT
-UID:04155454c5d0325f49b8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270117T160000
-DTEND;TZID=America/New_York:20270117T190000
-SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
-LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
- //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
-URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
- ts
+UID:e980ae36913d166bfec3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270116T210000
+DTEND;TZID=America/New_York:20270117T000000
+SUMMARY:Struggle Monkey
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:936b9d9fdedfafb33c11@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T100000
+DTEND;TZID=America/New_York:20270117T130000
+SUMMARY:Jimmy’s Jazz Brunch: Mark Shilansky Trio
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-trio/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-b
+ lues-club/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-tr
+ io/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f76b1dffff122cb72dc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T190000
+DTEND;TZID=America/New_York:20270117T220000
+SUMMARY:Vienna Teng
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/vienna-teng/\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/vienna-teng/
+END:VEVENT
+BEGIN:VEVENT
+UID:299bbcc0b4cefc58c0d7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T193000
+DTEND;TZID=America/New_York:20270117T223000
+SUMMARY:April Varner
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/april-varner/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/april-varner/
+END:VEVENT
+BEGIN:VEVENT
+UID:e421a9327b68a6334b3a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Local Artist Series: Emily’s Garage Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-emilys-garage-band/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-b
+ lues-club/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-emilys-garage-ba
+ nd/
 END:VEVENT
 BEGIN:VEVENT
 UID:0a899497cd5e5fadef93@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Sam Burton
@@ -473,38 +700,78 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/1/19/2027/sam-burton
 END:VEVENT
 BEGIN:VEVENT
+UID:67e81f64daa72066293e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Chloe V. Green and her Particles and Waves band
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/chloevgreen/\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/chloevgreen/
+END:VEVENT
+BEGIN:VEVENT
 UID:b4b66f98d082698055ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T200000
 DTEND;TZID=America/New_York:20270121T230000
 SUMMARY:Weed Inc
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$15 ADV / $20 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3743578\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$15 Advance / $20 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3743578\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3743578
 END:VEVENT
 BEGIN:VEVENT
-UID:30511b0510938b8c1306@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:15d0a3551fd02b3468aa@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T223000
+SUMMARY:The Smithereens with special guest vocalist Wesley Stace
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-smithereens/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/the-smithereens/
+END:VEVENT
+BEGIN:VEVENT
+UID:98bf90503793d80a8922@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
-SUMMARY:Little Lies (Tribute to Fleetwood Mac)
+SUMMARY:The Suitcase Junket
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/thesuitcasejunket/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/thesuitcasejunket/
+END:VEVENT
+BEGIN:VEVENT
+UID:f571cd8c027e1f95281a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Little Lies (Fleetwood Mac tribute)
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $25 / Door $35\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3578585\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$25\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=35785
+ 85\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3578585
 END:VEVENT
 BEGIN:VEVENT
 UID:039d95b04ddc0c6a505a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Billy Prine
@@ -516,8 +783,21 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1494042
 END:VEVENT
 BEGIN:VEVENT
+UID:a915c3a9b7cef89f7cf9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T210000
+DTEND;TZID=America/New_York:20270123T000000
+SUMMARY:Felix Brown Band
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:c98617df72b561a94974@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T160000
 DTEND;TZID=America/New_York:20270123T190000
 SUMMARY:Legends of The Lounge Series: Lucas McCain
@@ -531,23 +811,63 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3743589
 END:VEVENT
 BEGIN:VEVENT
-UID:1eda2b653f0e953a793b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9962e6e5f162bca3629a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T170000
+DTEND;TZID=America/New_York:20270123T200000
+SUMMARY:Raul Midón
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/raul-midon/\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/raul-midon/
+END:VEVENT
+BEGIN:VEVENT
+UID:307813c713cf5e64a5cd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T193000
+DTEND;TZID=America/New_York:20270123T223000
+SUMMARY:POP DIVAS and the Women Who Shaped Them
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-pop-diva/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/the-pop-diva/
+END:VEVENT
+BEGIN:VEVENT
+UID:ea4e4319f14cbab122f7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T200000
 DTEND;TZID=America/New_York:20270123T230000
-SUMMARY:Camarojuana
+SUMMARY:Camarojuana (80s hair metal tribute)
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $15 / Door $20\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3669759\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36697
+ 59\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3669759
 END:VEVENT
 BEGIN:VEVENT
+UID:ba1a9fcc1e5cd6d5eb3a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T210000
+DTEND;TZID=America/New_York:20270124T000000
+SUMMARY:Beach Nights
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://wallysnh.com/ca
+ lendar/\nMore shows: https://route1live.sugarbizmusic.com/venues/wally-s/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://wallysnh.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:c72b693599dbdd162c75@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Red Skies
@@ -559,23 +879,23 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/1/23/2027/red-skies
 END:VEVENT
 BEGIN:VEVENT
-UID:a2cf03ed8283338bf87d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270124T160000
-DTEND;TZID=America/New_York:20270124T190000
-SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
-LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
- //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
-URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
- ts
+UID:8b510558e7672d508557@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270124T100000
+DTEND;TZID=America/New_York:20270124T130000
+SUMMARY:Jimmy’s Jazz Brunch: Chris Hersch Trio
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blu
+ es-club/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio
+ /
 END:VEVENT
 BEGIN:VEVENT
 UID:d0977a11f1eebca75fa8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Titus Andronicus
@@ -587,23 +907,94 @@ DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://www.ticketmaste
 URL:https://www.ticketmaster.com/event/01006531A2680FBA
 END:VEVENT
 BEGIN:VEVENT
+UID:54e50093e34446428e69@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T220000
+SUMMARY:Local Artist Series: The Tonymack Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-the-tonymack-band-2/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-
+ blues-club/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-the-tonymack-ban
+ d-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a16ceca7ba23515d2e4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Dee Dee Bridgewater & Bill Charlap
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/dee-dee-bridgewater-bill-charlap/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/dee-dee-bridgewater-bill-charlap/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5df8cfac27fa95e6e8d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Bobby Keyes Trio
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/bobby-keyes-trio/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/bobby-keyes-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:59bea9ee3b3bd375c771@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T200000
+DTEND;TZID=America/New_York:20270128T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:a40382acceba2358bc0d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270129T193000
+DTEND;TZID=America/New_York:20270129T223000
+SUMMARY:Hamilton De Holanda
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/hamilton-de-holanda/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://jimmysoncongress.com/event/hamilton-de-holanda/
+END:VEVENT
+BEGIN:VEVENT
 UID:b2587a7a8b8227c2a057@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T200000
 DTEND;TZID=America/New_York:20270129T230000
 SUMMARY:Reckoners
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3741205\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 Advance / $30 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3741205\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3741205
 END:VEVENT
 BEGIN:VEVENT
 UID:933117b6aeedf1fdf752@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Max Gomez
@@ -616,7 +1007,7 @@ URL:https://www.thewordbarn.com/events/1/29/2027/max-gomez
 END:VEVENT
 BEGIN:VEVENT
 UID:1361d4b8d57ddcc4beca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T160000
 DTEND;TZID=America/New_York:20270130T190000
 SUMMARY:Legends of The Lounge Series: Paige & Ella
@@ -630,23 +1021,107 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3774909
 END:VEVENT
 BEGIN:VEVENT
+UID:bf1987930c03175592d9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270130T193000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Telula
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/telula/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/telula/
+END:VEVENT
+BEGIN:VEVENT
 UID:b4b0244420bfabadf521@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:Thanks To Gravity
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3669811\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36698
+ 11\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3669811
 END:VEVENT
 BEGIN:VEVENT
+UID:508a15a3380e4221815a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T100000
+DTEND;TZID=America/New_York:20270131T130000
+SUMMARY:Jimmy’s Jazz Brunch: Initials JR
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-initials-jr/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-clu
+ b/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-initials-jr/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c067aa5a22682c9bd68@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T190000
+DTEND;TZID=America/New_York:20270131T220000
+SUMMARY:Sean Rowe
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/sean-rowe/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/sean-rowe/
+END:VEVENT
+BEGIN:VEVENT
+UID:aedcd24a1774c06c94e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T193000
+DTEND;TZID=America/New_York:20270131T223000
+SUMMARY:Back To The Start: A Tribute to Coldplay
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldplay/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-
+ blues-club/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldp
+ lay/
+END:VEVENT
+BEGIN:VEVENT
+UID:214c8a6313984b323214@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T220000
+SUMMARY:Local Artist Series: Superfrog
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-superfrog/\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-superfrog/
+END:VEVENT
+BEGIN:VEVENT
+UID:c07de18fa53e34730368@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270203T193000
+DTEND;TZID=America/New_York:20270203T223000
+SUMMARY:Don Was and the Pan-Detroit Ensemble
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/don-was-and-the-pan-detroit-ensemble/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blu
+ es-club/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://jimmysoncongress.com/event/don-was-and-the-pan-detroit-ensemble
+ /
+END:VEVENT
+BEGIN:VEVENT
 UID:3f71c0d2f20487c11ebd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T200000
 DTEND;TZID=America/New_York:20270204T230000
 SUMMARY:Tommy Emmanuel
@@ -659,7 +1134,7 @@ URL:https://www.axs.com/events/1684245
 END:VEVENT
 BEGIN:VEVENT
 UID:bc9ec980fc0f6dcd3ce5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Howley (of We Banjo 3)
@@ -671,8 +1146,35 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/2/4/2027/howley
 END:VEVENT
 BEGIN:VEVENT
+UID:bb28471050ed4bbdcdd0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T193000
+DTEND;TZID=America/New_York:20270205T223000
+SUMMARY:Melissa Aldana
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/melissa-aldana/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://jimmysoncongress.com/event/melissa-aldana/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd92523e5f3ca163a214@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Hubby Jenkins
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/hubby-jenkins/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/hubby-jenkins/
+END:VEVENT
+BEGIN:VEVENT
 UID:46979aa508ae523c3532@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hayley Jane Band
@@ -685,22 +1187,48 @@ URL:https://www.thewordbarn.com/events/2/5/2027/hayley-jane-band
 END:VEVENT
 BEGIN:VEVENT
 UID:d3434f528d08e24c859e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T220000
 SUMMARY:Truffle: Party Gras
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3754398\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3754398\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3754398
 END:VEVENT
 BEGIN:VEVENT
+UID:a8e1fbae10687d896180@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:Rhythm Future Quartet
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/rhythm-future-quartet/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/rhythm-future-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:59d335716fea383e5f67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tricky Britches
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/2/6/2027/tricky-britches\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/2/6/2027/tricky-britches
+END:VEVENT
+BEGIN:VEVENT
 UID:facd3e211ca2e72af4a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Diamante
@@ -712,8 +1240,51 @@ DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://www.ticketmaste
 URL:https://www.ticketmaster.com/event/010065717F5E3BC1
 END:VEVENT
 BEGIN:VEVENT
+UID:2414940e832883016624@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270207T193000
+DTEND;TZID=America/New_York:20270207T223000
+SUMMARY:Lisa Fischer
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/lisa-fischer/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/lisa-fischer/
+END:VEVENT
+BEGIN:VEVENT
+UID:313a2c82376b143d9d4b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270208T190000
+DTEND;TZID=America/New_York:20270208T220000
+SUMMARY:Local Artist Series: Jumbo Circus Peanuts (Lundi Gras)
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-jumbo-circus-peanuts-
+ lundi-gras/\nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy
+ -s-jazz-and-blues-club/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-jumbo-circus-pea
+ nuts-lundi-gras/
+END:VEVENT
+BEGIN:VEVENT
+UID:7db364b452b6e9f68baf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T223000
+SUMMARY:Gabe Dixon
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/gabe-dixon/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/gabe-dixon/
+END:VEVENT
+BEGIN:VEVENT
 UID:b95112867a35345971ee@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T200000
 DTEND;TZID=America/New_York:20270210T230000
 SUMMARY:Lucinda Williams
@@ -725,23 +1296,51 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1726977
 END:VEVENT
 BEGIN:VEVENT
+UID:1f12ccf5b05b4efd2c79@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Juanito Pascual Trio: Flamenco Celebration of Jimi Hendrix
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/juanitopascualtrio/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/juanitopascualtrio/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a92c8f1140cd65b6414@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270211T193000
+DTEND;TZID=America/New_York:20270211T223000
+SUMMARY:Chris Bergson with Bernard Purdie & Dave Keyes
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/chris-bergson-with-bernard-purdie-dave-ke
+ yes/\nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz
+ -and-blues-club/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://jimmysoncongress.com/event/chris-bergson-with-bernard-purdie-da
+ ve-keyes/
+END:VEVENT
+BEGIN:VEVENT
 UID:16fcb548fef53076e932@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270211T200000
 DTEND;TZID=America/New_York:20270211T230000
 SUMMARY:Ramble On Rose
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$15 ADV / $20 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3754387\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$15 ADV/ $20 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3754387\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3754387
 END:VEVENT
 BEGIN:VEVENT
 UID:391b6ed801645905f0a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:High Horse
@@ -753,23 +1352,50 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/2/11/2027/high-horse
 END:VEVENT
 BEGIN:VEVENT
+UID:4a1fa63895a7019b3b67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T173000
+DTEND;TZID=America/New_York:20270212T203000
+SUMMARY:Sam Robbins & Halley Neal
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/samrobbins-halleyneal27/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/samrobbins-halleyneal27/
+END:VEVENT
+BEGIN:VEVENT
+UID:96b3a94c9567d41e33d0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T193000
+DTEND;TZID=America/New_York:20270212T223000
+SUMMARY:Battle of the B3s
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/battle-of-the-b3s/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://jimmysoncongress.com/event/battle-of-the-b3s/
+END:VEVENT
+BEGIN:VEVENT
 UID:1f62f9e9511fa4c2ecdf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T200000
 DTEND;TZID=America/New_York:20270212T230000
 SUMMARY:All Night Boogie Band & G-Wagon
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3790678\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $25 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3790678\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3790678
 END:VEVENT
 BEGIN:VEVENT
 UID:18e3b5047566dbb6b16e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Amelia Day w/ Sarah Gross
@@ -781,23 +1407,92 @@ DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
 URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:e3e38a90068897d49da4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270213T193000
+DTEND;TZID=America/New_York:20270213T223000
+SUMMARY:Julius Rodriguez
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/julius-rodriguez/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://jimmysoncongress.com/event/julius-rodriguez/
+END:VEVENT
+BEGIN:VEVENT
 UID:d21c6e658736704a3581@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Echoes of Floyd
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3788092\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3788092\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3788092
 END:VEVENT
 BEGIN:VEVENT
+UID:5dc4628fe6c7d1af7da7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270214T193000
+DTEND;TZID=America/New_York:20270214T223000
+SUMMARY:Elizabeth Bougerol
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/elizabeth-bougerol/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/elizabeth-bougerol/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e6f02adf3b95015be53@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Local Artist Series: Sharon Jones
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-sharon-jones/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-sharon-jones/
+END:VEVENT
+BEGIN:VEVENT
+UID:fcf49a2d72e89bf4028f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270217T193000
+DTEND;TZID=America/New_York:20270217T223000
+SUMMARY:Edmar Castaneda
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/edmar-castaneda/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/edmar-castaneda/
+END:VEVENT
+BEGIN:VEVENT
+UID:134e86693976965c1e76@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Altan
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/altan/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/altan/
+END:VEVENT
+BEGIN:VEVENT
 UID:bf65935a4db3c3f67cc1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Zachariah Hickman's Power Outage Party Night I
@@ -811,8 +1506,22 @@ URL:https://www.thewordbarn.com/events/02/18/2026/zachariah-hickman-power-o
  utage-party
 END:VEVENT
 BEGIN:VEVENT
+UID:1c0d913c5a1a3586eeaf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270219T193000
+DTEND;TZID=America/New_York:20270219T223000
+SUMMARY:Amani Burnham
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/amani-burnham/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/amani-burnham/
+END:VEVENT
+BEGIN:VEVENT
 UID:fc77231c6e7a90475ea1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Zachariah Hickman's Power Outage Party Night II
@@ -826,21 +1535,107 @@ URL:https://www.thewordbarn.com/events/02/19/2027/zachariah-hickman-power-o
  utage-party
 END:VEVENT
 BEGIN:VEVENT
+UID:2c23550db430b0308217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T193000
+DTEND;TZID=America/New_York:20270220T223000
+SUMMARY:Vapors Of Morphine
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/vapors-of-morphine/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/vapors-of-morphine/
+END:VEVENT
+BEGIN:VEVENT
 UID:550d6ae014f7044302b7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Zachariah Hickman's Power Outage Party Night III
 LOCATION:The Word Barn\, Exeter\, NH
 DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/music\nMore shows: https://route1live.sugarbizmusic.com/venues/t
- he-word-barn/\nListed on Route 1 Live. Times and prices can change\, so ch
- eck with the venue before you go.
-URL:https://www.thewordbarn.com/music
+ dbarn.com/events/02/12/20/2027/zachariah-hickman-power-outage-party\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-word-barn/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.thewordbarn.com/events/02/12/20/2027/zachariah-hickman-powe
+ r-outage-party
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7b3a8d78265af6ea7d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270221T190000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Guy Davis
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/guy-davis/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/guy-davis/
+END:VEVENT
+BEGIN:VEVENT
+UID:62ab66390581f1f07a2a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T220000
+SUMMARY:Local Artist Series: Foxglove
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-foxglove/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-foxglove/
+END:VEVENT
+BEGIN:VEVENT
+UID:35b354c088d24f40043e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270224T193000
+DTEND;TZID=America/New_York:20270224T223000
+SUMMARY:CJ Chenier & the Red Hot Louisiana Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/cj-chenier/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/cj-chenier/
+END:VEVENT
+BEGIN:VEVENT
+UID:444640f21b76a8d80a23@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:LowDown Brass Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/lowdown-brass-band/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/lowdown-brass-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4841e9ad9e68c2fa18@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T200000
+DTEND;TZID=America/New_York:20270225T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
 END:VEVENT
 BEGIN:VEVENT
 UID:602d249fc9ec55c8268a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T200000
 DTEND;TZID=America/New_York:20270225T230000
 SUMMARY:Naturally 7
@@ -852,23 +1647,37 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1565032
 END:VEVENT
 BEGIN:VEVENT
-UID:7371e7b9e7ab7fbcaa9e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d2c6f8748c39682c8217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-2/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:14012c689167e78d6669@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
-SUMMARY:Acoustica
+SUMMARY:Acoustica (MTV Unplugged tribute)
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3774394\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3774394\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3774394
 END:VEVENT
 BEGIN:VEVENT
 UID:088b873c90c38fe752fd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:Lotus Land
@@ -880,8 +1689,22 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1565018
 END:VEVENT
 BEGIN:VEVENT
+UID:4718f8e367f54c329b4f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T223000
+DTEND;TZID=America/New_York:20270227T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://jimmysoncongress.com/event/talib-kweli/
+END:VEVENT
+BEGIN:VEVENT
 UID:02897cfccde10c5404c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T160000
 DTEND;TZID=America/New_York:20270227T190000
 SUMMARY:Legends of the Lounge Series: Timbear
@@ -895,23 +1718,37 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3794429
 END:VEVENT
 BEGIN:VEVENT
+UID:c29dcb7f553b4585a2a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-3/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:44510fc9ce377509636a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
 SUMMARY:Dead Man's Waltz
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3750396\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3750396\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3750396
 END:VEVENT
 BEGIN:VEVENT
 UID:e3846ad22097e41af0d3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
 SUMMARY:Lotus Land
@@ -923,8 +1760,49 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1565036
 END:VEVENT
 BEGIN:VEVENT
+UID:c7ee94b82c42c8ef3c8e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T223000
+DTEND;TZID=America/New_York:20270228T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-4/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f11dd41394f67c61fae@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270228T170000
+DTEND;TZID=America/New_York:20270228T200000
+SUMMARY:Crys Matthews
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/crys-matthews/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/crys-matthews/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b2f8263901ff996247e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270228T193000
+DTEND;TZID=America/New_York:20270228T223000
+SUMMARY:Michael Mayo
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/michael-mayo/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/michael-mayo/
+END:VEVENT
+BEGIN:VEVENT
 UID:36fa11cc2fd086c5a5a3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Old Blind Dogs
@@ -936,23 +1814,49 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/3/3/2027/old-blind-dogs
 END:VEVENT
 BEGIN:VEVENT
+UID:67d1fb2a16d43edda8e9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:Caitlin Piper
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/caitlin-piper/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/caitlin-piper/
+END:VEVENT
+BEGIN:VEVENT
+UID:fda53ef4207abc572d7d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:I WANNA DANCE with SOMEBODY: Nicole Henry Sings Whitney
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/nicolehenry-whitneyhouston/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/nicolehenry-whitneyhouston/
+END:VEVENT
+BEGIN:VEVENT
 UID:7800fbeecc6eeb4a2175@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:Haggis X-1
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3768887\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 Advance / $25 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3768887\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3768887
 END:VEVENT
 BEGIN:VEVENT
 UID:265126db9e1caff32459@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Late Night Radio & Artifakts
@@ -965,7 +1869,7 @@ URL:https://www.ticketmaster.com/event/01006564A88B8072
 END:VEVENT
 BEGIN:VEVENT
 UID:6cc21e76a6f6dcfd2864@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T190000
 DTEND;TZID=America/New_York:20270306T220000
 SUMMARY:Vandenberg
@@ -977,8 +1881,21 @@ DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
 URL:https://www.axs.com/events/1565027
 END:VEVENT
 BEGIN:VEVENT
+UID:632a527c09712a9cf78a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Slane U2 Tribute
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/slaneu2tribute27/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/slaneu2tribute27/
+END:VEVENT
+BEGIN:VEVENT
 UID:b24511b0b4df0750e0ae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Gnarly Darling / Mary Moore
@@ -990,8 +1907,87 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/3/6/2027/gnarly-darling-mary-moore
 END:VEVENT
 BEGIN:VEVENT
+UID:3c104b9f5f61423b5386@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T170000
+DTEND;TZID=America/New_York:20270307T200000
+SUMMARY:The Temptations: Farewell Tour
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/thetemptationsfarewelltour/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/thetemptationsfarewelltour/
+END:VEVENT
+BEGIN:VEVENT
+UID:2deaeea8071c2196a32b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T190000
+DTEND;TZID=America/New_York:20270307T220000
+SUMMARY:Skye Darling and The Atlantic Crossing
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/skye-darling27/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/skye-darling27/
+END:VEVENT
+BEGIN:VEVENT
+UID:e401466dfd47708f76f6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270309T190000
+DTEND;TZID=America/New_York:20270309T220000
+SUMMARY:Sonic Live in Concert
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/sonicliveinconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/sonicliveinconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd5345207af6ec76db3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:North Mississippi Allstars
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/north-mississippi-allstars/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://jimmysoncongress.com/event/north-mississippi-allstars/
+END:VEVENT
+BEGIN:VEVENT
+UID:5153a3d756a0f0dd7156@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:Mr. Brock of Modest Mouse
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/isaacbrock-modestmouse/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/isaacbrock-modestmouse/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bcfdb5a6a75a297b3e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270311T173000
+DTEND;TZID=America/New_York:20270311T203000
+SUMMARY:American Patchwork Quartet
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/american-patchwork-quartet/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/american-patchwork-quartet/
+END:VEVENT
+BEGIN:VEVENT
 UID:f1adf0507649fcfdb553@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Guitar Dreams feat. Ryan David Green
@@ -1003,36 +1999,129 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/3/11/2027/ryan-david-green
 END:VEVENT
 BEGIN:VEVENT
-UID:8a58f392e4514c9bb4a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+UID:24f9f83fd3c62065cc28@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T193000
+DTEND;TZID=America/New_York:20270312T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/
+END:VEVENT
+BEGIN:VEVENT
+UID:f01aafe9566d1e5f7d60@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T193000
+DTEND;TZID=America/New_York:20270313T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues
+ -club/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:f6ce105e096163232aaf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Adam Ezra Group
 LOCATION:The Music Hall\, Portsmouth\, NH
 DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
- hemusichall.org/calendar/\nMore shows: https://route1live.sugarbizmusic.co
- m/venues/the-music-hall/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://www.themusichall.org/calendar/
+ hemusichall.org/events/adam-ezra-group/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/adam-ezra-group/
+END:VEVENT
+BEGIN:VEVENT
+UID:212e3f5d11931fc96087@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Lucy Wainwright Roche
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/lucy-wainwright-roche/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/lucy-wainwright-roche/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4a604bd4c166c97568e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Adam Ezra Group
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/03/13/2027/adam-ezra-group\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/03/13/2027/adam-ezra-group
+END:VEVENT
+BEGIN:VEVENT
+UID:984b3b657dafe679aca5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270314T150000
+DTEND;TZID=America/New_York:20270314T180000
+SUMMARY:Portsmouth Symphony Orchestra Winter Concert - Paint Me a Picture
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/pso26winterconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/pso26winterconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7850ced334e32383ff@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4b060c68de1fc5f1fbe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:fbc48e5a55ebf24167c3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T200000
 DTEND;TZID=America/New_York:20270318T230000
 SUMMARY:An Evening With Dizgo
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3743281\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3743281\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3743281
 END:VEVENT
 BEGIN:VEVENT
 UID:86ff1791692a28495fc4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Melrose Avenue
@@ -1044,8 +2133,36 @@ DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://www.ticketmaste
 URL:https://www.ticketmaster.com/event/01006571C3E78312
 END:VEVENT
 BEGIN:VEVENT
+UID:1075dd9a38dd1f7b33bb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Walter Parks & The Unlawful Assembly
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/walterparks-unlawfulassembly/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/walterparks-unlawfulassembly/
+END:VEVENT
+BEGIN:VEVENT
+UID:15357c368f07100c6c14@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Roots Of Creation
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$30 ADV/ $40 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3809762\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809762
+END:VEVENT
+BEGIN:VEVENT
 UID:e0918859b6ac2f7379c6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:Hey Nineteen - Steely Dan Tribute
@@ -1058,7 +2175,7 @@ URL:https://www.axs.com/events/1565040
 END:VEVENT
 BEGIN:VEVENT
 UID:63ab548216a34432055f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:The Wolff Sisters
@@ -1071,7 +2188,7 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:07c14fb8c29510da5aae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Ryley Walker
@@ -1083,8 +2200,62 @@ DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
 URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:79a72737d975f2b06fc0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Garnet Rogers
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/3/23/2027/garnet-rogers\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/3/23/2027/garnet-rogers
+END:VEVENT
+BEGIN:VEVENT
+UID:b90f321c320f0e72d0cf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270325T200000
+DTEND;TZID=America/New_York:20270325T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef862bda6f49342a465@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:Brandy Clark
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brandy-clark/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brandy-clark/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a156e7ba8eb2bd8eb11@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:Goodnight Moonshine
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/goodnight-moonshine/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/goodnight-moonshine/
+END:VEVENT
+BEGIN:VEVENT
 UID:4d6e71ce97271a1874a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Session Americana with Jefferson Hamer
@@ -1097,22 +2268,77 @@ URL:https://www.thewordbarn.com/events/3/26/2027/session-americana
 END:VEVENT
 BEGIN:VEVENT
 UID:3cbf25c42342b6d0f10e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270327T200000
 DTEND;TZID=America/New_York:20270327T230000
 SUMMARY:Joey Harkum
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3660715\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36607
+ 15\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3660715
 END:VEVENT
 BEGIN:VEVENT
+UID:53fee8074368c6225f58@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270331T193000
+DTEND;TZID=America/New_York:20270331T223000
+SUMMARY:Alastair Greene
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/alastair-greene/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/alastair-greene/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4bbe8a1738d8685507@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270402T193000
+DTEND;TZID=America/New_York:20270402T223000
+SUMMARY:The Record Company
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-record-company/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/the-record-company/
+END:VEVENT
+BEGIN:VEVENT
+UID:704b6541d12e82acd702@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270403T193000
+DTEND;TZID=America/New_York:20270403T223000
+SUMMARY:Sinkane
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/sinkane/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/sinkane/
+END:VEVENT
+BEGIN:VEVENT
+UID:96c8c98b0b9757b179ba@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270404T193000
+DTEND;TZID=America/New_York:20270404T223000
+SUMMARY:Morgan James
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/morgan-james/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/morgan-james/
+END:VEVENT
+BEGIN:VEVENT
 UID:687e2aad83a2775a01ea@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Mike Montali
@@ -1124,8 +2350,36 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/4/4/2027/mike-montali
 END:VEVENT
 BEGIN:VEVENT
+UID:b2c16b10f29854c9602f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270407T193000
+DTEND;TZID=America/New_York:20270407T223000
+SUMMARY:John Pizzarelli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/john-pizzarelli/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/john-pizzarelli/
+END:VEVENT
+BEGIN:VEVENT
+UID:86b275c025aa2a81b7b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270408T193000
+DTEND;TZID=America/New_York:20270408T223000
+SUMMARY:Tommy Castro and the Painkillers
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/tommy-castro-and-the-painkillers/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/tommy-castro-and-the-painkillers/
+END:VEVENT
+BEGIN:VEVENT
 UID:65e23a81e6165ac8e927@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270410T160000
 DTEND;TZID=America/New_York:20270410T190000
 SUMMARY:Legends of the Lounge: Elijah Clark
@@ -1139,8 +2393,21 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3788269
 END:VEVENT
 BEGIN:VEVENT
+UID:dff2cf2e2f33e6400492@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270410T190000
+DTEND;TZID=America/New_York:20270410T220000
+SUMMARY:Colbie Caillat - Coco 20th Anniversary Tour
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/colbie-caillat-coco/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/colbie-caillat-coco/
+END:VEVENT
+BEGIN:VEVENT
 UID:618e633c1d3b6f3f2ef7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:The Last Revel
@@ -1153,7 +2420,7 @@ URL:https://www.thewordbarn.com/events/4/15/2026/the-last-revel
 END:VEVENT
 BEGIN:VEVENT
 UID:3d161a1d2f47800b6653@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:One Night of Queen (Gary Mullen & The Works)
@@ -1167,7 +2434,7 @@ URL:https://www.casinoballroom.com/events/one-night-of-queen-2027-04-16
 END:VEVENT
 BEGIN:VEVENT
 UID:d0e6b21ebd1d73a45ccf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Sam Robbins
@@ -1180,7 +2447,7 @@ URL:https://www.thewordbarn.com/events/4/16/2027/sam-robbins
 END:VEVENT
 BEGIN:VEVENT
 UID:02e8c0a6f155c3a70e27@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Luke Combs UK
@@ -1193,7 +2460,7 @@ URL:https://www.ticketmaster.com/event/0100658987855234
 END:VEVENT
 BEGIN:VEVENT
 UID:4953a3b95f21f50101a1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Toy Factory Project
@@ -1206,8 +2473,23 @@ DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
 URL:https://www.casinoballroom.com/events/toy-factory-project
 END:VEVENT
 BEGIN:VEVENT
+UID:dda700dae86312520004@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270422T200000
+DTEND;TZID=America/New_York:20270422T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
 UID:1c0194effc1bb61c3c67@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Tesla
@@ -1221,22 +2503,22 @@ URL:https://www.casinoballroom.com/events/tesla
 END:VEVENT
 BEGIN:VEVENT
 UID:ada63afefad75ffc77db@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270424T200000
 DTEND;TZID=America/New_York:20270424T230000
 SUMMARY:Gavin Marengi
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3740377\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37403
+ 77\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3740377
 END:VEVENT
 BEGIN:VEVENT
 UID:dc2a5d913b6f5bdd6a8d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Tesla
@@ -1249,24 +2531,24 @@ DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
 URL:https://www.casinoballroom.com/events/tesla-2027-04-24
 END:VEVENT
 BEGIN:VEVENT
+UID:5141764b008eff29f309@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270425T190000
+DTEND;TZID=America/New_York:20270425T220000
+SUMMARY:Mat Kearney
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/matkearney27/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/matkearney27/
+END:VEVENT
+BEGIN:VEVENT
 UID:76e06e82d818aafc83bd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Richard Shindell - Early Show
-LOCATION:The Word Barn\, Exeter\, NH
-DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/events/4/25/2027/richard-shindell-early\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
-URL:https://www.thewordbarn.com/events/4/25/2027/richard-shindell-early
-END:VEVENT
-BEGIN:VEVENT
-UID:526b1e67b2fa7e9106f2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:Richard Shindell
 LOCATION:The Word Barn\, Exeter\, NH
 DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
  dbarn.com/events/4/25/2027/richard-shindell\nMore shows: https://route1liv
@@ -1276,7 +2558,7 @@ URL:https://www.thewordbarn.com/events/4/25/2027/richard-shindell
 END:VEVENT
 BEGIN:VEVENT
 UID:072ef4718478f5d4a6bb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Jay Webb
@@ -1288,8 +2570,77 @@ DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://www.ticketmaste
 URL:https://www.ticketmaster.com/event/0100658A9682A0EC
 END:VEVENT
 BEGIN:VEVENT
+UID:fe615740b3d26dac7265@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270509T193000
+DTEND;TZID=America/New_York:20270509T223000
+SUMMARY:KT Tunstall Live
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/kt-tunstall-live/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://jimmysoncongress.com/event/kt-tunstall-live/
+END:VEVENT
+BEGIN:VEVENT
+UID:68e7b0656b11b988025e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270515T190000
+DTEND;TZID=America/New_York:20270515T220000
+SUMMARY:Trace Bundy
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/tracebundy27/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/tracebundy27/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c66a614c1e954f5affb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270516T193000
+DTEND;TZID=America/New_York:20270516T223000
+SUMMARY:Miko Marks
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/miko-marks/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/miko-marks/
+END:VEVENT
+BEGIN:VEVENT
+UID:3aaa0b33f912ef684135@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270522T150000
+DTEND;TZID=America/New_York:20270522T180000
+SUMMARY:Portsmouth Symphony Orchestra Spring Concert - Love & Death
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/pso26springconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/pso26springconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:12c6b17ebf438205e9c0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270527T200000
+DTEND;TZID=America/New_York:20270527T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
 UID:edc9db4af155521d3087@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Hairball
@@ -1303,7 +2654,7 @@ URL:https://www.casinoballroom.com/events/hairball
 END:VEVENT
 BEGIN:VEVENT
 UID:b1980828aaa0e9ac2877@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Our Last Night
@@ -1317,7 +2668,7 @@ URL:https://www.casinoballroom.com/events/our-last-night
 END:VEVENT
 BEGIN:VEVENT
 UID:2f050e4a28e2edb164e5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Our Last Night
@@ -1330,8 +2681,21 @@ DESCRIPTION:sold out\nVenue: Hampton Beach Casino Ballroom\, Hampton\, NH\n
 URL:https://www.casinoballroom.com/events/our-last-night-2027-06-06
 END:VEVENT
 BEGIN:VEVENT
+UID:13c3e6e60de33d3ceaea@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270609T190000
+DTEND;TZID=America/New_York:20270609T220000
+SUMMARY:Kim Richey
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/kimrichey/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/kimrichey/
+END:VEVENT
+BEGIN:VEVENT
 UID:cd390b6671929bc234a1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Voyage - Celebrating the Music of Journey
@@ -1345,8 +2709,23 @@ URL:https://www.casinoballroom.com/events/voyage-celebrating-the-music-of-j
  ourney-2027-06-19
 END:VEVENT
 BEGIN:VEVENT
+UID:cc781bf98904a25cf12d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270624T200000
+DTEND;TZID=America/New_York:20270624T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
 UID:f87cdfe4d9d32bb1894e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Bonnie Prince Billy w/ Tim Eriksen & Peter Irvine
@@ -1356,5 +2735,20 @@ DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
  venues/the-press-room/\nListed on Route 1 Live. Times and prices can chang
  e\, so check with the venue before you go.
 URL:https://www.pressroomnh.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:3c6579c1035ca23f3bf2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270722T200000
+DTEND;TZID=America/New_York:20270722T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
 END:VEVENT
 END:VCALENDAR

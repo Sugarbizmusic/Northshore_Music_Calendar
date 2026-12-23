@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ab87558b75576dd35a34@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Consider the Source w/ Espejismo (NYE)
 LOCATION:Electric Haze\, Worcester\, MA
-DESCRIPTION:$25 adv / $30 door\nVenue: Electric Haze\, Worcester\, MA\nDeta
- ils: https://theticketing.co/e/ctsnewyearseve\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/electric-haze/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
+DESCRIPTION:$25 adv / $30 dos\nVenue: Electric Haze\, Worcester\, MA\nDetai
+ ls: https://theticketing.co/e/ctsnewyearseve\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/electric-haze/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://theticketing.co/e/ctsnewyearseve
 END:VEVENT
 END:VCALENDAR

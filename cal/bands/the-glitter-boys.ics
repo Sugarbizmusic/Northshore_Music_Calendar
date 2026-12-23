@@ -1,0 +1,301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Glitter Boys on Route 1 Live
+X-WR-CALDESC:Upcoming The Glitter Boys shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:41f7fd263ccecf982298@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T213000
+DTEND;TZID=America/New_York:20270109T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752653\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752653
+END:VEVENT
+BEGIN:VEVENT
+UID:c3221c6258da8eb9e6a7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270115T213000
+DTEND;TZID=America/New_York:20270116T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752654\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752654
+END:VEVENT
+BEGIN:VEVENT
+UID:ce37215cfce08d70dc0b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T213000
+DTEND;TZID=America/New_York:20270123T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752656\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752656
+END:VEVENT
+BEGIN:VEVENT
+UID:42140fd0f86d62b6a006@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270129T213000
+DTEND;TZID=America/New_York:20270130T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752657\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752657
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6647a23f57c084a03c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T213000
+DTEND;TZID=America/New_York:20270206T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752658\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752658
+END:VEVENT
+BEGIN:VEVENT
+UID:bc7b6722664788bc54ba@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T213000
+DTEND;TZID=America/New_York:20270213T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752660\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752660
+END:VEVENT
+BEGIN:VEVENT
+UID:128b94ad647a9700edc1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270219T213000
+DTEND;TZID=America/New_York:20270220T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752661\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752661
+END:VEVENT
+BEGIN:VEVENT
+UID:4710ea1edcace96bca3a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T213000
+DTEND;TZID=America/New_York:20270227T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752662\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752662
+END:VEVENT
+BEGIN:VEVENT
+UID:945172b7e7c193e79adf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T213000
+DTEND;TZID=America/New_York:20270306T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752663\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752663
+END:VEVENT
+BEGIN:VEVENT
+UID:d46ad220f04769126090@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T213000
+DTEND;TZID=America/New_York:20270313T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752665\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752665
+END:VEVENT
+BEGIN:VEVENT
+UID:a75bcbb107adb8dddab6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270319T213000
+DTEND;TZID=America/New_York:20270320T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752668\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752668
+END:VEVENT
+BEGIN:VEVENT
+UID:ed08bd60500308debc5b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T213000
+DTEND;TZID=America/New_York:20270327T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752666\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752666
+END:VEVENT
+BEGIN:VEVENT
+UID:ac19d2dca748fa344a26@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270402T213000
+DTEND;TZID=America/New_York:20270403T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752667\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752667
+END:VEVENT
+BEGIN:VEVENT
+UID:b822dfcfcde1a42262cc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270409T213000
+DTEND;TZID=America/New_York:20270410T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752669\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752669
+END:VEVENT
+BEGIN:VEVENT
+UID:9c5e6a7d5bc3a419cf41@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270416T213000
+DTEND;TZID=America/New_York:20270417T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752671\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752671
+END:VEVENT
+BEGIN:VEVENT
+UID:7ea2eac61be4d13f4afe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270423T213000
+DTEND;TZID=America/New_York:20270424T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752672\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752672
+END:VEVENT
+BEGIN:VEVENT
+UID:68034fd04f3fc0429a03@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270430T213000
+DTEND;TZID=America/New_York:20270501T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752673\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752673
+END:VEVENT
+BEGIN:VEVENT
+UID:3c80dac8de4c0a1966fd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270507T213000
+DTEND;TZID=America/New_York:20270508T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752674\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752674
+END:VEVENT
+BEGIN:VEVENT
+UID:2f7fd0253c1be01c2a3e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270514T213000
+DTEND;TZID=America/New_York:20270515T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752675\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752675
+END:VEVENT
+BEGIN:VEVENT
+UID:eb8405e7a22a744672d3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270521T213000
+DTEND;TZID=America/New_York:20270522T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752676\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752676
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ade7a214da283a8249@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270528T213000
+DTEND;TZID=America/New_York:20270529T003000
+SUMMARY:The Glitter Boys
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1752678\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1752678
+END:VEVENT
+END:VCALENDAR

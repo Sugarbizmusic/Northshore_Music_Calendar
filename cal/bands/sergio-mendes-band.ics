@@ -27,30 +27,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9b42f516eb62eac4847f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270410T170000
 DTEND;TZID=America/New_York:20270410T200000
 SUMMARY:Sergio Mendes Band
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/sergio-mendes-band-a0lbd1\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+DESCRIPTION:$54\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/sergio-mendes-band-a0lbd1\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
 URL:https://tickets.citywinery.com/event/sergio-mendes-band-a0lbd1
 END:VEVENT
 BEGIN:VEVENT
 UID:b0a026f86920e6f80b86@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270410T203000
 DTEND;TZID=America/New_York:20270410T233000
 SUMMARY:Sergio Mendes Band
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/sergio-mendes-band-smnr72\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+DESCRIPTION:$54\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/sergio-mendes-band-smnr72\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
 URL:https://tickets.citywinery.com/event/sergio-mendes-band-smnr72
 END:VEVENT
 END:VCALENDAR

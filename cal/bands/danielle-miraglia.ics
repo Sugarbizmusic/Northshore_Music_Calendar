@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:42074d2c22edb20ae077@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T203000
 SUMMARY:Danielle Miraglia - Drinks with Friends
@@ -42,7 +42,7 @@ URL:https://www.sanctuarymaynard.com/shows/danielle-miraglia-drinks-with-fr
 END:VEVENT
 BEGIN:VEVENT
 UID:c83e9aa34d0db8009a19@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T173000
 DTEND;TZID=America/New_York:20270204T203000
 SUMMARY:Danielle Miraglia - Drinks with Friends

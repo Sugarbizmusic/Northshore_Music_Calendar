@@ -27,22 +27,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:db13a97e1d753705ee2a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270401T190000
 DTEND;TZID=America/New_York:20270401T220000
 SUMMARY:New Translations
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/new-translations-middle-east-upstairs-tickets/15089153\
- nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
+ icketweb.com/event/new-translations-middle-east-upstairs-tickets/15089153?
+ pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-middle-east/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/new-translations-middle-east-upstairs-t
- ickets/15089153
+ ickets/15089153?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 UID:653e7782bd7cdee0f4fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:New Translations

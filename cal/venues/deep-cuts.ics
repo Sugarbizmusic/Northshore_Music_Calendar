@@ -27,200 +27,199 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84eb8194bd6ab91a38f7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Photocomfort\, Stevie Jick
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$10 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/photocomfort-stevie-jick-29th-dec-deep-cuts-medford-tickets\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$10\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/photocomfort-stevie-jick-29th-dec-deep-cuts-medford-tickets\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://dice.fm/event/photocomfort-stevie-jick-29th-dec-deep-cuts-medfo
  rd-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6bf29f0f7601d193de@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T220000
 SUMMARY:Kiwi Jr.\, Hallelujah the Hills
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-medford-tickets
- \nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-medford-tickets\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://dice.fm/event/kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-me
  dford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:df788b7edc8709f79181@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T220000
 SUMMARY:The Racketeers\, 'Bald Guys\, Andy California
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-deep-cuts-med
- ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
- -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
- h the venue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-racketeers-bald-guys-andy-california-9th-jan-deep-cuts-medford-t
+ ickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
 URL:https://dice.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-
  deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:2d983d7e7241628630a1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T220000
 SUMMARY:Hey I'm Outside\, Big Brute\, Little Oso
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$10 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/hey-im-outside-big-brute-little-oso-14th-jan-deep-cuts-medford
- -tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cut
- s/\nListed on Route 1 Live. Times and prices can change\, so check with th
- e venue before you go.
+DESCRIPTION:$10\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/hey-im-outside-big-brute-little-oso-14th-jan-deep-cuts-medford-ticke
+ ts\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
 URL:https://dice.fm/event/hey-im-outside-big-brute-little-oso-14th-jan-deep
  -cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4b1113dd4cbe9a3b43@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:Hell Beach\, Rebuilder\, PWRUP
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-medford-tickets\
- nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-medford-tickets\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://dice.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-med
  ford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:c95f5a54f2fed543692d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:The Dreadnoughts\, Consuelo's Revenge
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-cuts-medford-
- tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
- /\nListed on Route 1 Live. Times and prices can change\, so check with the
-  venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-cuts-medford-ticket
+ s\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://dice.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-
  cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb273b5fb54a4693dd1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Sam Burton
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Liv
- e. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$17\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/sam-burton-21st-jan-deep-cuts-medford-tickets\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:b25a891b05996a1e5864@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T220000
 SUMMARY:Glacier\, Morne\, Eden Rayz
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medford-tickets\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medford-tickets\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
 URL:https://dice.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medfor
  d-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:bfe4163286261825fbb5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:20c5cb2e41baae5e811b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T190000
 DTEND;TZID=America/New_York:20270123T220000
-SUMMARY:BLOWW\, Astral Bitch\, Pink Slip\, Evan Greer
+SUMMARY:BLOWW with Astral Bitch\, Pink Slip\, Evan Greer
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan-deep-cuts-me
- dford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/dee
- p-cuts/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan-deep-cuts-medford-
+ tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
 URL:https://dice.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan
  -deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:7ca2c31d84d7adfe4053@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DTEND;TZID=America/New_York:20270129T220000
 SUMMARY:Spirit Ghost\, Black Beach\, Justin Schaefers
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$12 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-jan-deep-cuts-m
- edford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/de
- ep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check w
- ith the venue before you go.
+DESCRIPTION:$12\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/spirit-ghost-black-beach-justin-schaefers-29th-jan-deep-cuts-medford
+ -tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cut
+ s/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
 URL:https://dice.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-ja
  n-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:96b2ba14d8e5566357c0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T190000
 DTEND;TZID=America/New_York:20270130T220000
 SUMMARY:Talon\, Bug Crush\, Puppy Problems
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/talon-bug-crush-puppy-problems-30th-jan-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/talon-bug-crush-puppy-problems-30th-jan-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/talon-bug-crush-puppy-problems-30th-jan-deep-cuts
  -medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:b83f3a165737f6ed1981@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T220000
 SUMMARY:Tara Clerkin Trio
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-tickets\nMore show
- s: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route
-  1 Live. Times and prices can change\, so check with the venue before you 
- go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-tickets\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-ticke
  ts
 END:VEVENT
 BEGIN:VEVENT
 UID:99be4ca127a6c0feaa5d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T190000
 DTEND;TZID=America/New_York:20270205T220000
 SUMMARY:Beeef\, Jonny Tex\, Amory Sivertson
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts
  -medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:ffa96d084ee5d07e393d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T220000
 SUMMARY:Dan Campbell
@@ -235,231 +234,227 @@ URL:https://dice.fm/event/an-evening-with-dan-campbell-6th-feb-deep-cuts-me
 END:VEVENT
 BEGIN:VEVENT
 UID:ceecaad94e04a4534a46@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T190000
 DTEND;TZID=America/New_York:20270226T220000
 SUMMARY:Babyteeth
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/babyteeth-26th-feb-deep-cuts-medford-tickets\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live
- . Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/babyteeth-26th-feb-deep-cuts-medford-tickets\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/babyteeth-26th-feb-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:ee2317118b94a3b932f4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T190000
 DTEND;TZID=America/New_York:20270227T220000
 SUMMARY:The Grownup Noise\, Josh Gondelman\, Ryan Walsh
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-feb-deep-cuts
- -medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/
- deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-feb-deep-cuts-medfo
+ rd-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-c
+ uts/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
 URL:https://dice.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-
  feb-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:fd883a72c62072554054@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270302T190000
 DTEND;TZID=America/New_York:20270302T220000
 SUMMARY:Sarah and the Safe Word\, Super Cassette
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/sarah-and-the-safe-word-super-cassette-2nd-mar-deep-cuts-medfo
- rd-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-c
- uts/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/sarah-and-the-safe-word-super-cassette-2nd-mar-deep-cuts-medford-tic
+ kets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
 URL:https://dice.fm/event/sarah-and-the-safe-word-super-cassette-2nd-mar-de
  ep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:3fe629325a54e0b78c92@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:03f55853bbe8f5f2a3f6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T190000
 DTEND;TZID=America/New_York:20270305T220000
-SUMMARY:Codeine\, Insomnies
+SUMMARY:Codeine with Insomnies
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$30 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tickets\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$30\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/codeine-winsomnies-5th-mar-deep-cuts-medford-tickets\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tick
  ets
 END:VEVENT
 BEGIN:VEVENT
-UID:387e35256fbf593a0f94@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:740065c93c740cefaa56@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T190000
 DTEND;TZID=America/New_York:20270314T220000
-SUMMARY:Chris Cohen\, Stephen Steinbrink & guests
+SUMMARY:Chris Cohen with Stephen Steinbrink & guests
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-deep-cuts-med
- ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
- -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
- h the venue before you go.
+DESCRIPTION:$17\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-deep-cuts-medford-t
+ ickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
 URL:https://dice.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-
  deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:026b28f150645abbe17d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:63aa190421d0cd833b24@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T190000
 DTEND;TZID=America/New_York:20270320T220000
-SUMMARY:Westbound Train\, The Flying Vipers
+SUMMARY:Westbound Train with The Flying Vipers
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$22 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/westbound-train-wthe-flying-vipers-20th-mar-deep-cuts-medford-
- tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
- /\nListed on Route 1 Live. Times and prices can change\, so check with the
-  venue before you go.
+DESCRIPTION:$22\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/westbound-train-wthe-flying-vipers-20th-mar-deep-cuts-medford-ticket
+ s\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://dice.fm/event/westbound-train-wthe-flying-vipers-20th-mar-deep-
  cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:ca0d7d386c9191227f28@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270322T190000
 DTEND;TZID=America/New_York:20270322T220000
 SUMMARY:Love Letter
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/love-letter-22nd-mar-deep-cuts-medford-tickets\nMore shows: ht
- tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
- ve. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$17\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/love-letter-22nd-mar-deep-cuts-medford-tickets\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/love-letter-22nd-mar-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:9d7271010d644b3cdc2a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:77a196e07d7f6340615e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270327T190000
 DTEND;TZID=America/New_York:20270327T220000
-SUMMARY:The Body\, Cel Genesis
+SUMMARY:The Body & Cel Genesis
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-body-cel-genesis-27th-mar-deep-cuts-medford-tickets\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-body-cel-genesis-27th-mar-deep-cuts-medford-tickets\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/the-body-cel-genesis-27th-mar-deep-cuts-medford-t
  ickets
 END:VEVENT
 BEGIN:VEVENT
 UID:d6ef0a76dfb2327bf1f9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270401T190000
 DTEND;TZID=America/New_York:20270401T220000
 SUMMARY:Vlad Holiday
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18–$22 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: http
- s://dice.fm/event/vlad-holiday-1st-apr-deep-cuts-medford-tickets\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/vlad-holiday-1st-apr-deep-cuts-medford-tickets\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/vlad-holiday-1st-apr-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7ab3da5b0b2b02659d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270411T190000
 DTEND;TZID=America/New_York:20270411T220000
 SUMMARY:Sister Wife Sex Strike\, Local News Legend\, Troll 2
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-11th-apr-deep
- -cuts-medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so 
- check with the venue before you go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/sister-wife-sex-strike-local-news-legend-troll-2-11th-apr-deep-cuts-
+ medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/d
+ eep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
 URL:https://dice.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-
  11th-apr-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:2b34ae29629e44f7f22d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270413T190000
 DTEND;TZID=America/New_York:20270413T220000
 SUMMARY:Dummy\, Touch Girl Apple Blossom
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts
  -medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:fcec2d88ff0a5089a4d5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270424T190000
 DTEND;TZID=America/New_York:20270424T220000
 SUMMARY:Humbird
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/humbird-24th-apr-deep-cuts-medford-tickets\nMore shows: https:
- //route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/humbird-24th-apr-deep-cuts-medford-tickets\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/humbird-24th-apr-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:e60b5ed6d6f8f95aad5b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270429T190000
 DTEND;TZID=America/New_York:20270429T220000
 SUMMARY:Peel Dream Magazine\, Jawdropped
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts
  -medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:8d189810b484fa888061@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270430T190000
 DTEND;TZID=America/New_York:20270430T220000
 SUMMARY:Fat Dog
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/fat-dog-30th-apr-deep-cuts-medford-tickets\nMore shows: https:
- //route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/fat-dog-30th-apr-deep-cuts-medford-tickets\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/fat-dog-30th-apr-deep-cuts-medford-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:6f524999c7b76f41377e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270501T190000
 DTEND;TZID=America/New_York:20270501T220000
 SUMMARY:Knifeplay\, Superfan
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tickets\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/knifeplay-superfan-1st-may-deep-cuts-medford-tickets\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tick
  ets
 END:VEVENT
 BEGIN:VEVENT
 UID:e8acd97549e497265b20@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270507T190000
 DTEND;TZID=America/New_York:20270507T220000
 SUMMARY:Zouz
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/zouz-7th-may-deep-cuts-medford-tickets\nMore shows: https://ro
- ute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/zouz-7th-may-deep-cuts-medford-tickets\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/zouz-7th-may-deep-cuts-medford-tickets
 END:VEVENT
 END:VCALENDAR

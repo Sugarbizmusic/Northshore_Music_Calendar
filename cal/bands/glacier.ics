@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b25a891b05996a1e5864@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T220000
 SUMMARY:Glacier\, Morne\, Eden Rayz
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medford-tickets\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medford-tickets\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
 URL:https://dice.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medfor
  d-tickets
 END:VEVENT

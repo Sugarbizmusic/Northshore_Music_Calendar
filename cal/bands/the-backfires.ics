@@ -27,16 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:199f4ba05836335f1f1a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270407T190000
 DTEND;TZID=America/New_York:20270407T220000
 SUMMARY:The Backfires
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$29.85\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
-URL:https://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843
+ ://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843?pl=mideast
+ club&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843?pl
+ =mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

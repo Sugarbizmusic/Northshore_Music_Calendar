@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a33fb357c7990e14eb95@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Bay Ledges
@@ -40,16 +40,17 @@ URL:https://www.songkick.com/concerts/43571988-bay-ledges-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:52c4eb66a4faf19091dd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270421T183000
 DTEND;TZID=America/New_York:20270421T213000
 SUMMARY:Bay Ledges
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
-URL:https://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573
+ ://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=mideastclu
+ b&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=mi
+ deastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

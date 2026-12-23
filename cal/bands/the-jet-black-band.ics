@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1c78a15ae8b670734a74@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T220000
 SUMMARY:The Jet Black Band\, Laslau\, Jasper Derrick
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$20.86\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-upstairs-
- tickets/15092933\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-middle-east/\nListed on Route 1 Live. Times and prices can change\, so
-  check with the venue before you go.
+ tickets/15092933?pl=mideastclub&REFID=clientsitewp\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-u
- pstairs-tickets/15092933
+ pstairs-tickets/15092933?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eaacd8c7f460e9731cd1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:foodbaby
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
- ttps://www.lilypadinman.com/home/2027/1/9/foodbaby\nMore shows: https://ro
- ute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/9/foodbaby\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/1/9/foodbaby
 END:VEVENT
 END:VCALENDAR

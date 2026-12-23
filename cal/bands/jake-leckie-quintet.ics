@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0e798e3e93fee0d5bfc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T150000
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:Jake Leckie Quintet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$20 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
- ils: https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet\nMore
-  shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/10/jake-leckie-quintet\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
 END:VEVENT
 END:VCALENDAR

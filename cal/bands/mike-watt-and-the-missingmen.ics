@@ -27,16 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5a3f31f3cccec8d78574@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270425T183000
 DTEND;TZID=America/New_York:20270425T213000
 SUMMARY:mike watt & the missingmen
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
-URL:https://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443
+ ://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443?pl=mideas
+ tclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443?p
+ l=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

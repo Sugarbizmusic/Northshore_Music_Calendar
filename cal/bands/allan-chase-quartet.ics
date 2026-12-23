@@ -27,15 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:32c0f65874ce9612816b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T210000
 SUMMARY:Allan Chase Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
- onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
- can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2026/allan-chase-quartet-w-sheryl-bailey-ac42t\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.lilypadinman.com/home/2026/allan-chase-quartet-w-sheryl-bai
+ ley-ac42t
 END:VEVENT
 END:VCALENDAR

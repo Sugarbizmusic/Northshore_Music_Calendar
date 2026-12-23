@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:387e35256fbf593a0f94@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:740065c93c740cefaa56@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T190000
 DTEND;TZID=America/New_York:20270314T220000
-SUMMARY:Chris Cohen\, Stephen Steinbrink & guests
+SUMMARY:Chris Cohen with Stephen Steinbrink & guests
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-deep-cuts-med
- ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
- -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
- h the venue before you go.
+DESCRIPTION:$17\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-deep-cuts-medford-t
+ ickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
 URL:https://dice.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-
  deep-cuts-medford-tickets
 END:VEVENT

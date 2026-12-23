@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d0003b0a500fe90aa806@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T210000
 DTEND;TZID=America/New_York:20270131T000000
 SUMMARY:Pressure Cooker
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-tickets-2005
- 417572945\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-
- lounge/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-tickets-2005417572
+ 945\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
 URL:https://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-ticke
  ts-2005417572945
 END:VEVENT

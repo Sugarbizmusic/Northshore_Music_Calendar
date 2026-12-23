@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b344912dfbcae3e7ed82@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T210000
 DTEND;TZID=America/New_York:20270111T000000
 SUMMARY:Housewerk
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/housewerk-middle-east-zuzu-tickets/14407244\nMore shows
- : https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+ icketweb.com/event/housewerk-middle-east-zuzu-tickets/14407244?pl=mideastc
+ lub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/housewerk-middle-east-zuzu-tickets/1440
- 7244
+ 7244?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

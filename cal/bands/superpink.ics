@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:170de16104c23d39355e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T223000
 DTEND;TZID=America/New_York:20270117T013000
 SUMMARY:Superpink
 LOCATION:The Bebop\, Boston\, MA
-DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
- bopboston.com/new-events/2027/1/16/superpink\nMore shows: https://route1li
- ve.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:Venue: The Bebop\, Boston\, MA\nDetails: https://www.thebebopbo
+ ston.com/new-events/2027/1/16/superpink\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
 URL:https://www.thebebopboston.com/new-events/2027/1/16/superpink
 END:VEVENT
 END:VCALENDAR

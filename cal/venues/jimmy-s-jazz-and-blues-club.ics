@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2114b0d8e240ff45074e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T193000
 DTEND;TZID=America/New_York:20261223T223000
 SUMMARY:Warren Wolf's Christmas Vibes
@@ -40,11 +40,11 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/warren-wolfs-christmas-vibes/
 END:VEVENT
 BEGIN:VEVENT
-UID:0f80ed0391c1c2d4a0c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d311967a927749ebf58b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T100000
 DTEND;TZID=America/New_York:20261227T130000
-SUMMARY:Jimmy's Jazz Brunch: Bryan Killough Trio
+SUMMARY:Jimmy’s Jazz Brunch: Bryan Killough Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/\n
@@ -56,7 +56,7 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:6366fd3cd20d24a1a467@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T220000
 SUMMARY:Local Artist Series: Wake Up Mama
@@ -69,11 +69,11 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/local-artist-series-wake-up-mama/
 END:VEVENT
 BEGIN:VEVENT
-UID:3764da234140d8aaea8d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:134b6dd88451a3e6972f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T190000
 DTEND;TZID=America/New_York:20261231T220000
-SUMMARY:Jimmy's NYE Party 2026 with BT ALC BIG BAND
+SUMMARY:Jimmy’s NYE Party 2026 with BT ALC BIG BAND
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-nye-2026/\nMore shows: https://rou
@@ -83,11 +83,11 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/jimmys-nye-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:5e7ec04ed745e59c41f0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:45508f741f4407d7e303@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270103T100000
 DTEND;TZID=America/New_York:20270103T130000
-SUMMARY:Jimmy's Jazz Brunch: Lenny Bradford Trio
+SUMMARY:Jimmy’s Jazz Brunch: Lenny Bradford Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-trio/\n
@@ -99,7 +99,7 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:15d92709bd5497aea913@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Local Artist Series: Crab Shack Band
@@ -113,7 +113,7 @@ URL:https://jimmysoncongress.com/event/local-artist-series-crab-shack-band/
 END:VEVENT
 BEGIN:VEVENT
 UID:979ea78dd4f181f9bcef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:A Band of Brothers
@@ -126,11 +126,11 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
 URL:https://jimmysoncongress.com/event/a-band-of-brothers/
 END:VEVENT
 BEGIN:VEVENT
-UID:3a36f00f665d3d36c951@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:274d3008d70272a0ff44@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T100000
 DTEND;TZID=America/New_York:20270110T130000
-SUMMARY:Jimmy's Jazz Brunch: Paul Heckel Trio
+SUMMARY:Jimmy’s Jazz Brunch: Paul Heckel Trio
 LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
 DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  tps://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-2/\nM
@@ -142,7 +142,7 @@ URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-
 END:VEVENT
 BEGIN:VEVENT
 UID:b476b7b355aca6d2f28f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Local Artist Series: Trouble with 88
@@ -156,7 +156,7 @@ URL:https://jimmysoncongress.com/event/local-artist-series-trouble-with-88/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ce5c60bf84b7e6e0851@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T193000
 DTEND;TZID=America/New_York:20270113T223000
 SUMMARY:The Nth Power
@@ -170,7 +170,7 @@ URL:https://jimmysoncongress.com/event/the-nth-power/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c8211313dd93120edd3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
 SUMMARY:The Dirty Dozen Brass Band
@@ -184,7 +184,7 @@ URL:https://jimmysoncongress.com/event/the-dirty-dozen-brass-band/
 END:VEVENT
 BEGIN:VEVENT
 UID:d212da24eaf60c6ff795@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T223000
 SUMMARY:Adam Neely x Lau Noah
@@ -195,5 +195,654 @@ DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
  d on Route 1 Live. Times and prices can change\, so check with the venue b
  efore you go.
 URL:https://jimmysoncongress.com/event/adam-neely-x-lau-noah/
+END:VEVENT
+BEGIN:VEVENT
+UID:936b9d9fdedfafb33c11@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T100000
+DTEND;TZID=America/New_York:20270117T130000
+SUMMARY:Jimmy’s Jazz Brunch: Mark Shilansky Trio
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-trio/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-b
+ lues-club/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-tr
+ io/
+END:VEVENT
+BEGIN:VEVENT
+UID:299bbcc0b4cefc58c0d7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T193000
+DTEND;TZID=America/New_York:20270117T223000
+SUMMARY:April Varner
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/april-varner/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/april-varner/
+END:VEVENT
+BEGIN:VEVENT
+UID:e421a9327b68a6334b3a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Local Artist Series: Emily’s Garage Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-emilys-garage-band/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-b
+ lues-club/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-emilys-garage-ba
+ nd/
+END:VEVENT
+BEGIN:VEVENT
+UID:15d0a3551fd02b3468aa@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T223000
+SUMMARY:The Smithereens with special guest vocalist Wesley Stace
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-smithereens/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/the-smithereens/
+END:VEVENT
+BEGIN:VEVENT
+UID:307813c713cf5e64a5cd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T193000
+DTEND;TZID=America/New_York:20270123T223000
+SUMMARY:POP DIVAS and the Women Who Shaped Them
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-pop-diva/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/the-pop-diva/
+END:VEVENT
+BEGIN:VEVENT
+UID:8b510558e7672d508557@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270124T100000
+DTEND;TZID=America/New_York:20270124T130000
+SUMMARY:Jimmy’s Jazz Brunch: Chris Hersch Trio
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blu
+ es-club/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:54e50093e34446428e69@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T220000
+SUMMARY:Local Artist Series: The Tonymack Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-the-tonymack-band-2/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-
+ blues-club/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-the-tonymack-ban
+ d-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6a16ceca7ba23515d2e4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Dee Dee Bridgewater & Bill Charlap
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/dee-dee-bridgewater-bill-charlap/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/dee-dee-bridgewater-bill-charlap/
+END:VEVENT
+BEGIN:VEVENT
+UID:a40382acceba2358bc0d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270129T193000
+DTEND;TZID=America/New_York:20270129T223000
+SUMMARY:Hamilton De Holanda
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/hamilton-de-holanda/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://jimmysoncongress.com/event/hamilton-de-holanda/
+END:VEVENT
+BEGIN:VEVENT
+UID:bf1987930c03175592d9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270130T193000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Telula
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/telula/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/telula/
+END:VEVENT
+BEGIN:VEVENT
+UID:508a15a3380e4221815a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T100000
+DTEND;TZID=America/New_York:20270131T130000
+SUMMARY:Jimmy’s Jazz Brunch: Initials JR
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/jimmys-jazz-brunch-initials-jr/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-clu
+ b/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-initials-jr/
+END:VEVENT
+BEGIN:VEVENT
+UID:aedcd24a1774c06c94e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T193000
+DTEND;TZID=America/New_York:20270131T223000
+SUMMARY:Back To The Start: A Tribute to Coldplay
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldplay/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-
+ blues-club/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldp
+ lay/
+END:VEVENT
+BEGIN:VEVENT
+UID:214c8a6313984b323214@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T220000
+SUMMARY:Local Artist Series: Superfrog
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-superfrog/\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-superfrog/
+END:VEVENT
+BEGIN:VEVENT
+UID:c07de18fa53e34730368@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270203T193000
+DTEND;TZID=America/New_York:20270203T223000
+SUMMARY:Don Was and the Pan-Detroit Ensemble
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/don-was-and-the-pan-detroit-ensemble/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blu
+ es-club/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://jimmysoncongress.com/event/don-was-and-the-pan-detroit-ensemble
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:bb28471050ed4bbdcdd0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T193000
+DTEND;TZID=America/New_York:20270205T223000
+SUMMARY:Melissa Aldana
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/melissa-aldana/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://jimmysoncongress.com/event/melissa-aldana/
+END:VEVENT
+BEGIN:VEVENT
+UID:2414940e832883016624@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270207T193000
+DTEND;TZID=America/New_York:20270207T223000
+SUMMARY:Lisa Fischer
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/lisa-fischer/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/lisa-fischer/
+END:VEVENT
+BEGIN:VEVENT
+UID:313a2c82376b143d9d4b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270208T190000
+DTEND;TZID=America/New_York:20270208T220000
+SUMMARY:Local Artist Series: Jumbo Circus Peanuts (Lundi Gras)
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-jumbo-circus-peanuts-
+ lundi-gras/\nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy
+ -s-jazz-and-blues-club/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-jumbo-circus-pea
+ nuts-lundi-gras/
+END:VEVENT
+BEGIN:VEVENT
+UID:7db364b452b6e9f68baf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T223000
+SUMMARY:Gabe Dixon
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/gabe-dixon/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/gabe-dixon/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a92c8f1140cd65b6414@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270211T193000
+DTEND;TZID=America/New_York:20270211T223000
+SUMMARY:Chris Bergson with Bernard Purdie & Dave Keyes
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/chris-bergson-with-bernard-purdie-dave-ke
+ yes/\nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz
+ -and-blues-club/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://jimmysoncongress.com/event/chris-bergson-with-bernard-purdie-da
+ ve-keyes/
+END:VEVENT
+BEGIN:VEVENT
+UID:96b3a94c9567d41e33d0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T193000
+DTEND;TZID=America/New_York:20270212T223000
+SUMMARY:Battle of the B3s
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/battle-of-the-b3s/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://jimmysoncongress.com/event/battle-of-the-b3s/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e38a90068897d49da4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270213T193000
+DTEND;TZID=America/New_York:20270213T223000
+SUMMARY:Julius Rodriguez
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/julius-rodriguez/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://jimmysoncongress.com/event/julius-rodriguez/
+END:VEVENT
+BEGIN:VEVENT
+UID:5dc4628fe6c7d1af7da7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270214T193000
+DTEND;TZID=America/New_York:20270214T223000
+SUMMARY:Elizabeth Bougerol
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/elizabeth-bougerol/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/elizabeth-bougerol/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e6f02adf3b95015be53@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Local Artist Series: Sharon Jones
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-sharon-jones/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-sharon-jones/
+END:VEVENT
+BEGIN:VEVENT
+UID:fcf49a2d72e89bf4028f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270217T193000
+DTEND;TZID=America/New_York:20270217T223000
+SUMMARY:Edmar Castaneda
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/edmar-castaneda/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/edmar-castaneda/
+END:VEVENT
+BEGIN:VEVENT
+UID:134e86693976965c1e76@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Altan
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/altan/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/altan/
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0d913c5a1a3586eeaf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270219T193000
+DTEND;TZID=America/New_York:20270219T223000
+SUMMARY:Amani Burnham
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/amani-burnham/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/amani-burnham/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c23550db430b0308217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T193000
+DTEND;TZID=America/New_York:20270220T223000
+SUMMARY:Vapors Of Morphine
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/vapors-of-morphine/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/vapors-of-morphine/
+END:VEVENT
+BEGIN:VEVENT
+UID:62ab66390581f1f07a2a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T220000
+SUMMARY:Local Artist Series: Foxglove
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/local-artist-series-foxglove/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://jimmysoncongress.com/event/local-artist-series-foxglove/
+END:VEVENT
+BEGIN:VEVENT
+UID:35b354c088d24f40043e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270224T193000
+DTEND;TZID=America/New_York:20270224T223000
+SUMMARY:CJ Chenier & the Red Hot Louisiana Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/cj-chenier/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/cj-chenier/
+END:VEVENT
+BEGIN:VEVENT
+UID:444640f21b76a8d80a23@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:LowDown Brass Band
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/lowdown-brass-band/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/lowdown-brass-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:d2c6f8748c39682c8217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-2/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:4718f8e367f54c329b4f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T223000
+DTEND;TZID=America/New_York:20270227T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://jimmysoncongress.com/event/talib-kweli/
+END:VEVENT
+BEGIN:VEVENT
+UID:c29dcb7f553b4585a2a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-3/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ee94b82c42c8ef3c8e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T223000
+DTEND;TZID=America/New_York:20270228T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-4/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:1b2f8263901ff996247e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270228T193000
+DTEND;TZID=America/New_York:20270228T223000
+SUMMARY:Michael Mayo
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/michael-mayo/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/michael-mayo/
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd5345207af6ec76db3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:North Mississippi Allstars
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/north-mississippi-allstars/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://jimmysoncongress.com/event/north-mississippi-allstars/
+END:VEVENT
+BEGIN:VEVENT
+UID:24f9f83fd3c62065cc28@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T193000
+DTEND;TZID=America/New_York:20270312T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/
+END:VEVENT
+BEGIN:VEVENT
+UID:f01aafe9566d1e5f7d60@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T193000
+DTEND;TZID=America/New_York:20270313T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues
+ -club/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:53fee8074368c6225f58@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270331T193000
+DTEND;TZID=America/New_York:20270331T223000
+SUMMARY:Alastair Greene
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/alastair-greene/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/alastair-greene/
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4bbe8a1738d8685507@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270402T193000
+DTEND;TZID=America/New_York:20270402T223000
+SUMMARY:The Record Company
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-record-company/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/the-record-company/
+END:VEVENT
+BEGIN:VEVENT
+UID:704b6541d12e82acd702@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270403T193000
+DTEND;TZID=America/New_York:20270403T223000
+SUMMARY:Sinkane
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/sinkane/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://jimmysoncongress.com/event/sinkane/
+END:VEVENT
+BEGIN:VEVENT
+UID:96c8c98b0b9757b179ba@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270404T193000
+DTEND;TZID=America/New_York:20270404T223000
+SUMMARY:Morgan James
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/morgan-james/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://jimmysoncongress.com/event/morgan-james/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c16b10f29854c9602f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270407T193000
+DTEND;TZID=America/New_York:20270407T223000
+SUMMARY:John Pizzarelli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/john-pizzarelli/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/john-pizzarelli/
+END:VEVENT
+BEGIN:VEVENT
+UID:86b275c025aa2a81b7b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270408T193000
+DTEND;TZID=America/New_York:20270408T223000
+SUMMARY:Tommy Castro and the Painkillers
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/tommy-castro-and-the-painkillers/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/tommy-castro-and-the-painkillers/
+END:VEVENT
+BEGIN:VEVENT
+UID:fe615740b3d26dac7265@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270509T193000
+DTEND;TZID=America/New_York:20270509T223000
+SUMMARY:KT Tunstall Live
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/kt-tunstall-live/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://jimmysoncongress.com/event/kt-tunstall-live/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c66a614c1e954f5affb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270516T193000
+DTEND;TZID=America/New_York:20270516T223000
+SUMMARY:Miko Marks
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/miko-marks/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/miko-marks/
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Shelby Means & High Horse on Route 1 Live
-X-WR-CALDESC:Upcoming Shelby Means & High Horse shows
+X-WR-CALNAME:SHELBY MEANS & HIGH HORSE on Route 1 Live
+X-WR-CALDESC:Upcoming SHELBY MEANS & HIGH HORSE shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:591579814feab7edc6e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e70204442b8727063acb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270515T200000
 DTEND;TZID=America/New_York:20270515T230000
-SUMMARY:Shelby Means & High Horse
+SUMMARY:SHELBY MEANS & HIGH HORSE (Co-billing)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.65-$39.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/shelby-means-high-horse-co-billing/\nMore show
- s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$35.65 to $39.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/shelby-means-high-horse-co-billing/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://spirecenter.org/event/shelby-means-high-horse-co-billing/
 END:VEVENT
 END:VCALENDAR

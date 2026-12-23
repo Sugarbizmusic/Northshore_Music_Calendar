@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:54c27418c94425d1011b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Playing Dead - Grateful Wednesday Residency
@@ -42,7 +42,7 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
 END:VEVENT
 BEGIN:VEVENT
 UID:695e0322a9b8d3f37ecc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Boxing Day w/ Hitch & Friends + Larsen
@@ -56,7 +56,7 @@ URL:https://www.soundcheck-studios.com/shows/hitch-holiday-hoe-down-26-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ff847c5f62c88c50c2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dobbs' Dead - feat. members of Goose\, Dogs In A Pile + more!
@@ -69,7 +69,7 @@ URL:https://www.soundcheck-studios.com/shows/dobbs-dead-28-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:c2ddc797b9f36dabd9ad@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Booty Vortex - New Year's Eve Celebration!!
@@ -82,7 +82,7 @@ URL:https://www.soundcheck-studios.com/shows/booty-vortex-31-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Little Lies - A Tribute to Fleetwood Mac
@@ -97,7 +97,7 @@ URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:41e63062ca998770df01@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Playing Dead - A Grateful Dead Tribute: 2027 Kickoff!
@@ -111,11 +111,11 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-dead-tri
  bute-2027-kick-off-02-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:2faaa9f77d7af62a8590@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4f098790804d5cab36bd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute
+SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tribute-fr
@@ -127,7 +127,7 @@ URL:https://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:4fcdaaf95c225b6ff9dd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:The PickPockets w/ The Dylan Wheaton Band
@@ -141,12 +141,12 @@ URL:https://www.soundcheck-studios.com/shows/the-pickpockets-w-the-dylan-wh
  eaton-band-08-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:eebee6e4c213fd381579@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9a1b815a4a2845e8f23d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Ky Farrar Presents Home Sweet Home ft. Late 9\, Major Moment\, Fath
- om Farewell\, Never Gonna Make It\, Scarecrow Hill
+SUMMARY:Ky Farrar Presents Home Sweet Home – ft. Late 9 + Major Moment + 
+ Fathom Farewell + Never Gonna Make It + Scarecrow Hill
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-home-ft-late-9
@@ -159,11 +159,11 @@ URL:https://www.soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-
  hill-09-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:e9296c481b9e14e8a420@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:76ad330f6f1fd306c81a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Michele Rockwell Band
+SUMMARY:Michele Rockwell Band - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/michele-rockwell-band-free-admission-1
@@ -175,7 +175,7 @@ URL:https://www.soundcheck-studios.com/shows/michele-rockwell-band-free-adm
 END:VEVENT
 BEGIN:VEVENT
 UID:46b0fb7cc8f0520758d1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rebels - The Tom Petty Tribute Band
@@ -190,7 +190,7 @@ URL:https://www.soundcheck-studios.com/shows/rebels-the-tom-petty-tribute-b
 END:VEVENT
 BEGIN:VEVENT
 UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AM Gold Yacht Rock
@@ -203,11 +203,11 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
 URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:181ad7bb22d5dcffe3b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:1569d0b0e34fa6c30d55@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Soul Box
+SUMMARY:Soul Box - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan\nMore s
@@ -218,7 +218,7 @@ URL:https://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:3dcb80762ea95b539e0a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Neighbor - Dux & Rob's Final Show
@@ -231,7 +231,7 @@ URL:https://www.soundcheck-studios.com/shows/neighbor-22-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:5033dbc681741b089851@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Nashville Express: A Tribute to Modern Country Music
@@ -245,11 +245,12 @@ URL:https://www.soundcheck-studios.com/shows/nashville-express-a-tribute-to
  -modern-country-music-23-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:16e2cd9dcb9d59ced8c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cd6d02768f39a6a3dc74@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Badfish - A Tribute to Sublime w/ Kash'd Out
+SUMMARY:Badfish - A Tribute to Sublime / Watch Your Mouth 2027 Tour w/ Spec
+ ial Guest: Kash'd Out
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-watch-your-mout
@@ -261,7 +262,7 @@ URL:https://www.soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-w
 END:VEVENT
 BEGIN:VEVENT
 UID:33995f63afbdb24050b3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Back to the Start: A Tribute to Coldplay
@@ -276,7 +277,7 @@ URL:https://www.soundcheck-studios.com/shows/back-to-the-start-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:289adb0739f5729887f5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
@@ -291,7 +292,7 @@ URL:https://www.soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:75614aecca8f72a7499b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Grateful Dub w/ Special Guests Roots of Creation
@@ -304,7 +305,7 @@ URL:https://www.soundcheck-studios.com/shows/grateful-dub-05-feb
 END:VEVENT
 BEGIN:VEVENT
 UID:a650099394144ca0d4c6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Honeycomb & Jason Leech
@@ -318,11 +319,11 @@ URL:https://www.soundcheck-studios.com/shows/honeycomb-jason-leech-w-suppor
  t-tba-06-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:eff0d751609508b4a050@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6053789c4a1d5e800ef8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:The Dave Matthews Tribute Band - Burnin' One Tour
+SUMMARY:The Dave Matthews Tribute Band - Burnin’ One Tour
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/the-dave-matthews-tribute-band-burnin-one-to
@@ -334,7 +335,7 @@ URL:https://www.soundcheck-studios.com/shows/the-dave-matthews-tribute-band
 END:VEVENT
 BEGIN:VEVENT
 UID:adb5a2b68315e84a586f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:World on Fire: A Tribute To Stick Figure
@@ -349,7 +350,7 @@ URL:https://www.soundcheck-studios.com/shows/world-on-fire-a-stick-figure-t
 END:VEVENT
 BEGIN:VEVENT
 UID:6ef2461525fada746ea3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:King Jeremy: A Pearl Jam Anthology w/ Say Hello 2 Heaven
@@ -364,7 +365,7 @@ URL:https://www.soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthol
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2b5c6ba1e123f7d207@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:A Band of Brothers: An Allstar Tribute to the Allman Brothers
@@ -379,7 +380,7 @@ URL:https://www.soundcheck-studios.com/shows/band-of-brothers-an-allstar-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1ed98b5b9afec6cdd5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Prince/Bowie: The Music of Prince & David Bowie
@@ -394,7 +395,7 @@ URL:https://www.soundcheck-studios.com/shows/prince-bowie-the-music-of-prin
 END:VEVENT
 BEGIN:VEVENT
 UID:963afb9f104fad8fb537@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gyasi
@@ -407,7 +408,7 @@ URL:https://www.soundcheck-studios.com/shows/gyasi-21-mar
 END:VEVENT
 BEGIN:VEVENT
 UID:fad1c55e49750a9f2af6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Joey Harkum
@@ -419,11 +420,11 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
 URL:https://www.soundcheck-studios.com/shows/joey-harkum-26-mar
 END:VEVENT
 BEGIN:VEVENT
-UID:54da5555c67bad936572@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b1a355a9f63008663c76@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Tool Tribute: Opiate w/ Alice
+SUMMARY:Opiate (Tool tribute) w/ Alice
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03-apr\nMore sho
@@ -435,7 +436,7 @@ URL:https://www.soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03
 END:VEVENT
 BEGIN:VEVENT
 UID:d114cb2b80ce2f74fc37@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Nightrain: The Guns & Roses Tribute Experience w/ All Sinners
@@ -450,7 +451,7 @@ URL:https://www.soundcheck-studios.com/shows/nightrain-the-guns-roses-tribu
 END:VEVENT
 BEGIN:VEVENT
 UID:80118c60abf969aee3e5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:The Last Revel - Celebrating 10 Years of Hazard & Fate w/ The Last 
@@ -466,7 +467,7 @@ URL:https://www.soundcheck-studios.com/shows/the-last-revel-celebrating-10-
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7a0ef9ad01046d427f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:The Furious Bongos: A Tribute to Frank Zappa
@@ -478,5 +479,18 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  with the venue before you go.
 URL:https://www.soundcheck-studios.com/shows/the-furious-bongos-a-tribute-t
  o-frank-zappa-20-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:a1eb9c6bc5b7e29cb10a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Kyle Smith
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/kyle-smith-30-apr\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/kyle-smith-30-apr
 END:VEVENT
 END:VCALENDAR

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5e78d22d5ff9fd2bba64@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T193000
 DTEND;TZID=America/New_York:20270306T223000
 SUMMARY:Kate Yeager
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15–$18\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //www.lilypadinman.com/home/2027/3/6/kate-yeager\nMore shows: https://rout
- e1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/3/6/kate-yeager\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
 END:VEVENT
 END:VCALENDAR

@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aee2217fda2ed193803e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T193000
 DTEND;TZID=America/New_York:20270305T223000
 SUMMARY:Cory Branan
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/cory-branan-9aher4\nMore shows: ht
- tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/cory-branan-9aher4\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/cory-branan-9aher4
 END:VEVENT
 END:VCALENDAR

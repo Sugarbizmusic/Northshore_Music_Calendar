@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:02f533da6872a053480c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T200000
 DTEND;TZID=America/New_York:20270128T230000
 SUMMARY:Ten Feet Tall
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a
 END:VEVENT
 END:VCALENDAR

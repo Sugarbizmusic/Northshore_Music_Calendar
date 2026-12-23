@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d5c47d3158f815042759@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Rob Bellamy & The Rebel Hearts w/ Old Tom
@@ -42,7 +42,7 @@ URL:https://www.pressroomnh.com/event/rob-bellamy-the-rebel-hearts-w-old-to
 END:VEVENT
 BEGIN:VEVENT
 UID:dbbee7599d6fc5125b1f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:73 Duster w/ The Jarred Garneau Group
@@ -55,8 +55,36 @@ DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
 URL:https://www.pressroomnh.com/event/73-duster-w-the-jarred-garneau-group
 END:VEVENT
 BEGIN:VEVENT
+UID:13df25f7224d1edce5d5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Celtic Session (downstairs)
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Free\nVenue: The Press Room\, Portsmouth\, NH\nDetails: https:/
+ /www.pressroomnh.com/event/celtic-session-b9d6b\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-press-room/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.pressroomnh.com/event/celtic-session-b9d6b
+END:VEVENT
+BEGIN:VEVENT
+UID:dd442dbe87ed85fc2dd5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Honky Tonk Mondays w/ Seldom Playrights
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
+ ressroomnh.com/event/honky-tonk-mondays-w-seldom-playrights-1\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-press-room/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.pressroomnh.com/event/honky-tonk-mondays-w-seldom-playright
+ s-1
+END:VEVENT
+BEGIN:VEVENT
 UID:70463b7243a2b05be5ee@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Harrison Goodell – Feed My Fire EP Release Show
@@ -71,7 +99,7 @@ URL:https://www.pressroomnh.com/event/harrison-goodell-feed-my-fire-ep-rele
 END:VEVENT
 BEGIN:VEVENT
 UID:672b25365772ec97f1a5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:HIGHWAY 95 REVISITED: A Tribute To Bob Dylan feat. The Stray Horses
@@ -86,8 +114,24 @@ URL:https://www.pressroomnh.com/event/highway-95-revisited-a-tribute-to-bob
  -dylan-feat-the-stray-horses-laura-fox
 END:VEVENT
 BEGIN:VEVENT
+UID:7caf4cd653cd2dcfc013@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Granite State Blues Society Challenge Winners Bees Deluxe & One Dim
+ e Band
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
+ ressroomnh.com/event/granite-state-blues-society-challenge-winners-the-blu
+ es-express-bees-deluxe-xaz2y\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/the-press-room/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.pressroomnh.com/event/granite-state-blues-society-challenge
+ -winners-the-blues-express-bees-deluxe-xaz2y
+END:VEVENT
+BEGIN:VEVENT
 UID:18e3b5047566dbb6b16e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Amelia Day w/ Sarah Gross
@@ -100,7 +144,7 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:63ab548216a34432055f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:The Wolff Sisters
@@ -113,7 +157,7 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:07c14fb8c29510da5aae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Ryley Walker
@@ -126,7 +170,7 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f87cdfe4d9d32bb1894e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Bonnie Prince Billy w/ Tim Eriksen & Peter Irvine

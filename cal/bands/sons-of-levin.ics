@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:712405e7e905f4862bb6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T203000
 SUMMARY:Sons of Levin
@@ -40,11 +40,11 @@ URL:https://www.sanctuarymaynard.com/shows/sons-of-levin-january-05-2027-75
  8187
 END:VEVENT
 BEGIN:VEVENT
-UID:3822d900c6e5e2f2ad03@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:41c610c100c7d8fb8959@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T173000
 DTEND;TZID=America/New_York:20270202T203000
-SUMMARY:Sons of Levin - BARSIDE
+SUMMARY:Sons of Levin (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/sons-of-levin-barside-february-02-2027-758195\nMor

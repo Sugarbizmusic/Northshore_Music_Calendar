@@ -27,35 +27,33 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2d8bbf197a78040bea59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T193000
 DTEND;TZID=America/New_York:20261226T223000
 SUMMARY:Dar Williams
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$57 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/dar-williams-opkuld\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+DESCRIPTION:$57\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/dar-williams-opkuld\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/dar-williams-opkuld
 END:VEVENT
 BEGIN:VEVENT
 UID:fc609718d0245be70bc6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T193000
 DTEND;TZID=America/New_York:20261227T223000
 SUMMARY:Dar Williams
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$57 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/dar-williams-rrjnvg\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+DESCRIPTION:$57\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/dar-williams-rrjnvg\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/dar-williams-rrjnvg
 END:VEVENT
 BEGIN:VEVENT
 UID:eb177edbe4e475878f80@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Dar Williams
@@ -70,7 +68,7 @@ URL:https://www.songkick.com/concerts/43549434-dar-williams-at-one-longfell
 END:VEVENT
 BEGIN:VEVENT
 UID:f004d374a79c872da121@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Dar Williams

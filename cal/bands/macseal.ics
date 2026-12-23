@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e2a703b84f075dd0b72d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:17f05e6dbfc73f40ebe6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270513T190000
 DTEND;TZID=America/New_York:20270513T220000
-SUMMARY:Macseal
+SUMMARY:Macseal w/ Kerosene Heights\, Flycatcher\, Park National
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1733007\nMore shows: https://route1live.su

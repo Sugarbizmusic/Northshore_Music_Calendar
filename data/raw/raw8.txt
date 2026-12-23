@@ -7,10 +7,60 @@
 2026-12-22|7:00 PM|Stella Cole||https://jimmysoncongress.com/event/stella-cole/
 2026-12-22|9:30 PM|Stella Cole (late show)||https://jimmysoncongress.com/event/stella-cole-2/
 2026-12-23|7:30 PM|Warren Wolf's Christmas Vibes||https://jimmysoncongress.com/event/warren-wolfs-christmas-vibes/
-2026-12-27|10:00 AM|Jazz Brunch: Bryan Killough Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/
+2026-12-27|10:00 AM|Jimmy’s Jazz Brunch: Bryan Killough Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/
 2026-12-28|7:00 PM|Local Artist Series: Wake Up Mama||https://jimmysoncongress.com/event/local-artist-series-wake-up-mama/
-2026-12-31|7:00 PM|NYE Party with BT ALC Big Band||https://jimmysoncongress.com/event/jimmys-nye-2026/
-2027-01-03|10:00 AM|Jazz Brunch: Lenny Bradford Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-trio/
+2026-12-31|7:00 PM|Jimmy’s NYE Party 2026 with BT ALC BIG BAND||https://jimmysoncongress.com/event/jimmys-nye-2026/
+2027-01-03|10:00 AM|Jimmy’s Jazz Brunch: Lenny Bradford Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-lenny-bradford-trio/
 2027-01-04|7:00 PM|Local Artist Series: Crab Shack Band||https://jimmysoncongress.com/event/local-artist-series-crab-shack-band/
 2027-01-09|7:30 PM|A Band of Brothers||https://jimmysoncongress.com/event/a-band-of-brothers/
-2027-01-10|10:00 AM|Jazz Brunch: Paul Heckel Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-2/
+2027-01-10|10:00 AM|Jimmy’s Jazz Brunch: Paul Heckel Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-paul-heckel-trio-2/
+2027-01-11|7:00 PM|Local Artist Series: Trouble with 88||https://jimmysoncongress.com/event/local-artist-series-trouble-with-88/
+2027-01-13|7:30 PM|The Nth Power||https://jimmysoncongress.com/event/the-nth-power/
+2027-01-14|7:30 PM|The Dirty Dozen Brass Band||https://jimmysoncongress.com/event/the-dirty-dozen-brass-band/
+2027-01-15|7:30 PM|Adam Neely x Lau Noah||https://jimmysoncongress.com/event/adam-neely-x-lau-noah/
+2027-01-17|10:00 AM|Jimmy’s Jazz Brunch: Mark Shilansky Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-mark-shilansky-trio/
+2027-01-17|7:30 PM|April Varner||https://jimmysoncongress.com/event/april-varner/
+2027-01-18|7:00 PM|Local Artist Series: Emily’s Garage Band||https://jimmysoncongress.com/event/local-artist-series-emilys-garage-band/
+2027-01-22|7:30 PM|The Smithereens with special guest vocalist Wesley Stace||https://jimmysoncongress.com/event/the-smithereens/
+2027-01-23|7:30 PM|POP DIVAS and the Women Who Shaped Them||https://jimmysoncongress.com/event/the-pop-diva/
+2027-01-24|10:00 AM|Jimmy’s Jazz Brunch: Chris Hersch Trio||https://jimmysoncongress.com/event/jimmys-jazz-brunch-chris-hersch-trio/
+2027-01-25|7:00 PM|Local Artist Series: The Tonymack Band||https://jimmysoncongress.com/event/local-artist-series-the-tonymack-band-2/
+2027-01-28|7:30 PM|Dee Dee Bridgewater & Bill Charlap||https://jimmysoncongress.com/event/dee-dee-bridgewater-bill-charlap/
+2027-01-29|7:30 PM|Hamilton De Holanda||https://jimmysoncongress.com/event/hamilton-de-holanda/
+2027-01-30|7:30 PM|Telula||https://jimmysoncongress.com/event/telula/
+2027-01-31|10:00 AM|Jimmy’s Jazz Brunch: Initials JR||https://jimmysoncongress.com/event/jimmys-jazz-brunch-initials-jr/
+2027-01-31|7:30 PM|Back To The Start: A Tribute to Coldplay||https://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldplay/
+2027-02-01|7:00 PM|Local Artist Series: Superfrog||https://jimmysoncongress.com/event/local-artist-series-superfrog/
+2027-02-03|7:30 PM|Don Was and the Pan-Detroit Ensemble||https://jimmysoncongress.com/event/don-was-and-the-pan-detroit-ensemble/
+2027-02-05|7:30 PM|Melissa Aldana||https://jimmysoncongress.com/event/melissa-aldana/
+2027-02-07|7:30 PM|Lisa Fischer||https://jimmysoncongress.com/event/lisa-fischer/
+2027-02-08|7:00 PM|Local Artist Series: Jumbo Circus Peanuts (Lundi Gras)||https://jimmysoncongress.com/event/local-artist-series-jumbo-circus-peanuts-lundi-gras/
+2027-02-10|7:30 PM|Gabe Dixon||https://jimmysoncongress.com/event/gabe-dixon/
+2027-02-11|7:30 PM|Chris Bergson with Bernard Purdie & Dave Keyes||https://jimmysoncongress.com/event/chris-bergson-with-bernard-purdie-dave-keyes/
+2027-02-12|7:30 PM|Battle of the B3s||https://jimmysoncongress.com/event/battle-of-the-b3s/
+2027-02-13|7:30 PM|Julius Rodriguez||https://jimmysoncongress.com/event/julius-rodriguez/
+2027-02-14|7:30 PM|Elizabeth Bougerol||https://jimmysoncongress.com/event/elizabeth-bougerol/
+2027-02-15|7:00 PM|Local Artist Series: Sharon Jones||https://jimmysoncongress.com/event/local-artist-series-sharon-jones/
+2027-02-17|7:30 PM|Edmar Castaneda||https://jimmysoncongress.com/event/edmar-castaneda/
+2027-02-18|7:30 PM|Altan||https://jimmysoncongress.com/event/altan/
+2027-02-19|7:30 PM|Amani Burnham||https://jimmysoncongress.com/event/amani-burnham/
+2027-02-20|7:30 PM|Vapors Of Morphine||https://jimmysoncongress.com/event/vapors-of-morphine/
+2027-02-22|7:00 PM|Local Artist Series: Foxglove||https://jimmysoncongress.com/event/local-artist-series-foxglove/
+2027-02-24|7:30 PM|CJ Chenier & the Red Hot Louisiana Band||https://jimmysoncongress.com/event/cj-chenier/
+2027-02-25|7:30 PM|LowDown Brass Band||https://jimmysoncongress.com/event/lowdown-brass-band/
+2027-02-26|10:30 PM|Talib Kweli||https://jimmysoncongress.com/event/talib-kweli/
+2027-02-26|7:30 PM|Talib Kweli||https://jimmysoncongress.com/event/talib-kweli-2/
+2027-02-27|10:30 PM|Talib Kweli||https://jimmysoncongress.com/event/talib-kweli-4/
+2027-02-27|7:30 PM|Talib Kweli||https://jimmysoncongress.com/event/talib-kweli-3/
+2027-02-28|7:30 PM|Michael Mayo||https://jimmysoncongress.com/event/michael-mayo/
+2027-03-10|7:30 PM|North Mississippi Allstars||https://jimmysoncongress.com/event/north-mississippi-allstars/
+2027-03-12|7:30 PM|Christian McBride and Ursa Major||https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/
+2027-03-13|7:30 PM|Christian McBride and Ursa Major||https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/
+2027-03-31|7:30 PM|Alastair Greene||https://jimmysoncongress.com/event/alastair-greene/
+2027-04-02|7:30 PM|The Record Company||https://jimmysoncongress.com/event/the-record-company/
+2027-04-03|7:30 PM|Sinkane||https://jimmysoncongress.com/event/sinkane/
+2027-04-04|7:30 PM|Morgan James||https://jimmysoncongress.com/event/morgan-james/
+2027-04-07|7:30 PM|John Pizzarelli||https://jimmysoncongress.com/event/john-pizzarelli/
+2027-04-08|7:30 PM|Tommy Castro and the Painkillers||https://jimmysoncongress.com/event/tommy-castro-and-the-painkillers/
+2027-05-09|7:30 PM|KT Tunstall Live||https://jimmysoncongress.com/event/kt-tunstall-live/
+2027-05-16|7:30 PM|Miko Marks||https://jimmysoncongress.com/event/miko-marks/

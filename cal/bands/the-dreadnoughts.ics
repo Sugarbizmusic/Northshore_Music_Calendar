@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c95f5a54f2fed543692d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:The Dreadnoughts\, Consuelo's Revenge
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-cuts-medford-
- tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
- /\nListed on Route 1 Live. Times and prices can change\, so check with the
-  venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-cuts-medford-ticket
+ s\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://dice.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-
  cuts-medford-tickets
 END:VEVENT

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Joseph Armanetti & Kenny Selcer on Route 1 Live
+X-WR-CALDESC:Upcoming Joseph Armanetti & Kenny Selcer shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3e0d92d1af9027b9899a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T173000
+SUMMARY:Joseph Armanetti & Kenny Selcer
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/joseph-armanetti-kenny-selcer-december-26-2026-820
+ 683\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.sanctuarymaynard.com/shows/joseph-armanetti-kenny-selcer-de
+ cember-26-2026-820683
+END:VEVENT
+END:VCALENDAR

@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:694b26161093ab7a4b71@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:549e8a421e112238ca74@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T193000
 DTEND;TZID=America/New_York:20270319T223000
-SUMMARY:Augustana\, String Quartet
+SUMMARY:Augustana with String Quartet
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/augustana-4kdkaa\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$42\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/augustana-4kdkaa\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/augustana-4kdkaa
 END:VEVENT
 END:VCALENDAR

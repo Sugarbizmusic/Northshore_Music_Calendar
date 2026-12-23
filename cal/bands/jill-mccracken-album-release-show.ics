@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ba985d3d717b7f7fa9fd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:24a548d436cc22bfdcf4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
-SUMMARY:Jill McCracken Album Release Show
+SUMMARY:Jill McCracken Album Release Show w/ Zola Simone\, Ashy Finn
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1542177\nMore shows: https://route1live.su

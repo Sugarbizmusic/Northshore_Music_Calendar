@@ -27,58 +27,54 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9a38731c957991fc5bfc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T170000
 DTEND;TZID=America/New_York:20270306T200000
 SUMMARY:John Violinist
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/john-violinist-dh7h6f\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/john-violinist-dh7h6f\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/john-violinist-dh7h6f
 END:VEVENT
 BEGIN:VEVENT
 UID:a8424b5b916853245efe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T203000
 DTEND;TZID=America/New_York:20270306T233000
 SUMMARY:John Violinist
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/john-violinist-hv6dne\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/john-violinist-hv6dne\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/john-violinist-hv6dne
 END:VEVENT
 BEGIN:VEVENT
 UID:effe0c450bc089dae112@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T120000
 DTEND;TZID=America/New_York:20270307T150000
 SUMMARY:John Violinist
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/john-violinist-1q9c5x\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/john-violinist-1q9c5x\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/john-violinist-1q9c5x
 END:VEVENT
 BEGIN:VEVENT
 UID:245b136e63d0ac487bc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T160000
 DTEND;TZID=America/New_York:20270307T190000
 SUMMARY:John Violinist
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/john-violinist-ju9iq8\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/john-violinist-ju9iq8\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/john-violinist-ju9iq8
 END:VEVENT
 END:VCALENDAR

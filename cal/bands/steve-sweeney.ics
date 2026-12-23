@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:403817019aaedbd5ffe9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T200000
 DTEND;TZID=America/New_York:20270402T230000
 SUMMARY:Steve Sweeney
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$31.15-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/steve-sweeney/\nMore shows: https://route1live
- .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
+DESCRIPTION:$31.15 to $34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/steve-sweeney/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/steve-sweeney/
 END:VEVENT
 END:VCALENDAR

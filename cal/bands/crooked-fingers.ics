@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5853d24843925bbd2175@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270203T193000
 DTEND;TZID=America/New_York:20270203T223000
 SUMMARY:Crooked Fingers: Swet Deth\, Dignity and Shame Tour
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/crooked-fingers-swet-deth-dignity-
- and-shame-tour-n3t6uu\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/crooked-fingers-swet-deth-dignity-and-shame-t
+ our-n3t6uu\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/crooked-fingers-swet-deth-dignity-
  and-shame-tour-n3t6uu
 END:VEVENT

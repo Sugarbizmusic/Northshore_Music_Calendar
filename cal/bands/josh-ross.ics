@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aaf4fa1a89ed612e25c1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a098625e3aa89bb26dbe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T190000
 DTEND;TZID=America/New_York:20270402T220000
-SUMMARY:Josh Ross
+SUMMARY:Josh Ross\, Timmy McKeever
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MGkd6eDcF\nMore s
@@ -42,7 +42,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
 END:VEVENT
 BEGIN:VEVENT
 UID:40174a905bbf6bb71181@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Josh Ross

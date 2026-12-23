@@ -27,29 +27,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:03f3237de912244f2bff@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T200000
 DTEND;TZID=America/New_York:20261223T230000
 SUMMARY:The AUX\, Gia Greene\, Eggy Benedict\, Kevin King
 LOCATION:Faces Brewing\, Malden\, MA
-DESCRIPTION:$10 / all ages\nVenue: Faces Brewing\, Malden\, MA\nDetails: ht
- tps://www.facesbrewing.com/events/p/theaux\nMore shows: https://route1live
- .sugarbizmusic.com/venues/faces-brewing/\nListed on Route 1 Live. Times an
- d prices can change\, so check with the venue before you go.
+DESCRIPTION:$10\nVenue: Faces Brewing\, Malden\, MA\nDetails: https://www.f
+ acesbrewing.com/events/p/theaux\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/faces-brewing/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
 URL:https://www.facesbrewing.com/events/p/theaux
 END:VEVENT
 BEGIN:VEVENT
 UID:41e930ce18e6a2d1867d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
 SUMMARY:Lux Lives (featuring Demon Seeds\, Gossip Collar\, Thee Benevolent 
  Tarots)
 LOCATION:Faces Brewing\, Malden\, MA
-DESCRIPTION:$20 / all ages\nVenue: Faces Brewing\, Malden\, MA\nDetails: ht
- tps://www.facesbrewing.com/events/p/luxlives\nMore shows: https://route1li
- ve.sugarbizmusic.com/venues/faces-brewing/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: Faces Brewing\, Malden\, MA\nDetails: https://www.f
+ acesbrewing.com/events/p/luxlives\nMore shows: https://route1live.sugarbiz
+ music.com/venues/faces-brewing/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
 URL:https://www.facesbrewing.com/events/p/luxlives
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2faaa9f77d7af62a8590@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4f098790804d5cab36bd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute
+SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tribute-fr
@@ -42,7 +42,7 @@ URL:https://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:d6f51b2b179efa8fa696@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T203000
 SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish
@@ -57,7 +57,7 @@ URL:https://www.sanctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:017cad193e2086423936@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270216T173000
 DTEND;TZID=America/New_York:20270216T203000
 SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish

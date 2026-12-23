@@ -27,16 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:200de1da4a954b39aa7c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T220000
 SUMMARY:Hot Freaks
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
-URL:https://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664
+ ://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664?pl=mideastclu
+ b&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664?pl=mi
+ deastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

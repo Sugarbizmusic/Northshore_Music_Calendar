@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Little Lies - A Tribute to Fleetwood Mac
@@ -41,38 +41,38 @@ URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
  ibute-01-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:30511b0510938b8c1306@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f571cd8c027e1f95281a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
-SUMMARY:Little Lies (Tribute to Fleetwood Mac)
+SUMMARY:Little Lies (Fleetwood Mac tribute)
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $25 / Door $35\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3578585\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$25\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=35785
+ 85\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3578585
 END:VEVENT
 BEGIN:VEVENT
 UID:d00063f6f737261ba12b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T193000
 DTEND;TZID=America/New_York:20270205T223000
 SUMMARY:Little Lies: A Tribute to Fleetwood Mac
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
- -mac-ijf7vc\nMore shows: https://route1live.sugarbizmusic.com/venues/city-
- winery-boston/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood-mac-ijf7vc
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bost
+ on/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
  -mac-ijf7vc
 END:VEVENT
 BEGIN:VEVENT
 UID:31968dbde8768cd2c83b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Little Lies: A Tribute to Fleetwood Mac
@@ -87,16 +87,16 @@ URL:https://www.sanctuarymaynard.com/shows/little-lies-a-tribute-to-fleetwo
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd869c6790a8b72130b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:Little Lies - Fleetwood Mac Tribute
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore shows
- : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$39.25 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
 END:VEVENT
 END:VCALENDAR

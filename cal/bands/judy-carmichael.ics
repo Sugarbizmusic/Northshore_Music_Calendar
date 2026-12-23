@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:43ba276b48ed3577e74a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:Judy Carmichael
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$42–$59 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/judy-carmichael-scullers-jazz-cl
- ub-tickets/14418874\nMore shows: https://route1live.sugarbizmusic.com/venu
- es/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can chang
- e\, so check with the venue before you go.
+DESCRIPTION:$42\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tickets/144188
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/scullers-jazz-
+ club/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
 URL:https://www.ticketweb.com/event/judy-carmichael-scullers-jazz-club-tick
  ets/14418874
 END:VEVENT

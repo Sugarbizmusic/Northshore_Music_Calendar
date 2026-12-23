@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3ad0ab23febb997ec1e9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:TesseracT\, Entheos\, Sunborn
 LOCATION:Paradise Rock Club\, Allston\, MA
-DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
- tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdq-Q
- -Q\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-
- club/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdq-Q-Q\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eG
  kdq-Q-Q
 END:VEVENT

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:685568c3ecf758488959@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:The Temptations
@@ -37,5 +37,18 @@ DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
  oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
   Times and prices can change\, so check with the venue before you go.
 URL:https://songkick.com/concerts/43523426-temptations-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:3c104b9f5f61423b5386@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T170000
+DTEND;TZID=America/New_York:20270307T200000
+SUMMARY:The Temptations: Farewell Tour
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/thetemptationsfarewelltour/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/thetemptationsfarewelltour/
 END:VEVENT
 END:VCALENDAR

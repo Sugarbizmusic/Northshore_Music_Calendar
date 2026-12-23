@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d4d01f37d1091e3135b1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T200000
 DTEND;TZID=America/New_York:20270110T230000
 SUMMARY:JGB Tribute\, The Diamond Blues
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$21 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=822\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$21\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=822\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=822
 END:VEVENT
 END:VCALENDAR

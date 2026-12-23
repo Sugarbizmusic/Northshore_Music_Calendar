@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8ccffb2a3ed131ac23e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T150000
 DTEND;TZID=America/New_York:20270307T180000
 SUMMARY:Galvin Cello Quartet (Classical Serenades)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/classical-serenades-galvin-cello-quartet/\nMore s
- hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/classical-serenades-galvin-cello-quartet/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://spirecenter.org/event/classical-serenades-galvin-cello-quartet/
 END:VEVENT
 END:VCALENDAR

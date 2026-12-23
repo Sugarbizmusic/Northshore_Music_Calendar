@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:98b08f7aa78caa4f2188@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T220000
 SUMMARY:Nat & Alex Wolff: The Soon Tour
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/15071373\nMore
-  shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+ ://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/15071373?pl=mi
+ deastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/150713
- 73
+ 73?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

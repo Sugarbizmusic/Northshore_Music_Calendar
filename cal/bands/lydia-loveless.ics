@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a62793b1c132454bf7f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T190000
 DTEND;TZID=America/New_York:20270221T220000
 SUMMARY:Lydia Loveless
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tickets/150
- 91203\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
- east/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+ 91203?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tic
- kets/15091203
+ kets/15091203?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

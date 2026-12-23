@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4f613b63978d70d81be1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T193000
 DTEND;TZID=America/New_York:20270130T223000
 SUMMARY:Jesse Clegg & Msaki
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/jesse-clegg-msaki-ar42cd\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/jesse-clegg-msaki-ar42cd\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://tickets.citywinery.com/event/jesse-clegg-msaki-ar42cd
 END:VEVENT
 END:VCALENDAR

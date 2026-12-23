@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a1bd9ba6716b2fd7915d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Let It Shine: a NYE Celebration with Not Fade Away Band
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $40 / Door $50\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3593046\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$40\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=35930
+ 46\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3593046
 END:VEVENT

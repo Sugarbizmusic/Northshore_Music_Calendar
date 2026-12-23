@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5ff8e1c358ec2b612f42@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T200000
 DTEND;TZID=America/New_York:20270119T230000
 SUMMARY:KK Gordon
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$5 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: h
- ttps://tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$5\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:/
+ /tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30
 END:VEVENT
 END:VCALENDAR

@@ -27,93 +27,106 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:02ab7316304444cde9b4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261225T190000
 DTEND;TZID=America/New_York:20261225T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:8500262a39dff252b638@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:0087e482f0d2554bf647@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:b0a28d570f2ed3811aa9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:8287d30283244c8a8769@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:a2f133eb1cf5d7515f95@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:1022264fd71ddd2261db@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:Gabriel Maia Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /wallyscafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/
- venues/wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\
- , so check with the venue before you go.
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
+END:VEVENT
+BEGIN:VEVENT
+UID:7bdcc19c9375f6f1f671@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T220000
+SUMMARY:Gabriel Maia Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
 URL:https://wallyscafe.com/ritual/
 END:VEVENT
 END:VCALENDAR

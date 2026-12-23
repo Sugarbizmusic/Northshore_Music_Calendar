@@ -26,11 +26,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:16e2cd9dcb9d59ced8c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cd6d02768f39a6a3dc74@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Badfish - A Tribute to Sublime w/ Kash'd Out
+SUMMARY:Badfish - A Tribute to Sublime / Watch Your Mouth 2027 Tour w/ Spec
+ ial Guest: Kash'd Out
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-watch-your-mout

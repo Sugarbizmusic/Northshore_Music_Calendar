@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a899497cd5e5fadef93@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Sam Burton
@@ -40,7 +40,7 @@ URL:https://www.thewordbarn.com/events/1/19/2027/sam-burton
 END:VEVENT
 BEGIN:VEVENT
 UID:6772d997170d476ff9e8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Sam Burton
@@ -55,15 +55,15 @@ URL:https://songkick.com/concerts/43532983-sam-burton-at-one-longfellow-squ
 END:VEVENT
 BEGIN:VEVENT
 UID:bfb273b5fb54a4693dd1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Sam Burton
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Liv
- e. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$17\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/sam-burton-21st-jan-deep-cuts-medford-tickets\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets
 END:VEVENT
 END:VCALENDAR

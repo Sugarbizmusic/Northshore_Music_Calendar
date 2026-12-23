@@ -27,55 +27,70 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3ad0ab23febb997ec1e9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:TesseracT\, Entheos\, Sunborn
 LOCATION:Paradise Rock Club\, Allston\, MA
-DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
- tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdq-Q
- -Q\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-
- club/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdq-Q-Q\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eG
  kdq-Q-Q
 END:VEVENT
 BEGIN:VEVENT
+UID:f829457112ec66ec2af4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T110000
+DTEND;TZID=America/New_York:20270109T140000
+SUMMARY:The Rock and Roll Playhouse
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpeGkdInrHI\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpeG
+ kdInrHI
+END:VEVENT
+BEGIN:VEVENT
 UID:d4936927cd342b18ae5f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Puzzle\, 3L3D3P
 LOCATION:Paradise Rock Club\, Allston\, MA
-DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
- tps://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkTQbke
- K\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-c
- lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkTQbkeK\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
  TQbkeK
 END:VEVENT
 BEGIN:VEVENT
 UID:cdb3a29df566eca7613e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T190000
 DTEND;TZID=America/New_York:20270130T220000
 SUMMARY:Hans Williams\, Lyla George
 LOCATION:Paradise Rock Club\, Allston\, MA
-DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
- tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdGuw
- So\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-
- club/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdGuwSo\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eG
  kdGuwSo
 END:VEVENT
 BEGIN:VEVENT
-UID:cd900b019338c26a904d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b79fd9fd6d2bb22bc5db@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T220000
-SUMMARY:La Roux
+SUMMARY:La Roux\, Kyle Dion
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkDpMkq9\nMore sh
@@ -87,7 +102,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2c8d5bedf3f8557955@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T220000
 SUMMARY:Ibeyi
@@ -102,7 +117,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_GXU
 END:VEVENT
 BEGIN:VEVENT
 UID:82edaf210d8e23888aed@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T220000
 SUMMARY:Penelope Road\, Arts Fishing Club
@@ -117,7 +132,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk49G
 END:VEVENT
 BEGIN:VEVENT
 UID:1a7f6f4ab318a8bccb28@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T213000
 SUMMARY:James Marriott
@@ -131,8 +146,23 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfsG
  kd56j_u
 END:VEVENT
 BEGIN:VEVENT
+UID:55327800e8897d2880d8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T110000
+DTEND;TZID=America/New_York:20270220T140000
+SUMMARY:The Rock and Roll Playhouse
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpeGkdIlrHl\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpeG
+ kdIlrHl
+END:VEVENT
+BEGIN:VEVENT
 UID:a088467e30b55a16c0fd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270224T190000
 DTEND;TZID=America/New_York:20270224T220000
 SUMMARY:Yoke Lore
@@ -147,7 +177,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
 END:VEVENT
 BEGIN:VEVENT
 UID:05ed9ad496bc3a6a2327@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T190000
 DTEND;TZID=America/New_York:20270225T220000
 SUMMARY:Thao\, V.V. Lightbody
@@ -162,7 +192,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:16f7c36996243373d8e3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T190000
 DTEND;TZID=America/New_York:20270226T220000
 SUMMARY:Ruby Waters\, The Rose Hips
@@ -177,7 +207,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
 END:VEVENT
 BEGIN:VEVENT
 UID:aa25d2a659e9c6729f83@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T190000
 DTEND;TZID=America/New_York:20270227T220000
 SUMMARY:The Push Stars
@@ -192,7 +222,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae3773e7ae0ab5e9012@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T180000
 DTEND;TZID=America/New_York:20270228T210000
 SUMMARY:Northlane\, Aviana\, ALLT\, Reliqa
@@ -207,7 +237,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfYG
 END:VEVENT
 BEGIN:VEVENT
 UID:2582f359c43b09676e26@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270302T190000
 DTEND;TZID=America/New_York:20270302T220000
 SUMMARY:Pepper\, SensaMotion
@@ -221,8 +251,23 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
  Sdl9E6
 END:VEVENT
 BEGIN:VEVENT
+UID:764b02e225940637a887@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:Ladytron
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkp8GkeP3nJ6\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkp8G
+ keP3nJ6
+END:VEVENT
+BEGIN:VEVENT
 UID:9643ab619630f753f8ff@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T190000
 DTEND;TZID=America/New_York:20270306T220000
 SUMMARY:The Castellows\, Lance Roark
@@ -236,8 +281,23 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
  M3b_fE
 END:VEVENT
 BEGIN:VEVENT
+UID:be4919c72eccbcc50fcc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T190000
+DTEND;TZID=America/New_York:20270307T220000
+SUMMARY:Alaska Thunderfuck\, ALASKA
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkf-GkeUK-AZ\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkf-G
+ keUK-AZ
+END:VEVENT
+BEGIN:VEVENT
 UID:a14e5eb23da97da219ff@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270308T190000
 DTEND;TZID=America/New_York:20270308T220000
 SUMMARY:Gus Dapperton\, the booyah! kids
@@ -252,7 +312,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk44G
 END:VEVENT
 BEGIN:VEVENT
 UID:99e4176d5084cd54c212@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270309T183000
 DTEND;TZID=America/New_York:20270309T213000
 SUMMARY:Silversun Pickups\, Hannah Cole
@@ -266,11 +326,11 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
  S4SHMh
 END:VEVENT
 BEGIN:VEVENT
-UID:a0caa6d33db65d1fff6c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f731b7bdbcea80c90e73@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270311T173000
 DTEND;TZID=America/New_York:20270311T203000
-SUMMARY:The Funeral Portrait: A Hex On The Nation
+SUMMARY:The Funeral Portrait - A Hex On The Nation
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xGkdSA3R_\nMore s
@@ -282,7 +342,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xG
 END:VEVENT
 BEGIN:VEVENT
 UID:261c6d42acb53ac78179@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
 SUMMARY:Games We Play
@@ -297,7 +357,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:25609863688346f5a0ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T190000
 DTEND;TZID=America/New_York:20270313T220000
 SUMMARY:Winona Fighter\, Spaced
@@ -311,11 +371,11 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46G
  keM2Xgv
 END:VEVENT
 BEGIN:VEVENT
-UID:44373335c6876ee63ad8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:937117e21f372aa31ca2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T180000
 DTEND;TZID=America/New_York:20270314T210000
-SUMMARY:THROWN\, Guilt Trip\, fromjoy
+SUMMARY:THROWN\, Guilt Trip\, Psycho-Frame\, fromjoy
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkDxUk68\nMore sh
@@ -327,7 +387,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
 END:VEVENT
 BEGIN:VEVENT
 UID:e108fb8183ca1dfb2173@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270315T190000
 DTEND;TZID=America/New_York:20270315T220000
 SUMMARY:Hurray for the Riff Raff\, Sen Morimoto
@@ -342,7 +402,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
 END:VEVENT
 BEGIN:VEVENT
 UID:13fc84c2b012f1b28a52@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270317T183000
 DTEND;TZID=America/New_York:20270317T213000
 SUMMARY:Jack Kays\, Willowake\, Dear Cincinnati
@@ -357,7 +417,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfzG
 END:VEVENT
 BEGIN:VEVENT
 UID:e62c51a995d3778e7b9c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T190000
 DTEND;TZID=America/New_York:20270318T220000
 SUMMARY:Valley\, Moody Joody
@@ -372,7 +432,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:c53645b55fa47f7b1c0b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T190000
 DTEND;TZID=America/New_York:20270319T220000
 SUMMARY:Wasia Project
@@ -387,7 +447,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:7f0b29dbafe7c5ae3d02@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T190000
 DTEND;TZID=America/New_York:20270320T220000
 SUMMARY:Spin Doctors
@@ -402,7 +462,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfIG
 END:VEVENT
 BEGIN:VEVENT
 UID:f324c6c129aa61222402@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270326T190000
 DTEND;TZID=America/New_York:20270326T220000
 SUMMARY:Red NOT Chili Peppers
@@ -417,7 +477,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46G
 END:VEVENT
 BEGIN:VEVENT
 UID:1c0a48b7b6221240fc62@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270331T190000
 DTEND;TZID=America/New_York:20270331T220000
 SUMMARY:Molly Santana
@@ -432,7 +492,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
 END:VEVENT
 BEGIN:VEVENT
 UID:7b27c799161c385ef2dc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270401T190000
 DTEND;TZID=America/New_York:20270401T220000
 SUMMARY:Sasha Keable\, EJ Ross
@@ -446,11 +506,11 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pGk
  MCN8zS
 END:VEVENT
 BEGIN:VEVENT
-UID:aaf4fa1a89ed612e25c1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a098625e3aa89bb26dbe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T190000
 DTEND;TZID=America/New_York:20270402T220000
-SUMMARY:Josh Ross
+SUMMARY:Josh Ross\, Timmy McKeever
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MGkd6eDcF\nMore s
@@ -462,7 +522,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
 END:VEVENT
 BEGIN:VEVENT
 UID:f8effc1e0f7cc786913d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270404T190000
 DTEND;TZID=America/New_York:20270404T220000
 SUMMARY:The White Buffalo
@@ -476,8 +536,23 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4JG
  kd1ldK9
 END:VEVENT
 BEGIN:VEVENT
+UID:dedd648b3154a8b8180c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270405T190000
+DTEND;TZID=America/New_York:20270405T220000
+SUMMARY:Spencer Sutherland
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_bGkle-gr4\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
+ le-gr4
+END:VEVENT
+BEGIN:VEVENT
 UID:5aba269ea56d55d94715@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270407T200000
 DTEND;TZID=America/New_York:20270407T230000
 SUMMARY:VNV Nation
@@ -492,7 +567,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177ZbVGk
 END:VEVENT
 BEGIN:VEVENT
 UID:37f88b9dce91525eb283@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T190000
 DTEND;TZID=America/New_York:20270409T220000
 SUMMARY:Elder\, Blackwater Holylight
@@ -506,8 +581,23 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_1NZ
  CkEG
 END:VEVENT
 BEGIN:VEVENT
+UID:3afa706f341b407489b8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:Absolutely\, NOAH NOAH
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdGkdFI8wr\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
+ kdFI8wr
+END:VEVENT
+BEGIN:VEVENT
 UID:38a2dc1cc9dcfdb6d911@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270420T190000
 DTEND;TZID=America/New_York:20270420T220000
 SUMMARY:Racing Mount Pleasant\, Dutch Interior
@@ -522,7 +612,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pGk
 END:VEVENT
 BEGIN:VEVENT
 UID:f534db6d809bb8bc3c96@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270423T190000
 DTEND;TZID=America/New_York:20270423T220000
 SUMMARY:Chasing Abbey
@@ -536,11 +626,11 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
  lSY5Et
 END:VEVENT
 BEGIN:VEVENT
-UID:10660e84597e74e622e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b75b06191b1685ae1641@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270426T190000
 DTEND;TZID=America/New_York:20270426T220000
-SUMMARY:Palaye Royale
+SUMMARY:Palaye Royale\, Beauty School Dropout
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_KGkMkUx6g\nMore sh
@@ -552,7 +642,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_KGk
 END:VEVENT
 BEGIN:VEVENT
 UID:980356459b53cc9ee85f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270427T183000
 DTEND;TZID=America/New_York:20270427T213000
 SUMMARY:The Chats\, Chain Whip\, Gymshorts
@@ -567,7 +657,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
 END:VEVENT
 BEGIN:VEVENT
 UID:30c6db26a99f4c88d331@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270501T190000
 DTEND;TZID=America/New_York:20270501T220000
 SUMMARY:Beach Weather\, Kevian Kraemer\, Appleby
@@ -582,7 +672,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1k7Z_9J6
 END:VEVENT
 BEGIN:VEVENT
 UID:ddccea0e761b78eac2a3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270502T190000
 DTEND;TZID=America/New_York:20270502T220000
 SUMMARY:Hazlett\, Anna Hamilton
@@ -597,7 +687,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_GRN
 END:VEVENT
 BEGIN:VEVENT
 UID:c7d5926f0d89c2941c65@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270504T183000
 DTEND;TZID=America/New_York:20270504T213000
 SUMMARY:SiM\, aurorawave\, Zero 9:36
@@ -612,7 +702,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_51g
 END:VEVENT
 BEGIN:VEVENT
 UID:1266a3b0910ffa8a1a7e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270505T190000
 DTEND;TZID=America/New_York:20270505T220000
 SUMMARY:Hippie Sabotage
@@ -627,7 +717,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1k7Z_bfx
 END:VEVENT
 BEGIN:VEVENT
 UID:e58b57de539a46c8b255@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270506T190000
 DTEND;TZID=America/New_York:20270506T220000
 SUMMARY:The Green\, Johnny Suite
@@ -642,7 +732,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
 END:VEVENT
 BEGIN:VEVENT
 UID:3235909bee8cdaa267a6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270508T190000
 DTEND;TZID=America/New_York:20270508T220000
 SUMMARY:Yo La Tengo
@@ -657,7 +747,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFG
 END:VEVENT
 BEGIN:VEVENT
 UID:e066f42f8829aff82ec7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270509T190000
 DTEND;TZID=America/New_York:20270509T220000
 SUMMARY:Yo La Tengo
@@ -672,7 +762,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFG
 END:VEVENT
 BEGIN:VEVENT
 UID:7f1136c5ca1dbd7aaee3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270511T180000
 DTEND;TZID=America/New_York:20270511T210000
 SUMMARY:Snot\, Nonpoint\, Lions at the Gate\, Magdalene Rose
@@ -686,8 +776,38 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
  kdx7TZF
 END:VEVENT
 BEGIN:VEVENT
+UID:94efeb0811e84598e090@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270512T190000
+DTEND;TZID=America/New_York:20270512T220000
+SUMMARY:All Them Witches
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_bGklFlptX\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
+ lFlptX
+END:VEVENT
+BEGIN:VEVENT
+UID:89a08629afcdcc328701@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270522T183000
+DTEND;TZID=America/New_York:20270522T213000
+SUMMARY:TX2\, Chri$tian Gate$\, Pinknoise
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_bGkRub6T1\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
+ Rub6T1
+END:VEVENT
+BEGIN:VEVENT
 UID:273e3cb41844f8957b5b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270525T190000
 DTEND;TZID=America/New_York:20270525T220000
 SUMMARY:Chuwi
@@ -702,7 +822,7 @@ URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv168vP-38
 END:VEVENT
 BEGIN:VEVENT
 UID:e38477f83f95e51052a7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270602T190000
 DTEND;TZID=America/New_York:20270602T220000
 SUMMARY:Xana

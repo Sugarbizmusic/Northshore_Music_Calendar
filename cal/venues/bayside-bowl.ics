@@ -26,21 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c95ab0c35a6e2772a75a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Proleter
-LOCATION:Bayside Bowl\, Portland\, ME
-DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://songkick.
- com/concerts/43439800-proleter-at-bayside-bowl\nMore shows: https://route1
- live.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43439800-proleter-at-bayside-bowl
-END:VEVENT
-BEGIN:VEVENT
 UID:f1a0d28730b9c5115b70@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Kalen and C-Dot 416
@@ -52,8 +39,21 @@ DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://songkick.
 URL:https://songkick.com/concerts/43534910-kalen-at-bayside-bowl
 END:VEVENT
 BEGIN:VEVENT
+UID:c95ab0c35a6e2772a75a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Proleter
+LOCATION:Bayside Bowl\, Portland\, ME
+DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://songkick.
+ com/concerts/43439800-proleter-at-bayside-bowl\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43439800-proleter-at-bayside-bowl
+END:VEVENT
+BEGIN:VEVENT
 UID:22b5507a21a58515d8ba@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Vapors of Morphine

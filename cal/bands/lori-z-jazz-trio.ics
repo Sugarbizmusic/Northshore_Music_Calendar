@@ -26,11 +26,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1cf8a9248f65ee282165@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c090f0b70e6893bfee42@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T203000
-SUMMARY:Lori Z Jazz Trio
+SUMMARY:Lori Z Jazz Trio: Featuring Lori Zuroff on vocals\, Molly Flannery 
+ on piano\, and Bill McCormack on bass
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/lori-z-jazz-trio-featuring-lori-zuroff-on-vocals-m

@@ -27,29 +27,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c8e8a15cddfe7b5cd926@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T200000
 DTEND;TZID=America/New_York:20270221T230000
 SUMMARY:Nicole Burke
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8
 END:VEVENT
 BEGIN:VEVENT
-UID:b7919120b06fc3f6166f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:974775d49b5b68516c30@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T200000
 DTEND;TZID=America/New_York:20270312T230000
-SUMMARY:Nicole Burke\, The Responsorial Psalms\, Ren McLean
+SUMMARY:Nicole Burke\, The Responsorial Psalms and Ren McLean
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 END:VCALENDAR

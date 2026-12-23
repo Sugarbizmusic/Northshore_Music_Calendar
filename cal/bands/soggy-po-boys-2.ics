@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f782e17179015c5ea90c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T200000
 DTEND;TZID=America/New_York:20270212T230000
 SUMMARY:Soggy Po' Boys
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$30.25-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/soggy-po-boys/\nMore shows: https://route1live
- .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
+DESCRIPTION:$30.25 to $34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/soggy-po-boys/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/soggy-po-boys/
 END:VEVENT
 END:VCALENDAR

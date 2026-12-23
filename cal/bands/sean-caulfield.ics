@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9e26eae997b9cb798d8c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Sean Caulfield
 LOCATION:The Bebop\, Boston\, MA
-DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
- thebebopboston.com/new-events/2027/1/2/sean-caulfield\nMore shows: https:/
- /route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
+DESCRIPTION:Venue: The Bebop\, Boston\, MA\nDetails: https://www.thebebopbo
+ ston.com/new-events/2027/1/2/sean-caulfield\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
 URL:https://www.thebebopboston.com/new-events/2027/1/2/sean-caulfield
 END:VEVENT
 END:VCALENDAR

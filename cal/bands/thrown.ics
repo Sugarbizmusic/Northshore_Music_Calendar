@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:44373335c6876ee63ad8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:937117e21f372aa31ca2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T180000
 DTEND;TZID=America/New_York:20270314T210000
-SUMMARY:THROWN\, Guilt Trip\, fromjoy
+SUMMARY:THROWN\, Guilt Trip\, Psycho-Frame\, fromjoy
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkDxUk68\nMore sh

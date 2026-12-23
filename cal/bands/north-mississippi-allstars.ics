@@ -26,8 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:9cd5345207af6ec76db3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:North Mississippi Allstars
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/north-mississippi-allstars/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://jimmysoncongress.com/event/north-mississippi-allstars/
+END:VEVENT
+BEGIN:VEVENT
 UID:6e3df17c02dc4ada6b9f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:North Mississippi Allstars

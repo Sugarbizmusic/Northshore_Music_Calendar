@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6418b6645b310cd11174@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Herland Brothers - Yacht Rock
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
- ails: https://thecutlive.com/pages/events/herland-brothers-yacht-rock\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$27\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/herland-brothers-yacht-rock\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/herland-brothers-yacht-rock
 END:VEVENT
 END:VCALENDAR

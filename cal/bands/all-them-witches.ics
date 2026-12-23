@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:All Them Witches on Route 1 Live
+X-WR-CALDESC:Upcoming All Them Witches shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:94efeb0811e84598e090@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270512T190000
+DTEND;TZID=America/New_York:20270512T220000
+SUMMARY:All Them Witches
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_bGklFlptX\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
+ lFlptX
+END:VEVENT
+END:VCALENDAR

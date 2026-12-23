@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LIVE! On Stage on Route 1 Live
+X-WR-CALDESC:Upcoming LIVE! On Stage shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:88139769658bf4361385@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs-tic
+ kets/14431084?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431084?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:49539cb6aacf6e660a5f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs-tic
+ kets/14431094?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431094?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:579a7babead911a95db4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T200000
+DTEND;TZID=America/New_York:20270307T230000
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs-tic
+ kets/14431104?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431104?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:b06ddc05ad46196f5ccf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270308T200000
+DTEND;TZID=America/New_York:20270308T230000
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs-tic
+ kets/14431114?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431114?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f6f697f92d2752e221@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270309T200000
+DTEND;TZID=America/New_York:20270309T230000
+SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/live-on-stage-jonathan-richman-middle-east-upstairs-tic
+ kets/14431124?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431124?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SUNDAY SERENADES on Route 1 Live
+X-WR-CALDESC:Upcoming SUNDAY SERENADES shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9b0d9b2e263254c405d1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270124T150000
+DTEND;TZID=America/New_York:20270124T180000
+SUMMARY:SUNDAY SERENADES: The Corvettes Doo Wop Revue
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.10 to $43\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-re
+ vue/
+END:VEVENT
+BEGIN:VEVENT
+UID:014cb884660753619346@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T150000
+DTEND;TZID=America/New_York:20270131T180000
+SUMMARY:SUNDAY SERENADES: RHYTHM FUTURE QUARTET
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:3390fab0721bef2636b9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270321T150000
+DTEND;TZID=America/New_York:20270321T180000
+SUMMARY:SUNDAY SERENADES: CANDLELIGHT WITH LENNY WILLIAMS\, NIAV MAHER & FR
+ IENDS
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-willia
+ ms-niav-maher-friends/\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/spire-center/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-w
+ illiams-niav-maher-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:be29869d9493966e071c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270404T150000
+DTEND;TZID=America/New_York:20270404T180000
+SUMMARY:SUNDAY SERENADES: THE JACOB JOLLIFF BAND
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.10 to $43\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9eca2bc1eb85219d24@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270425T150000
+DTEND;TZID=America/New_York:20270425T180000
+SUMMARY:SUNDAY SERENADES: BILLY BUSS & THE FUNK AUTHORITY
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$40 to $44\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-authority/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-auth
+ ority/
+END:VEVENT
+END:VCALENDAR

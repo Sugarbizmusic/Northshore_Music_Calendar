@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99be4ca127a6c0feaa5d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T190000
 DTEND;TZID=America/New_York:20270205T220000
 SUMMARY:Beeef\, Jonny Tex\, Amory Sivertson
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts
  -medford-tickets
 END:VEVENT

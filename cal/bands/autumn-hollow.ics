@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:118cd9747eb656c2a321@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cf4ad711e949721d8a7f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T173000
 DTEND;TZID=America/New_York:20261226T203000
-SUMMARY:Autumn Hollow - Barside
+SUMMARY:Autumn Hollow (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/autumn-hollow-barside-december-26-2026-803305\nMor

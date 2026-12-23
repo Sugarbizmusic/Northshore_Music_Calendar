@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Disco Fatale on Route 1 Live
+X-WR-CALDESC:Upcoming Disco Fatale shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f68456c1edffffd0ab04@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270102T220000
+DTEND;TZID=America/New_York:20270103T010000
+SUMMARY:Disco Fatale
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/disco-fatale-middle-east-zuzu-tickets/15138483?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/disco-fatale-middle-east-zuzu-tickets/1
+ 5138483?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+END:VCALENDAR

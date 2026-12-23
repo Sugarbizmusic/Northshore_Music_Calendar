@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:64b0cf1b98150dcfe7a3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T193000
 DTEND;TZID=America/New_York:20270131T223000
 SUMMARY:Kindred The Family Soul
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/kindred-the-family-soul-zy7acz\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
+DESCRIPTION:$54\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/kindred-the-family-soul-zy7acz\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://tickets.citywinery.com/event/kindred-the-family-soul-zy7acz
 END:VEVENT
 END:VCALENDAR

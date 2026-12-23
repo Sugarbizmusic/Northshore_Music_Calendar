@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f7cd77824a7b0d1a4ae9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:74ff0e9e539141bd22a7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T220000
-SUMMARY:Hate Incarnate / Southgate / Trespass / SHAÐOWS
+SUMMARY:Hate Incarnate / Trespass / SHAÐOWS
 LOCATION:O'Brien's Pub\, Allston\, MA
 DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
  bboston.com/show/hate-incarnate-trespass-shadows/\nMore shows: https://rou

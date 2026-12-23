@@ -26,18 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ff95c0390bd61b6bd465@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:329ba4365c5e69f9bdd8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
-SUMMARY:Almost Creed with special guest King Jeremy
+SUMMARY:Almost Creed with King Jeremy
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$28.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/almost-creed-with-special-gues
- t-king-jeremy/\nMore shows: https://route1live.sugarbizmusic.com/venues/bl
- ue-ocean-music-hall/\nListed on Route 1 Live. Times and prices can change\
- , so check with the venue before you go.
-URL:https://www.blueoceanhall.com/event/almost-creed-with-special-guest-kin
- g-jeremy/
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9a496104fe6a05a9952e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:John Jerome and his Island Cowboy Band - Record Release Bash
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
- ails: https://thecutlive.com/pages/events/john-jerome-and-his-island-cowbo
- y-band-record-release-bash\nMore shows: https://route1live.sugarbizmusic.c
- om/venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$27\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/john-jerome-and-his-island-cowboy-band-record-release
+ -bash\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
 URL:https://thecutlive.com/pages/events/john-jerome-and-his-island-cowboy-b
  and-record-release-bash
 END:VEVENT

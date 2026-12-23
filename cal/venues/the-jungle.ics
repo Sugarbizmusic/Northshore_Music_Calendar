@@ -27,46 +27,45 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1231af8763fbe066c86e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T200000
 SUMMARY:Soloonar\, Mmoron\, Capo Regime
 LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: https
- ://www.eventbrite.com/e/soloonarmmoroncapo-regime-tickets-2007163846095\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:free\nVenue: The Jungle\, Somerville\, MA\nDetails: https://www
+ .eventbrite.com/e/soloonarmmoroncapo-regime-tickets-2007163846095\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://www.eventbrite.com/e/soloonarmmoroncapo-regime-tickets-20071638
  46095
 END:VEVENT
 BEGIN:VEVENT
 UID:63ef3744b6c0d08b093d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Lars Wicklund\, Amanda Thonn\, John Mercer Kane
 LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: https
- ://www.eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kane-ticket
- s-2005321907808\nMore shows: https://route1live.sugarbizmusic.com/venues/t
- he-jungle/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:free\nVenue: The Jungle\, Somerville\, MA\nDetails: https://www
+ .eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kane-tickets-2005
+ 321907808\nMore shows: https://route1live.sugarbizmusic.com/venues/the-jun
+ gle/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
 URL:https://www.eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kan
  e-tickets-2005321907808
 END:VEVENT
 BEGIN:VEVENT
 UID:547fc105d910cfde6f7b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:New Year's Eve Show
 LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:$17–$22 / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: 
- https://www.eventbrite.com/e/new-years-eve-show-tickets-2001417240844\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$17\nVenue: The Jungle\, Somerville\, MA\nDetails: https://www.
+ eventbrite.com/e/new-years-eve-show-tickets-2001417240844\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-jungle/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/new-years-eve-show-tickets-2001417240844
 END:VEVENT
 END:VCALENDAR

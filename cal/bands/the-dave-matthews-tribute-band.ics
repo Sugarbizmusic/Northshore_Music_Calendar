@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eff0d751609508b4a050@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6053789c4a1d5e800ef8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:The Dave Matthews Tribute Band - Burnin' One Tour
+SUMMARY:The Dave Matthews Tribute Band - Burnin’ One Tour
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/the-dave-matthews-tribute-band-burnin-one-to

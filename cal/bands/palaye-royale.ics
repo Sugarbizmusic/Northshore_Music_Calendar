@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:10660e84597e74e622e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b75b06191b1685ae1641@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270426T190000
 DTEND;TZID=America/New_York:20270426T220000
-SUMMARY:Palaye Royale
+SUMMARY:Palaye Royale\, Beauty School Dropout
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_KGkMkUx6g\nMore sh

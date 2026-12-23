@@ -26,300 +26,358 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4e1e52a01d1f50268e22@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3ee4511cddf3dd8d13d8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T200000
 DTEND;TZID=America/New_York:20261223T230000
-SUMMARY:Sol Fyah Christmas: A Jazzy Reggae Night With Safiya
+SUMMARY:Sol Fyah Christmas : A Jazzy Reggae Night With Safiya
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/sol-fyah-christmas-a-jazzy-reggae-night-with-safi
- ya-tickets-2003834282280\nMore shows: https://route1live.sugarbizmusic.com
- /venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can chang
- e\, so check with the venue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/sol-fyah-christmas-a-jazzy-reggae-night-with-safiya-tic
+ kets-2003834282280\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
 URL:https://www.eventbrite.com/e/sol-fyah-christmas-a-jazzy-reggae-night-wi
  th-safiya-tickets-2003834282280
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4aa5917cec216d68a3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Wailer Wednesdays with The Duppy Conquerors
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$14 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/wailer-wednesdays-with-the-duppy-conquerors-ticke
- ts-2004824136962\nMore shows: https://route1live.sugarbizmusic.com/venues/
- lizard-lounge/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
+DESCRIPTION:$14\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/wailer-wednesdays-with-the-duppy-conquerors-tickets-200
+ 4824136962\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard
+ -lounge/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
 URL:https://www.eventbrite.com/e/wailer-wednesdays-with-the-duppy-conqueror
  s-tickets-2004824136962
 END:VEVENT
 BEGIN:VEVENT
 UID:17130b570c2fccb515af@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Ward Hayden & The Outliers NYE
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$55 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/ward-hayden-the-outliers-nye-tickets-200391435277
- 3\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
+DESCRIPTION:$55\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/ward-hayden-the-outliers-nye-tickets-2003914352773\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
 URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-nye-tickets-20039
  14352773
 END:VEVENT
 BEGIN:VEVENT
 UID:40a27943f95229a5d632@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Ward Hayden & The Outliers New Years Day
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:sold out / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails:
-  https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-ticke
- ts-2003915604517\nMore shows: https://route1live.sugarbizmusic.com/venues/
- lizard-lounge/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
+DESCRIPTION:sold out\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https
+ ://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tickets-200
+ 3915604517\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard
+ -lounge/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
 URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tic
  kets-2003915604517
 END:VEVENT
 BEGIN:VEVENT
+UID:e8ffaea2786a0d1c8a40@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T230000
+SUMMARY:Ward Hayden & The Outliers New Years Day
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$39\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-late-show-ticket
+ s-2004499003479\nMore shows: https://route1live.sugarbizmusic.com/venues/l
+ izard-lounge/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-lat
+ e-show-tickets-2004499003479
+END:VEVENT
+BEGIN:VEVENT
 UID:c70ee145d25b3fcfa088@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T210000
 DTEND;TZID=America/New_York:20270103T000000
 SUMMARY:Kabir Sen & The Krush Factory
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088345000
- \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088345000\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
  8345000
 END:VEVENT
 BEGIN:VEVENT
 UID:dda112a67aabddaf94ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T200000
 DTEND;TZID=America/New_York:20270107T230000
 SUMMARY:Dead To The Core
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391\nMore show
- s: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/dead-to-the-core-tickets-2006086054391\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391
 END:VEVENT
 BEGIN:VEVENT
-UID:c8199ce68549c5e4468b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:1f142e8fcf1ffcd3ddc5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
-SUMMARY:The Ghouls / Tyler and the Names / Our Home the Aviary
+SUMMARY:The Ghouls/Tyler and the Names/Our Home the Aviary
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-aviary-
- tickets-2006280417737\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\,
-  so check with the venue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-aviary-ticket
+ s-2006280417737\nMore shows: https://route1live.sugarbizmusic.com/venues/l
+ izard-lounge/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://www.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-
  aviary-tickets-2006280417737
 END:VEVENT
 BEGIN:VEVENT
-UID:48a1643e80386ec0cf98@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:51c1929357ce6c21d7c0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
-SUMMARY:Brothers McCann\, Jim Larkin & Spotted Tiger
+SUMMARY:"Fully Supported" Brothers McCann\, Jim Larkin & Spotted Tiger
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$23 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/fully-supported-brothers-mccann-jim-larkin-spotte
- d-tiger-tickets-2004828213154\nMore shows: https://route1live.sugarbizmusi
- c.com/venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can 
- change\, so check with the venue before you go.
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/fully-supported-brothers-mccann-jim-larkin-spotted-tige
+ r-tickets-2004828213154\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/fully-supported-brothers-mccann-jim-larkin
  -spotted-tiger-tickets-2004828213154
 END:VEVENT
 BEGIN:VEVENT
 UID:bce0a0762fa910ede2bd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$33–$87 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails
- : https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-7
- 0s-early-show-tickets-2004826301436\nMore shows: https://route1live.sugarb
- izmusic.com/venues/lizard-lounge/\nListed on Route 1 Live. Times and price
- s can change\, so check with the venue before you go.
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-sho
+ w-tickets-2004826301436\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
  70s-early-show-tickets-2004826301436
 END:VEVENT
 BEGIN:VEVENT
-UID:0c01fe337562e69cab59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:87d9ba5a2e7958b663eb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270114T213000
+DTEND;TZID=America/New_York:20270115T003000
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show
+ -tickets-2005725656431\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
+ 70s-late-show-tickets-2005725656431
+END:VEVENT
+BEGIN:VEVENT
+UID:7092c5bb3c32125371f8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
-SUMMARY:Ohm Foam / Dead Flowers / Dolata
+SUMMARY:Ohm Foam/Dead Flowers/Dolata
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/ohm-foamdead-flowersdolata-tickets-2005574010855\
- nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/ohm-foamdead-flowersdolata-tickets-2005574010855\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://www.eventbrite.com/e/ohm-foamdead-flowersdolata-tickets-2005574
  010855
 END:VEVENT
 BEGIN:VEVENT
-UID:386b26346b6323431c68@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3a25c6f6af9d5e1529ca@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
-SUMMARY:Britt Connors / Pace Jay
+SUMMARY:Britt Connors/Pace Jay
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$23 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/britt-connorspace-jay-tickets-2006096288000\nMore
-  shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/britt-connorspace-jay-tickets-2006096288000\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://www.eventbrite.com/e/britt-connorspace-jay-tickets-200609628800
  0
 END:VEVENT
 BEGIN:VEVENT
 UID:522e5a61278e848a128a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$33–$87 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails
- : https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-7
- 0s-early-show-tickets-2004826374655\nMore shows: https://route1live.sugarb
- izmusic.com/venues/lizard-lounge/\nListed on Route 1 Live. Times and price
- s can change\, so check with the venue before you go.
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-sho
+ w-tickets-2004826374655\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
  70s-early-show-tickets-2004826374655
 END:VEVENT
 BEGIN:VEVENT
+UID:8ce1626b7f1880e58a20@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270121T213000
+DTEND;TZID=America/New_York:20270122T003000
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show
+ -tickets-2005726037571\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
+ 70s-late-show-tickets-2005726037571
+END:VEVENT
+BEGIN:VEVENT
 UID:d11124c3287bc2a7666a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:The Thunder Road All Stars
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$23 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854408559\
- nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854408559\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://www.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854
  408559
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2c9aba91f88442611a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$33–$87 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails
- : https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-7
- 0s-early-show-tickets-2004826462919\nMore shows: https://route1live.sugarb
- izmusic.com/venues/lizard-lounge/\nListed on Route 1 Live. Times and price
- s can change\, so check with the venue before you go.
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-early-sho
+ w-tickets-2004826462919\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
  70s-early-show-tickets-2004826462919
 END:VEVENT
 BEGIN:VEVENT
+UID:3d2249386803432895e3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T213000
+DTEND;TZID=America/New_York:20270129T003000
+SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$33\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-70s-late-show
+ -tickets-2005726187018\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
+ 70s-late-show-tickets-2005726187018
+END:VEVENT
+BEGIN:VEVENT
 UID:d0003b0a500fe90aa806@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T210000
 DTEND;TZID=America/New_York:20270131T000000
 SUMMARY:Pressure Cooker
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-tickets-2005
- 417572945\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-
- lounge/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-tickets-2005417572
+ 945\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
 URL:https://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-ticke
  ts-2005417572945
 END:VEVENT
 BEGIN:VEVENT
-UID:a41bdad9d589e43e08ec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d8dd0f01f39d0a2cd32a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
-SUMMARY:The Gravel Project / Sonya Rae Taylor
+SUMMARY:The Gravel Project/Sonya Rae Taylor
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$23 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/the-gravel-projectsonya-rae-taylor-tickets-200647
- 4099043\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lo
- unge/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/the-gravel-projectsonya-rae-taylor-tickets-200647409904
+ 3\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
 URL:https://www.eventbrite.com/e/the-gravel-projectsonya-rae-taylor-tickets
  -2006474099043
 END:VEVENT
 BEGIN:VEVENT
 UID:05d78e6f74783de6781a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270207T000000
 SUMMARY:Kabir Sen & The Krush Factory
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088346003
- \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088346003\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
  8346003
 END:VEVENT
 BEGIN:VEVENT
 UID:a451fdc9998ebde73607@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T200000
 DTEND;TZID=America/New_York:20270218T230000
 SUMMARY:Legends of Mary
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402\nMore shows
- : https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/legends-of-mary-tickets-2006465526402\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402
 END:VEVENT
 BEGIN:VEVENT
 UID:e3266890c5c65af1d03d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T210000
 DTEND;TZID=America/New_York:20270307T000000
 SUMMARY:Kabir Sen & The Krush Factory
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088347006
- \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088347006\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
  8347006
 END:VEVENT
 BEGIN:VEVENT
 UID:344014489ad5e99e7f88@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270403T210000
 DTEND;TZID=America/New_York:20270404T000000
 SUMMARY:Kabir Sen & The Krush Factory
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088348009
- \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088348009\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
  8348009
 END:VEVENT

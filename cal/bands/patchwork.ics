@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:27b5c8d119e691ee9305@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T210000
 DTEND;TZID=America/New_York:20270108T000000
 SUMMARY:Patchwork
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/patchwork-middle-east-zuzu-tickets/14403284\nMore shows
- : https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+ icketweb.com/event/patchwork-middle-east-zuzu-tickets/14403284?pl=mideastc
+ lub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/patchwork-middle-east-zuzu-tickets/1440
- 3284
+ 3284?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

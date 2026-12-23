@@ -27,44 +27,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e71cd7c8f3405e17dfde@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T193000
 DTEND;TZID=America/New_York:20270107T223000
 SUMMARY:Adventure Time Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
-  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:9f8ff01c9fc3b9885b05@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270211T193000
 DTEND;TZID=America/New_York:20270211T223000
 SUMMARY:Adventure Time Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
-  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:3924863320ab302bd461@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T193000
 DTEND;TZID=America/New_York:20270318T223000
 SUMMARY:Adventure Time Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
-  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 END:VCALENDAR

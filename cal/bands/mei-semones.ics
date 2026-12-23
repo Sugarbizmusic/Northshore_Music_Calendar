@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3017d7ec6a261c4bb5f6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c6de20c535c928c12e50@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270224T190000
 DTEND;TZID=America/New_York:20270224T220000
-SUMMARY:Mei Semones
+SUMMARY:Mei Semones w/ aron!
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1632094\nMore shows: https://route1live.su
@@ -39,8 +39,21 @@ DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
 URL:https://www.sinclaircambridge.com/events/detail/1632094
 END:VEVENT
 BEGIN:VEVENT
+UID:6ad26b0e6633ffcac633@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mei Semones
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43445788-mei-semones-at-space-gallery\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/space/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43445788-mei-semones-at-space-gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:5dc0b6c3e06599c28af6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Mei Semones

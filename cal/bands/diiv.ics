@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6bac216fe2ac00e2c40f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:91b8a7335b735d7ea03f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270415T190000
 DTEND;TZID=America/New_York:20270415T220000
-SUMMARY:DIIV
+SUMMARY:DIIV w/ SPIRIT OF THE BEEHIVE
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1673599\nMore shows: https://route1live.su

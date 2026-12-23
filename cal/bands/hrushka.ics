@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e8e6c3a772ec47cc352b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T140000
 DTEND;TZID=America/New_York:20270110T170000
 SUMMARY:Notadog / Hrushka / Pyramid Scheme / The Yardbakers
@@ -42,7 +42,7 @@ URL:https://obrienspubboston.com/show/notadog-hrushka-pyramid-scheme-the-ya
 END:VEVENT
 BEGIN:VEVENT
 UID:240e35de1a7de268a72f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270304T190000
 DTEND;TZID=America/New_York:20270304T220000
 SUMMARY:Hrushka\, Wendy Lucas

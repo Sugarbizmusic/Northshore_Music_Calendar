@@ -27,31 +27,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c29d4e3a35104c2df6f7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T193000
 DTEND;TZID=America/New_York:20270227T223000
 SUMMARY:A.J. Croce And Friends
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
- -vhnrdw\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
- ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:$81\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/aj-croce-presents-croce-in-concert-vhnrdw\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
 URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
  -vhnrdw
 END:VEVENT
 BEGIN:VEVENT
 UID:ab64ffe164ce9b6192c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T193000
 DTEND;TZID=America/New_York:20270228T223000
 SUMMARY:A.J. Croce And Friends
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
- -mmtx4j\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
- ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:$81\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/aj-croce-presents-croce-in-concert-mmtx4j\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
 URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
  -mmtx4j
 END:VEVENT

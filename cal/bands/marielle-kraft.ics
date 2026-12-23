@@ -27,16 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5d6bb0af2d1ac242b6b7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T193000
 DTEND;TZID=America/New_York:20270402T223000
 SUMMARY:Marielle Kraft
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$30.88\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
-URL:https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153
+ ://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153?pl=mideas
+ tclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153?p
+ l=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:feb9dca6b15b4005ef40@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d7aa0acb178d79d2d129@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270618T193000
 DTEND;TZID=America/New_York:20270618T223000
-SUMMARY:Windhand
+SUMMARY:Windhand w/ Early Moods
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1722449\nMore shows: https://route1live.su

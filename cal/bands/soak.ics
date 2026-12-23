@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:36116421abda2a5dcfaa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T183000
 DTEND;TZID=America/New_York:20270314T213000
 SUMMARY:SOAK\, Land of Talk
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/15044163\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+ ://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/15044163?pl=mid
+ eastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.
+ com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/1504416
- 3
+ 3?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

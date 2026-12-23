@@ -27,17 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:faa2babfbc88451b8b28@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
 SUMMARY:So Good! The Neil Diamond Experience
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$35.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/so-good-the-neil-diamond-exper
- ience/\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-ocean
- -music-hall/\nListed on Route 1 Live. Times and prices can change\, so che
- ck with the venue before you go.
-URL:https://www.blueoceanhall.com/event/so-good-the-neil-diamond-experience
- /
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

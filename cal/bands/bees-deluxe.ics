@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f6780718d7a268fa9ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:46d9d5eeb20cf4ed713c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T173000
 DTEND;TZID=America/New_York:20270129T203000
-SUMMARY:Bees Deluxe - Barside
+SUMMARY:Bees Deluxe (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/bees-deluxe-barside-january-29-2027-750774\nMore s
@@ -41,11 +41,11 @@ URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-january-29-2
  027-750774
 END:VEVENT
 BEGIN:VEVENT
-UID:2204c02ed1b82a5dd1cc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3b4169144268977ab3b4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T173000
 DTEND;TZID=America/New_York:20270306T203000
-SUMMARY:Bees Deluxe - Barside
+SUMMARY:Bees Deluxe (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/bees-deluxe-barside-march-06-2027-750780\nMore sho

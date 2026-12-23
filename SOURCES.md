@@ -173,3 +173,29 @@ Repository: Sugarbizmusic/Northshore_Music_Calendar, branch main. The site is se
 - Before committing, search the changed files for personal names and email addresses; this repository is public. Keep owner names, email addresses and private links out.
 - Commit with a message like "Update shows (scan YYYY-MM-DD)" and push. If the push is refused as out of date, pull with rebase and push again. Never force-push.
 - Check that the new commit is on main (git log origin/main -1 after a fetch).
+
+## Scan schedule (set 2026-12-23; overrides the "every scan" notes above)
+### Weekly (light)
+- Every venue that a script can fetch and parse.
+- The SOSS calendar and The Rhumb Line's calendar (the public calendar file fetched fine on 12/23).
+- Rebuild with scripts/build.py, show the changes, push after the owner's OK.
+- Venues in the monthly list keep their existing listings.
+### Monthly (heavier)
+- Everything in the weekly run, plus:
+- Long or script-loaded browser reads: The Bull Run, Roadrunner, Electric Haze, Wally's (Hampton Beach).
+- Venues that refuse scripts (try the browser; stop at any bot check): Tupelo, The Palladium, Off the Rails, MGM Music Hall, Brighton Music Hall, Six String, Minglewood, Vinegar Hill.
+- Quiet or seasonal sources: Drift, Decklyn's (spring on), Fallout Shelter, Byfield, Bernie's.
+- Tracked-band web search and about 30 band links.
+
+### Running the scan scripts
+From the repository root, with data/ unchanged from the last commit:
+
+    python3 scripts/scan/fetch.py     # download pages (a few venues refuse scripts)
+    python3 scripts/scan/parse.py     # pages -> rows
+    python3 scripts/scan/merge.py     # rows -> data/raw/
+    python3 scripts/build.py
+
+- Needs beautifulsoup4, lxml, icalendar and recurring-ical-events.
+- Working files go to /tmp/route1scan (or $SCAN_DIR). Rows read by hand in a browser (SOSS/Chianti, Electric Haze, Wally's NH) go in manual.json there before merge.py: {"venue_key": [["YYYY-MM-DD","8:00 PM","Title","price","url"]]}.
+- Read the added and removed rows in diff.json there, and the parse errors, before pushing. A parser that breaks can drop shows.
+- fetch.py reads the Rhumb Line's calendar address from its calendar page, so the "run's own instructions" note above is no longer needed for it.

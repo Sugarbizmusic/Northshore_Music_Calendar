@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ff1787528e38c74360e4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270104T193000
 DTEND;TZID=America/New_York:20270104T223000
 SUMMARY:Trey Daniels
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/trey-daniels-qdpdfs\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/trey-daniels-qdpdfs\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/trey-daniels-qdpdfs
 END:VEVENT
 END:VCALENDAR

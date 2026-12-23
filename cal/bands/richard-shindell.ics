@@ -27,23 +27,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:76e06e82d818aafc83bd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Richard Shindell - Early Show
-LOCATION:The Word Barn\, Exeter\, NH
-DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/events/4/25/2027/richard-shindell-early\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
-URL:https://www.thewordbarn.com/events/4/25/2027/richard-shindell-early
-END:VEVENT
-BEGIN:VEVENT
-UID:526b1e67b2fa7e9106f2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:Richard Shindell
 LOCATION:The Word Barn\, Exeter\, NH
 DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
  dbarn.com/events/4/25/2027/richard-shindell\nMore shows: https://route1liv

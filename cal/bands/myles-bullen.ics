@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dd3111030fe6441dba6c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270217T190000
 DTEND;TZID=America/New_York:20270217T220000
 SUMMARY:Myles Bullen\, Troll 2
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstairs-ticke
- ts/14429524\nMore shows: https://route1live.sugarbizmusic.com/venues/the-m
- iddle-east/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
+ ts/14429524?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstai
- rs-tickets/14429524
+ rs-tickets/14429524?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

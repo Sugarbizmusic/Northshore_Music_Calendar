@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:54c27418c94425d1011b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Playing Dead - Grateful Wednesday Residency
@@ -42,7 +42,7 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
 END:VEVENT
 BEGIN:VEVENT
 UID:41e63062ca998770df01@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Playing Dead - A Grateful Dead Tribute: 2027 Kickoff!
@@ -56,8 +56,21 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-dead-tri
  bute-2027-kick-off-02-jan
 END:VEVENT
 BEGIN:VEVENT
+UID:9695b544cb0b41d0a243@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T210000
+DTEND;TZID=America/New_York:20270207T000000
+SUMMARY:Playing Dead
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$15\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
+ ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
+ music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:63587167d0c67236852c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270507T200000
 DTEND;TZID=America/New_York:20270507T230000
 SUMMARY:Playing Dead

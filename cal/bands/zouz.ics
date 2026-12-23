@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e8acd97549e497265b20@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270507T190000
 DTEND;TZID=America/New_York:20270507T220000
 SUMMARY:Zouz
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/zouz-7th-may-deep-cuts-medford-tickets\nMore shows: https://ro
- ute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/zouz-7th-may-deep-cuts-medford-tickets\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/zouz-7th-may-deep-cuts-medford-tickets
 END:VEVENT
 END:VCALENDAR

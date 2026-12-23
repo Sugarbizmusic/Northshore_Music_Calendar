@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:41e5467d1a1ef59fcf6b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T220000
 DTEND;TZID=America/New_York:20270203T010000
 SUMMARY:Nathaniel Plocinski Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:47690da01df01e6b688f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f7420fb16045c6afee73@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T220000
-SUMMARY:Jake Minch
+SUMMARY:Jake Minch w/ Alix Page
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1687078\nMore shows: https://route1live.su

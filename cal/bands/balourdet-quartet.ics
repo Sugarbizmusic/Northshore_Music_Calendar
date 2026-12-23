@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ba8951aa91ae3a340f84@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T150000
 DTEND;TZID=America/New_York:20270221T180000
 SUMMARY:Balourdet Quartet (Classical Serenades)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/classical-serenades-balourdet-quartet/\nMore show
- s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/classical-serenades-balourdet-quartet/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://spirecenter.org/event/classical-serenades-balourdet-quartet/
 END:VEVENT
 END:VCALENDAR

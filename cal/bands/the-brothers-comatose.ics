@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5391f513f9bd5699e48a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3815aeb229ea5d49f0ae@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T190000
 DTEND;TZID=America/New_York:20270318T220000
-SUMMARY:The Brothers Comatose
+SUMMARY:The Brothers Comatose w/ Mikaela Davis
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1698564\nMore shows: https://route1live.su
@@ -40,7 +40,7 @@ URL:https://www.sinclaircambridge.com/events/detail/1698564
 END:VEVENT
 BEGIN:VEVENT
 UID:7a2b2415648efba5f4ec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:The Brothers Comatose

@@ -26,8 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:31784d32ee7f5c36fd6d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T210000
+DTEND;TZID=America/New_York:20270228T000000
+SUMMARY:Disco Lemonade
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$15\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
+ ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
+ music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:140bbf25baffa881cc0e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Disco Lemonade

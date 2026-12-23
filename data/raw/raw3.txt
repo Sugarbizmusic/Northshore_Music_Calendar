@@ -10,7 +10,7 @@
 2026-12-27|3:00 PM|Joppa Jam||https://www.nbptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst
 2026-12-29|6:00 PM|Cole Davidson||https://www.nbptbrewing.com/events-list/cole-davidson
 2026-12-30|6:00 PM|Funny Feelingz||https://www.nbptbrewing.com/events-list/funny-feelingz-4
-2026-12-31|8:00 PM|Massive Prophet NYE Party||https://www.nbptbrewing.com/events-list/massive-prophet-nye-party-complete-with-grilled-cheese
+2026-12-31|8:00 PM|Massive Prophet NYE party complete with grilled cheese||https://www.nbptbrewing.com/events-list/massive-prophet-nye-party-complete-with-grilled-cheese
 2027-01-01|2:00 PM|Way Up South||https://www.nbptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp
 2027-01-02|2:00 PM|ATLAS||https://www.nbptbrewing.com/events-list/atlas
 2027-01-02|6:00 PM|The Fool's Agenda||https://www.nbptbrewing.com/events-list/the-fools-agenda-5
@@ -19,6 +19,7 @@
 2026-12-19|7:00 PM|Roolet / Jersey Slide / Oddball Song Creation||https://obrienspubboston.com/show/roolet-jersey-slide-oddball-song-creation/
 2026-12-20|7:00 PM|Fool's Gold Rock n Roll Christmas||https://obrienspubboston.com/show/fools-gold-rock-n-roll-christmas/
 2026-12-21|7:00 PM|Captain Easychord / American Ocelot / Robert Bushinsky / Red Glare||https://obrienspubboston.com/show/captain-easychord-american-ocelot-robert-bushinsk-red-glare/
+2026-12-23|7:00 PM|Always Bethany / Walshy / Alfred Be Loud||https://obrienspubboston.com/show/always-bethany-walshy-alfred-be-loud/
 2026-12-26|7:00 PM|Naturally Happening / LAZARUS / Mailman Dan||https://obrienspubboston.com/show/naturally-happening-lazarus/
 2026-12-26|7:00 PM|Apthic / Beft / Alicia Devereaux / Hotel Saturn (solo)||https://obrienspubboston.com/show/apthic-beft-alicia-devereaux/
 2026-12-28|7:00 PM|Harbor Unknown / Sea Garden / Burnt Altar||https://obrienspubboston.com/show/harbor-unknown-sea-garden-burnt-altar/
@@ -27,6 +28,7 @@
 2026-12-31|7:00 PM|Kinetic Orbital Strike / Bequest / Phantom Riders / Feeble Minds||https://obrienspubboston.com/show/kinetic-orbital-strike-bequest-phantom-riders-feeble-minds/
 2027-01-02|2:00 PM|Pleasure Wheel / FEEP / Tyler and the Names||https://obrienspubboston.com/show/pleasure-wheel-feep-tyler-and-the-names/
 2027-01-02|7:00 PM|Annihilus Mundi / Exosphere / Terminus||https://obrienspubboston.com/show/annihilus-mundi-exosphere-terminus/
+2027-01-03|7:00 PM|David Cloud Berman Day||https://obrienspubboston.com/show/david-cloud-berman-day/
 2027-01-05|7:00 PM|Retribution Body / CtLT / Pixel Grinder / Consecrated Venom / Noise Soup Miasma||https://obrienspubboston.com/show/retribution-body-ctlt-consecrated-venom-noise-soup-miasma/
 2027-01-06|7:00 PM|The Blind Morning / Terraces / Buried or Burned||https://obrienspubboston.com/show/the-blind-morning-terraces-buried-or-burned/
 2027-01-07|7:00 PM|Stella Star Fox / SilverHorizon / Love, Casually||https://obrienspubboston.com/show/stella-star-fox-silverhorizon-love-casually/
@@ -36,7 +38,9 @@
 2027-01-10|7:00 PM|Horrible Earth / Blast Shield / Razed / Posthumous||https://obrienspubboston.com/show/horrible-earth-blast-shield-razed-posthumous/
 2027-01-11|7:00 PM|Hate Incarnate / Trespass / SHAÐOWS||https://obrienspubboston.com/show/hate-incarnate-trespass-shadows/
 2027-01-13|7:00 PM|CLAMB / Wendy Lucas / Sound Advice / Lekha||https://obrienspubboston.com/show/clamb-wendy-lucas-sound-advice-lekha/
+2027-01-14|7:00 PM|Spectacle / Super Heathen / Pledge of Allegiance||https://obrienspubboston.com/show/spectacle-super-heathen-pledge-of-allegiance/
 2027-01-15|7:00 PM|Plastic Actor / Regal Seagull / Dr. Vet and the Dead Pets / Zip-Tie Handcuffs||https://obrienspubboston.com/show/plastic-actor-regal-seagull-dr-vet-and-the-dead-pets-zip-tie-handcuffs/
+2027-01-16|7:00 PM|Bastard Leg / The Farewell Drugs / Keeps Ons / Feel Happiness||https://obrienspubboston.com/show/bastard-leg-the-farewell-drugs-keeps-ons-feel-happiness/
 2027-01-17|7:00 PM|The Smugs / Wildfeuer / Newcastle Anchorman / Feral||https://obrienspubboston.com/show/the-smugs-wildfeuer-newcastle-anchorman-feral/
 2027-01-18|7:00 PM|Last Second Dropout / Island of Alaska / Moral Injury||https://obrienspubboston.com/show/last-second-dropout-island-of-alaska-moral-injury/
 2027-01-22|7:00 PM|Spirit Hotel / Vivid Bloom / Eldridge Rodriguez / Adi Sun||https://obrienspubboston.com/show/spirit-hotel-vivid-bloom-eldridge-rodriguez-adi-sun/
@@ -51,11 +55,41 @@
 2026-12-19|10:00 PM|KaBeatles, hosted by MC Kabir||
 2026-12-20|4:00 PM|Adam Sherman (4–6 PM)||
 2026-12-22|10:00 PM|Johnny Trama and The B3 Kings||
-2026-12-26|4:00 PM|Tom Hagerty Band (4–6 PM)||
 2026-12-26|10:00 PM|Bad Art Ensemble||
+2026-12-26|4:00 PM|Tom Hagerty Band (4–6 PM)||
 2026-12-27|4:00 PM|Dub Apocalypse (4–6 PM)||
 2026-12-29|10:00 PM|Johnny Trama and The B3 Kings||
 2026-12-31|10:00 PM|Samantha Farrell (New Year's Eve)|$10 cover|
+2027-01-01|10:00 PM|The Spring Hill Rounders||
+2027-01-02||Randy Black and the Heathcroppers||
+2027-01-02|10:00 PM|Clippertones||
+2027-01-03||Sarah Levecque Band||
+2027-01-03|7:00 PM|Frank Morey||
+2027-01-05|10:00 PM|Johnny Trama and The B3 Kings||
+2027-01-07|10:00 PM|Amber Angelina||
+2027-01-08|10:00 PM|Scott Damgaard||
+2027-01-09||Josh Lederman and the Cambridge-Somerville All-Stars||
+2027-01-09|10:00 PM|Stan Martin Band||
+2027-01-10||Tom Hagerty Band||
+2027-01-12|10:00 PM|Johnny Trama and The B3 Kings||
+2027-01-14|10:00 PM|Double Down with Tom Baker||
+2027-01-15|10:00 PM|The Handymen||
+2027-01-16||Mean Black Spider||
+2027-01-16|10:00 PM|KaBeatles||
+2027-01-17||Franc Graham Band||
+2027-01-19|10:00 PM|Johnny Trama and The B3 Kings||
+2027-01-21|10:00 PM|Fat n’ Gristle Blues Band||
+2027-01-22|10:00 PM|Sinnet||
+2027-01-23||Tom Hagerty Band||
+2027-01-23|10:00 PM|Juliet Hawkins||
+2027-01-24||Sarah Mendelsohn||
+2027-01-26|10:00 PM|Johnny Trama and The B3 Kings||
+2027-01-27|9:30 PM|Joe and The Door Guy||
+2027-01-28|10:00 PM|Samantha Farrell||
+2027-01-29|10:00 PM|The Attractors||
+2027-01-30||Josh Lederman and the Cambridge-Somerville All-Stars||
+2027-01-30|10:00 PM|Bad Art Ensemble||
+2027-01-31||Dub Apocalypse||
 #sally|https://www.sallyobriensbar.com/music/
 2026-12-17|7:30 PM|Girl With A Hawk, Linnea's Garden, Carissa Johnson|Free|
 2026-12-18|7:30 PM|Feather Weather, Bund|$10|
@@ -65,19 +99,31 @@
 2026-12-20|9:30 PM|Dub Apocalypse|No cover|
 2026-12-21|7:30 PM|The White Owls (residency)|No cover|
 2026-12-26|7:30 PM|Dennis Brennan Band|$10|
+2026-12-27|5:00 PM|Kabir Sen & Friends||
 2026-12-27|9:30 PM|Dub Apocalypse|No cover|
 2026-12-28|7:30 PM|The White Owls (residency)|No cover|
 2026-12-30|7:30 PM|Fandango|No cover|
+2027-01-01|7:30 PM|Chris Cote and his Band of These Guys|$10|
+2027-01-02|7:30 PM|Stan Martin Band|$10|
+2027-01-03|5:00 PM|Lonesome Steve & The Fugitives||
+2027-01-04|7:30 PM|The White Owls||
+2027-01-07|7:30 PM|Adam Sherman Band||
+2027-01-08|7:30 PM|Tom Hagerty Band|$10|
+2027-01-09|7:30 PM|Johnny Hoy & the Bluefish|$10|
+2027-01-10|5:00 PM|Ska Party!||
+2027-01-11|7:30 PM|The White Owls||
 #pressroom|https://www.pressroomnh.com/calendar
 2026-12-17||Diaspora Radio: The Queen Is Dead by The Smiths||https://www.pressroomnh.com/event/diaspora-radio-the-queen-is-dead-by-the-smiths
 2026-12-19||Emo Night Portsmouth w/ White Belts & Make It So||https://www.pressroomnh.com/event/emo-night-portsmouth-w-white-belts-make-it-so
 2026-12-20||Saturdaze w/ The Form||https://www.pressroomnh.com/event/saturdaze-w-the-form
 2026-12-22||Elsa Cross Presents: A Honky Tonk Christmas||https://www.pressroomnh.com/event/elsa-cross-presents-a-honky-tonk-christmas
 2026-12-23||Rob Bellamy & The Rebel Hearts w/ Old Tom||https://www.pressroomnh.com/event/rob-bellamy-the-rebel-hearts-w-old-tom
-2026-12-26||DJ Rh3tt|Tickets coming soon|https://www.pressroomnh.com/event/dj-rh3tt
-2026-12-27||Celtic Session (downstairs)|Free|https://www.pressroomnh.com/event/celtic-session-b9d6b
 2026-12-27||73 Duster w/ The Jarred Garneau Group||https://www.pressroomnh.com/event/73-duster-w-the-jarred-garneau-group
+2026-12-27||Celtic Session (downstairs)|Free|https://www.pressroomnh.com/event/celtic-session-b9d6b
 2026-12-28||Honky Tonk Mondays w/ Seldom Playrights||https://www.pressroomnh.com/event/honky-tonk-mondays-w-seldom-playrights-1
+2026-12-31||Harrison Goodell – Feed My Fire EP Release Show||https://www.pressroomnh.com/event/harrison-goodell-feed-my-fire-ep-release-show
+2027-01-02||HIGHWAY 95 REVISITED: A Tribute To Bob Dylan feat. The Stray Horses & Laura Fox||https://www.pressroomnh.com/event/highway-95-revisited-a-tribute-to-bob-dylan-feat-the-stray-horses-laura-fox
+2027-01-06||Granite State Blues Society Challenge Winners Bees Deluxe & One Dime Band||https://www.pressroomnh.com/event/granite-state-blues-society-challenge-winners-the-blues-express-bees-deluxe-xaz2y
 2027-02-12||Amelia Day w/ Sarah Gross||
 2027-03-20||The Wolff Sisters||
 2027-03-22||Ryley Walker||

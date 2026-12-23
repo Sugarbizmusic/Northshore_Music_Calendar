@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e20bead094e1a05370d1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T190000
 DTEND;TZID=America/New_York:20270218T220000
 SUMMARY:Ronobir
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$38.59\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14438474\n
- More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
- Listed on Route 1 Live. Times and prices can change\, so check with the ve
- nue before you go.
+ ://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14438474?p
+ l=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14
- 438474
+ 438474?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5d76fc4b89c07851c251@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6f5ad3c3551e1ab32a50@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T180000
 DTEND;TZID=America/New_York:20270206T210000
-SUMMARY:Marian Hill
+SUMMARY:Marian Hill w/ Terror Jr
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1602498\nMore shows: https://route1live.su

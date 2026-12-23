@@ -27,17 +27,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7385189cb7206d1013ac@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T190000
 DTEND;TZID=America/New_York:20270219T220000
 SUMMARY:Emmaline - Be My Valentine Tour
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$53–$177 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA
- \nDetails: https://www.ticketweb.com/event/emmaline-be-my-scullers-jazz-cl
- ub-tickets/14441894\nMore shows: https://route1live.sugarbizmusic.com/venu
- es/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can chang
- e\, so check with the venue before you go.
+DESCRIPTION:$53\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/emmaline-be-my-scullers-jazz-club-tickets/1444189
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/scullers-jazz-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
 URL:https://www.ticketweb.com/event/emmaline-be-my-scullers-jazz-club-ticke
  ts/14441894
+END:VEVENT
+BEGIN:VEVENT
+UID:c018853e288fdf7469b1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270219T210000
+DTEND;TZID=America/New_York:20270220T000000
+SUMMARY:Emmaline: Be My Valentine Tour
+LOCATION:Scullers Jazz Club\, Allston\, MA
+DESCRIPTION:$53\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/emmaline-be-my-valentine-tour-scullers-jazz-club-
+ tickets/15064673\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ scullers-jazz-club/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.ticketweb.com/event/emmaline-be-my-valentine-tour-scullers-
+ jazz-club-tickets/15064673
 END:VEVENT
 END:VCALENDAR

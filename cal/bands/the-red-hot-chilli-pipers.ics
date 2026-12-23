@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:97e2f238a650b8487788@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270310T200000
 DTEND;TZID=America/New_York:20270310T230000
 SUMMARY:The Red Hot Chilli Pipers
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$29.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/the-red-hot-chilli-pipers-2/\n
- More shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-h
- all/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
-URL:https://www.blueoceanhall.com/event/the-red-hot-chilli-pipers-2/
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

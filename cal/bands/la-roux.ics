@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cd900b019338c26a904d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b79fd9fd6d2bb22bc5db@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T220000
-SUMMARY:La Roux
+SUMMARY:La Roux\, Kyle Dion
 LOCATION:Paradise Rock Club\, Allston\, MA
 DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
  sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkDpMkq9\nMore sh

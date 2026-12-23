@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d11124c3287bc2a7666a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:The Thunder Road All Stars
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$23 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854408559\
- nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854408559\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://www.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854
  408559
 END:VEVENT

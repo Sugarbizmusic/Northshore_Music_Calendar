@@ -8,11 +8,10 @@
 2026-12-21|6:00 PM|Headlands Acoustic Trio||https://www.therhumbline.com/calendar
 2026-12-22|7:00 PM|Bluegrass night with Joe Wilkins||https://www.therhumbline.com/calendar
 2026-12-23|7:00 PM|Matt Rich & Guest||https://www.therhumbline.com/calendar
-2026-12-24|7:30 PM|Dave Sags Blues Party||https://www.therhumbline.com/calendar
 2026-12-26|5:30 PM|Orville Giddings||https://www.therhumbline.com/calendar
 2026-12-26|8:30 PM|Orville Giddings Band||https://www.therhumbline.com/calendar
 2026-12-27|5:30 PM|The Deep Blue Blues Band||https://www.therhumbline.com/calendar
-2026-12-28|6:00 PM|John Troy||https://www.therhumbline.com/calendar
+2026-12-28|6:00 PM|Bradley Royds & Eric Reardon||
 2026-12-29|7:00 PM|Bluegrass night with Joe Wilkins||https://www.therhumbline.com/calendar
 2026-12-30|7:00 PM|Matt Rich & Guest||https://www.therhumbline.com/calendar
 2026-12-31|5:30 PM|Satch Kerans & George Hall||https://www.therhumbline.com/calendar
@@ -50,7 +49,7 @@
 2027-01-26|7:30 PM|Bluegrass night with Joe Wilkins||https://www.therhumbline.com/calendar
 2027-01-27|7:00 PM|Matt Rich & Guest||https://www.therhumbline.com/calendar
 2027-01-28|7:30 PM|Dave Sags Blues Party||https://www.therhumbline.com/calendar
-2027-01-29|4:30 PM|Orville Giddings||https://www.therhumbline.com/calendar
+2027-01-29|5:30 PM|Orville Giddings & Allen Estes||https://www.therhumbline.com/calendar
 2027-01-29|8:30 PM|The Spynz||https://www.therhumbline.com/calendar
 2027-01-30|5:30 PM|Jittery Jack||https://www.therhumbline.com/calendar
 2027-01-30|8:30 PM|The Orville Giddings Band||https://www.therhumbline.com/calendar
@@ -62,7 +61,25 @@
 2027-02-05|8:30 PM|Tregony Bow||https://www.therhumbline.com/calendar
 2027-02-06|5:00 PM|Headlands||https://www.therhumbline.com/calendar
 2027-02-06|9:00 PM|Skunk Sessions||https://www.therhumbline.com/calendar
+2027-02-08|6:00 PM|Bradley Royds & Guest||
+2027-02-09|7:30 PM|Bluegrass night with Joe Wilkins||
+2027-02-10|7:00 PM|Matt Rich & Guest||
+2027-02-11|7:30 PM|Dave Sags Blues Party||
+2027-02-12|8:30 PM|Tregony Bow||
+2027-02-13|5:00 PM|HEADLANDS||
 2027-02-13|9:00 PM|Skunk Sessions (listed every Saturday from Feb on; may be a placeholder)||https://www.therhumbline.com/calendar
+2027-02-15|6:00 PM|Bradley Royds & Guest||
+2027-02-16|7:30 PM|Bluegrass night with Joe Wilkins||
+2027-02-17|7:00 PM|Matt Rich & Guest||
+2027-02-18|7:30 PM|Dave Sags Blues Party||
+2027-02-19|8:30 PM|Tregony Bow||
+2027-02-20|5:00 PM|HEADLANDS||
 2027-02-20|9:00 PM|Skunk Sessions (listed every Saturday from Feb on; may be a placeholder)||https://www.therhumbline.com/calendar
+2027-02-22|6:00 PM|Bradley Royds & Guest||
+2027-02-23|7:30 PM|Bluegrass night with Joe Wilkins||
+2027-02-24|7:00 PM|Matt Rich & Guest||
+2027-02-25|7:30 PM|Dave Sags Blues Party||
+2027-02-26|8:30 PM|Tregony Bow||
+2027-02-27|5:00 PM|HEADLANDS||
 2027-02-27|9:00 PM|Skunk Sessions (listed every Saturday from Feb on; may be a placeholder)||https://www.therhumbline.com/calendar
 2027-03-06|9:00 PM|Skunk Sessions (listed every Saturday from Feb on; may be a placeholder)||https://www.therhumbline.com/calendar

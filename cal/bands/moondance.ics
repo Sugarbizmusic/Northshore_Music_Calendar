@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f1af508f91be31e6ee85@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T193000
 DTEND;TZID=America/New_York:20270130T223000
 SUMMARY:Moondance - The Ultimate Van Morrison Tribute Concert
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/moondance-kzxwv8\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$42\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/moondance-kzxwv8\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/moondance-kzxwv8
 END:VEVENT
 END:VCALENDAR

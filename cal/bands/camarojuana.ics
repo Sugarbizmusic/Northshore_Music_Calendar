@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1eda2b653f0e953a793b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ea4e4319f14cbab122f7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T200000
 DTEND;TZID=America/New_York:20270123T230000
-SUMMARY:Camarojuana
+SUMMARY:Camarojuana (80s hair metal tribute)
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $15 / Door $20\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3669759\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36697
+ 59\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3669759
 END:VEVENT

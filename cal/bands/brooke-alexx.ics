@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c729382cbf163c7f176e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T220000
 SUMMARY:Brooke Alexx: Dream Girl Tour
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tickets/1428
- 9654\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
- ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
+ 9654?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tick
- ets/14289654
+ ets/14289654?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

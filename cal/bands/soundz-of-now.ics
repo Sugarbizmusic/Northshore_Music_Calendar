@@ -27,41 +27,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e8ec772f8891afc3c2cf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T220000
 DTEND;TZID=America/New_York:20261224T010000
 SUMMARY:Soundz of Now
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe9139b2de89e575be6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T220000
 DTEND;TZID=America/New_York:20261231T010000
 SUMMARY:Soundz of Now
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9df14d7f301f5eb6be6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T220000
 DTEND;TZID=America/New_York:20270114T010000
 SUMMARY:Soundz of Now
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 END:VCALENDAR

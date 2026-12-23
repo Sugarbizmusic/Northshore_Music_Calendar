@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:22228f12221db00bd58e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T193000
 DTEND;TZID=America/New_York:20270107T223000
 SUMMARY:LaRoyce Hawkins & Friends
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/laroyce-hawkins-friends-qirigk\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/laroyce-hawkins-friends-qirigk\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://tickets.citywinery.com/event/laroyce-hawkins-friends-qirigk
 END:VEVENT
 END:VCALENDAR

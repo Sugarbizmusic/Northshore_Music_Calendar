@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:54b4286a1cbacb2c1868@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c5b313403b01ce6ab368@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270223T190000
 DTEND;TZID=America/New_York:20270223T220000
-SUMMARY:Rare Americans
+SUMMARY:Rare Americans w/ Naethan Apollo
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1644849\nMore shows: https://route1live.su

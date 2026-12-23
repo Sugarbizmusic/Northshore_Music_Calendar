@@ -27,30 +27,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:18ddf6c0a78226323874@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T120000
 DTEND;TZID=America/New_York:20270131T150000
 SUMMARY:Recycled Percussion
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$39-$49\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails
- : https://www.blueoceanhall.com/event/recycled-percussion-6/\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/recycled-percussion-6/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
 URL:https://www.blueoceanhall.com/event/recycled-percussion-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb6400fa47e94a0a74c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T160000
 DTEND;TZID=America/New_York:20270131T190000
 SUMMARY:Recycled Percussion
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$39-$49\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails
- : https://www.blueoceanhall.com/event/recycled-percussion-8/\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/recycled-percussion-8/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
 URL:https://www.blueoceanhall.com/event/recycled-percussion-8/
 END:VEVENT
 END:VCALENDAR

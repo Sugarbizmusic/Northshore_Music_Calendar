@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9cebc20d2e40b6b1f219@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e1574bdf7361f5a9b7c7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T193000
 DTEND;TZID=America/New_York:20270210T223000
-SUMMARY:Cloud Nothings
+SUMMARY:Cloud Nothings w/ Weird Nightmare
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1681419\nMore shows: https://route1live.su

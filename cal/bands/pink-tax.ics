@@ -26,30 +26,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:76a26361a9b98728d3da@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:71a80dc7947580648e34@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
-SUMMARY:Pink Tax\, Tara Sunne
+SUMMARY:Pink Tax with Tara Sunne
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:a876c68d68e4e620b188@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T183000
 DTEND;TZID=America/New_York:20270116T213000
 SUMMARY:Pink Tax
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e
 END:VEVENT
 END:VCALENDAR

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5d7d5c5a8c0c3049ce6f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T211500
 DTEND;TZID=America/New_York:20270117T001500
 SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll\,
@@ -35,10 +35,12 @@ SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll\,
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
  icketweb.com/event/nightshift-dungeon-sessions-ft-rhythmatic-middle-east-c
- ornerbakery-tickets/15083583\nMore shows: https://route1live.sugarbizmusic
- .com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can
-  change\, so check with the venue before you go.
+ ornerbakery-tickets/15083583?pl=mideastclub&REFID=clientsitewp\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://www.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythmat
- ic-middle-east-cornerbakery-tickets/15083583
+ ic-middle-east-cornerbakery-tickets/15083583?pl=mideastclub&REFID=clientsi
+ tewp
 END:VEVENT
 END:VCALENDAR

@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:48a16849c48792499221@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:2ad59abba4c53925d812@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270401T193000
 DTEND;TZID=America/New_York:20270401T223000
-SUMMARY:Lou Antonucci: You\, Me\, & Harry\, Celebrating Harry Chapin
+SUMMARY:Lou Antonucci - You\, Me\, & Harry: Celebrating Harry Chapin
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/lou-antonucci-you-me-harry-celebra
- ting-harry-cha-vu7kfp\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/lou-antonucci-you-me-harry-celebrating-harry-
+ cha-vu7kfp\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/lou-antonucci-you-me-harry-celebra
  ting-harry-cha-vu7kfp
 END:VEVENT

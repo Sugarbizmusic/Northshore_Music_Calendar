@@ -27,17 +27,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5c78bcda5a039e010513@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270420T190000
 DTEND;TZID=America/New_York:20270420T220000
 SUMMARY:Hotel Mira\, Pretty Bitter\, Lisa Heller
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-east-downs
- tairs-tickets/14401494\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
- e\, so check with the venue before you go.
+ tairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-ea
- st-downstairs-tickets/14401494
+ st-downstairs-tickets/14401494?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

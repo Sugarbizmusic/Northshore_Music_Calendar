@@ -27,21 +27,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6867bc50a190da92bbf6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270416T193000
 DTEND;TZID=America/New_York:20270416T223000
 SUMMARY:Dylan Chambers
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$21 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/dylan-chambers-0o3x2v\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
+DESCRIPTION:$21\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/dylan-chambers-0o3x2v\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/dylan-chambers-0o3x2v
 END:VEVENT
 BEGIN:VEVENT
 UID:22873349f8ce4108c062@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Dylan Chambers

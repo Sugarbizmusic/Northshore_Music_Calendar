@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b35349b4b492a4144731@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Ritual Grief\, The Spiral Continuum\, Screams of Hockomock\, Gravew
@@ -35,10 +35,11 @@ SUMMARY:Ritual Grief\, The Spiral Continuum\, Screams of Hockomock\, Gravew
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middle-east-u
- pstairs-tickets/14400844\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+ pstairs-tickets/14400844?pl=mideastclub&REFID=clientsitewp\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
 URL:https://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middl
- e-east-upstairs-tickets/14400844
+ e-east-upstairs-tickets/14400844?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

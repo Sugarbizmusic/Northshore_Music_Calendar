@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3bd697522943a01b4ef2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Dot Dot Curve :)
@@ -41,7 +41,7 @@ URL:https://www.taffetamusic.com/shows/dot-dot-curve-from-this-day-forward-
 END:VEVENT
 BEGIN:VEVENT
 UID:959f61dc50f25316b44e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T183000
 DTEND;TZID=America/New_York:20270109T213000
 SUMMARY:Mad Shows Presents: Bonginator and Frog Mallet
@@ -55,7 +55,7 @@ URL:https://www.taffetamusic.com/shows/mad-shows-presents-bonginator-and-fr
 END:VEVENT
 BEGIN:VEVENT
 UID:d1b021573bffbfdb04b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:When Without
@@ -68,7 +68,7 @@ URL:https://www.taffetamusic.com/shows/when-without-15-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:a6254f71a8a3d0d3e9c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T193000
 DTEND;TZID=America/New_York:20270116T223000
 SUMMARY:Unplugged (MTV Unplugged Tribute)
@@ -81,8 +81,47 @@ URL:https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-j
  an-4ec09
 END:VEVENT
 BEGIN:VEVENT
+UID:7090dd827431d3dcc4da@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Serial Killer Speakeasy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/serial-killer-speakeasy-22-jan\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-22-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd6c25edd5dab9dd02e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Serial Killer Speakeasy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/serial-killer-speakeasy-23-jan\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-23-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:2dc3801b2371ffae23c3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Winter Ruby Fest
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/winter-ruby-fest-29-jan\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/winter-ruby-fest-29-jan
+END:VEVENT
+BEGIN:VEVENT
 UID:4ebff79a2e68280ce342@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:Walshy + FIXCOOP
@@ -95,7 +134,7 @@ URL:https://www.taffetamusic.com/shows/walshy-30-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:71fbad553875900698ca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T193000
 DTEND;TZID=America/New_York:20270206T223000
 SUMMARY:The Back Alley - Back At Home Tour 2027
@@ -107,8 +146,23 @@ DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
 URL:https://www.taffetamusic.com/shows/the-back-alley-06-feb
 END:VEVENT
 BEGIN:VEVENT
+UID:d2087b59a815e4caff54@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deprogrammer Cult / Crowfeeder / Sythe / Knock Over City
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/deprogrammer-cult-crowfeeder-sythe-knock-over-city-12-feb\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.taffetamusic.com/shows/deprogrammer-cult-crowfeeder-sythe-k
+ nock-over-city-12-feb
+END:VEVENT
+BEGIN:VEVENT
 UID:c93a9a8ff5d8159eb939@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:King Jeremy: A Pearl Jam Anthology
@@ -121,8 +175,22 @@ URL:https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13
  -feb
 END:VEVENT
 BEGIN:VEVENT
+UID:8e96271af8a641c4eeb6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T210000
+DTEND;TZID=America/New_York:20270221T000000
+SUMMARY:CRIMEWAVE: A Goth\, Post-Punk\, and Darkwave Party
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/crimewave-a-goth-post-punk-and-darkwave-party-20-feb\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/crimewave-a-goth-post-punk-and-darkw
+ ave-party-20-feb
+END:VEVENT
+BEGIN:VEVENT
 UID:08b29471f9df796b2bb2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T190000
 DTEND;TZID=America/New_York:20270221T220000
 SUMMARY:Youth Fountain w/ Not My Weekend
@@ -135,7 +203,7 @@ URL:https://www.taffetamusic.com/shows/youth-fountain-21-feb
 END:VEVENT
 BEGIN:VEVENT
 UID:321189002de1e58e4bc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270223T183000
 DTEND;TZID=America/New_York:20270223T213000
 SUMMARY:Nervosa: Slave Machine Tour 2027 w Castrator\, Embryonic Autopsy
@@ -150,7 +218,7 @@ URL:https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:c036f53fc150c9830a6b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:Obey Your Master - Metallica Tribute
@@ -164,7 +232,7 @@ URL:https://www.taffetamusic.com/shows/obey-your-master-metallica-tribute-2
 END:VEVENT
 BEGIN:VEVENT
 UID:66ec23d6a3319364eb02@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
 SUMMARY:Foxtails & Tysk Tysk Task & Andro Queen
@@ -178,7 +246,7 @@ URL:https://www.taffetamusic.com/shows/foxtails-tysk-tysk-task-andro-queen-
 END:VEVENT
 BEGIN:VEVENT
 UID:b8e9af732c1a164354ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T183000
 DTEND;TZID=America/New_York:20270228T213000
 SUMMARY:Patience in Suffering
@@ -190,10 +258,10 @@ DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
 URL:https://www.taffetamusic.com/shows/patience-in-suffering-28-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:40417dd161d8bab26271@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270305T200000
-DTEND;TZID=America/New_York:20270305T230000
+UID:7e3358b38b8da0e65c66@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 SUMMARY:Bar Dust: A Tribute to The Pogues
 LOCATION:Taffeta\, Lowell\, MA
 DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
@@ -205,7 +273,7 @@ URL:https://www.taffetamusic.com/shows/bar-dust-a-tribute-to-the-pogues-05-
 END:VEVENT
 BEGIN:VEVENT
 UID:eefea88301ff38abe985@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Touch The Flame: The U2 Tribute Experience
@@ -219,7 +287,7 @@ URL:https://www.taffetamusic.com/shows/touch-the-flame-the-u2-tribute-exper
 END:VEVENT
 BEGIN:VEVENT
 UID:b11ed838534cdcd8681c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T193000
 DTEND;TZID=America/New_York:20270318T223000
 SUMMARY:VentanA & Deadly Apples
@@ -233,7 +301,7 @@ URL:https://www.taffetamusic.com/shows/ventana-deadly-apples-aeternum-25-no
 END:VEVENT
 BEGIN:VEVENT
 UID:e2a8041b86b8012933a1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270403T200000
 DTEND;TZID=America/New_York:20270403T230000
 SUMMARY:Sun & Steel and The Priest: A Night of Iron Maiden and Judas Priest
@@ -245,8 +313,21 @@ DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
 URL:https://www.taffetamusic.com/shows/sun-steel-the-priest-03-apr
 END:VEVENT
 BEGIN:VEVENT
+UID:9d1db380abd2177cefa3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270417T210000
+DTEND;TZID=America/New_York:20270418T000000
+SUMMARY:Heated RivalRave
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/heated-rivalrave-17-apr\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/heated-rivalrave-17-apr
+END:VEVENT
+BEGIN:VEVENT
 UID:a83b44a1ef333fdf2584@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270427T193000
 DTEND;TZID=America/New_York:20270427T223000
 SUMMARY:Priest & Julien-K

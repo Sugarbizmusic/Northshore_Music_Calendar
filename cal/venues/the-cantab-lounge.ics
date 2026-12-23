@@ -27,632 +27,744 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8e9f9e3c3d188ab95b29@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T183000
 DTEND;TZID=America/New_York:20261226T213000
 SUMMARY:GRIT Records Presents: UMOJA UNDERGROUND '26
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$30 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/30e01577-f58e-4158-a55a-bd22d3665e57\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$30\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/30e01577-f58e-4158-a55a-bd22d3665e57\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/30e01577-f58e-4158-a55a-bd22d3665e57
 END:VEVENT
 BEGIN:VEVENT
+UID:988bffe4c6d25e4e3cf1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T213000
+DTEND;TZID=America/New_York:20261227T003000
+SUMMARY:Storrow Saturday
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/bca4958a-6aa6-49f9-bbc9-3b0affd0c44f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/bca4958a-6aa6-49f9-bbc9-3b0affd0c44f
+END:VEVENT
+BEGIN:VEVENT
 UID:e3148e8239c7d9d67f73@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T200000
 SUMMARY:The Incredible Chuck
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/14f1d1cc-c9cb-4342-ab10-a6274d1275fa\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/14f1d1cc-c9cb-4342-ab10-a6274d1275fa\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/14f1d1cc-c9cb-4342-ab10-a6274d1275fa
 END:VEVENT
 BEGIN:VEVENT
+UID:8fcd55f5372bc97d6919@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:The Wobbly Fam x CB Productions Present: NYE
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/78c86418-6228-4e62-a3dd-c4d76c912de9\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/78c86418-6228-4e62-a3dd-c4d76c912de9
+END:VEVENT
+BEGIN:VEVENT
 UID:002bff663abee87a21f1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T213000
 DTEND;TZID=America/New_York:20270101T003000
 SUMMARY:Storrow Drivers New Year Celebration
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/5ca4011e-bf27-4793-ae20-2d9f20f5e8e3\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/5ca4011e-bf27-4793-ae20-2d9f20f5e8e3\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/5ca4011e-bf27-4793-ae20-2d9f20f5e8e3
 END:VEVENT
 BEGIN:VEVENT
 UID:5e332eae37b5d2391080@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T183000
 DTEND;TZID=America/New_York:20270115T213000
 SUMMARY:Tusken and the Raiders
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$12 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/c1ce9a64-fa23-4940-9e5f-011ba3b49fd6\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$12\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/c1ce9a64-fa23-4940-9e5f-011ba3b49fd6\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/c1ce9a64-fa23-4940-9e5f-011ba3b49fd6
 END:VEVENT
 BEGIN:VEVENT
 UID:a876c68d68e4e620b188@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T183000
 DTEND;TZID=America/New_York:20270116T213000
 SUMMARY:Pink Tax
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e
 END:VEVENT
 BEGIN:VEVENT
 UID:93e031f8f59e3330d518@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T200000
 DTEND;TZID=America/New_York:20270117T230000
 SUMMARY:Saint Adjacent
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/4cc5a382-cf44-4ac1-8eee-98ec138971d2\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/4cc5a382-cf44-4ac1-8eee-98ec138971d2\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/4cc5a382-cf44-4ac1-8eee-98ec138971d2
 END:VEVENT
 BEGIN:VEVENT
 UID:5ff8e1c358ec2b612f42@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T200000
 DTEND;TZID=America/New_York:20270119T230000
 SUMMARY:KK Gordon
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$5 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: h
- ttps://tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$5\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:/
+ /tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://tunehatch.com/shows/a5afeeae-1faa-4e36-9bda-3d837c372d30
 END:VEVENT
 BEGIN:VEVENT
 UID:04b1ec1d48ae955d6318@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T200000
 DTEND;TZID=America/New_York:20270121T230000
 SUMMARY:Lady With The Spinning Head
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/93e75968-3377-4e89-a059-fe7e101f4230\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/93e75968-3377-4e89-a059-fe7e101f4230\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/93e75968-3377-4e89-a059-fe7e101f4230
 END:VEVENT
 BEGIN:VEVENT
 UID:bfa72f41805243b1e0c3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T190000
 DTEND;TZID=America/New_York:20270122T220000
 SUMMARY:Muddy River Junction
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/7029d59d-1f3c-4689-aacb-702c24723732\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/7029d59d-1f3c-4689-aacb-702c24723732\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/7029d59d-1f3c-4689-aacb-702c24723732
 END:VEVENT
 BEGIN:VEVENT
 UID:2106e1fa5252ad14b41f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T211500
 DTEND;TZID=America/New_York:20270123T001500
 SUMMARY:The Far Gos
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/a7096f24-062e-4a56-b95f-c01455ce4cf0\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/a7096f24-062e-4a56-b95f-c01455ce4cf0\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/a7096f24-062e-4a56-b95f-c01455ce4cf0
 END:VEVENT
 BEGIN:VEVENT
 UID:3e520840e9cbe597a35a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T183000
 DTEND;TZID=America/New_York:20270123T213000
 SUMMARY:Steeples & Satellites
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$12 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/6e1de7c5-6ae2-4430-bd6f-d1c364bc02b8\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$12\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/6e1de7c5-6ae2-4430-bd6f-d1c364bc02b8\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/6e1de7c5-6ae2-4430-bd6f-d1c364bc02b8
 END:VEVENT
 BEGIN:VEVENT
+UID:e31b8b9ff36415658ec5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T223000
+DTEND;TZID=America/New_York:20270124T013000
+SUMMARY:Vtr Entertainment
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$12\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/3af3e2c5-b8df-4336-a815-e06c49b3d094\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/3af3e2c5-b8df-4336-a815-e06c49b3d094
+END:VEVENT
+BEGIN:VEVENT
 UID:c50ed41429cf2e03e433@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T170000
 DTEND;TZID=America/New_York:20270124T200000
 SUMMARY:Haven West Veraguas
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/044148f5-f66e-4940-a0e8-29e53d2f5a10\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/044148f5-f66e-4940-a0e8-29e53d2f5a10\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/044148f5-f66e-4940-a0e8-29e53d2f5a10
 END:VEVENT
 BEGIN:VEVENT
 UID:7d35246b8dcabb068d77@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T200000
 DTEND;TZID=America/New_York:20270124T230000
 SUMMARY:Day-Glow Foxes & Still Counts
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/d0fedafe-00e7-4860-9cae-2d251401d781\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/d0fedafe-00e7-4860-9cae-2d251401d781\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/d0fedafe-00e7-4860-9cae-2d251401d781
 END:VEVENT
 BEGIN:VEVENT
 UID:35c6226456cf09fec2c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270126T200000
 DTEND;TZID=America/New_York:20270126T230000
 SUMMARY:John Kane
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:free / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails:
-  https://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:free\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https
+ ://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af
 END:VEVENT
 BEGIN:VEVENT
 UID:02f533da6872a053480c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T200000
 DTEND;TZID=America/New_York:20270128T230000
 SUMMARY:Ten Feet Tall
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a
 END:VEVENT
 BEGIN:VEVENT
 UID:803203d7957e0279e92b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T213000
 SUMMARY:Vacant Voice
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/013ff958-caa7-4b78-90c3-aa2ee1f85e37\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/013ff958-caa7-4b78-90c3-aa2ee1f85e37\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/013ff958-caa7-4b78-90c3-aa2ee1f85e37
 END:VEVENT
 BEGIN:VEVENT
 UID:a4d9112a6e425571cde6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T183000
 DTEND;TZID=America/New_York:20270130T213000
 SUMMARY:Maple Tuesday
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$5 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: h
- ttps://tunehatch.com/shows/6e36d4f4-4289-489d-b56a-46c9b76a3d5a\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$5\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:/
+ /tunehatch.com/shows/6e36d4f4-4289-489d-b56a-46c9b76a3d5a\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://tunehatch.com/shows/6e36d4f4-4289-489d-b56a-46c9b76a3d5a
 END:VEVENT
 BEGIN:VEVENT
+UID:a9d7970e68bee5f79adf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270130T213000
+DTEND;TZID=America/New_York:20270131T003000
+SUMMARY:Storrow Saturday
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/368d83bd-8a13-4975-9a77-eb8e3e90b7c2\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/368d83bd-8a13-4975-9a77-eb8e3e90b7c2
+END:VEVENT
+BEGIN:VEVENT
 UID:2d712da38b2647da6054@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T170000
 DTEND;TZID=America/New_York:20270131T200000
 SUMMARY:John Gerard
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/6638b681-9a94-43a0-bbc1-6966436fe0a2\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/6638b681-9a94-43a0-bbc1-6966436fe0a2\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/6638b681-9a94-43a0-bbc1-6966436fe0a2
 END:VEVENT
 BEGIN:VEVENT
 UID:62a07052181205d07f7b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T200000
 DTEND;TZID=America/New_York:20270131T230000
 SUMMARY:Skruple
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/8d5b8b09-649f-433c-a58e-eff811eeebf3\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/8d5b8b09-649f-433c-a58e-eff811eeebf3\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/8d5b8b09-649f-433c-a58e-eff811eeebf3
 END:VEVENT
 BEGIN:VEVENT
 UID:b90cc5e740d3b26309c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T200000
 DTEND;TZID=America/New_York:20270202T230000
 SUMMARY:Linsy Clark
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:free / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails:
-  https://tunehatch.com/shows/556f549f-a94c-43a9-854c-3467a769eee7\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:free\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https
+ ://tunehatch.com/shows/556f549f-a94c-43a9-854c-3467a769eee7\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://tunehatch.com/shows/556f549f-a94c-43a9-854c-3467a769eee7
 END:VEVENT
 BEGIN:VEVENT
 UID:27219ef6a2371c6b3643@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T183000
 DTEND;TZID=America/New_York:20270205T213000
 SUMMARY:Toad Patrol
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/d537e3d0-96b2-4cb9-adef-a0f863d886e9\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/d537e3d0-96b2-4cb9-adef-a0f863d886e9\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/d537e3d0-96b2-4cb9-adef-a0f863d886e9
 END:VEVENT
 BEGIN:VEVENT
 UID:781dcbf265d542bfd7c1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T213000
 DTEND;TZID=America/New_York:20270206T003000
 SUMMARY:Singe
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/f4835362-7f6d-45b5-88e6-19249c5ee8e3\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/f4835362-7f6d-45b5-88e6-19249c5ee8e3\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/f4835362-7f6d-45b5-88e6-19249c5ee8e3
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc9aa9df715a1575008@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T183000
 DTEND;TZID=America/New_York:20270206T213000
 SUMMARY:Matt Farley
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/d901bbbe-d9e6-41ff-95f1-f42b1df771b4\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/d901bbbe-d9e6-41ff-95f1-f42b1df771b4\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/d901bbbe-d9e6-41ff-95f1-f42b1df771b4
 END:VEVENT
 BEGIN:VEVENT
 UID:4177d933abc406558e60@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T223000
 DTEND;TZID=America/New_York:20270207T013000
 SUMMARY:Decades Down
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/9f2ae6d5-09c1-409a-94aa-c7be67541136\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/9f2ae6d5-09c1-409a-94aa-c7be67541136\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/9f2ae6d5-09c1-409a-94aa-c7be67541136
 END:VEVENT
 BEGIN:VEVENT
 UID:2aa4f709b48e8715b3ae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270207T200000
 DTEND;TZID=America/New_York:20270207T230000
 SUMMARY:Doug Mishkin and Robin Batteau
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/c395ac3b-6aa1-4458-93c4-822485916aae\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/c395ac3b-6aa1-4458-93c4-822485916aae\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/c395ac3b-6aa1-4458-93c4-822485916aae
 END:VEVENT
 BEGIN:VEVENT
 UID:b9c0651323488708d5b8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T213000
 SUMMARY:Daydream
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9
 END:VEVENT
 BEGIN:VEVENT
 UID:f2b17e711283b49dca9d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T183000
 DTEND;TZID=America/New_York:20270219T213000
 SUMMARY:Pulsifier
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/8048a4be-5f36-4fe5-955a-8083a8d452dc\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/8048a4be-5f36-4fe5-955a-8083a8d452dc\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/8048a4be-5f36-4fe5-955a-8083a8d452dc
 END:VEVENT
 BEGIN:VEVENT
 UID:306ea8b4b9d297782d57@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270220T183000
 DTEND;TZID=America/New_York:20270220T213000
 SUMMARY:Tomorrow's Problem
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/a1c725ed-e020-4bc1-bcf2-2486750fe735\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/a1c725ed-e020-4bc1-bcf2-2486750fe735\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/a1c725ed-e020-4bc1-bcf2-2486750fe735
 END:VEVENT
 BEGIN:VEVENT
 UID:c8e8a15cddfe7b5cd926@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T200000
 DTEND;TZID=America/New_York:20270221T230000
 SUMMARY:Nicole Burke
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/29777c9d-fd59-4ea0-b983-efc12ddc51f8
 END:VEVENT
 BEGIN:VEVENT
 UID:4e458b421f90f4187e2f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T200000
 DTEND;TZID=America/New_York:20270225T230000
 SUMMARY:Hot Like Mars
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$20 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/8f6f860f-051e-443d-a921-16c69c52abe4\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$20\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/8f6f860f-051e-443d-a921-16c69c52abe4\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/8f6f860f-051e-443d-a921-16c69c52abe4
 END:VEVENT
 BEGIN:VEVENT
+UID:142d359e437fe1464abb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T170000
+DTEND;TZID=America/New_York:20270227T200000
+SUMMARY:Storrow Saturday
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/a609077a-c149-42d7-a7ab-89833ad16db1\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/a609077a-c149-42d7-a7ab-89833ad16db1
+END:VEVENT
+BEGIN:VEVENT
 UID:6e1bbff6ad487f58a4e3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T183000
 DTEND;TZID=America/New_York:20270227T213000
 SUMMARY:Jinxland
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/95b396eb-9207-4219-afaa-04a0816767da\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/95b396eb-9207-4219-afaa-04a0816767da\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/95b396eb-9207-4219-afaa-04a0816767da
 END:VEVENT
 BEGIN:VEVENT
 UID:38fac768eab9c879fb4e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T200000
 DTEND;TZID=America/New_York:20270228T230000
 SUMMARY:Jack Monteleone
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/75e2eff4-f7e9-4a50-9c1f-c1ed451556c3\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/75e2eff4-f7e9-4a50-9c1f-c1ed451556c3\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/75e2eff4-f7e9-4a50-9c1f-c1ed451556c3
 END:VEVENT
 BEGIN:VEVENT
 UID:bb45fe287fbfde0d80ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270304T200000
 DTEND;TZID=America/New_York:20270304T230000
 SUMMARY:Cara & The Crowd
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/aa9e8cd8-997d-4c18-9dcd-1013ad21be36\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/aa9e8cd8-997d-4c18-9dcd-1013ad21be36\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/aa9e8cd8-997d-4c18-9dcd-1013ad21be36
 END:VEVENT
 BEGIN:VEVENT
 UID:2e4c0f16e5ebfe3ad786@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T170000
 DTEND;TZID=America/New_York:20270307T200000
 SUMMARY:At The Hands Of Man
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/07b70c30-7da2-4271-956f-3a92ea123c5b\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/07b70c30-7da2-4271-956f-3a92ea123c5b\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/07b70c30-7da2-4271-956f-3a92ea123c5b
 END:VEVENT
 BEGIN:VEVENT
 UID:36a7cb2ba541cc69e6aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T183000
 DTEND;TZID=America/New_York:20270312T213000
 SUMMARY:The Rapid Decline
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/25c94308-e7a2-4174-b9ac-eb6b844e79a9\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/25c94308-e7a2-4174-b9ac-eb6b844e79a9\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/25c94308-e7a2-4174-b9ac-eb6b844e79a9
 END:VEVENT
 BEGIN:VEVENT
 UID:af2e4a21ececd1b46fe3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270316T200000
 DTEND;TZID=America/New_York:20270316T230000
 SUMMARY:Xavier Ayy
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/b2f7b664-86d1-425f-9a2d-fa99d66fcf3f
 END:VEVENT
 BEGIN:VEVENT
+UID:7acb24857d6dd507681a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:What?
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/a699e4d7-8fd9-4343-86be-0a9123299f72\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/a699e4d7-8fd9-4343-86be-0a9123299f72
+END:VEVENT
+BEGIN:VEVENT
 UID:b3b5f16a2caba149ec60@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T210000
 DTEND;TZID=America/New_York:20270319T000000
 SUMMARY:Sabrina Trueheart
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/c637df25-aaa2-4975-9ee5-9f14f1a73edf\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/c637df25-aaa2-4975-9ee5-9f14f1a73edf\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/c637df25-aaa2-4975-9ee5-9f14f1a73edf
 END:VEVENT
 BEGIN:VEVENT
 UID:20011d24fd44e7093611@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T183000
 DTEND;TZID=America/New_York:20270319T213000
 SUMMARY:Unmuted
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/4a8f90c0-39ca-48bf-82e0-2a5bc6ff6ff5\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/4a8f90c0-39ca-48bf-82e0-2a5bc6ff6ff5\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/4a8f90c0-39ca-48bf-82e0-2a5bc6ff6ff5
 END:VEVENT
 BEGIN:VEVENT
 UID:a63ac540265b4b196aa6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270325T200000
 DTEND;TZID=America/New_York:20270325T230000
 SUMMARY:Boy Polloi
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/bf4ba6a8-ad02-4073-afbb-8bbbbb388d75\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/bf4ba6a8-ad02-4073-afbb-8bbbbb388d75\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/bf4ba6a8-ad02-4073-afbb-8bbbbb388d75
 END:VEVENT
 BEGIN:VEVENT
 UID:3f0d5d2b0ade1b51a80f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270326T183000
 DTEND;TZID=America/New_York:20270326T213000
 SUMMARY:NAHreally
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/5b25933d-cb7d-40c2-9dec-3bf021f9d6db\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/5b25933d-cb7d-40c2-9dec-3bf021f9d6db\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/5b25933d-cb7d-40c2-9dec-3bf021f9d6db
 END:VEVENT
 BEGIN:VEVENT
 UID:40e4ba919c2ebb2719aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270403T183000
 DTEND;TZID=America/New_York:20270403T213000
 SUMMARY:Sink or Swim
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/5fbaae6b-369d-437b-9711-b279127f726f\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/5fbaae6b-369d-437b-9711-b279127f726f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/5fbaae6b-369d-437b-9711-b279127f726f
 END:VEVENT
 BEGIN:VEVENT
+UID:be2be1bb2f411db49123@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270404T180000
+DTEND;TZID=America/New_York:20270404T210000
+SUMMARY:The Girlhood Mixtape
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/15fd75d4-f4ea-4a9b-96dd-92c299fa97ae\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/15fd75d4-f4ea-4a9b-96dd-92c299fa97ae
+END:VEVENT
+BEGIN:VEVENT
+UID:80634cf65bcfa94039ed@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270406T210000
+DTEND;TZID=America/New_York:20270407T000000
+SUMMARY:Clockwerk Productions
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/df258ade-55b0-49d5-bafb-cc60c776cb53\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://tunehatch.com/shows/df258ade-55b0-49d5-bafb-cc60c776cb53
+END:VEVENT
+BEGIN:VEVENT
 UID:f9e8529bbd9a8de59e5a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T183000
 DTEND;TZID=America/New_York:20270409T213000
 SUMMARY:Notadog Birthday Show
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/311bd15b-4744-45a8-bd0c-326f8ab60f78\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/311bd15b-4744-45a8-bd0c-326f8ab60f78\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/311bd15b-4744-45a8-bd0c-326f8ab60f78
 END:VEVENT
 BEGIN:VEVENT
 UID:30038d6f4b12774c991a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270410T183000
 DTEND;TZID=America/New_York:20270410T213000
 SUMMARY:Night Talks
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$15 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/4e5fa8c0-5754-47d8-bde5-d4d3b5ad6afc\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$15\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/4e5fa8c0-5754-47d8-bde5-d4d3b5ad6afc\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/4e5fa8c0-5754-47d8-bde5-d4d3b5ad6afc
 END:VEVENT
 BEGIN:VEVENT
 UID:c2387a0d58c2a37a3595@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270411T200000
 DTEND;TZID=America/New_York:20270411T230000
 SUMMARY:Saguaro / The Balsam Firs
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/6975d582-e242-48b3-a648-9d86250b0aa0\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/6975d582-e242-48b3-a648-9d86250b0aa0\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/6975d582-e242-48b3-a648-9d86250b0aa0
 END:VEVENT
 BEGIN:VEVENT
 UID:429b967888e007e5ed59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270415T200000
 DTEND;TZID=America/New_York:20270415T230000
 SUMMARY:Tilly Foster
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/6b662466-dc0b-4cca-90fa-ffb41ca61067\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/6b662466-dc0b-4cca-90fa-ffb41ca61067\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/6b662466-dc0b-4cca-90fa-ffb41ca61067
 END:VEVENT
 END:VCALENDAR

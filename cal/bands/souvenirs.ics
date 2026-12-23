@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:746ca62439197a1dfa10@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T200000
 DTEND;TZID=America/New_York:20270113T230000
 SUMMARY:Souvenirs: The Music of John Prine
@@ -42,7 +42,7 @@ URL:https://www.sanctuarymaynard.com/shows/souvenirs-the-music-of-john-prin
 END:VEVENT
 BEGIN:VEVENT
 UID:43c310ec90ee8176a49b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T200000
 DTEND;TZID=America/New_York:20270210T230000
 SUMMARY:Souvenirs: The Music of John Prine

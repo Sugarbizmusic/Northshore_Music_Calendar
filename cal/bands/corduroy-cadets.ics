@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ac7c016126ffd4837c5f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T193000
 DTEND;TZID=America/New_York:20270202T223000
 SUMMARY:Corduroy Cadets
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/corduroy-cadets-live-in-concert-rg
- kxhx\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-
- boston/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/corduroy-cadets-live-in-concert-rgkxhx\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
 URL:https://tickets.citywinery.com/event/corduroy-cadets-live-in-concert-rg
  kxhx
 END:VEVENT

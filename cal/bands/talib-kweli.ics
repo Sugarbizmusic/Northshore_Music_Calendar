@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Talib Kweli on Route 1 Live
+X-WR-CALDESC:Upcoming Talib Kweli shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d2c6f8748c39682c8217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-2/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:4718f8e367f54c329b4f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T223000
+DTEND;TZID=America/New_York:20270227T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://jimmysoncongress.com/event/talib-kweli/
+END:VEVENT
+BEGIN:VEVENT
+UID:c29dcb7f553b4585a2a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T223000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-3/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:c7ee94b82c42c8ef3c8e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T223000
+DTEND;TZID=America/New_York:20270228T013000
+SUMMARY:Talib Kweli
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/talib-kweli-4/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://jimmysoncongress.com/event/talib-kweli-4/
+END:VEVENT
+END:VCALENDAR

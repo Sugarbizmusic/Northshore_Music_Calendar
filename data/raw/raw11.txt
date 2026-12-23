@@ -9,8 +9,17 @@
 2026-12-20|7:30 PM|Sunday Blues with Bruce Bears & Friends||https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bears-friends-2026-12-20-19-30
 2026-12-21|7:30 PM|Monday Night Hoedowns||https://www.beehiveboston.com/event-details/monday-night-hoedowns-2026-12-21-19-30
 2026-12-22||Nadia Washington||https://www.beehiveboston.com/musiccalendar
+2026-12-23||Kevin Harris with Gregory Groover Jr., Max Ridely, Lee Fish||https://www.beehiveboston.com/event-details/kevin-harris-with-gregory-groover-jr-max-ridely-lee-fish
 2026-12-23||Jason Palmer||https://www.beehiveboston.com/musiccalendar
 2026-12-26||Chris Stovall Brown||https://www.beehiveboston.com/event-details/chris-stovall-brown-3
+2026-12-26||Larry Kukers||https://www.beehiveboston.com/event-details/larry-kukers
+2026-12-26||Mr. Nick||https://www.beehiveboston.com/event-details/mr-nick
+2026-12-27||Jim Kelly Brunch||https://www.beehiveboston.com/event-details/jim-kelly-brunch-2
+2026-12-27||Sunday Blues with Bruce Bears & Friends||https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bears-friends-2026-12-27-19-30
+2026-12-29||Manuel Kaufman||https://www.beehiveboston.com/event-details/manuel-kaufman
+2026-12-30||Session 450||https://www.beehiveboston.com/event-details/session-450
+2026-12-31||NEW YEARS EVE||https://www.beehiveboston.com/event-details/new-years-eve
+2027-01-02||Pop Into The Chemist||https://www.beehiveboston.com/event-details/pop-into-the-chemist-3
 #capones|https://caponesdining.com/events/calendar/ (read in browser 2026-12-17)
 2026-12-18||Mojo Slim||https://caponesdining.com/events/calendar/
 2026-12-19|9:00 PM|Neon 90s Christmas Party||https://capones.turntabletickets.com/shows/2638/2026-12-19
@@ -51,77 +60,103 @@
 2026-12-17|7:00 PM|Amtrac w/ Bad Tuner||https://www.sinclaircambridge.com/events/detail/1562195
 2026-12-18|7:00 PM|Weird Phishes||https://www.sinclaircambridge.com/events/detail/1502899
 2026-12-19|7:00 PM|Start Making Sense: Talking Heads Tribute||https://www.sinclaircambridge.com/events/detail/1606814
-2027-01-08|7:00 PM|Jill McCracken Album Release Show||https://www.sinclaircambridge.com/events/detail/1542177
-2027-01-09|7:30 PM|There, There (A Tribute to Radiohead)||https://www.sinclaircambridge.com/events/detail/1659839
-2027-01-15|7:00 PM|Jess Williamson||https://www.sinclaircambridge.com/events/detail/1639057
-2027-01-21|7:00 PM|The Jack Wharff Band||https://www.sinclaircambridge.com/events/detail/1705114
-2027-01-25|7:00 PM|Jake Minch||https://www.sinclaircambridge.com/events/detail/1687078
-2027-01-26|7:00 PM|Rayland Baxter||https://www.sinclaircambridge.com/events/detail/1611235
+2026-12-31|9:00 PM|The Glitter Boys NYE w/ LAZARUS||https://www.sinclaircambridge.com/events/detail/1696411
+2026-12-31|9:30 PM|fruitstand presents: 2027 minutes in heaven||https://www.sinclaircambridge.com/events/detail/1704236
+2027-01-08|7:00 PM|Jill McCracken Album Release Show w/ Zola Simone, Ashy Finn||https://www.sinclaircambridge.com/events/detail/1542177
+2027-01-08|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752653
+2027-01-09|7:30 PM|There, There (A Tribute to Radiohead) w/ Doc Emmett||https://www.sinclaircambridge.com/events/detail/1659839
+2027-01-15|7:00 PM|Jess Williamson w/ Riley Downing||https://www.sinclaircambridge.com/events/detail/1639057
+2027-01-15|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752654
+2027-01-16|7:00 PM|Neighbor||https://www.sinclaircambridge.com/events/detail/1669136
+2027-01-16|9:30 PM|Uplifting Tinashe Vol. 2, a tribute party||https://www.sinclaircambridge.com/events/detail/1746956
+2027-01-21|7:00 PM|The Jack Wharff Band w/ Ian Harrison||https://www.sinclaircambridge.com/events/detail/1705114
+2027-01-22|6:00 PM|Earlybirds Club||https://www.sinclaircambridge.com/events/detail/1700582
+2027-01-22|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752656
+2027-01-25|7:00 PM|Jake Minch w/ Alix Page||https://www.sinclaircambridge.com/events/detail/1687078
+2027-01-26|7:00 PM|Rayland Baxter w/ Dylan LeBlanc||https://www.sinclaircambridge.com/events/detail/1611235
 2027-01-29|7:00 PM|Bruce in the USA||https://www.sinclaircambridge.com/events/detail/1716603
+2027-01-29|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752657
 2027-02-03|7:30 PM|Ciarán||https://www.sinclaircambridge.com/events/detail/1692571
-2027-02-04|6:30 PM|Something In The Way Pre Party w/ Bren Lukens||https://www.sinclaircambridge.com/events/detail/1613667
-2027-02-05|9:30 PM|Something In The Way Late Show w/ Saetia||https://www.sinclaircambridge.com/events/detail/1726513
-2027-02-06|6:00 PM|Marian Hill||https://www.sinclaircambridge.com/events/detail/1602498
-2027-02-09|7:00 PM|Silverada||https://www.sinclaircambridge.com/events/detail/1651927
-2027-02-10|7:30 PM|Cloud Nothings||https://www.sinclaircambridge.com/events/detail/1681419
+2027-02-04|6:30 PM|SOMETHING IN THE WAY Pre Party w/ Bren Lukens w/ WICCA PHASE SPRINGS ETERNAL, Georgia Maq, Dogwood Tales||https://www.sinclaircambridge.com/events/detail/1613667
+2027-02-05|9:30 PM|SOMETHING IN THE WAY Late Show w/ Saetia w/ Portrayal of Guilt, Knumears||https://www.sinclaircambridge.com/events/detail/1726513
+2027-02-05|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752658
+2027-02-06|6:00 PM|Marian Hill w/ Terror Jr||https://www.sinclaircambridge.com/events/detail/1602498
+2027-02-09|7:00 PM|Silverada w/ Abe Partridge||https://www.sinclaircambridge.com/events/detail/1651927
+2027-02-10|7:30 PM|Cloud Nothings w/ Weird Nightmare||https://www.sinclaircambridge.com/events/detail/1681419
 2027-02-12|7:00 PM|CG5 Presents: The GAMER Tour||https://www.sinclaircambridge.com/events/detail/1661591
-2027-02-15|7:00 PM|Snail Mail (Solo)||https://www.sinclaircambridge.com/events/detail/1721123
+2027-02-12|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752660
+2027-02-13|6:00 PM|Earlybirds Club: Galentine's Edition!||https://www.sinclaircambridge.com/events/detail/1726098
+2027-02-15|7:00 PM|Snail Mail (Solo) w/ Greg Mendez||https://www.sinclaircambridge.com/events/detail/1721123
+2027-02-19|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752661
 2027-02-20|7:00 PM|Jayski and the Dawn featuring Jay Lane||https://www.sinclaircambridge.com/events/detail/1722434
-2027-02-21|6:00 PM|strongboi||https://www.sinclaircambridge.com/events/detail/1475858
-2027-02-23|7:00 PM|Rare Americans||https://www.sinclaircambridge.com/events/detail/1644849
-2027-02-24|7:00 PM|Mei Semones||https://www.sinclaircambridge.com/events/detail/1632094
-2027-02-25|7:00 PM|paris jackson||https://www.sinclaircambridge.com/events/detail/1688906
-2027-02-26|7:00 PM|Fai Laci||https://www.sinclaircambridge.com/events/detail/1662621
-2027-02-27|7:00 PM|MOD SUN||https://www.sinclaircambridge.com/events/detail/1701026
-2027-02-28|8:00 PM|Comeback Kid||https://www.sinclaircambridge.com/events/detail/1744552
+2027-02-21|6:00 PM|strongboi w/ Salami Rose Joe Louis||https://www.sinclaircambridge.com/events/detail/1475858
+2027-02-23|7:00 PM|Rare Americans w/ Naethan Apollo||https://www.sinclaircambridge.com/events/detail/1644849
+2027-02-24|7:00 PM|Mei Semones w/ aron!||https://www.sinclaircambridge.com/events/detail/1632094
+2027-02-25|7:00 PM|paris jackson w/ Identity Crisis||https://www.sinclaircambridge.com/events/detail/1688906
+2027-02-26|7:00 PM|Fai Laci w/ Sophie's Body||https://www.sinclaircambridge.com/events/detail/1662621
+2027-02-26|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752662
+2027-02-27|7:00 PM|MOD SUN w/ Public Works||https://www.sinclaircambridge.com/events/detail/1701026
+2027-02-28|7:00 PM|Comeback Kid w/ BIG ASS TRUCK I.E., Hold My Own||https://www.sinclaircambridge.com/events/detail/1744552
 2027-03-03|7:00 PM|Roar||https://www.sinclaircambridge.com/events/detail/1688883
 2027-03-04|7:00 PM|Tate Butts||https://www.sinclaircambridge.com/events/detail/1669626
-2027-03-05|7:30 PM|SuperSonic - Tribute To Oasis||https://www.sinclaircambridge.com/events/detail/1698558
-2027-03-07|7:00 PM|Johnnie Guilbert||https://www.sinclaircambridge.com/events/detail/1700569
-2027-03-10|7:00 PM|Gang Of Four||https://www.sinclaircambridge.com/events/detail/1680085
+2027-03-05|7:30 PM|SuperSonic - North America’s Tribute To Oasis w/ Scotia Rose||https://www.sinclaircambridge.com/events/detail/1698558
+2027-03-05|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752663
+2027-03-07|7:00 PM|Johnnie Guilbert w/ Jake Webber||https://www.sinclaircambridge.com/events/detail/1700569
+2027-03-10|7:00 PM|Gang Of Four w/ NOUN||https://www.sinclaircambridge.com/events/detail/1680085
 2027-03-11|7:00 PM|Flower Face||https://www.sinclaircambridge.com/events/detail/1691129
-2027-03-12|7:00 PM|DeathbyRomy||https://www.sinclaircambridge.com/events/detail/1637053
+2027-03-12|7:00 PM|DeathbyRomy w/ bodyimage||https://www.sinclaircambridge.com/events/detail/1637053
+2027-03-12|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752665
 2027-03-14|7:00 PM|Two Lanes||https://www.sinclaircambridge.com/events/detail/1680070
 2027-03-17|7:00 PM|Radio Free Alice||https://www.sinclaircambridge.com/events/detail/1695002
-2027-03-18|7:00 PM|The Brothers Comatose||https://www.sinclaircambridge.com/events/detail/1698564
+2027-03-18|7:00 PM|The Brothers Comatose w/ Mikaela Davis||https://www.sinclaircambridge.com/events/detail/1698564
+2027-03-19|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752668
 2027-03-20|7:00 PM|Jake Swamp and the Pine||https://www.sinclaircambridge.com/events/detail/1722442
 2027-03-21|7:00 PM|Paco Versailles||https://www.sinclaircambridge.com/events/detail/1622978
 2027-03-24|7:00 PM|Caroline Rose||https://www.sinclaircambridge.com/events/detail/1662902
-2027-03-25|6:30 PM|Haken||https://www.sinclaircambridge.com/events/detail/1646479
+2027-03-25|6:30 PM|Haken w/ Thank You Scientist, Einar Solberg||https://www.sinclaircambridge.com/events/detail/1646479
 2027-03-26|7:00 PM|Jersey||https://www.sinclaircambridge.com/events/detail/1663113
+2027-03-26|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752666
 2027-03-27|7:00 PM|Addison Groove Project||https://www.sinclaircambridge.com/events/detail/1701018
 2027-04-01|7:00 PM|Young Franco||https://www.sinclaircambridge.com/events/detail/1746991
 2027-04-02|7:00 PM|Teenage Fanclub||https://www.sinclaircambridge.com/events/detail/1704044
+2027-04-02|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752667
 2027-04-06|7:00 PM|John Splithoff||https://www.sinclaircambridge.com/events/detail/1625004
-2027-04-09|7:00 PM|Rickshaw Billie's Burger Patrol||https://www.sinclaircambridge.com/events/detail/1704383
-2027-04-11|7:00 PM|Vincent Lima||https://www.sinclaircambridge.com/events/detail/1661449
+2027-04-09|7:00 PM|Rickshaw Billie's Burger Patrol w/ MKULTRA||https://www.sinclaircambridge.com/events/detail/1704383
+2027-04-09|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752669
+2027-04-11|7:00 PM|Vincent Lima w/ mor||https://www.sinclaircambridge.com/events/detail/1661449
 2027-04-12|7:00 PM|Susannah Joffe||https://www.sinclaircambridge.com/events/detail/1671940
 2027-04-13|7:00 PM|Bayaan||https://www.sinclaircambridge.com/events/detail/1724272
-2027-04-15|7:00 PM|DIIV||https://www.sinclaircambridge.com/events/detail/1673599
+2027-04-15|7:00 PM|DIIV w/ SPIRIT OF THE BEEHIVE||https://www.sinclaircambridge.com/events/detail/1673599
 2027-04-16|7:00 PM|MC4D||https://www.sinclaircambridge.com/events/detail/1688753
-2027-04-18|7:00 PM|Delta Sleep||https://www.sinclaircambridge.com/events/detail/1704374
-2027-04-19|7:00 PM|Gwenifer Raymond||https://www.sinclaircambridge.com/events/detail/1737219
+2027-04-16|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752671
+2027-04-18|7:00 PM|Delta Sleep w/ Pet Symmetry||https://www.sinclaircambridge.com/events/detail/1704374
+2027-04-19|7:00 PM|Gwenifer Raymond w/ Beefheart & McQuinn||https://www.sinclaircambridge.com/events/detail/1737219
 2027-04-20|7:00 PM|Gatta Morta||https://www.sinclaircambridge.com/events/detail/1733055
 2027-04-22|7:00 PM|MC4D||https://www.sinclaircambridge.com/events/detail/1718985
 2027-04-23|7:00 PM|cleopatrick||https://www.sinclaircambridge.com/events/detail/1640222
+2027-04-23|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752672
 2027-04-24|7:00 PM|The Sheepdogs||https://www.sinclaircambridge.com/events/detail/1646473
-2027-04-25|7:00 PM|Ken Yates||https://www.sinclaircambridge.com/events/detail/1644898
-2027-04-26|7:00 PM|Temples||https://www.sinclaircambridge.com/events/detail/1736886
+2027-04-25|7:00 PM|Ken Yates w/ Mariel Buckley||https://www.sinclaircambridge.com/events/detail/1644898
+2027-04-26|7:00 PM|Temples w/ GIFT||https://www.sinclaircambridge.com/events/detail/1736886
 2027-04-27|7:30 PM|Marc Scibilia||https://www.sinclaircambridge.com/events/detail/1734561
 2027-04-30|7:00 PM|Friendly Fires||https://www.sinclaircambridge.com/events/detail/1699780
+2027-04-30|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752673
 2027-05-01|7:00 PM|Stop Light Observations||https://www.sinclaircambridge.com/events/detail/1724281
 2027-05-02|7:00 PM|Madra Salach||https://www.sinclaircambridge.com/events/detail/1580764
 2027-05-03|7:00 PM|Leo Middea||https://www.sinclaircambridge.com/events/detail/1688775
 2027-05-06|7:00 PM|Lancey Foux||https://www.sinclaircambridge.com/events/detail/1705123
-2027-05-08|7:00 PM|Getdown Services||https://www.sinclaircambridge.com/events/detail/1692167
+2027-05-07|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752674
+2027-05-08|7:00 PM|Getdown Services w/ Antony Szmierek||https://www.sinclaircambridge.com/events/detail/1692167
 2027-05-09|6:30 PM|Gurriers||https://www.sinclaircambridge.com/events/detail/1676776
 2027-05-12|7:00 PM|Ron Gallo||https://www.sinclaircambridge.com/events/detail/1706177
-2027-05-13|7:00 PM|Macseal||https://www.sinclaircambridge.com/events/detail/1733007
+2027-05-13|7:00 PM|Macseal w/ Kerosene Heights, Flycatcher, Park National||https://www.sinclaircambridge.com/events/detail/1733007
 2027-05-14|7:00 PM|Clap Your Hands Say Yeah||https://www.sinclaircambridge.com/events/detail/1662889
-2027-05-22|7:00 PM|Hudson Freeman||https://www.sinclaircambridge.com/events/detail/1677262
-2027-06-18|7:30 PM|Windhand||https://www.sinclaircambridge.com/events/detail/1722449
+2027-05-14|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752675
+2027-05-21|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752676
+2027-05-22|7:00 PM|Hudson Freeman w/ James Eichman||https://www.sinclaircambridge.com/events/detail/1677262
+2027-05-28|9:30 PM|The Glitter Boys||https://www.sinclaircambridge.com/events/detail/1752678
+2027-06-18|7:30 PM|Windhand w/ Early Moods||https://www.sinclaircambridge.com/events/detail/1722449
 2027-09-18|7:00 PM|Bon Entendeur||https://www.sinclaircambridge.com/events/detail/1738764
-2027-01-16||Neighbor||https://www.sinclaircambridge.com/events/all
 #brighton|https://ticketmaster.com/brighton-music-hall-presented-by-citizens-tickets-boston/venue/9089 (read 2026-12-17)
 2026-12-18|7:00 PM|Manic Focus||https://www.ticketmaster.com/event/01006545D7F64D76
 2026-12-30|7:00 PM|Pigeons Playing Ping Pong: NYE 2026||https://www.ticketmaster.com/event/010064F5E3C3C6AF
@@ -234,6 +269,16 @@
 #wallysnh|https://wallysnh.com/calendar/ (read 2026-12-17)
 2026-12-18||Milk St. Studio Benefit||https://wallysnh.com/calendar/
 2026-12-19||Metalcore Toy Drive||https://www.eventbrite.com/e/holiday-toy-drive-tickets-2003261129966
+2026-12-26|9:00 PM|Vivid||
+2026-12-31|9:00 PM|NYE Party w/ Fast Times||
+2027-01-01|9:00 PM|Hawkins French Band||
+2027-01-02|9:00 PM|Inside Out!||
+2027-01-08|9:00 PM|Eric Grant Band||
+2027-01-09|9:00 PM|Chris Gendron||
+2027-01-15|9:00 PM|Scott Brown & The Diplomats||
+2027-01-16|9:00 PM|Struggle Monkey||
+2027-01-22|9:00 PM|Felix Brown Band||
+2027-01-23|9:00 PM|Beach Nights||
 2027-01-24||Titus Andronicus||https://www.ticketmaster.com/event/01006531A2680FBA
 2027-02-06||Diamante||https://www.ticketmaster.com/event/010065717F5E3BC1
 2027-03-05||Late Night Radio & Artifakts||https://www.ticketmaster.com/event/01006564A88B8072
@@ -246,7 +291,7 @@
 2026-12-31|8:00 PM|Dark Desert Eagles NYE ft. Gary Cherone & Friends||https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest-gary-cherone-friends/
 2027-01-15|8:00 PM|AM Gold Yacht Rock||https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
 2027-01-22|8:00 PM|Every Breath You Take: A Tribute to Sting & The Police||https://www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-sting-the-police-2/
-2027-01-23|8:00 PM|Draw the Line||https://www.blueoceanhall.com/event/draw-the-line-4/
+2027-01-23|8:00 PM|Draw the Line|$25.50|https://www.blueoceanhall.com/event/draw-the-line-4/
 2027-01-29|8:00 PM|Mamma Mania||https://www.blueoceanhall.com/event/mamma-mania/
 2027-01-30|8:00 PM|The Brothers Doobie||https://www.blueoceanhall.com/event/the-brothers-doobie/
 2027-01-31|12:00 PM|Recycled Percussion||https://www.blueoceanhall.com/event/recycled-percussion-6/
@@ -255,7 +300,7 @@
 2027-02-13|8:00 PM|Blizzard of Ozz with The Lords of Salem||https://www.blueoceanhall.com/calendar/
 2027-02-19|8:00 PM|Song Garden & Nothing Safe||https://www.blueoceanhall.com/calendar/
 2027-02-20|8:00 PM|Kashmir ft. Jean Violet||https://www.blueoceanhall.com/calendar/
-2027-03-05|8:00 PM|Blue Collar Men & Dirty Trick||https://www.blueoceanhall.com/calendar/
+2027-03-05|8:00 PM|Blue Collar Men & Dirty Trick|$25.50|https://www.blueoceanhall.com/calendar/
 2027-03-06|8:00 PM|Joshua Tree||https://www.blueoceanhall.com/calendar/
 2027-03-10|8:00 PM|The Red Hot Chilli Pipers||https://www.blueoceanhall.com/calendar/
 2027-03-13|8:00 PM|Almost Creed with King Jeremy||https://www.blueoceanhall.com/calendar/

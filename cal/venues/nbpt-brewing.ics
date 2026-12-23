@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:820f313d393f243dc284@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:Steve Trapper & Shira Moss
@@ -40,7 +40,7 @@ URL:https://www.nbptbrewing.com/events-list/steve-trapper-shira-moss-1
 END:VEVENT
 BEGIN:VEVENT
 UID:2ffb41b988e8d7d64c4e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T180000
 DTEND;TZID=America/New_York:20261226T210000
 SUMMARY:Allegra & the Daydreamers
@@ -53,7 +53,7 @@ URL:https://www.nbptbrewing.com/events-list/allegra-the-daydreamers
 END:VEVENT
 BEGIN:VEVENT
 UID:480141d46efbd9dd49c0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T180000
 SUMMARY:Joppa Jam
@@ -66,7 +66,7 @@ URL:https://www.nbptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst
 END:VEVENT
 BEGIN:VEVENT
 UID:dba77414f1e5b70837a4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Cole Davidson
@@ -79,7 +79,7 @@ URL:https://www.nbptbrewing.com/events-list/cole-davidson
 END:VEVENT
 BEGIN:VEVENT
 UID:311be805e5adaa17b121@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:Funny Feelingz
@@ -92,7 +92,7 @@ URL:https://www.nbptbrewing.com/events-list/funny-feelingz-4
 END:VEVENT
 BEGIN:VEVENT
 UID:0180b0a1bbfefaa2eee4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Massive Prophet NYE party complete with grilled cheese
@@ -107,7 +107,7 @@ URL:https://www.nbptbrewing.com/events-list/massive-prophet-nye-party-compl
 END:VEVENT
 BEGIN:VEVENT
 UID:cd3d22482cbf353d009c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T140000
 DTEND;TZID=America/New_York:20270101T170000
 SUMMARY:Way Up South
@@ -120,7 +120,7 @@ URL:https://www.nbptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp
 END:VEVENT
 BEGIN:VEVENT
 UID:ba2241216bffa3f3d441@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T170000
 SUMMARY:ATLAS
@@ -133,7 +133,7 @@ URL:https://www.nbptbrewing.com/events-list/atlas
 END:VEVENT
 BEGIN:VEVENT
 UID:17da50a26fdcade131b0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T180000
 DTEND;TZID=America/New_York:20270102T210000
 SUMMARY:The Fool's Agenda
@@ -146,7 +146,7 @@ URL:https://www.nbptbrewing.com/events-list/the-fools-agenda-5
 END:VEVENT
 BEGIN:VEVENT
 UID:fb99cc4413361cd9d83b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T210000
 SUMMARY:Sugar Business 2027 Kickoff
@@ -159,7 +159,7 @@ URL:https://route1live.sugarbizmusic.com/#promo-pmxxeq0r2
 END:VEVENT
 BEGIN:VEVENT
 UID:70b099f4eb64bf42d20b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T180000
 DTEND;TZID=America/New_York:20270409T210000
 SUMMARY:Sugar Business (6–9pm)
@@ -172,7 +172,7 @@ URL:https://www.nbptbrewing.com/events-list
 END:VEVENT
 BEGIN:VEVENT
 UID:4b7ccb5b4b4e09d2b32a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Sugar Business
@@ -185,7 +185,7 @@ URL:https://www.nbptbrewing.com/events-list
 END:VEVENT
 BEGIN:VEVENT
 UID:922aca7ba0d87a89ba05@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271030T180000
 DTEND;TZID=America/New_York:20271030T210000
 SUMMARY:Sugar Business (6–9pm)
@@ -198,7 +198,7 @@ URL:https://www.nbptbrewing.com/events-list
 END:VEVENT
 BEGIN:VEVENT
 UID:b24ff1406ab806c1699d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271217T180000
 DTEND;TZID=America/New_York:20271217T210000
 SUMMARY:Sugar Business (6–9pm)

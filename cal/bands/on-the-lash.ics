@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3c5f6ff81be8af03bee1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270223T193000
 DTEND;TZID=America/New_York:20270223T223000
 SUMMARY:On The Lash
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/on-the-lash-jvclie\nMore shows: ht
- tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/on-the-lash-jvclie\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/on-the-lash-jvclie
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:399690973515dbd8587a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4419b013273eb8c28131@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
-SUMMARY:DeathbyRomy
+SUMMARY:DeathbyRomy w/ bodyimage
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1637053\nMore shows: https://route1live.su

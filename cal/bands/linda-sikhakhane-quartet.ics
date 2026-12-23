@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:218d2c5732808868b0b8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T193000
 DTEND;TZID=America/New_York:20270113T223000
 SUMMARY:Linda Sikhakhane Quartet
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/linda-sikhakhane-quartet-zpqdjl\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/
- \nListed on Route 1 Live. Times and prices can change\, so check with the 
- venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/linda-sikhakhane-quartet-zpqdjl\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://tickets.citywinery.com/event/linda-sikhakhane-quartet-zpqdjl
 END:VEVENT
 END:VCALENDAR

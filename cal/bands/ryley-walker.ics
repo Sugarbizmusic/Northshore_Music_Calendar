@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:07c14fb8c29510da5aae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Ryley Walker
@@ -40,15 +40,15 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f867a7b59f5db696b4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T220000
 SUMMARY:Ryley Walker
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$20–$25\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //www.lilypadinman.com/home/2027/ryley-walker\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times a
- nd prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/ryley-walker\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/ryley-walker
 END:VEVENT
 END:VCALENDAR

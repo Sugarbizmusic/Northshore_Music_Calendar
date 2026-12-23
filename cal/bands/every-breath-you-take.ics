@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Every Breath You Take on Route 1 Live
-X-WR-CALDESC:Upcoming Every Breath You Take shows
+X-WR-CALNAME:EVERY BREATH YOU TAKE on Route 1 Live
+X-WR-CALDESC:Upcoming EVERY BREATH YOU TAKE shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,32 +26,32 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ee0a7c2f89e556935977@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:95d5943bce18c7a8a93b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
-SUMMARY:Every Breath You Take – A Tribute to Sting & The Police
+SUMMARY:Every Breath You Take: A Tribute to Sting & The Police
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/every-breath-you-take-a-tribut
- e-to-sting-the-police-2/\nMore shows: https://route1live.sugarbizmusic.com
- /venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices c
- an change\, so check with the venue before you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-sting-the-
+ police-2/\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-oc
+ ean-music-hall/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
 URL:https://www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-
  sting-the-police-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:66dfddc325cd80f86dbe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ce78a5be4df1586e6204@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
-SUMMARY:Every Breath You Take - Tribute to Sting & The Police
+SUMMARY:EVERY BREATH YOU TAKE – A TRIBUTE TO STING & THE POLICE
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.15-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-the-p
- olice/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
- er/\nListed on Route 1 Live. Times and prices can change\, so check with t
- he venue before you go.
+DESCRIPTION:$39.15 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-th
+ e-police/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-c
+ enter/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
 URL:https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-
  the-police/
 END:VEVENT

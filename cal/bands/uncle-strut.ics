@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a51e88bab2b64fc37119@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270415T190000
 DTEND;TZID=America/New_York:20270415T220000
 SUMMARY:Uncle Strut
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-tickets/144299
- 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
- t/\nListed on Route 1 Live. Times and prices can change\, so check with th
- e venue before you go.
+ 74?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-ticket
- s/14429974
+ s/14429974?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

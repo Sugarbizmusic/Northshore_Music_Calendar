@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:26a2c836d04e8b846e80@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270118T193000
 DTEND;TZID=America/New_York:20270118T223000
 SUMMARY:Fancy Hagood & Harper O'Neill
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr\
- nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bosto
- n/\nListed on Route 1 Live. Times and prices can change\, so check with th
- e venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr
 END:VEVENT
 END:VCALENDAR

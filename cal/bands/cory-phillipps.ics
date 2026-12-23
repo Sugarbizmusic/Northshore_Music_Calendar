@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5cce7df7d209ee153fa4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:Cory Phillipps
 LOCATION:The Bebop\, Boston\, MA
-DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
- thebebopboston.com/new-events/2026/12/26/cory-phillipps\nMore shows: https
- ://route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live.
-  Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:Venue: The Bebop\, Boston\, MA\nDetails: https://www.thebebopbo
+ ston.com/new-events/2026/12/26/cory-phillipps\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
 URL:https://www.thebebopboston.com/new-events/2026/12/26/cory-phillipps
 END:VEVENT
 END:VCALENDAR

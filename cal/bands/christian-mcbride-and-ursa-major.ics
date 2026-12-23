@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Christian McBride and Ursa Major on Route 1 Live
+X-WR-CALDESC:Upcoming Christian McBride and Ursa Major shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24f9f83fd3c62065cc28@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T193000
+DTEND;TZID=America/New_York:20270312T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/
+END:VEVENT
+BEGIN:VEVENT
+UID:f01aafe9566d1e5f7d60@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T193000
+DTEND;TZID=America/New_York:20270313T223000
+SUMMARY:Christian McBride and Ursa Major
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues
+ -club/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major-2/
+END:VEVENT
+END:VCALENDAR

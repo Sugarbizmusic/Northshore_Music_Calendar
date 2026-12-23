@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a0f605c9da9cac811f3b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:Musicians Playground
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/musicians-playground-ejn0jz\nMore 
- shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/musicians-playground-ejn0jz\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://tickets.citywinery.com/event/musicians-playground-ejn0jz
 END:VEVENT
 END:VCALENDAR

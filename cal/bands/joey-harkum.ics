@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fad1c55e49750a9f2af6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Joey Harkum
@@ -40,16 +40,16 @@ URL:https://www.soundcheck-studios.com/shows/joey-harkum-26-mar
 END:VEVENT
 BEGIN:VEVENT
 UID:3cbf25c42342b6d0f10e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270327T200000
 DTEND;TZID=America/New_York:20270327T230000
 SUMMARY:Joey Harkum
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3660715\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=36607
+ 15\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3660715
 END:VEVENT

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e4b6d7412a38970011b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:914269c448bdc22a11ed@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T203000
-SUMMARY:John Ferrara (Of Consider the Source)
+SUMMARY:John Ferrara (of Consider the Source)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/john-ferrara-of-consider-the-source-january-08-202

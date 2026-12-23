@@ -27,54 +27,54 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9c49be25b555e3618b35@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T220000
 SUMMARY:Otto Cook-Sharp Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:bc7d427a40740ad0a5ba@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Otto Cook-Sharp Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b5f9685653b6eb1aa96@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T220000
 SUMMARY:Otto Cook-Sharp Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
- ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/wallys-cafe.html
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:91c75efe933e90b76aba@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:Otto Cook-Sharp Quintet
 LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
- /wallyscafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/
- venues/wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\
- , so check with the venue before you go.
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
 URL:https://wallyscafe.com/ritual/
 END:VEVENT
 END:VCALENDAR

@@ -26,21 +26,36 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:8093dd65221bcaa01304@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kevin Harris with Gregory Groover Jr.\, Max Ridely\, Lee Fish
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/kevin-harris-with-gregory-groover-jr-max-ridely-le
+ e-fish\nMore shows: https://route1live.sugarbizmusic.com/venues/the-beehiv
+ e/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.beehiveboston.com/event-details/kevin-harris-with-gregory-g
+ roover-jr-max-ridely-lee-fish
+END:VEVENT
+BEGIN:VEVENT
 UID:9d2f4743ff9e658ed308@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Jason Palmer
 LOCATION:The Beehive\, Boston\, MA
 DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
- oston.com/event-details/jason-palmer\nMore shows: https://route1live.sugar
- bizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices
-  can change\, so check with the venue before you go.
-URL:https://www.beehiveboston.com/event-details/jason-palmer
+ oston.com/musiccalendar\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-beehive/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.beehiveboston.com/musiccalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae8b8a61c99f5e85e0c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Chris Stovall Brown
@@ -52,8 +67,21 @@ DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
 URL:https://www.beehiveboston.com/event-details/chris-stovall-brown-3
 END:VEVENT
 BEGIN:VEVENT
+UID:6ffc2e470f752f3ea5f5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Larry Kukers
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/larry-kukers\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/larry-kukers
+END:VEVENT
+BEGIN:VEVENT
 UID:a571c7fceb11fe610dcd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Mr. Nick
@@ -65,10 +93,23 @@ DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
 URL:https://www.beehiveboston.com/event-details/mr-nick
 END:VEVENT
 BEGIN:VEVENT
-UID:91d4bea50969ba913b1a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261227T193000
-DTEND;TZID=America/New_York:20261227T223000
+UID:2935e39ef21d8b417dd7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Jim Kelly Brunch
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/jim-kelly-brunch-2\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/jim-kelly-brunch-2
+END:VEVENT
+BEGIN:VEVENT
+UID:37098848d18f5a164d21@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
 SUMMARY:Sunday Blues with Bruce Bears & Friends
 LOCATION:The Beehive\, Boston\, MA
 DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
@@ -81,7 +122,7 @@ URL:https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bea
 END:VEVENT
 BEGIN:VEVENT
 UID:9fcbe2f58da350e3c983@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Manuel Kaufman
@@ -93,21 +134,34 @@ DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
 URL:https://www.beehiveboston.com/event-details/manuel-kaufman
 END:VEVENT
 BEGIN:VEVENT
-UID:4eea00818faa2e2d7c4a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Bruce Bartlett Trio
+UID:0e3666e46493e627c337@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Session 450
 LOCATION:The Beehive\, Boston\, MA
 DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
- oston.com/event-details/bruce-bartlett-trio-2\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times a
- nd prices can change\, so check with the venue before you go.
-URL:https://www.beehiveboston.com/event-details/bruce-bartlett-trio-2
+ oston.com/event-details/session-450\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/session-450
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3e6d665de3343ac6da@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:NEW YEARS EVE
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/new-years-eve\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/new-years-eve
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae120e8b4d59e35feeb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Pop Into The Chemist

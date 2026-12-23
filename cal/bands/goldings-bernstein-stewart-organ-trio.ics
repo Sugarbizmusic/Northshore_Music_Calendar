@@ -27,17 +27,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7a7ed0c1ca7ddf42f5e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T190000
 DTEND;TZID=America/New_York:20270205T220000
 SUMMARY:Goldings/Bernstein/Stewart Organ Trio
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$48–$70 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/goldingsbernsteinstewart-organ-t
- rio-scullers-jazz-club-tickets/15109263\nMore shows: https://route1live.su
- garbizmusic.com/venues/scullers-jazz-club/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$48\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scullers-jazz
+ -club-tickets/15109263\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scu
  llers-jazz-club-tickets/15109263
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb540790091a2878e0a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T210000
+DTEND;TZID=America/New_York:20270206T000000
+SUMMARY:Goldings/Bernstein/Stewart Organ Trio
+LOCATION:Scullers Jazz Club\, Allston\, MA
+DESCRIPTION:$48\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scullers-jazz
+ -club-tickets/15109303\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scu
+ llers-jazz-club-tickets/15109303
 END:VEVENT
 END:VCALENDAR

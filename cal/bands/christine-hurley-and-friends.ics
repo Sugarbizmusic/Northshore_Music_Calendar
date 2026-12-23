@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Christine Hurley & Friends on Route 1 Live
-X-WR-CALDESC:Upcoming Christine Hurley & Friends shows
+X-WR-CALNAME:CHRISTINE HURLEY & FRIENDS on Route 1 Live
+X-WR-CALDESC:Upcoming CHRISTINE HURLEY & FRIENDS shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:628d7e002de8f3276bf1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b4382dd73ab3c84587e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T223000
-SUMMARY:Christine Hurley & Friends - A NYE Celebration
+SUMMARY:CHRISTINE HURLEY & FRIENDS – A NYE CELEBRATION!
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/\nMore
-  shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
 URL:https://spirecenter.org/event/christine-hurley-friends-a-nye-celebratio
  n/
 END:VEVENT

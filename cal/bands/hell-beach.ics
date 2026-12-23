@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1f4b1113dd4cbe9a3b43@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:Hell Beach\, Rebuilder\, PWRUP
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-medford-tickets\
- nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-medford-tickets\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://dice.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-med
  ford-tickets
 END:VEVENT

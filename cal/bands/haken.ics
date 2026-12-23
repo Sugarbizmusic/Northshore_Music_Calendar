@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1abf7f8595d42f5120c8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:39a07910e25844fc5306@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270325T183000
 DTEND;TZID=America/New_York:20270325T213000
-SUMMARY:Haken
+SUMMARY:Haken w/ Thank You Scientist\, Einar Solberg
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1646479\nMore shows: https://route1live.su

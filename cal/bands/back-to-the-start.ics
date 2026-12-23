@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Back to the Start on Route 1 Live
-X-WR-CALDESC:Upcoming Back to the Start shows
+X-WR-CALNAME:Back To The Start on Route 1 Live
+X-WR-CALDESC:Upcoming Back To The Start shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:33995f63afbdb24050b3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Back to the Start: A Tribute to Coldplay
@@ -39,5 +39,20 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
   the venue before you go.
 URL:https://www.soundcheck-studios.com/shows/back-to-the-start-a-tribute-to
  -coldplay-29-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:aedcd24a1774c06c94e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T193000
+DTEND;TZID=America/New_York:20270131T223000
+SUMMARY:Back To The Start: A Tribute to Coldplay
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldplay/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-
+ blues-club/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://jimmysoncongress.com/event/back-to-the-start-a-tribute-to-coldp
+ lay/
 END:VEVENT
 END:VCALENDAR

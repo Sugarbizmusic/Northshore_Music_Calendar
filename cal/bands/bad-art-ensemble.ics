@@ -27,9 +27,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b636b6a164ebd7ef73d0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T220000
 DTEND;TZID=America/New_York:20261227T010000
+SUMMARY:Bad Art Ensemble
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:d42192ab433d6256cb24@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270130T220000
+DTEND;TZID=America/New_York:20270131T010000
 SUMMARY:Bad Art Ensemble
 LOCATION:Plough & Stars\, Cambridge\, MA
 DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend

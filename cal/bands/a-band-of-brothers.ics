@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:da988a21b86425d1f4a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:A Band of Brothers: Ultimate Allman Brothers Tribute Band
@@ -42,7 +42,7 @@ URL:https://www.sanctuarymaynard.com/shows/a-band-of-brothers-ultimate-allm
 END:VEVENT
 BEGIN:VEVENT
 UID:979ea78dd4f181f9bcef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:A Band of Brothers
@@ -56,7 +56,7 @@ URL:https://jimmysoncongress.com/event/a-band-of-brothers/
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2b5c6ba1e123f7d207@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:A Band of Brothers: An Allstar Tribute to the Allman Brothers

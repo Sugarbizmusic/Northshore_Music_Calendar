@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:76ce9a0bd85397492a9f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270104T193000
 DTEND;TZID=America/New_York:20270104T223000
 SUMMARY:Brandon Santini
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/brandon-santini-cgw6eb\nMore shows
- : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/brandon-santini-cgw6eb\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/brandon-santini-cgw6eb
 END:VEVENT
 END:VCALENDAR

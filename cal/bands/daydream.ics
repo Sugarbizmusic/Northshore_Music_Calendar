@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0c4f2f314c95f6d2ff2f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T163000
 DTEND;TZID=America/New_York:20270124T193000
 SUMMARY:Daydream
@@ -40,16 +40,16 @@ URL:https://www.sanctuarymaynard.com/shows/daydream-january-24-2027-809518
 END:VEVENT
 BEGIN:VEVENT
 UID:b9c0651323488708d5b8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T183000
 DTEND;TZID=America/New_York:20270213T213000
 SUMMARY:Daydream
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
- https://tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
+ //tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://tunehatch.com/shows/76edfd19-dfe9-4fae-8c5e-bed8c51cbbf9
 END:VEVENT
 END:VCALENDAR

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a899497cd5e5fadef93@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Sam Burton
@@ -40,7 +40,7 @@ URL:https://www.thewordbarn.com/events/1/19/2027/sam-burton
 END:VEVENT
 BEGIN:VEVENT
 UID:c72b693599dbdd162c75@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Red Skies
@@ -53,7 +53,7 @@ URL:https://www.thewordbarn.com/events/1/23/2027/red-skies
 END:VEVENT
 BEGIN:VEVENT
 UID:933117b6aeedf1fdf752@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Max Gomez
@@ -66,7 +66,7 @@ URL:https://www.thewordbarn.com/events/1/29/2027/max-gomez
 END:VEVENT
 BEGIN:VEVENT
 UID:bc9ec980fc0f6dcd3ce5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Howley (of We Banjo 3)
@@ -79,7 +79,7 @@ URL:https://www.thewordbarn.com/events/2/4/2027/howley
 END:VEVENT
 BEGIN:VEVENT
 UID:46979aa508ae523c3532@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hayley Jane Band
@@ -91,8 +91,21 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/2/5/2027/hayley-jane-band
 END:VEVENT
 BEGIN:VEVENT
+UID:59d335716fea383e5f67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tricky Britches
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/2/6/2027/tricky-britches\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/2/6/2027/tricky-britches
+END:VEVENT
+BEGIN:VEVENT
 UID:391b6ed801645905f0a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:High Horse
@@ -105,7 +118,7 @@ URL:https://www.thewordbarn.com/events/2/11/2027/high-horse
 END:VEVENT
 BEGIN:VEVENT
 UID:bf65935a4db3c3f67cc1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Zachariah Hickman's Power Outage Party Night I
@@ -120,7 +133,7 @@ URL:https://www.thewordbarn.com/events/02/18/2026/zachariah-hickman-power-o
 END:VEVENT
 BEGIN:VEVENT
 UID:fc77231c6e7a90475ea1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Zachariah Hickman's Power Outage Party Night II
@@ -135,20 +148,22 @@ URL:https://www.thewordbarn.com/events/02/19/2027/zachariah-hickman-power-o
 END:VEVENT
 BEGIN:VEVENT
 UID:550d6ae014f7044302b7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Zachariah Hickman's Power Outage Party Night III
 LOCATION:The Word Barn\, Exeter\, NH
 DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/music\nMore shows: https://route1live.sugarbizmusic.com/venues/t
- he-word-barn/\nListed on Route 1 Live. Times and prices can change\, so ch
- eck with the venue before you go.
-URL:https://www.thewordbarn.com/music
+ dbarn.com/events/02/12/20/2027/zachariah-hickman-power-outage-party\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-word-barn/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.thewordbarn.com/events/02/12/20/2027/zachariah-hickman-powe
+ r-outage-party
 END:VEVENT
 BEGIN:VEVENT
 UID:36fa11cc2fd086c5a5a3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Old Blind Dogs
@@ -161,7 +176,7 @@ URL:https://www.thewordbarn.com/events/3/3/2027/old-blind-dogs
 END:VEVENT
 BEGIN:VEVENT
 UID:b24511b0b4df0750e0ae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Gnarly Darling / Mary Moore
@@ -174,7 +189,7 @@ URL:https://www.thewordbarn.com/events/3/6/2027/gnarly-darling-mary-moore
 END:VEVENT
 BEGIN:VEVENT
 UID:f1adf0507649fcfdb553@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Guitar Dreams feat. Ryan David Green
@@ -186,8 +201,34 @@ DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
 URL:https://www.thewordbarn.com/events/3/11/2027/ryan-david-green
 END:VEVENT
 BEGIN:VEVENT
+UID:f4a604bd4c166c97568e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Adam Ezra Group
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/03/13/2027/adam-ezra-group\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/03/13/2027/adam-ezra-group
+END:VEVENT
+BEGIN:VEVENT
+UID:79a72737d975f2b06fc0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Garnet Rogers
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/3/23/2027/garnet-rogers\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/3/23/2027/garnet-rogers
+END:VEVENT
+BEGIN:VEVENT
 UID:4d6e71ce97271a1874a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Session Americana with Jefferson Hamer
@@ -200,7 +241,7 @@ URL:https://www.thewordbarn.com/events/3/26/2027/session-americana
 END:VEVENT
 BEGIN:VEVENT
 UID:687e2aad83a2775a01ea@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Mike Montali
@@ -213,7 +254,7 @@ URL:https://www.thewordbarn.com/events/4/4/2027/mike-montali
 END:VEVENT
 BEGIN:VEVENT
 UID:618e633c1d3b6f3f2ef7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:The Last Revel
@@ -226,7 +267,7 @@ URL:https://www.thewordbarn.com/events/4/15/2026/the-last-revel
 END:VEVENT
 BEGIN:VEVENT
 UID:d0e6b21ebd1d73a45ccf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Sam Robbins
@@ -239,23 +280,10 @@ URL:https://www.thewordbarn.com/events/4/16/2027/sam-robbins
 END:VEVENT
 BEGIN:VEVENT
 UID:76e06e82d818aafc83bd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Richard Shindell - Early Show
-LOCATION:The Word Barn\, Exeter\, NH
-DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
- dbarn.com/events/4/25/2027/richard-shindell-early\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
-URL:https://www.thewordbarn.com/events/4/25/2027/richard-shindell-early
-END:VEVENT
-BEGIN:VEVENT
-UID:526b1e67b2fa7e9106f2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:Richard Shindell
 LOCATION:The Word Barn\, Exeter\, NH
 DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
  dbarn.com/events/4/25/2027/richard-shindell\nMore shows: https://route1liv

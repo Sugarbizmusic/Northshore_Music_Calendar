@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d26b75d10f206ab3039b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270220T190000
 DTEND;TZID=America/New_York:20270220T220000
 SUMMARY:Larry Fuller Trio
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$42–$59 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/larry-fuller-trio-scullers-jazz-
- club-tickets/15127093\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$42\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/larry-fuller-trio-scullers-jazz-club-tickets/1512
+ 7093\nMore shows: https://route1live.sugarbizmusic.com/venues/scullers-jaz
+ z-club/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
 URL:https://www.ticketweb.com/event/larry-fuller-trio-scullers-jazz-club-ti
  ckets/15127093
 END:VEVENT

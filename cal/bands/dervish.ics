@@ -27,16 +27,28 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d24f677b6813861886aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270303T180000
 DTEND;TZID=America/New_York:20270303T210000
 SUMMARY:Dervish
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$44 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=994\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$44\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=994\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=994
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb102086b4de61a6503@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270303T203000
+DTEND;TZID=America/New_York:20270303T233000
+SUMMARY:Dervish
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$44\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=994\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=994
 END:VEVENT
 END:VCALENDAR

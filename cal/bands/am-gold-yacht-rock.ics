@@ -27,21 +27,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7e4f3005a9d89b5583ea@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:AM Gold Yacht Rock
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$29.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/am-gold-yacht-rock-2/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AM Gold Yacht Rock

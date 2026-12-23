@@ -27,15 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d9eb0482dce649d545aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Diode
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/diode-sonia-tickets/14429194\nMore shows: https
- ://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1
-  Live. Times and prices can change\, so check with the venue before you go.
-URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194
+ ://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideastclub&REF
+ ID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com/venues/t
+ he-middle-east/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideast
+ club&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c121f685783417cd34d7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e9a0133aa818abac9250@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
-SUMMARY:Into the Floyd: The Music of Pink Floyd
+SUMMARY:Into the Floyd: An Interstellar Journey Into the Music of Pink Floy
+ d
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
  maynard.com/shows/into-the-floyd-an-interstellar-journey-into-the-music-of

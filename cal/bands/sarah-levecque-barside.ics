@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7fa519c05dfb604c8292@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f95685bc21a5dc672acb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T173000
 DTEND;TZID=America/New_York:20270128T203000
-SUMMARY:Sarah Levecque Barside
+SUMMARY:Sarah Levecque Barside - 5:30pm - 7:30pm
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/sarah-levecque-barside-5-30pm-7-30pm-january-28-20

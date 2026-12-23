@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:681e69f5917c3ac3ab87@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Weakened Friends
@@ -42,7 +42,7 @@ URL:https://songkick.com/concerts/43533956-weakened-friends-at-portland-hou
 END:VEVENT
 BEGIN:VEVENT
 UID:9377c2985bf0ec160461@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Billy Prine
@@ -57,7 +57,7 @@ URL:https://songkick.com/concerts/43490773-billy-prine-at-portland-house-of
 END:VEVENT
 BEGIN:VEVENT
 UID:4e322170d794c47ed565@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Steely Dead
@@ -72,7 +72,7 @@ URL:https://songkick.com/concerts/43581690-steely-dead-at-portland-house-of
 END:VEVENT
 BEGIN:VEVENT
 UID:d1469e7f79c5240defe7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Reprise
@@ -87,7 +87,7 @@ URL:https://songkick.com/concerts/43534139-reprise-at-portland-house-of-mus
 END:VEVENT
 BEGIN:VEVENT
 UID:857dbb2eb7e20981ed49@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Driftwood
@@ -102,7 +102,7 @@ URL:https://songkick.com/concerts/43572562-driftwood-at-portland-house-of-m
 END:VEVENT
 BEGIN:VEVENT
 UID:9012a39ff1553f9ce44a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Bronwyn Keith-Hynes
@@ -117,7 +117,7 @@ URL:https://songkick.com/concerts/43449572-bronwyn-keithhynes-at-portland-h
 END:VEVENT
 BEGIN:VEVENT
 UID:d36166bc96eb9d021897@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Amelia Day
@@ -132,7 +132,7 @@ URL:https://songkick.com/concerts/43542970-amelia-day-at-portland-house-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:d11fea87fc69037e6b59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Luca Fogale
@@ -147,7 +147,7 @@ URL:https://songkick.com/concerts/43534320-luca-fogale-at-portland-house-of
 END:VEVENT
 BEGIN:VEVENT
 UID:c3becee5dbe2b0e043b3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Millington
@@ -161,8 +161,23 @@ URL:https://www.songkick.com/concerts/43534364-millington-at-portland-house
  -of-music-and-events
 END:VEVENT
 BEGIN:VEVENT
+UID:79c10a3d34342294d4c6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Sunsquabi
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43589714-sunsquabi-at-portland-house-of-music-
+ and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portla
+ nd-house-of-music/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43589714-sunsquabi-at-portland-house-
+ of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
 UID:b3fef3302930d4bef7d6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Claud
@@ -177,7 +192,7 @@ URL:https://www.songkick.com/concerts/43534463-claud-at-portland-house-of-m
 END:VEVENT
 BEGIN:VEVENT
 UID:7a2b2415648efba5f4ec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:The Brothers Comatose
@@ -192,7 +207,7 @@ URL:https://www.songkick.com/concerts/43534472-brothers-comatose-at-portlan
 END:VEVENT
 BEGIN:VEVENT
 UID:81f3b2d913c20377d327@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Doom Gong
@@ -207,7 +222,7 @@ URL:https://www.songkick.com/concerts/43581862-doom-gong-at-portland-house-
 END:VEVENT
 BEGIN:VEVENT
 UID:a3328d274302637a2c1d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Evening Elephants
@@ -222,7 +237,7 @@ URL:https://www.songkick.com/concerts/43534542-evening-elephants-at-portlan
 END:VEVENT
 BEGIN:VEVENT
 UID:91c06d17d53477aca718@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:The Slackers
@@ -237,7 +252,7 @@ URL:https://www.songkick.com/concerts/43559063-slackers-at-portland-house-o
 END:VEVENT
 BEGIN:VEVENT
 UID:653e7782bd7cdee0f4fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:New Translations
@@ -252,7 +267,7 @@ URL:https://www.songkick.com/concerts/43581882-new-translations-at-portland
 END:VEVENT
 BEGIN:VEVENT
 UID:34b4912eac7e42e9469d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:bryan andrews
@@ -267,7 +282,7 @@ URL:https://www.songkick.com/concerts/43505178-bryan-andrews-at-portland-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:f8fa450545416414ce38@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:The Free Label
@@ -282,7 +297,7 @@ URL:https://www.songkick.com/concerts/43570639-free-label-at-portland-house
 END:VEVENT
 BEGIN:VEVENT
 UID:d0cdd906a6a0be1c97b8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Night Zero
@@ -297,7 +312,7 @@ URL:https://www.songkick.com/concerts/43573488-night-zero-at-portland-house
 END:VEVENT
 BEGIN:VEVENT
 UID:933229f2b7bf73965275@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:James McMurtry
@@ -312,7 +327,7 @@ URL:https://www.songkick.com/concerts/43558281-james-mcmurtry-at-portland-h
 END:VEVENT
 BEGIN:VEVENT
 UID:c4670d9c0331004e25fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Shadowgrass
@@ -327,7 +342,7 @@ URL:https://www.songkick.com/concerts/43534644-shadowgrass-at-portland-hous
 END:VEVENT
 BEGIN:VEVENT
 UID:e182c813cd2e4d8f9f75@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Melissa Ferrick

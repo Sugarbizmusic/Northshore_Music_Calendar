@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f2626f4347deb975e7ba@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9c61f3786bf0bcb91cbd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T190000
 DTEND;TZID=America/New_York:20270227T220000
-SUMMARY:MOD SUN
+SUMMARY:MOD SUN w/ Public Works
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1701026\nMore shows: https://route1live.su

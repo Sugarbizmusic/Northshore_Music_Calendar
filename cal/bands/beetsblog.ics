@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f97b43dd214615cda8ac@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Star Family Singers / Beetsblog / Miss Bones / Jetties
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
- ttps://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-family-s
- ingers-beetsblog\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-lilypad/\nListed on Route 1 Live. Times and prices can change\, so che
- ck with the venue before you go.
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-family-singers-beet
+ sblog\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
 URL:https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-fami
  ly-singers-beetsblog
 END:VEVENT

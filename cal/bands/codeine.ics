@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3fe629325a54e0b78c92@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:03f55853bbe8f5f2a3f6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T190000
 DTEND;TZID=America/New_York:20270305T220000
-SUMMARY:Codeine\, Insomnies
+SUMMARY:Codeine with Insomnies
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$30 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tickets\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$30\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/codeine-winsomnies-5th-mar-deep-cuts-medford-tickets\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tick
  ets
 END:VEVENT

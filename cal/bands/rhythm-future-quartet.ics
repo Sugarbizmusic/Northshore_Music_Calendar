@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:db18ec21057124193193@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270131T150000
-DTEND;TZID=America/New_York:20270131T180000
+UID:a8e1fbae10687d896180@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
 SUMMARY:Rhythm Future Quartet
-LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
-URL:https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/rhythm-future-quartet/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/rhythm-future-quartet/
 END:VEVENT
 END:VCALENDAR

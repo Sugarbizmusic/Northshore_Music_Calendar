@@ -27,47 +27,62 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:43772a69a307e6aa5f72@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T213000
 DTEND;TZID=America/New_York:20261230T003000
 SUMMARY:Mood
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031574\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031574?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
- 4031574
+ 4031574?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 UID:ec03845a1d101b65b1dd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T210000
 DTEND;TZID=America/New_York:20270106T000000
 SUMMARY:Mood
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052223\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052223?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
- 5052223
+ 5052223?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 UID:2599130ba2a81a38ea59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270112T210000
 DTEND;TZID=America/New_York:20270113T000000
 SUMMARY:Mood
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
- 5052233
+ 5052233?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:119450154d127369ba6c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270119T210000
+DTEND;TZID=America/New_York:20270120T000000
+SUMMARY:Mood
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052243?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 5052243?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

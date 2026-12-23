@@ -27,17 +27,19 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c82fa65b3e29e27937e3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Scattered Remnants\, Anthropophagous\, Worm Altar\, Morgue
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/scattered-remnants-anthropophagous-worm-altar-m
- iddle-east-upstairs-tickets/14447804\nMore shows: https://route1live.sugar
- bizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pr
- ices can change\, so check with the venue before you go.
+ iddle-east-upstairs-tickets/14447804?pl=mideastclub&REFID=clientsitewp\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
 URL:https://www.ticketweb.com/event/scattered-remnants-anthropophagous-worm
- -altar-middle-east-upstairs-tickets/14447804
+ -altar-middle-east-upstairs-tickets/14447804?pl=mideastclub&REFID=clientsi
+ tewp
 END:VEVENT
 END:VCALENDAR

@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:485611fa0e81569aa198@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T183000
 DTEND;TZID=America/New_York:20270110T213000
 SUMMARY:Emma Blanc - Resection EP Anniversary Show
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
- ttps://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-anniver
- sary-show\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lil
- ypad/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-anniversary-show\n
+ More shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
 URL:https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-ann
  iversary-show
 END:VEVENT

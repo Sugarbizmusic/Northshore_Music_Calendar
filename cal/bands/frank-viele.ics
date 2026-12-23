@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8c3d441a209debcd72fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:bce88417772a795f6c67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T190000
 DTEND;TZID=America/New_York:20270218T220000
-SUMMARY:Frank Viele with Liz Reed & Brie Green
+SUMMARY:Frank Viele with Special Guests Liz Reed & Brie Green
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
  urconcerts.showare.com/eventperformances.asp?evt=1938\nMore shows: https:/
@@ -40,7 +40,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1938
 END:VEVENT
 BEGIN:VEVENT
 UID:9508ef5906125c2c8695@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Frank Viele

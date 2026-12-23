@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1f3d90aab6be917b576a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T163000
 DTEND;TZID=America/New_York:20261227T193000
 SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry
@@ -42,7 +42,7 @@ URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
 END:VEVENT
 BEGIN:VEVENT
 UID:792c7e6a41cba66cfb84@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T163000
 DTEND;TZID=America/New_York:20270131T193000
 SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry: Barside

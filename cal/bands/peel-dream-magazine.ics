@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e60b5ed6d6f8f95aad5b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270429T190000
 DTEND;TZID=America/New_York:20270429T220000
 SUMMARY:Peel Dream Magazine\, Jawdropped
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts
  -medford-tickets
 END:VEVENT

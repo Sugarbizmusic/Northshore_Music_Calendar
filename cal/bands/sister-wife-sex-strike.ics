@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5d7ab3da5b0b2b02659d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270411T190000
 DTEND;TZID=America/New_York:20270411T220000
 SUMMARY:Sister Wife Sex Strike\, Local News Legend\, Troll 2
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-11th-apr-deep
- -cuts-medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so 
- check with the venue before you go.
+DESCRIPTION:$18\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/sister-wife-sex-strike-local-news-legend-troll-2-11th-apr-deep-cuts-
+ medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/d
+ eep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
 URL:https://dice.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-
  11th-apr-deep-cuts-medford-tickets
 END:VEVENT

@@ -27,22 +27,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fd3fcc8683c1f002b114@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T220000
 SUMMARY:Amelia Day\, Sarah Gross
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upstairs-tic
- kets/15056963\nMore shows: https://route1live.sugarbizmusic.com/venues/the
- -middle-east/\nListed on Route 1 Live. Times and prices can change\, so ch
- eck with the venue before you go.
+ kets/15056963?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upst
- airs-tickets/15056963
+ airs-tickets/15056963?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 UID:18e3b5047566dbb6b16e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Amelia Day w/ Sarah Gross
@@ -55,7 +55,7 @@ URL:https://www.pressroomnh.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d36166bc96eb9d021897@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Amelia Day

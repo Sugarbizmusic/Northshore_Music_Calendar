@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:505c2b49778ddd5cf4ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T223000
 SUMMARY:Dead Mans Waltz with Sans Souci
@@ -41,8 +41,68 @@ URL:https://www.sanctuarymaynard.com/shows/dead-mans-waltz-with-sans-souci-
  january-23-2027-810178
 END:VEVENT
 BEGIN:VEVENT
+UID:59bea9ee3b3bd375c771@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T200000
+DTEND;TZID=America/New_York:20270128T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:bf4841e9ad9e68c2fa18@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T200000
+DTEND;TZID=America/New_York:20270225T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:b90f321c320f0e72d0cf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270325T200000
+DTEND;TZID=America/New_York:20270325T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:dda700dae86312520004@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270422T200000
+DTEND;TZID=America/New_York:20270422T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
 UID:6c9f8478463dccafc272@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270515T200000
 DTEND;TZID=America/New_York:20270515T230000
 SUMMARY:Sans Souci
@@ -53,5 +113,50 @@ DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
  music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
  heck with the venue before you go.
 URL:https://vinegarhillmusictheatre1.thundertix.com/events/274058
+END:VEVENT
+BEGIN:VEVENT
+UID:12c6b17ebf438205e9c0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270527T200000
+DTEND;TZID=America/New_York:20270527T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:cc781bf98904a25cf12d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270624T200000
+DTEND;TZID=America/New_York:20270624T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
+END:VEVENT
+BEGIN:VEVENT
+UID:3c6579c1035ca23f3bf2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270722T200000
+DTEND;TZID=America/New_York:20270722T230000
+SUMMARY:Sans Souci Residency
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=38091
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3809174
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f65b040451e0bd910a36@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c54bddb2453c9c1c4dbd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270411T190000
 DTEND;TZID=America/New_York:20270411T220000
-SUMMARY:Vincent Lima
+SUMMARY:Vincent Lima w/ mor
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1661449\nMore shows: https://route1live.su

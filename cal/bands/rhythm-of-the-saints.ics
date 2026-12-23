@@ -27,17 +27,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0505c1ccb44f9570ff50@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T193000
 DTEND;TZID=America/New_York:20270119T223000
 SUMMARY:Rhythm of the Saints: A Tribute to Paul Simon
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-
- paul-simon-57fcwz\nMore shows: https://route1live.sugarbizmusic.com/venues
- /city-winery-boston/\nListed on Route 1 Live. Times and prices can change\
- , so check with the venue before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-paul-simon-
+ 57fcwz\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winer
+ y-boston/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
 URL:https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-
  paul-simon-57fcwz
+END:VEVENT
+BEGIN:VEVENT
+UID:0c80383dc92557529a61@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Rhythm of the Saints - Paul Simon tribute (16+)
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:$27\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/rhythm-of-the-saints-paul-simon-tribute\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-tri
+ bute
 END:VEVENT
 END:VCALENDAR

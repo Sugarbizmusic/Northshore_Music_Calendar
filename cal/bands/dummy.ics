@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b34ae29629e44f7f22d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270413T190000
 DTEND;TZID=America/New_York:20270413T220000
 SUMMARY:Dummy\, Touch Girl Apple Blossom
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts-medford-tick
- ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://dice.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts
  -medford-tickets
 END:VEVENT

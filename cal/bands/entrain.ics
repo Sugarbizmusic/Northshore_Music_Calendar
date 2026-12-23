@@ -26,11 +26,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b8c890ad0f94d301ceb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9f6fab0223590891d90a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
-SUMMARY:Entrain
+SUMMARY:Entrain: A Funky-World-Jam-Ska-Reggae-Rock Stew With Enough Drums t
+ o Sink a Battleship
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
  maynard.com/shows/entrain-a-funky-world-jam-ska-reggae-rock-stew-with-enou
@@ -42,10 +43,10 @@ URL:https://www.sanctuarymaynard.com/shows/entrain-a-funky-world-jam-ska-re
  87
 END:VEVENT
 BEGIN:VEVENT
-UID:910faf89c456152cdbd5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+UID:cdfa6ae9f0a34334bcd5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Entrain
 LOCATION:Narrows Center for the Arts\, Fall River\, MA
 DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dac88141cb9d5c2d5566@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Kitchen Dwellers
@@ -41,7 +41,7 @@ URL:https://songkick.com/concerts/43363058-kitchen-dwellers-at-state-theatr
 END:VEVENT
 BEGIN:VEVENT
 UID:121ec699d8a751e4f9cb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Climate Aid - The Black Ram Guitar Festival: James McMurtry\, Betty
@@ -57,7 +57,7 @@ URL:https://songkick.com/festivals/3815657-climate-aid-the-black-ram-guitar
 END:VEVENT
 BEGIN:VEVENT
 UID:aeae3c65b94124db81c5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Grace Potter and Pokey LaFarge
@@ -70,7 +70,7 @@ URL:https://songkick.com/concerts/43510587-grace-potter-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:1f401a55b71e36c5ebe5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Goldfinger\, Zebrahead\, Big D And The Kids Table\, sullvn
@@ -83,7 +83,7 @@ URL:https://songkick.com/concerts/43549742-goldfinger-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:685568c3ecf758488959@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:The Temptations
@@ -96,7 +96,7 @@ URL:https://songkick.com/concerts/43523426-temptations-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:f71a9cc1d0dabfa35c89@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Greensky Bluegrass and Clay Street Unit
@@ -111,7 +111,7 @@ URL:https://songkick.com/concerts/43487577-greensky-bluegrass-at-state-thea
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1073eff8d1636123c8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Sammy Rae & the Friends\, August Ponthier
@@ -126,7 +126,7 @@ URL:https://songkick.com/concerts/43522034-sammy-rae-and-the-friends-at-sta
 END:VEVENT
 BEGIN:VEVENT
 UID:b8bf6f47df3ec8d2333a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Cory Wong and Dodie\, PREP
@@ -139,7 +139,7 @@ URL:https://www.songkick.com/concerts/43441482-cory-wong-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:d392325f4f30849251ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Gaelic Storm
@@ -153,7 +153,7 @@ URL:https://www.songkick.com/concerts/43487627-gaelic-storm-at-state-theatr
 END:VEVENT
 BEGIN:VEVENT
 UID:565d5655d9449457aaaa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Niko Moon
@@ -166,7 +166,7 @@ URL:https://www.songkick.com/concerts/43461363-niko-moon-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:f6eb7a29f96fe854dd87@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:The Wood Brothers and Chris Kasper
@@ -180,7 +180,7 @@ URL:https://www.songkick.com/concerts/43475058-wood-brothers-at-state-theat
 END:VEVENT
 BEGIN:VEVENT
 UID:a44090eee1b57e1440d2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Dropkick Murphys\, Spiritual Cramp and The Home Front
@@ -195,7 +195,7 @@ URL:https://www.songkick.com/concerts/43438545-dropkick-murphys-at-state-th
 END:VEVENT
 BEGIN:VEVENT
 UID:a414e352bda676a4edc4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Dark Star Orchestra
@@ -210,7 +210,7 @@ URL:https://www.songkick.com/concerts/43577507-dark-star-orchestra-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:9f7be2d13c099ee830c1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Dark Star Orchestra
@@ -225,7 +225,7 @@ URL:https://www.songkick.com/concerts/43577590-dark-star-orchestra-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:570fb63eb512af9eb547@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DJ Shadow
@@ -237,8 +237,21 @@ DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
 URL:https://www.songkick.com/concerts/43520714-dj-shadow-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
+UID:81bbec773dc0d9d3113d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:LSDREAM
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43500605-lsdream-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43500605-lsdream-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
 UID:4c82ae0d5a82ebf7e864@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:Michelle Branch and Charlotte Sands
@@ -253,7 +266,7 @@ URL:https://www.songkick.com/concerts/43373152-michelle-branch-at-state-the
 END:VEVENT
 BEGIN:VEVENT
 UID:d141c9868d4a2dd1bce6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Elderbrook\, Arlo and Rules (UK)
@@ -266,7 +279,7 @@ URL:https://www.songkick.com/concerts/43467199-elderbrook-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:1055e3cf0eee616aba91@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Passion Pit
@@ -279,7 +292,7 @@ URL:https://www.songkick.com/concerts/43563387-passion-pit-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:b9e9b8ef2bb031775c21@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:Skillet\, Pop Evil\, and Autumn Kings
@@ -292,7 +305,7 @@ URL:https://www.songkick.com/concerts/43563335-skillet-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:60075416318f73afb168@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Couch\, Forager
@@ -305,7 +318,7 @@ URL:https://www.songkick.com/concerts/43560834-couch-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4c3b3e233d4d4dab35@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Steel Pulse
@@ -318,7 +331,7 @@ URL:https://www.songkick.com/concerts/43566504-steel-pulse-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:09dd221aab99359e52ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Death Cab for Cutie\, SwapMeet
@@ -333,7 +346,7 @@ URL:https://www.songkick.com/concerts/43421656-death-cab-for-cutie-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:06c8745deb8823089606@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Ty Segall
@@ -346,7 +359,7 @@ URL:https://www.songkick.com/concerts/43519352-ty-segall-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:36880477504026fc93aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:The Quasi Kings
@@ -359,7 +372,7 @@ URL:https://www.songkick.com/concerts/43585280-quasi-kings-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:24cb1681072df743bf4a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Bonnie 'Prince' Billy
@@ -374,7 +387,7 @@ URL:https://www.songkick.com/concerts/43499244-bonnie-prince-billy-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:19f950c7ad8325524610@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Bonnie 'Prince' Billy
@@ -389,7 +402,7 @@ URL:https://www.songkick.com/concerts/43513989-bonnie-prince-billy-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:0cc2a88eda6eefc98875@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Bonnie 'Prince' Billy
@@ -404,7 +417,7 @@ URL:https://www.songkick.com/concerts/43499245-bonnie-prince-billy-at-state
 END:VEVENT
 BEGIN:VEVENT
 UID:9911d8caf3c98087c440@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Cavetown and Dev Lemons
@@ -417,7 +430,7 @@ URL:https://www.songkick.com/concerts/43549824-cavetown-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:ad14db24e341b2430041@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Mat Kearney
@@ -430,7 +443,7 @@ URL:https://www.songkick.com/concerts/43484579-mat-kearney-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:5d19b4a9ca60debd18bc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Hazlett and Anna Hamilton
@@ -443,7 +456,7 @@ URL:https://www.songkick.com/concerts/43275777-hazlett-at-state-theatre
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0f9e134a74fdce48e2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:In This Moment
@@ -458,7 +471,7 @@ URL:https://www.songkick.com/concerts/43577738-in-this-moment-at-state-thea
 END:VEVENT
 BEGIN:VEVENT
 UID:716ad37392f488eba763@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:August Burns Red\, Currents\, Malevolence\, Synestia
@@ -473,7 +486,7 @@ URL:https://www.songkick.com/concerts/43577613-august-burns-red-at-state-th
 END:VEVENT
 BEGIN:VEVENT
 UID:fac7bf8457ac5cbc8d3a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:Apocalyptica
@@ -487,7 +500,7 @@ URL:https://www.songkick.com/concerts/43554897-apocalyptica-at-state-theatr
 END:VEVENT
 BEGIN:VEVENT
 UID:d08a25017db9d5d5669a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Firefly
@@ -497,5 +510,34 @@ DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
  oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
   Times and prices can change\, so check with the venue before you go.
 URL:https://www.songkick.com/concerts/43509296-firefly-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:94c91653d39bff18b7e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Reel Big Fish
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43576850-reel-big-fish-at-state-theatre\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43576850-reel-big-fish-at-state-theat
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:312f1fbb7e723af218bc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Mary Chapin Carpenter
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43573735-mary-chapin-carpenter-at-state-theatre\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.songkick.com/concerts/43573735-mary-chapin-carpenter-at-sta
+ te-theatre
 END:VEVENT
 END:VCALENDAR

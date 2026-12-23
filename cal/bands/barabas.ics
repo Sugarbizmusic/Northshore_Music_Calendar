@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6cc6e1dcfe8cb9c58e10@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f85a29732b987acd7429@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T191500
 DTEND;TZID=America/New_York:20270129T221500
-SUMMARY:Barabas: Orbit Album Launch Concert
+SUMMARY:Barabas - Orbit / Album Launch Concert
 LOCATION:The Lilypad\, Cambridge\, MA
 DESCRIPTION:$22\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
  lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch-concert\nMore s

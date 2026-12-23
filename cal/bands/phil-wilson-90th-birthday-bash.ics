@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:934eaf6e7327bbdf2063@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DTEND;TZID=America/New_York:20270129T220000
 SUMMARY:Phil Wilson 90th Birthday Bash
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$36–$59 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/phil-wilson-90th-birthday-bash-s
- cullers-jazz-club-tickets/15086663\nMore shows: https://route1live.sugarbi
- zmusic.com/venues/scullers-jazz-club/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
+DESCRIPTION:$36\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/phil-wilson-90th-birthday-bash-scullers-jazz-club
+ -tickets/15086663\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /scullers-jazz-club/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
 URL:https://www.ticketweb.com/event/phil-wilson-90th-birthday-bash-scullers
  -jazz-club-tickets/15086663
 END:VEVENT

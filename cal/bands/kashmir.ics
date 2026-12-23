@@ -26,18 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:710e883ac90a8b97ce30@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:0d33c9f3cc882472824d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270220T200000
 DTEND;TZID=America/New_York:20270220T230000
-SUMMARY:Kashmir ft. Jean Violet – The Spirit of Led Zeppelin Live!
+SUMMARY:Kashmir ft. Jean Violet
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/kashmir-ft-jean-violet-the-spi
- rit-of-led-zeppelin-live/\nMore shows: https://route1live.sugarbizmusic.co
- m/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices 
- can change\, so check with the venue before you go.
-URL:https://www.blueoceanhall.com/event/kashmir-ft-jean-violet-the-spirit-o
- f-led-zeppelin-live/
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

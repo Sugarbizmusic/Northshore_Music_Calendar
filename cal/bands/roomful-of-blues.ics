@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:339185c32c192dece7fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Roomful of Blues
@@ -40,29 +40,28 @@ URL:https://www.axs.com/events/1493916
 END:VEVENT
 BEGIN:VEVENT
 UID:2280df828ab578f5640d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T193000
 DTEND;TZID=America/New_York:20270206T223000
 SUMMARY:Roomful of Blues
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/roomful-of-blues-1lahzc\nMore show
- s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/roomful-of-blues-1lahzc\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/roomful-of-blues-1lahzc
 END:VEVENT
 BEGIN:VEVENT
 UID:318b15c107f1dc2155bf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270423T200000
 DTEND;TZID=America/New_York:20270423T230000
 SUMMARY:Roomful of Blues
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/roomful-of-blues/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/roomful-of-blues/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/roomful-of-blues/
 END:VEVENT
 END:VCALENDAR

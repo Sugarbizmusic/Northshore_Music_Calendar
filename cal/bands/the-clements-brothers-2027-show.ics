@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ef8b0c1ffd75942c75c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270403T200000
 DTEND;TZID=America/New_York:20270403T230000
 SUMMARY:The Clements Brothers 2027 Show
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
- ails: https://thecutlive.com/pages/events/the-clements-brothers-2027-show\
- nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$27\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/the-clements-brothers-2027-show\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/the-clements-brothers-2027-show
 END:VEVENT
 END:VCALENDAR

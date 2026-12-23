@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:404e5599aada32826047@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:0b6aca131cbab8dcf7d2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T190000
 DTEND;TZID=America/New_York:20270110T220000
-SUMMARY:Horrible Earth / Blast Shield / Razed / Vomitdolls
+SUMMARY:Horrible Earth / Blast Shield / Razed / Posthumous
 LOCATION:O'Brien's Pub\, Allston\, MA
 DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
  bboston.com/show/horrible-earth-blast-shield-razed-posthumous/\nMore shows

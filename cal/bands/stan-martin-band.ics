@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stan Martin Band on Route 1 Live
+X-WR-CALDESC:Upcoming Stan Martin Band shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:539c0d811f41c7b3caee@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:Stan Martin Band
+LOCATION:Sally O'Brien's\, Somerville\, MA
+DESCRIPTION:$10\nVenue: Sally O'Brien's\, Somerville\, MA\nDetails: https:/
+ /www.sallyobriensbar.com/music/\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/sally-o-brien-s/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.sallyobriensbar.com/music/
+END:VEVENT
+BEGIN:VEVENT
+UID:c71c174df43a9cfdd75d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T220000
+DTEND;TZID=America/New_York:20270110T010000
+SUMMARY:Stan Martin Band
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+END:VCALENDAR

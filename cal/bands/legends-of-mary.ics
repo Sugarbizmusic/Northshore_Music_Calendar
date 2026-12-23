@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a451fdc9998ebde73607@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T200000
 DTEND;TZID=America/New_York:20270218T230000
 SUMMARY:Legends of Mary
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402\nMore shows
- : https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/legends-of-mary-tickets-2006465526402\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402
 END:VEVENT
 END:VCALENDAR

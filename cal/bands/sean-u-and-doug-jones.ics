@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d649f8b3c7875841ab00@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T193000
 DTEND;TZID=America/New_York:20270124T223000
 SUMMARY:Sean U & Doug Jones
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/sean-u-doug-jones-8vul3s\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/sean-u-doug-jones-8vul3s\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://tickets.citywinery.com/event/sean-u-doug-jones-8vul3s
 END:VEVENT
 END:VCALENDAR

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:16948690e0d9b18bfcdf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270430T200000
 DTEND;TZID=America/New_York:20270430T230000
 SUMMARY:The Mallett Brothers Band
@@ -41,7 +41,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274926
 END:VEVENT
 BEGIN:VEVENT
 UID:6ab6f398a4e69bb0d952@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270507T200000
 DTEND;TZID=America/New_York:20270507T230000
 SUMMARY:Vyntyge Skynyrd
@@ -55,7 +55,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/273799
 END:VEVENT
 BEGIN:VEVENT
 UID:6c9f8478463dccafc272@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270515T200000
 DTEND;TZID=America/New_York:20270515T230000
 SUMMARY:Sans Souci
@@ -69,7 +69,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274058
 END:VEVENT
 BEGIN:VEVENT
 UID:8d5bc06bf5d413788b44@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270522T200000
 DTEND;TZID=America/New_York:20270522T230000
 SUMMARY:St. Alfonzo - A Tribute to Frank Zappa
@@ -83,7 +83,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/268736
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc2406366a7577538e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270528T200000
 DTEND;TZID=America/New_York:20270528T230000
 SUMMARY:Toby McAllister & The Sierra Sounds and Bailey's Mistake with Nora 
@@ -98,7 +98,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274401
 END:VEVENT
 BEGIN:VEVENT
 UID:f63560716d0b3b7af0e5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270529T200000
 DTEND;TZID=America/New_York:20270529T230000
 SUMMARY:Livingston Taylor
@@ -112,7 +112,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274057
 END:VEVENT
 BEGIN:VEVENT
 UID:a8a913034ff9eb0f04bf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270612T200000
 DTEND;TZID=America/New_York:20270612T230000
 SUMMARY:Studio Two
@@ -126,7 +126,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274259
 END:VEVENT
 BEGIN:VEVENT
 UID:54153d99295f8353c9d3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270624T200000
 DTEND;TZID=America/New_York:20270624T230000
 SUMMARY:Foreside Funk
@@ -140,7 +140,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274701
 END:VEVENT
 BEGIN:VEVENT
 UID:f650dd740f9c17ba2cdf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270627T200000
 DTEND;TZID=America/New_York:20270627T230000
 SUMMARY:Tom DiMenna: Story Songs of the 70s
@@ -154,7 +154,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274279
 END:VEVENT
 BEGIN:VEVENT
 UID:561cc505337aa436f796@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270723T200000
 DTEND;TZID=America/New_York:20270723T230000
 SUMMARY:Bearly Dead
@@ -168,7 +168,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274749
 END:VEVENT
 BEGIN:VEVENT
 UID:f18252d32b79551be4a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270724T200000
 DTEND;TZID=America/New_York:20270724T230000
 SUMMARY:Classic Rock Orchestra (Night One)
@@ -182,7 +182,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274750
 END:VEVENT
 BEGIN:VEVENT
 UID:d9bdc1ad8a5bf5328053@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270725T190000
 DTEND;TZID=America/New_York:20270725T220000
 SUMMARY:Classic Rock Orchestra (Night Two)
@@ -196,7 +196,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274751
 END:VEVENT
 BEGIN:VEVENT
 UID:270163bbd58362077cc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270805T190000
 DTEND;TZID=America/New_York:20270805T220000
 SUMMARY:Deep Blue C Studio Orchestra
@@ -210,7 +210,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274799
 END:VEVENT
 BEGIN:VEVENT
 UID:64e5bdb0cdf7ffdfaaa8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270813T200000
 DTEND;TZID=America/New_York:20270813T230000
 SUMMARY:Everybody Knows: Neil Young Tribute
@@ -224,7 +224,7 @@ URL:https://vinegarhillmusictheatre1.thundertix.com/events/274454
 END:VEVENT
 BEGIN:VEVENT
 UID:6cfce107bea206124320@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270911T200000
 DTEND;TZID=America/New_York:20270911T230000
 SUMMARY:Max Chase & Friends and SoulColour & Friends

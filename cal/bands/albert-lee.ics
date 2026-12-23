@@ -26,16 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6ba4aa04da709109c0e2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:2881f5d6fdf647b8352d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T200000
 DTEND;TZID=America/New_York:20270119T230000
-SUMMARY:Albert Lee with Special Guests\, The Cryers
+SUMMARY:Albert Lee w/ The Cryers (16+)
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $40\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thec
- utlive.com/pages/events/albert-lee\nMore shows: https://route1live.sugarbi
- zmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can c
- hange\, so check with the venue before you go.
+DESCRIPTION:$40\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/albert-lee\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/albert-lee
 END:VEVENT
 END:VCALENDAR

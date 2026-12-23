@@ -26,10 +26,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f82bf63ccb502037ff14@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
+UID:29555603c969c205c5bb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:Adam Ezra Group\, Jeff Kazee
 LOCATION:Narrows Center for the Arts\, Fall River\, MA
 DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
@@ -41,16 +41,29 @@ URL:https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-cente
  r-for-the-arts
 END:VEVENT
 BEGIN:VEVENT
-UID:8a58f392e4514c9bb4a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+UID:f6ce105e096163232aaf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Adam Ezra Group
 LOCATION:The Music Hall\, Portsmouth\, NH
 DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
- hemusichall.org/calendar/\nMore shows: https://route1live.sugarbizmusic.co
- m/venues/the-music-hall/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://www.themusichall.org/calendar/
+ hemusichall.org/events/adam-ezra-group/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/adam-ezra-group/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4a604bd4c166c97568e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Adam Ezra Group
+LOCATION:The Word Barn\, Exeter\, NH
+DESCRIPTION:Venue: The Word Barn\, Exeter\, NH\nDetails: https://www.thewor
+ dbarn.com/events/03/13/2027/adam-ezra-group\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-word-barn/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.thewordbarn.com/events/03/13/2027/adam-ezra-group
 END:VEVENT
 END:VCALENDAR

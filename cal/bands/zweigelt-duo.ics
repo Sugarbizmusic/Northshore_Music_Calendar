@@ -27,41 +27,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e8396e31afd17ba17381@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:108b5774d089c5a656f3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:48fd6a0016f6cca675d7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T100000
 DTEND;TZID=America/New_York:20270306T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 END:VCALENDAR

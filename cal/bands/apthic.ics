@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b2ee64c49e647a756bd2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261227T190000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:Apthic / Beft / Alicia Devereaux / Hotel Saturn (Solo)
+UID:ac45a147b8db20e6c436@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T220000
+SUMMARY:Apthic / Beft / Alicia Devereaux / Hotel Saturn (solo)
 LOCATION:O'Brien's Pub\, Allston\, MA
 DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
  bboston.com/show/apthic-beft-alicia-devereaux/\nMore shows: https://route1

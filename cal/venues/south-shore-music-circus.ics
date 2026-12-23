@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8f6f0bd9b8bb46e8a179@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270625T200000
 DTEND;TZID=America/New_York:20270625T230000
 SUMMARY:The Mavericks & Friends
@@ -42,7 +42,7 @@ URL:https://themusiccircus.org/event/the-mavericks-friends/south-shore-musi
 END:VEVENT
 BEGIN:VEVENT
 UID:cb30b26194fd4e557d12@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270714T193000
 DTEND;TZID=America/New_York:20270714T223000
 SUMMARY:Foreigner: Celebrating Fifty Years
@@ -57,7 +57,7 @@ URL:https://themusiccircus.org/event/foreigner-celebrating-fifty-years/sout
 END:VEVENT
 BEGIN:VEVENT
 UID:c887f508a3f72afc8b00@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270724T193000
 DTEND;TZID=America/New_York:20270724T223000
 SUMMARY:An Evening with The Fab Four
@@ -72,7 +72,7 @@ URL:https://themusiccircus.org/event/an-evening-with-the-fab-four-2/south-s
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b5fe7be9abd8f72106@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270731T193000
 DTEND;TZID=America/New_York:20270731T223000
 SUMMARY:KC and The Sunshine Band
@@ -87,7 +87,7 @@ URL:https://themusiccircus.org/event/kc-and-the-sunshine-band-2/south-shore
 END:VEVENT
 BEGIN:VEVENT
 UID:7e1f9c1dbe772fa205c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270805T193000
 DTEND;TZID=America/New_York:20270805T223000
 SUMMARY:The Concert: A Tribute to ABBA

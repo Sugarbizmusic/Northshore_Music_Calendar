@@ -27,16 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f7b2277e76393c33df85@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270429T190000
 DTEND;TZID=America/New_York:20270429T220000
 SUMMARY:Babes In Canyon
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
-URL:https://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324
+ ://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324?pl=midea
+ stclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324?
+ pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

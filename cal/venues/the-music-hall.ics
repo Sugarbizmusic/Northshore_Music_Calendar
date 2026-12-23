@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bdfef666ec71c981a81a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T170000
 DTEND;TZID=America/New_York:20261223T200000
 SUMMARY:Holiday Cheer: Seasonal Songs with Mark Shilansky
@@ -39,16 +39,484 @@ DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
 URL:https://www.themusichall.org/events/markshalinsky-mc/
 END:VEVENT
 BEGIN:VEVENT
-UID:8a58f392e4514c9bb4a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
+UID:e9297ed496b0703d95bc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Encore! A Celebration of the Arts Benefiting The Music Hall
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/encore-benefit/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/encore-benefit/
+END:VEVENT
+BEGIN:VEVENT
+UID:634c6a201c0be02b65f0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:Vance Gilbert
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/vancegilbert27/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/vancegilbert27/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b8e95e780978dda82b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Luke Winslow-King
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/luke-winslow-king/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/luke-winslow-king/
+END:VEVENT
+BEGIN:VEVENT
+UID:9582360a2769efb4fd20@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:The Ballad of Bob Dylan: The Lives and Music of an American Enigma
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/ballad-of-bob-dylan/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/ballad-of-bob-dylan/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f76b1dffff122cb72dc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270117T190000
+DTEND;TZID=America/New_York:20270117T220000
+SUMMARY:Vienna Teng
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/vienna-teng/\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/vienna-teng/
+END:VEVENT
+BEGIN:VEVENT
+UID:67e81f64daa72066293e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Chloe V. Green and her Particles and Waves band
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/chloevgreen/\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/chloevgreen/
+END:VEVENT
+BEGIN:VEVENT
+UID:98bf90503793d80a8922@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:The Suitcase Junket
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/thesuitcasejunket/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/thesuitcasejunket/
+END:VEVENT
+BEGIN:VEVENT
+UID:9962e6e5f162bca3629a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270123T170000
+DTEND;TZID=America/New_York:20270123T200000
+SUMMARY:Raul Midón
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/raul-midon/\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/raul-midon/
+END:VEVENT
+BEGIN:VEVENT
+UID:e5df8cfac27fa95e6e8d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Bobby Keyes Trio
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/bobby-keyes-trio/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/bobby-keyes-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:4c067aa5a22682c9bd68@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270131T190000
+DTEND;TZID=America/New_York:20270131T220000
+SUMMARY:Sean Rowe
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/sean-rowe/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/sean-rowe/
+END:VEVENT
+BEGIN:VEVENT
+UID:cd92523e5f3ca163a214@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Hubby Jenkins
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/hubby-jenkins/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/hubby-jenkins/
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e1fbae10687d896180@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:Rhythm Future Quartet
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/rhythm-future-quartet/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/rhythm-future-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f12ccf5b05b4efd2c79@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Juanito Pascual Trio: Flamenco Celebration of Jimi Hendrix
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/juanitopascualtrio/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/juanitopascualtrio/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a1fa63895a7019b3b67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T173000
+DTEND;TZID=America/New_York:20270212T203000
+SUMMARY:Sam Robbins & Halley Neal
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/samrobbins-halleyneal27/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/samrobbins-halleyneal27/
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7b3a8d78265af6ea7d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270221T190000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Guy Davis
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/guy-davis/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/guy-davis/
+END:VEVENT
+BEGIN:VEVENT
+UID:6f11dd41394f67c61fae@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270228T170000
+DTEND;TZID=America/New_York:20270228T200000
+SUMMARY:Crys Matthews
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/crys-matthews/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/crys-matthews/
+END:VEVENT
+BEGIN:VEVENT
+UID:67d1fb2a16d43edda8e9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:Caitlin Piper
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/caitlin-piper/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/caitlin-piper/
+END:VEVENT
+BEGIN:VEVENT
+UID:fda53ef4207abc572d7d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:I WANNA DANCE with SOMEBODY: Nicole Henry Sings Whitney
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/nicolehenry-whitneyhouston/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/nicolehenry-whitneyhouston/
+END:VEVENT
+BEGIN:VEVENT
+UID:632a527c09712a9cf78a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Slane U2 Tribute
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/slaneu2tribute27/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/slaneu2tribute27/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c104b9f5f61423b5386@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T170000
+DTEND;TZID=America/New_York:20270307T200000
+SUMMARY:The Temptations: Farewell Tour
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/thetemptationsfarewelltour/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/thetemptationsfarewelltour/
+END:VEVENT
+BEGIN:VEVENT
+UID:2deaeea8071c2196a32b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270307T190000
+DTEND;TZID=America/New_York:20270307T220000
+SUMMARY:Skye Darling and The Atlantic Crossing
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/skye-darling27/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/skye-darling27/
+END:VEVENT
+BEGIN:VEVENT
+UID:e401466dfd47708f76f6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270309T190000
+DTEND;TZID=America/New_York:20270309T220000
+SUMMARY:Sonic Live in Concert
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/sonicliveinconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/sonicliveinconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:5153a3d756a0f0dd7156@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:Mr. Brock of Modest Mouse
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/isaacbrock-modestmouse/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/isaacbrock-modestmouse/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bcfdb5a6a75a297b3e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270311T173000
+DTEND;TZID=America/New_York:20270311T203000
+SUMMARY:American Patchwork Quartet
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/american-patchwork-quartet/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/american-patchwork-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:f6ce105e096163232aaf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Adam Ezra Group
 LOCATION:The Music Hall\, Portsmouth\, NH
 DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
- hemusichall.org/calendar/\nMore shows: https://route1live.sugarbizmusic.co
- m/venues/the-music-hall/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://www.themusichall.org/calendar/
+ hemusichall.org/events/adam-ezra-group/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/adam-ezra-group/
+END:VEVENT
+BEGIN:VEVENT
+UID:212e3f5d11931fc96087@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Lucy Wainwright Roche
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/lucy-wainwright-roche/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/lucy-wainwright-roche/
+END:VEVENT
+BEGIN:VEVENT
+UID:984b3b657dafe679aca5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270314T150000
+DTEND;TZID=America/New_York:20270314T180000
+SUMMARY:Portsmouth Symphony Orchestra Winter Concert - Paint Me a Picture
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/pso26winterconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/pso26winterconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7850ced334e32383ff@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4b060c68de1fc5f1fbe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:1075dd9a38dd1f7b33bb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Walter Parks & The Unlawful Assembly
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/walterparks-unlawfulassembly/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/walterparks-unlawfulassembly/
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef862bda6f49342a465@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:Brandy Clark
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brandy-clark/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brandy-clark/
+END:VEVENT
+BEGIN:VEVENT
+UID:4a156e7ba8eb2bd8eb11@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:Goodnight Moonshine
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/goodnight-moonshine/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/goodnight-moonshine/
+END:VEVENT
+BEGIN:VEVENT
+UID:dff2cf2e2f33e6400492@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270410T190000
+DTEND;TZID=America/New_York:20270410T220000
+SUMMARY:Colbie Caillat - Coco 20th Anniversary Tour
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/colbie-caillat-coco/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/colbie-caillat-coco/
+END:VEVENT
+BEGIN:VEVENT
+UID:5141764b008eff29f309@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270425T190000
+DTEND;TZID=America/New_York:20270425T220000
+SUMMARY:Mat Kearney
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/matkearney27/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/matkearney27/
+END:VEVENT
+BEGIN:VEVENT
+UID:68e7b0656b11b988025e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270515T190000
+DTEND;TZID=America/New_York:20270515T220000
+SUMMARY:Trace Bundy
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/tracebundy27/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/tracebundy27/
+END:VEVENT
+BEGIN:VEVENT
+UID:3aaa0b33f912ef684135@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270522T150000
+DTEND;TZID=America/New_York:20270522T180000
+SUMMARY:Portsmouth Symphony Orchestra Spring Concert - Love & Death
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/pso26springconcert/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/pso26springconcert/
+END:VEVENT
+BEGIN:VEVENT
+UID:13c3e6e60de33d3ceaea@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270609T190000
+DTEND;TZID=America/New_York:20270609T220000
+SUMMARY:Kim Richey
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/kimrichey/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/kimrichey/
 END:VEVENT
 END:VCALENDAR

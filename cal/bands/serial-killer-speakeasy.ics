@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serial Killer Speakeasy on Route 1 Live
+X-WR-CALDESC:Upcoming Serial Killer Speakeasy shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7090dd827431d3dcc4da@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Serial Killer Speakeasy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/serial-killer-speakeasy-22-jan\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-22-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:4fd6c25edd5dab9dd02e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Serial Killer Speakeasy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/serial-killer-speakeasy-23-jan\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/serial-killer-speakeasy-23-jan
+END:VEVENT
+END:VCALENDAR

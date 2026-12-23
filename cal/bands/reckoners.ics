@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b2587a7a8b8227c2a057@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T200000
 DTEND;TZID=America/New_York:20270129T230000
 SUMMARY:Reckoners
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3741205\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 Advance / $30 Door\nVenue: The Stone Church\, Newmarket\, N
+ H\nDetails: https://products.spothopperapp.com/checkout?spotId=475961&exte
+ rnalProductId=3741205\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-stone-church/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3741205
 END:VEVENT

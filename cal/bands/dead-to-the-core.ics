@@ -27,21 +27,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dda112a67aabddaf94ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T200000
 DTEND;TZID=America/New_York:20270107T230000
 SUMMARY:Dead To The Core
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391\nMore show
- s: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/dead-to-the-core-tickets-2006086054391\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391
 END:VEVENT
 BEGIN:VEVENT
 UID:7b6c10596a33a95d9806@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:Dead to the Core

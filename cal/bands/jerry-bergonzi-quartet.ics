@@ -27,119 +27,223 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4a8ce248fcca707f5156@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T203000
 DTEND;TZID=America/New_York:20261228T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
- ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
- route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe
 END:VEVENT
 BEGIN:VEVENT
 UID:a296f49f5f332abe1a0f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270104T203000
 DTEND;TZID=America/New_York:20270104T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
- ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
- route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r
 END:VEVENT
 BEGIN:VEVENT
 UID:31fbe83b57c78b3eef92@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270111T203000
 DTEND;TZID=America/New_York:20270111T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj
 END:VEVENT
 BEGIN:VEVENT
 UID:a17c964454c9ab0924c8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270118T203000
 DTEND;TZID=America/New_York:20270118T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2
 END:VEVENT
 BEGIN:VEVENT
 UID:80c336126d0dc2df2d86@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270125T203000
 DTEND;TZID=America/New_York:20270125T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-y6e9g\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-y6e
+ 9g
 END:VEVENT
 BEGIN:VEVENT
 UID:df25634532ffa1cf7945@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270201T203000
 DTEND;TZID=America/New_York:20270201T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz6js\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz6
+ js
 END:VEVENT
 BEGIN:VEVENT
 UID:da5c3a5844bae0e0dc5e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270208T203000
 DTEND;TZID=America/New_York:20270208T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g2n\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g
+ 2n
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc0a2fab78afa1baa3e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270215T203000
 DTEND;TZID=America/New_York:20270215T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
- sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
- rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz6js-xfxkn\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-gz6
+ js-xfxkn
 END:VEVENT
 BEGIN:VEVENT
 UID:f83934003d65bfe312b3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270222T203000
 DTEND;TZID=America/New_York:20270222T233000
 SUMMARY:Jerry Bergonzi Quartet
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g2n-2ny2z\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g
+ 2n-2ny2z
+END:VEVENT
+BEGIN:VEVENT
+UID:3a4bdb65fb800a315768@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270301T203000
+DTEND;TZID=America/New_York:20270301T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027\nMore shows: https://route1live.
  sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
  rices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:76167fa8c7ad0ad93901@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270308T203000
+DTEND;TZID=America/New_York:20270308T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-ab
+ g8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r
+ 6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g2n-2ny2z-hyx4s\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
+ -c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g
+ 3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g
+ 2n-2ny2z-hyx4s
+END:VEVENT
+BEGIN:VEVENT
+UID:317f01c40ee45668cb23@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270315T203000
+DTEND;TZID=America/New_York:20270315T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
+END:VEVENT
+BEGIN:VEVENT
+UID:48234421b151f78da4c1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270322T203000
+DTEND;TZID=America/New_York:20270322T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/wn7atedz7ex349t\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t
 END:VEVENT
 END:VCALENDAR

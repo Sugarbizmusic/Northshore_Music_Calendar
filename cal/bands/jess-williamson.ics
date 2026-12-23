@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:743d22b48e6589e460a0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:04a2ff1260878f8cb6e4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
-SUMMARY:Jess Williamson
+SUMMARY:Jess Williamson w/ Riley Downing
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1639057\nMore shows: https://route1live.su

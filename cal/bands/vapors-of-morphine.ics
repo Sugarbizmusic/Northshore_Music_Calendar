@@ -27,21 +27,35 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b3d968bd634860f1e08b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T193000
 DTEND;TZID=America/New_York:20270219T223000
 SUMMARY:Vapors of Morphine
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/vapors-of-morphine-g9jzhh\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
 URL:https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh
 END:VEVENT
 BEGIN:VEVENT
+UID:2c23550db430b0308217@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T193000
+DTEND;TZID=America/New_York:20270220T223000
+SUMMARY:Vapors Of Morphine
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/vapors-of-morphine/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/vapors-of-morphine/
+END:VEVENT
+BEGIN:VEVENT
 UID:22b5507a21a58515d8ba@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Vapors of Morphine

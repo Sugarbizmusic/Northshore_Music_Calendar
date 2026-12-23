@@ -27,15 +27,105 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b67135a2cf53c47ca66d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T213000
 SUMMARY:Bert Seager's Heart of Hearing
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$5–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetai
- ls: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://r
- oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2026/bert-seagers-heart-of-hearing-8fawb-agw9f-5m54c-
+ 8fejp-lknk7\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/2026/bert-seagers-heart-of-hearing-8f
+ awb-agw9f-5m54c-8fejp-lknk7
+END:VEVENT
+BEGIN:VEVENT
+UID:1c336ca41c1d443ffadf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270203T183000
+DTEND;TZID=America/New_York:20270203T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:01c244f26ec46821957d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270303T183000
+DTEND;TZID=America/New_York:20270303T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
+ 5jh
+END:VEVENT
+BEGIN:VEVENT
+UID:b2f35759fbf90a9b1f86@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270407T183000
+DTEND;TZID=America/New_York:20270407T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
+ 5jh-gyl4t
+END:VEVENT
+BEGIN:VEVENT
+UID:be6f1079c383438522cc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270505T183000
+DTEND;TZID=America/New_York:20270505T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
+ 5jh-gyl4t-sz3bp
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc10806a1b9d0e85832@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270602T183000
+DTEND;TZID=America/New_York:20270602T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp-
+ dlkd9\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
+ 5jh-gyl4t-sz3bp-dlkd9
+END:VEVENT
+BEGIN:VEVENT
+UID:8cd1c1651770a98d8905@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270707T183000
+DTEND;TZID=America/New_York:20270707T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp-
+ dlkd9-j75hn\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
+ 5jh-gyl4t-sz3bp-dlkd9-j75hn
 END:VEVENT
 END:VCALENDAR

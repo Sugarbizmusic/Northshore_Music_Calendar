@@ -27,29 +27,28 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a45287d3f90db13d4984@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Joshua Tree - Tribute to U2
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/joshua-tree-tribute-to-u2/\nMore shows: https://r
- oute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/joshua-tree-tribute-to-u2/\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/joshua-tree-tribute-to-u2/
 END:VEVENT
 BEGIN:VEVENT
-UID:ecbd43fda9b02ac70d65@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b8bf9a2bf1a60d348558@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
-SUMMARY:Joshua Tree – The Nation's Premier U2 Tribute
+SUMMARY:Joshua Tree
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$27.50-$31.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/joshua-tree-premier-u2-tribute
- /\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-musi
- c-hall/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
-URL:https://www.blueoceanhall.com/event/joshua-tree-premier-u2-tribute/
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

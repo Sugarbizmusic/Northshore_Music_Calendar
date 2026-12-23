@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoë Knight Studio Winter Recital on Route 1 Live
+X-WR-CALDESC:Upcoming Zoë Knight Studio Winter Recital shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cc9f79cb51655a6432b0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270124T123000
+DTEND;TZID=America/New_York:20270124T153000
+SUMMARY:Zoë Knight Studio Winter Recital
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:free\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www
+ .lilypadinman.com/home/2027/1/24/zo-knight-studio-winter-recital\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.lilypadinman.com/home/2027/1/24/zo-knight-studio-winter-rec
+ ital
+END:VEVENT
+END:VCALENDAR

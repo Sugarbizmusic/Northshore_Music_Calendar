@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6ff060032ccfd1f41378@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T210000
 DTEND;TZID=America/New_York:20270321T000000
 SUMMARY:LSDREAM
@@ -37,5 +37,18 @@ DESCRIPTION:Venue: Roadrunner\, Boston\, MA\nDetails: https://www.axs.com/e
  drunner/\nListed on Route 1 Live. Times and prices can change\, so check w
  ith the venue before you go.
 URL:https://www.axs.com/events/1686634
+END:VEVENT
+BEGIN:VEVENT
+UID:81bbec773dc0d9d3113d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:LSDREAM
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43500605-lsdream-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43500605-lsdream-at-state-theatre
 END:VEVENT
 END:VCALENDAR

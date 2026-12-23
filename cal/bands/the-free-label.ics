@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f8fa450545416414ce38@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:The Free Label
@@ -42,17 +42,17 @@ URL:https://www.songkick.com/concerts/43570639-free-label-at-portland-house
 END:VEVENT
 BEGIN:VEVENT
 UID:f9df1283548ee7441289@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270417T190000
 DTEND;TZID=America/New_York:20270417T220000
 SUMMARY:The Free Label
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
- icketweb.com/event/the-free-label-middle-east-upstairs-tickets/15089243\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
+ icketweb.com/event/the-free-label-middle-east-upstairs-tickets/15089243?pl
+ =mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/the-free-label-middle-east-upstairs-tic
- kets/15089243
+ kets/15089243?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

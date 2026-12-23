@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ee2317118b94a3b932f4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T190000
 DTEND;TZID=America/New_York:20270227T220000
 SUMMARY:The Grownup Noise\, Josh Gondelman\, Ryan Walsh
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-feb-deep-cuts
- -medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/
- deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:$15\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-feb-deep-cuts-medfo
+ rd-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-c
+ uts/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
 URL:https://dice.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-
  feb-deep-cuts-medford-tickets
 END:VEVENT

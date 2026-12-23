@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:48a8165d941a73f81bf1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:Ímar
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$32.95-$36.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/%c3%admar/\nMore shows: https://route1live.sug
- arbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
+DESCRIPTION:$32.95 to $36.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/%c3%admar/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/%c3%admar/
 END:VEVENT
 END:VCALENDAR

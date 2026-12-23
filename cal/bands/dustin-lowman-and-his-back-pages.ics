@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8a3c98fc6b0f4476af6c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T193000
 DTEND;TZID=America/New_York:20270206T223000
 SUMMARY:Dustin Lowman & His Back Pages
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/dustin-lowman-his-back-pages-e7wlh
- l\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bos
- ton/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/dustin-lowman-his-back-pages-e7wlhl\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
 URL:https://tickets.citywinery.com/event/dustin-lowman-his-back-pages-e7wlh
  l
 END:VEVENT

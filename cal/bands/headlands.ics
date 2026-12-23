@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Headlands on Route 1 Live
-X-WR-CALDESC:Upcoming Headlands shows
+X-WR-CALNAME:HEADLANDS on Route 1 Live
+X-WR-CALDESC:Upcoming HEADLANDS shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:800ee269ff506cb73ac7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T170000
 DTEND;TZID=America/New_York:20270123T200000
 SUMMARY:Headlands
@@ -40,10 +40,49 @@ URL:https://www.therhumbline.com/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f47e204d36264cb20df6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T170000
 DTEND;TZID=America/New_York:20270206T200000
 SUMMARY:Headlands
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:02b2ab62f4aeb40f0d64@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270213T170000
+DTEND;TZID=America/New_York:20270213T200000
+SUMMARY:HEADLANDS
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:d255f0debc8cc8b3c727@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T170000
+DTEND;TZID=America/New_York:20270220T200000
+SUMMARY:HEADLANDS
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:f1240c6f90beacc9e7e9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T170000
+DTEND;TZID=America/New_York:20270227T200000
+SUMMARY:HEADLANDS
 LOCATION:The Rhumb Line\, Gloucester\, MA
 DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
  herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com

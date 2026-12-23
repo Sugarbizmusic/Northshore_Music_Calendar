@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5b8f6aab666e3918d024@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Ana Popović
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$57.15-$63.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/ana-popovi%c4%87/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$57.15 to $63.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/ana-popovi%c4%87/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/ana-popovi%c4%87/
 END:VEVENT
 END:VCALENDAR

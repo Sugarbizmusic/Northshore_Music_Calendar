@@ -27,15 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b5bf9955fe14049930ad@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270522T200000
 DTEND;TZID=America/New_York:20270522T230000
 SUMMARY:The Janis Joplin Experience
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/the-janis-joplin-experience/\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 L
- ive. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/the-janis-joplin-experience/\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://spirecenter.org/event/the-janis-joplin-experience/
 END:VEVENT
 END:VCALENDAR

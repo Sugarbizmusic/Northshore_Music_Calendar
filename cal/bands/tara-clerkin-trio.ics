@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b83f3a165737f6ed1981@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T220000
 SUMMARY:Tara Clerkin Trio
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-tickets\nMore show
- s: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route
-  1 Live. Times and prices can change\, so check with the venue before you 
- go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-tickets\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://dice.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-ticke
  ts
 END:VEVENT

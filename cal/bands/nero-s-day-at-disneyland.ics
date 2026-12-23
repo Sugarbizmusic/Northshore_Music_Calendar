@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7f2fa84cc019b53af83c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270404T190000
 DTEND;TZID=America/New_York:20270404T220000
 SUMMARY:Nero's Day at Disneyland
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/15089063\
- nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
+ ://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/15089063?
+ pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-middle-east/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/1
- 5089063
+ 5089063?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

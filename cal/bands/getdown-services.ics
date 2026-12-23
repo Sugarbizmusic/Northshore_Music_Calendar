@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6599ee395c6cd2143268@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:75354fa0b2ee768930b9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270508T190000
 DTEND;TZID=America/New_York:20270508T220000
-SUMMARY:Getdown Services
+SUMMARY:Getdown Services w/ Antony Szmierek
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1692167\nMore shows: https://route1live.su

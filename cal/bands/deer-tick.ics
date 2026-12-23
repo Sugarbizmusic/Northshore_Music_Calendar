@@ -27,31 +27,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5d17a3b2d4ca1eb2d84d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T193000
 DTEND;TZID=America/New_York:20261230T223000
 SUMMARY:Deer Tick: War Elephant 20th Anniversary Show with Al Olender
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$72 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/deer-tick-war-elephant-20th-annive
- rsary-show-w-a-uclruu\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$72\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/deer-tick-war-elephant-20th-anniversary-show-
+ w-a-uclruu\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/deer-tick-war-elephant-20th-annive
  rsary-show-w-a-uclruu
 END:VEVENT
 BEGIN:VEVENT
-UID:874e2c8fa61239f8160d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b2e8916a60e43f0ee301@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T211500
 DTEND;TZID=America/New_York:20270101T001500
-SUMMARY:Deer Tick: New Year's Eve Party with James Felice
+SUMMARY:Deer Tick: New Year's Eve 2027 Party with James Felice
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$78 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/deer-tick-new-years-eve-2027-party
- -w-james-felic-977jrj\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$78\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/deer-tick-new-years-eve-2027-party-w-james-fe
+ lic-977jrj\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/deer-tick-new-years-eve-2027-party
  -w-james-felic-977jrj
 END:VEVENT

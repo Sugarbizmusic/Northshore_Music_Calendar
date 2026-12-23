@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e73564cc4b503adf7b51@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T190000
 DTEND;TZID=America/New_York:20270130T220000
 SUMMARY:The Knickerbocker All Stars
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$42–$59 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/the-knickerbocker-all-stars-scul
- lers-jazz-club-tickets/15092873\nMore shows: https://route1live.sugarbizmu
- sic.com/venues/scullers-jazz-club/\nListed on Route 1 Live. Times and pric
- es can change\, so check with the venue before you go.
+DESCRIPTION:$42\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/the-knickerbocker-all-stars-scullers-jazz-club-ti
+ ckets/15092873\nMore shows: https://route1live.sugarbizmusic.com/venues/sc
+ ullers-jazz-club/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://www.ticketweb.com/event/the-knickerbocker-all-stars-scullers-ja
  zz-club-tickets/15092873
 END:VEVENT

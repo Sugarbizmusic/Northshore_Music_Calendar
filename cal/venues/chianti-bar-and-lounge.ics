@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:53f3e9e94ce3d50177ea@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:'Twas the Night after Christmas Concert w/ The Rule of 3 Experience
@@ -42,7 +42,7 @@ URL:https://www.eventbrite.com/e/twas-the-night-after-christmas-concert-fea
 END:VEVENT
 BEGIN:VEVENT
 UID:e5a71174cf356a7453b4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T200000
 DTEND;TZID=America/New_York:20261227T230000
 SUMMARY:Alligator Wine: After Party for Grateful Dead Ball
@@ -55,7 +55,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3406a5f67efc77a89615@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Funk up the New Year w/ Big Ol' Dirty Bucket
@@ -68,7 +68,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f592aa75662d9166325d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T190000
 DTEND;TZID=America/New_York:20270107T220000
 SUMMARY:Pocket Money Sessions hosted by Brian Cogger
@@ -81,7 +81,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3167918c751afcb30757@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:Moby Dick: A Led Zeppelin Tribute
@@ -93,8 +93,21 @@ DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
 URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:aa780943aa798b797a5e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Space Moose
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:583f0de741106d84c957@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T220000
 SUMMARY:Pocket Money Sessions hosted by Brian Cogger
@@ -107,7 +120,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:67befbe4e5226b124c27@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Pocket Money Sessions hosted by Brian Cogger
@@ -120,7 +133,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:2c98ecf1a557bdc4f0c3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T220000
 SUMMARY:Pocket Money Sessions hosted by Brian Cogger
@@ -133,7 +146,7 @@ URL:https://www.chiantibeverlyma.com/our-calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:57ec86d882bb90aaccae@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T200000
 DTEND;TZID=America/New_York:20270131T230000
 SUMMARY:Jim & Tonic

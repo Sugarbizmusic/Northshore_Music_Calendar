@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a9c85798072510b9805e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:The Corvettes Doo Wop Revue
@@ -37,20 +37,5 @@ DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
  e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
  d prices can change\, so check with the venue before you go.
 URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2543
-END:VEVENT
-BEGIN:VEVENT
-UID:b4dcbdb5e18cf97f27af@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270124T150000
-DTEND;TZID=America/New_York:20270124T180000
-SUMMARY:The Corvettes Doo Wop Revue
-LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
-URL:https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-re
- vue/
 END:VEVENT
 END:VCALENDAR

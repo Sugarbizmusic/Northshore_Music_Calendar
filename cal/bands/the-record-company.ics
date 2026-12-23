@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:13ce30d48756cc7f58ce@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:The Record Company
@@ -37,5 +37,19 @@ DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
  ugarbizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices ca
  n change\, so check with the venue before you go.
 URL:https://www.songkick.com/concerts/43549786-record-company-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4bbe8a1738d8685507@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270402T193000
+DTEND;TZID=America/New_York:20270402T223000
+SUMMARY:The Record Company
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-record-company/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://jimmysoncongress.com/event/the-record-company/
 END:VEVENT
 END:VCALENDAR

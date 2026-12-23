@@ -27,17 +27,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aec8251a404cf12875f0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
 SUMMARY:A Tribute To The Queen Of Soul - Aretha Franklin
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$48–$70 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/a-tribute-to-the-queen-scullers-
- jazz-club-tickets/15121353\nMore shows: https://route1live.sugarbizmusic.c
- om/venues/scullers-jazz-club/\nListed on Route 1 Live. Times and prices ca
- n change\, so check with the venue before you go.
+DESCRIPTION:$48\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-club-tickets
+ /15121353\nMore shows: https://route1live.sugarbizmusic.com/venues/sculler
+ s-jazz-club/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
 URL:https://www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-cl
  ub-tickets/15121353
+END:VEVENT
+BEGIN:VEVENT
+UID:b97368ca1eccaa6ba4c1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T210000
+DTEND;TZID=America/New_York:20270313T000000
+SUMMARY:A Tribute To The Queen Of Soul - Aretha Franklin
+LOCATION:Scullers Jazz Club\, Allston\, MA
+DESCRIPTION:$48\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-club-tickets
+ /15121413\nMore shows: https://route1live.sugarbizmusic.com/venues/sculler
+ s-jazz-club/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-cl
+ ub-tickets/15121413
 END:VEVENT
 END:VCALENDAR

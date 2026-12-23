@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Bobby Amaru & VEDA Live and Unplugged on Route 1 Live
-X-WR-CALDESC:Upcoming Bobby Amaru & VEDA Live and Unplugged shows
+X-WR-CALNAME:Bobby Amaru & Veda Live and Unplugged on Route 1 Live
+X-WR-CALDESC:Upcoming Bobby Amaru & Veda Live and Unplugged shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:023b62c3797f1429d88e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c976f4a8987fd6b1697c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T193000
 DTEND;TZID=America/New_York:20261228T223000
-SUMMARY:Bobby Amaru & VEDA Live and Unplugged
+SUMMARY:Bobby Amaru & Veda Live and Unplugged
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/bobby-amaru-veda-live-and-unplugge
- d-1517fg\nMore shows: https://route1live.sugarbizmusic.com/venues/city-win
- ery-boston/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/bobby-amaru-veda-live-and-unplugged-1517fg\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
 URL:https://tickets.citywinery.com/event/bobby-amaru-veda-live-and-unplugge
  d-1517fg
 END:VEVENT

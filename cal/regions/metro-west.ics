@@ -26,12 +26,12 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:551dd253b995b9c136b9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9c387f0ca71e3c8e42a4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T173000
 DTEND;TZID=America/New_York:20261223T203000
-SUMMARY:"John Prine Christmas in Prison singalong party" with Ben Arnold an
- d friends
+SUMMARY:"John Prine Christmas in Prison singalong party” with Ben Arnold 
+ and friends
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/john-prine-christmas-in-prison-singalong-party-wit
@@ -43,7 +43,7 @@ URL:https://www.sanctuarymaynard.com/shows/john-prine-christmas-in-prison-s
 END:VEVENT
 BEGIN:VEVENT
 UID:f54468f39d084623e6cf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T220000
 SUMMARY:Space Jam open jam (Brandon Sunshine Esteves)
@@ -55,26 +55,26 @@ DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://www.the
 URL:https://www.thehaze.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:d0a145c906a2b10a0f19@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3e0d92d1af9027b9899a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T143000
 DTEND;TZID=America/New_York:20261226T173000
-SUMMARY:Joseph Armanetti
+SUMMARY:Joseph Armanetti & Kenny Selcer
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
- ctuarymaynard.com/shows/joseph-armanetti-december-26-2026-820683\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
-URL:https://www.sanctuarymaynard.com/shows/joseph-armanetti-december-26-202
- 6-820683
+ ctuarymaynard.com/shows/joseph-armanetti-kenny-selcer-december-26-2026-820
+ 683\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.sanctuarymaynard.com/shows/joseph-armanetti-kenny-selcer-de
+ cember-26-2026-820683
 END:VEVENT
 BEGIN:VEVENT
-UID:118cd9747eb656c2a321@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cf4ad711e949721d8a7f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T173000
 DTEND;TZID=America/New_York:20261226T203000
-SUMMARY:Autumn Hollow - Barside
+SUMMARY:Autumn Hollow (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/autumn-hollow-barside-december-26-2026-803305\nMor
@@ -86,7 +86,7 @@ URL:https://www.sanctuarymaynard.com/shows/autumn-hollow-barside-december-2
 END:VEVENT
 BEGIN:VEVENT
 UID:bef523755b28c56a33ad@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T220000
 SUMMARY:Jared Hanrahan
@@ -99,7 +99,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:a62fb0be863767ee5a86@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:Bearly Dead
@@ -112,8 +112,21 @@ URL:https://www.sanctuarymaynard.com/shows/bearly-dead-december-26-2026-727
  197
 END:VEVENT
 BEGIN:VEVENT
+UID:b5aec6a94e850d45d72e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261227T000000
+SUMMARY:11th Annual Ugly Sweater Disco
+LOCATION:Electric Haze\, Worcester\, MA
+DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://www.the
+ haze.com/calendar/\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/electric-haze/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.thehaze.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:1f3d90aab6be917b576a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T163000
 DTEND;TZID=America/New_York:20261227T193000
 SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry
@@ -128,7 +141,7 @@ URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
 END:VEVENT
 BEGIN:VEVENT
 UID:56aa7440e612c958b60d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T180000
 DTEND;TZID=America/New_York:20261227T210000
 SUMMARY:Singer-songwriter night: Grace Palmer\, Jake Goldstein\, Kayla Blac
@@ -142,7 +155,7 @@ URL:https://theticketing.co/e/singersongwriter
 END:VEVENT
 BEGIN:VEVENT
 UID:3e553050934e69f86319@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T190000
 DTEND;TZID=America/New_York:20261227T220000
 SUMMARY:Supremacy - Hatebreed Tribute
@@ -155,7 +168,7 @@ URL:https://www.axs.com/events/1741884
 END:VEVENT
 BEGIN:VEVENT
 UID:db7f9a6efddea6f38d65@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T200000
 DTEND;TZID=America/New_York:20261227T230000
 SUMMARY:Big Yellow Taxi
@@ -169,7 +182,7 @@ URL:https://www.sanctuarymaynard.com/shows/big-yellow-taxi-december-27-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:1ae20df0789216ccfa8e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:The Matt Swanton Band
@@ -182,7 +195,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2542
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee0356c9cc55f2e2be9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T173000
 DTEND;TZID=America/New_York:20261229T203000
 SUMMARY:Sarah Mendelsohn & Friends
@@ -197,7 +210,7 @@ URL:https://www.sanctuarymaynard.com/shows/sarah-mendelsohn-friends-decembe
 END:VEVENT
 BEGIN:VEVENT
 UID:e8109104299f6f2ab3a4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Electric Extravaganza (20+ local artists)
@@ -210,7 +223,7 @@ URL:https://www.thehaze.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8c1ef3aaed2b8d4f8d2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T230000
 SUMMARY:Grateful Tuesdays
@@ -224,7 +237,7 @@ URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-december-29-20
 END:VEVENT
 BEGIN:VEVENT
 UID:0af0ae389033804f232b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T173000
 DTEND;TZID=America/New_York:20261230T203000
 SUMMARY:Slim Sonny
@@ -238,7 +251,7 @@ URL:https://www.sanctuarymaynard.com/shows/slim-sonny-december-30-2026-8192
 END:VEVENT
 BEGIN:VEVENT
 UID:7a876ad804bcb203e9c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T180000
 DTEND;TZID=America/New_York:20261230T210000
 SUMMARY:The Last Space Jam (open jam)
@@ -251,7 +264,7 @@ URL:https://www.thehaze.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c7051d9e20b9357b8c2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:The Coalboilers
@@ -265,8 +278,21 @@ URL:https://www.sanctuarymaynard.com/shows/the-coalboilers-december-30-2026
  -710439
 END:VEVENT
 BEGIN:VEVENT
+UID:ebcd5b6efbd72b53e668@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261231T090000
+DTEND;TZID=America/New_York:20261231T120000
+SUMMARY:Ring in the New Year with the XS Band
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$25\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
+ ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
+ music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:605d34706c16f7ee22ca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T173000
 DTEND;TZID=America/New_York:20261231T203000
 SUMMARY:Sarah Levecque
@@ -281,20 +307,20 @@ URL:https://www.sanctuarymaynard.com/shows/sarah-levecque-december-31-2026-
 END:VEVENT
 BEGIN:VEVENT
 UID:ab87558b75576dd35a34@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Consider the Source w/ Espejismo (NYE)
 LOCATION:Electric Haze\, Worcester\, MA
-DESCRIPTION:$25 adv / $30 door\nVenue: Electric Haze\, Worcester\, MA\nDeta
- ils: https://theticketing.co/e/ctsnewyearseve\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/electric-haze/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
+DESCRIPTION:$25 adv / $30 dos\nVenue: Electric Haze\, Worcester\, MA\nDetai
+ ls: https://theticketing.co/e/ctsnewyearseve\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/electric-haze/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://theticketing.co/e/ctsnewyearseve
 END:VEVENT
 BEGIN:VEVENT
 UID:43bb9f8f060033a4d117@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Chase the Past - New Years E(ve)MO
@@ -306,21 +332,8 @@ DESCRIPTION:Venue: Off the Rails\, Worcester\, MA\nDetails: https://www.axs
 URL:https://www.axs.com/events/1661760
 END:VEVENT
 BEGIN:VEVENT
-UID:0130519e8eabc9ddc823@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261231T210000
-DTEND;TZID=America/New_York:20270101T000000
-SUMMARY:XS Band
-LOCATION:Dante's at Firefly's\, Marlborough\, MA
-DESCRIPTION:$25\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
- ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
- music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
-URL:https://www.fireflysbbq.com/dantes
-END:VEVENT
-BEGIN:VEVENT
 UID:5ccd3982a7b448255887@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T210000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:Disco Lemonade's Midnight Masquerade
@@ -335,7 +348,7 @@ URL:https://www.sanctuarymaynard.com/shows/disco-lemonade-s-midnight-masque
 END:VEVENT
 BEGIN:VEVENT
 UID:eee0622595227ddd3d3f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve with The Fools + The Atlantic Avenue Band
@@ -347,8 +360,24 @@ DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
 URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2537
 END:VEVENT
 BEGIN:VEVENT
+UID:c72175d5b1f7140f90db@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270101T160000
+DTEND;TZID=America/New_York:20270101T190000
+SUMMARY:NYD Drum and Dance: Celebrate the New Year with Drumming and Dancin
+ g!
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/nyd-drum-and-dance-celebrate-the-new-year-with-drumming-
+ and-dancing-january-01-2027-806739\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/nyd-drum-and-dance-celebrate-the
+ -new-year-with-drumming-and-dancing-january-01-2027-806739
+END:VEVENT
+BEGIN:VEVENT
 UID:15d9386a4df6ba29db97@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T203000
 SUMMARY:Chris Tarantino
@@ -363,7 +392,7 @@ URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-january-01-2027-
 END:VEVENT
 BEGIN:VEVENT
 UID:ff19f8830fe20632908f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T183000
 DTEND;TZID=America/New_York:20270101T213000
 SUMMARY:Kim Trusty
@@ -375,8 +404,23 @@ DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails:
 URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
+UID:f65094cc4981dd9505d9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270102T143000
+DTEND;TZID=America/New_York:20270102T173000
+SUMMARY:Shae Sweeney and Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/shae-sweeney-and-friends-january-02-2027-821770\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.sanctuarymaynard.com/shows/shae-sweeney-and-friends-january
+ -02-2027-821770
+END:VEVENT
+BEGIN:VEVENT
 UID:3e0e256e1755e0733304@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T173000
 DTEND;TZID=America/New_York:20270102T203000
 SUMMARY:Better Late
@@ -390,7 +434,7 @@ URL:https://www.sanctuarymaynard.com/shows/better-late-january-02-2027-7624
 END:VEVENT
 BEGIN:VEVENT
 UID:2c772e48b696c746282f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T183000
 DTEND;TZID=America/New_York:20270102T213000
 SUMMARY:Jared Hanrahan
@@ -403,7 +447,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:7e7043152b63d532a671@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T183000
 DTEND;TZID=America/New_York:20270102T213000
 SUMMARY:Rambudikon Agency Fest
@@ -415,11 +459,12 @@ DESCRIPTION:Venue: The Palladium\, Worcester\, MA\nDetails: https://www.axs
 URL:https://www.axs.com/events/1752125
 END:VEVENT
 BEGIN:VEVENT
-UID:8b8c890ad0f94d301ceb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9f6fab0223590891d90a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
-SUMMARY:Entrain
+SUMMARY:Entrain: A Funky-World-Jam-Ska-Reggae-Rock Stew With Enough Drums t
+ o Sink a Battleship
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
  maynard.com/shows/entrain-a-funky-world-jam-ska-reggae-rock-stew-with-enou
@@ -432,7 +477,7 @@ URL:https://www.sanctuarymaynard.com/shows/entrain-a-funky-world-jam-ska-re
 END:VEVENT
 BEGIN:VEVENT
 UID:d31c105742a6eb3872b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270103T163000
 DTEND;TZID=America/New_York:20270103T193000
 SUMMARY:Mike Oram & Friends
@@ -446,8 +491,24 @@ URL:https://www.sanctuarymaynard.com/shows/mike-oram-friends-january-03-202
  7-798476
 END:VEVENT
 BEGIN:VEVENT
+UID:2e75ab04699187eb9259@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T210000
+SUMMARY:Swing Dance with Sergiy Georgiyev & Eddie Scheer’s Swinging All S
+ tars
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/swing-dance-with-sergiy-georgiyev-eddie-scheer-s-swingin
+ g-all-stars-january-03-2027-798155\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/swing-dance-with-sergiy-georgiye
+ v-eddie-scheer-s-swinging-all-stars-january-03-2027-798155
+END:VEVENT
+BEGIN:VEVENT
 UID:712405e7e905f4862bb6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T203000
 SUMMARY:Sons of Levin
@@ -461,7 +522,7 @@ URL:https://www.sanctuarymaynard.com/shows/sons-of-levin-january-05-2027-75
 END:VEVENT
 BEGIN:VEVENT
 UID:2a8f659bd9484e26b48e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T200000
 DTEND;TZID=America/New_York:20270105T230000
 SUMMARY:Grateful Tuesdays
@@ -475,7 +536,7 @@ URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-january-05-202
 END:VEVENT
 BEGIN:VEVENT
 UID:0c018334376aec9d76cc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270106T173000
 DTEND;TZID=America/New_York:20270106T203000
 SUMMARY:John "Fitz" Fitzsimmons
@@ -490,7 +551,7 @@ URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-january-06
 END:VEVENT
 BEGIN:VEVENT
 UID:c5affc05896885d102c9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270106T200000
 DTEND;TZID=America/New_York:20270106T230000
 SUMMARY:The Mill Town Rounders
@@ -505,7 +566,7 @@ URL:https://www.sanctuarymaynard.com/shows/the-mill-town-rounders-january-0
 END:VEVENT
 BEGIN:VEVENT
 UID:42074d2c22edb20ae077@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T173000
 DTEND;TZID=America/New_York:20270107T203000
 SUMMARY:Danielle Miraglia - Drinks with Friends
@@ -519,11 +580,11 @@ URL:https://www.sanctuarymaynard.com/shows/danielle-miraglia-drinks-with-fr
  iends-january-07-2027-794941
 END:VEVENT
 BEGIN:VEVENT
-UID:e4b6d7412a38970011b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:914269c448bdc22a11ed@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T173000
 DTEND;TZID=America/New_York:20270108T203000
-SUMMARY:John Ferrara (Of Consider the Source)
+SUMMARY:John Ferrara (of Consider the Source)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/john-ferrara-of-consider-the-source-january-08-202
@@ -535,7 +596,7 @@ URL:https://www.sanctuarymaynard.com/shows/john-ferrara-of-consider-the-sou
 END:VEVENT
 BEGIN:VEVENT
 UID:244b70ea35a87248aa57@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T183000
 DTEND;TZID=America/New_York:20270108T213000
 SUMMARY:John Copeland
@@ -548,7 +609,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:da988a21b86425d1f4a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:A Band of Brothers: Ultimate Allman Brothers Tribute Band
@@ -563,7 +624,7 @@ URL:https://www.sanctuarymaynard.com/shows/a-band-of-brothers-ultimate-allm
 END:VEVENT
 BEGIN:VEVENT
 UID:de5153b7e582d236c878@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T140000
 DTEND;TZID=America/New_York:20270109T170000
 SUMMARY:Britt Connors
@@ -577,7 +638,7 @@ URL:https://www.sanctuarymaynard.com/shows/britt-connors-january-09-2027-80
 END:VEVENT
 BEGIN:VEVENT
 UID:03b405ec311e7c6cac12@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Remembering Bobby — An Evening with Playing Dead
@@ -592,7 +653,7 @@ URL:https://www.sanctuarymaynard.com/shows/remembering-bobby-an-evening-wit
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c85798072510b9805e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:The Corvettes Doo Wop Revue
@@ -605,7 +666,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2543
 END:VEVENT
 BEGIN:VEVENT
 UID:d52db3e5361953ee6a00@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T163000
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Dub Apocalypse
@@ -619,7 +680,7 @@ URL:https://www.sanctuarymaynard.com/shows/dub-apocalypse-january-10-2027-8
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4dc3ba60fa85787b8b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270112T180000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Joe Peck
@@ -632,7 +693,7 @@ URL:https://www.sanctuarymaynard.com/shows/joe-peck-january-12-2027-801581
 END:VEVENT
 BEGIN:VEVENT
 UID:f61ad54f937f2ea53d1f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T203000
 SUMMARY:Chica Fuego
@@ -646,7 +707,7 @@ URL:https://www.sanctuarymaynard.com/shows/chica-fuego-january-13-2027-8096
 END:VEVENT
 BEGIN:VEVENT
 UID:746ca62439197a1dfa10@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T200000
 DTEND;TZID=America/New_York:20270113T230000
 SUMMARY:Souvenirs: The Music of John Prine
@@ -661,7 +722,7 @@ URL:https://www.sanctuarymaynard.com/shows/souvenirs-the-music-of-john-prin
 END:VEVENT
 BEGIN:VEVENT
 UID:232be27fe6795a2b73be@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T173000
 DTEND;TZID=America/New_York:20270114T203000
 SUMMARY:Hazel Road
@@ -675,7 +736,7 @@ URL:https://www.sanctuarymaynard.com/shows/hazel-road-january-14-2027-75812
 END:VEVENT
 BEGIN:VEVENT
 UID:681a8b80112d6befedab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
 SUMMARY:Annisokay
@@ -688,7 +749,7 @@ URL:https://www.axs.com/events/1549949
 END:VEVENT
 BEGIN:VEVENT
 UID:4d204434deb54998fd42@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T173000
 DTEND;TZID=America/New_York:20270115T203000
 SUMMARY:Michelle Willson
@@ -703,7 +764,7 @@ URL:https://www.sanctuarymaynard.com/shows/michelle-willson-january-15-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:94f562031e812faf2b65@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T183000
 DTEND;TZID=America/New_York:20270115T213000
 SUMMARY:Carl Schiller
@@ -716,7 +777,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:5c6880bb0a89d0ed631d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T223000
 SUMMARY:Papercut - A Tribute to Linkin Park
@@ -729,7 +790,7 @@ URL:https://www.axs.com/events/1722977
 END:VEVENT
 BEGIN:VEVENT
 UID:4f5397517b4fa90f36a6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:No More Almost
@@ -742,7 +803,7 @@ URL:https://www.axs.com/events/1725813
 END:VEVENT
 BEGIN:VEVENT
 UID:c2d66b9c1336bacc0083@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:Fleetwood Heart - A Tribute to Fleetwood Mac\, Stevie Nicks & Heart
@@ -756,8 +817,21 @@ URL:https://www.sanctuarymaynard.com/shows/fleetwood-heart-a-tribute-to-fle
  etwood-mac-stevie-nicks-heart-january-15-2027-798074
 END:VEVENT
 BEGIN:VEVENT
+UID:de127607a0fa4ee033ad@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270116T170000
+DTEND;TZID=America/New_York:20270116T200000
+SUMMARY:Way Up South w/ The Coalboilers
+LOCATION:Electric Haze\, Worcester\, MA
+DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://www.the
+ haze.com/calendar/\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/electric-haze/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.thehaze.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:209295058315b1a4efec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T173000
 DTEND;TZID=America/New_York:20270116T203000
 SUMMARY:Jim Larkin
@@ -771,7 +845,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-january-16-2027-81211
 END:VEVENT
 BEGIN:VEVENT
 UID:b57eba29e19ea508119e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Night Zero
@@ -785,7 +859,7 @@ URL:https://www.sanctuarymaynard.com/shows/night-zero-january-16-2027-78778
 END:VEVENT
 BEGIN:VEVENT
 UID:e9761e2b8e84761de53e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T210000
 DTEND;TZID=America/New_York:20270117T000000
 SUMMARY:Seven2Many
@@ -798,7 +872,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:ff1c1667028eb3ba148c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DeadBeat with Mark Karan and Wally Ingram
@@ -811,7 +885,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2544
 END:VEVENT
 BEGIN:VEVENT
 UID:8b1078225718a719a2cc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T163000
 DTEND;TZID=America/New_York:20270117T193000
 SUMMARY:The Funktones
@@ -824,11 +898,11 @@ URL:https://www.sanctuarymaynard.com/shows/the-funktones-january-17-2027-79
  0435
 END:VEVENT
 BEGIN:VEVENT
-UID:9e891eeda295e6983063@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:805d2a3cd78f7186af4a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T200000
 DTEND;TZID=America/New_York:20270117T230000
-SUMMARY:Bobby Rush
+SUMMARY:3x GRAMMY Award-winning blues legend Bobby Rush
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
  maynard.com/shows/3x-grammy-award-winning-blues-legend-bobby-rush-january-
@@ -840,7 +914,7 @@ URL:https://www.sanctuarymaynard.com/shows/3x-grammy-award-winning-blues-le
 END:VEVENT
 BEGIN:VEVENT
 UID:d6f51b2b179efa8fa696@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T173000
 DTEND;TZID=America/New_York:20270119T203000
 SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish
@@ -855,7 +929,7 @@ URL:https://www.sanctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:f64094d7fe5bb06b61e1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270119T200000
 DTEND;TZID=America/New_York:20270119T230000
 SUMMARY:First Day Back
@@ -868,7 +942,7 @@ URL:https://www.axs.com/events/1716392
 END:VEVENT
 BEGIN:VEVENT
 UID:08b34d91df6cebdffc11@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T173000
 DTEND;TZID=America/New_York:20270121T203000
 SUMMARY:Andrea Gillis
@@ -881,8 +955,23 @@ URL:https://www.sanctuarymaynard.com/shows/andrea-gillis-january-21-2027-80
  1596
 END:VEVENT
 BEGIN:VEVENT
+UID:70e1210a7f928a6e1e3b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T173000
+DTEND;TZID=America/New_York:20270122T203000
+SUMMARY:Familiar Strangers
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/familiar-strangers-january-22-2027-812094\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.sanctuarymaynard.com/shows/familiar-strangers-january-22-20
+ 27-812094
+END:VEVENT
+BEGIN:VEVENT
 UID:ea53012bb0a1cfd3c2be@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T183000
 DTEND;TZID=America/New_York:20270122T213000
 SUMMARY:Sean Ryan
@@ -894,8 +983,21 @@ DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails:
 URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
+UID:0f9767158e212b7b31d1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Artist Showcase feat Legacy Legend
+LOCATION:Electric Haze\, Worcester\, MA
+DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://www.the
+ haze.com/calendar/\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/electric-haze/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.thehaze.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
 UID:e6f7f06b07a89145d2c4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Kur
@@ -908,7 +1010,7 @@ URL:https://www.axs.com/events/1702632
 END:VEVENT
 BEGIN:VEVENT
 UID:cf3d1abe964adb7ab002@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T173000
 DTEND;TZID=America/New_York:20270123T203000
 SUMMARY:Simple Twist of Fate
@@ -923,7 +1025,7 @@ URL:https://www.sanctuarymaynard.com/shows/simple-twist-of-fate-january-23-
 END:VEVENT
 BEGIN:VEVENT
 UID:18cc3b55e058719e1c19@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T180000
 DTEND;TZID=America/New_York:20270123T210000
 SUMMARY:Saving Abel and Tantric
@@ -936,7 +1038,7 @@ URL:https://www.axs.com/events/1677842
 END:VEVENT
 BEGIN:VEVENT
 UID:505c2b49778ddd5cf4ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T223000
 SUMMARY:Dead Mans Waltz with Sans Souci
@@ -951,7 +1053,7 @@ URL:https://www.sanctuarymaynard.com/shows/dead-mans-waltz-with-sans-souci-
 END:VEVENT
 BEGIN:VEVENT
 UID:2506a548ef2df191de10@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T210000
 DTEND;TZID=America/New_York:20270124T000000
 SUMMARY:Shady Armadillo
@@ -964,7 +1066,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:1d297894987034e08cde@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Anthony Geraci
@@ -977,7 +1079,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2481
 END:VEVENT
 BEGIN:VEVENT
 UID:0c4f2f314c95f6d2ff2f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T163000
 DTEND;TZID=America/New_York:20270124T193000
 SUMMARY:Daydream
@@ -989,11 +1091,12 @@ DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
 URL:https://www.sanctuarymaynard.com/shows/daydream-january-24-2027-809518
 END:VEVENT
 BEGIN:VEVENT
-UID:1cf8a9248f65ee282165@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c090f0b70e6893bfee42@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270127T173000
 DTEND;TZID=America/New_York:20270127T203000
-SUMMARY:Lori Z Jazz Trio
+SUMMARY:Lori Z Jazz Trio: Featuring Lori Zuroff on vocals\, Molly Flannery 
+ on piano\, and Bill McCormack on bass
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/lori-z-jazz-trio-featuring-lori-zuroff-on-vocals-m
@@ -1007,7 +1110,7 @@ URL:https://www.sanctuarymaynard.com/shows/lori-z-jazz-trio-featuring-lori-
 END:VEVENT
 BEGIN:VEVENT
 UID:dd8ab5d71fb52be5c17e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270127T200000
 DTEND;TZID=America/New_York:20270127T230000
 SUMMARY:Organ Fairchild
@@ -1021,7 +1124,7 @@ URL:https://www.sanctuarymaynard.com/shows/organ-fairchild-january-27-2027-
 END:VEVENT
 BEGIN:VEVENT
 UID:3159c031c297dd7233ec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270127T200000
 DTEND;TZID=America/New_York:20270127T230000
 SUMMARY:The Coalboilers
@@ -1035,11 +1138,11 @@ URL:https://www.sanctuarymaynard.com/shows/the-coalboilers-january-27-2027-
  814823
 END:VEVENT
 BEGIN:VEVENT
-UID:7fa519c05dfb604c8292@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f95685bc21a5dc672acb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270128T173000
 DTEND;TZID=America/New_York:20270128T203000
-SUMMARY:Sarah Levecque Barside
+SUMMARY:Sarah Levecque Barside - 5:30pm - 7:30pm
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/sarah-levecque-barside-5-30pm-7-30pm-january-28-20
@@ -1050,11 +1153,11 @@ URL:https://www.sanctuarymaynard.com/shows/sarah-levecque-barside-5-30pm-7-
  30pm-january-28-2027-702658
 END:VEVENT
 BEGIN:VEVENT
-UID:5f6780718d7a268fa9ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:46d9d5eeb20cf4ed713c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T173000
 DTEND;TZID=America/New_York:20270129T203000
-SUMMARY:Bees Deluxe - Barside
+SUMMARY:Bees Deluxe (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/bees-deluxe-barside-january-29-2027-750774\nMore s
@@ -1066,7 +1169,7 @@ URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-january-29-2
 END:VEVENT
 BEGIN:VEVENT
 UID:5b0ac0c998272fbae5c6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T213000
 SUMMARY:Mike & Missy Unplugged
@@ -1079,7 +1182,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:3d05a26f894d6f93d7f3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:Booty Vortex
@@ -1093,7 +1196,7 @@ URL:https://www.sanctuarymaynard.com/shows/booty-vortex-january-30-2027-812
 END:VEVENT
 BEGIN:VEVENT
 UID:f6101117610edd94bb69@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:The Four Horsemen - The Ultimate Tribute to Metallica
@@ -1106,7 +1209,7 @@ URL:https://www.axs.com/events/1675643
 END:VEVENT
 BEGIN:VEVENT
 UID:8eff4c0ea15c9f29d620@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T210000
 DTEND;TZID=America/New_York:20270131T000000
 SUMMARY:Aquanett
@@ -1119,7 +1222,7 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:e6b950e3ebeb784d914e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Danny Klein's Full House
@@ -1132,7 +1235,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2545
 END:VEVENT
 BEGIN:VEVENT
 UID:34144109039e8dde1b6d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Erin Harpe & Countryman Jim - Front Porch Blues
@@ -1145,7 +1248,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2546
 END:VEVENT
 BEGIN:VEVENT
 UID:792c7e6a41cba66cfb84@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T163000
 DTEND;TZID=America/New_York:20270131T193000
 SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry: Barside
@@ -1160,7 +1263,7 @@ URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
 END:VEVENT
 BEGIN:VEVENT
 UID:a6bb00a22620b0dc5257@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T190000
 DTEND;TZID=America/New_York:20270131T220000
 SUMMARY:Fireside Collective
@@ -1173,7 +1276,7 @@ URL:https://theticketing.co/e/firesidecollectivehaze
 END:VEVENT
 BEGIN:VEVENT
 UID:76ec10d1324726be8a87@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T200000
 DTEND;TZID=America/New_York:20270131T230000
 SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
@@ -1187,11 +1290,11 @@ URL:https://www.sanctuarymaynard.com/shows/steely-dead-a-sonic-fusion-of-th
  e-grateful-dead-and-steely-dan-january-31-2027-794110
 END:VEVENT
 BEGIN:VEVENT
-UID:3822d900c6e5e2f2ad03@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:41c610c100c7d8fb8959@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270202T173000
 DTEND;TZID=America/New_York:20270202T203000
-SUMMARY:Sons of Levin - BARSIDE
+SUMMARY:Sons of Levin (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/sons-of-levin-barside-february-02-2027-758195\nMor
@@ -1203,7 +1306,7 @@ URL:https://www.sanctuarymaynard.com/shows/sons-of-levin-barside-february-0
 END:VEVENT
 BEGIN:VEVENT
 UID:ddbf8616494af2425e1a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270203T173000
 DTEND;TZID=America/New_York:20270203T203000
 SUMMARY:John "Fitz" Fitzsimmons
@@ -1218,7 +1321,7 @@ URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-february-0
 END:VEVENT
 BEGIN:VEVENT
 UID:c83e9aa34d0db8009a19@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T173000
 DTEND;TZID=America/New_York:20270204T203000
 SUMMARY:Danielle Miraglia - Drinks with Friends
@@ -1232,8 +1335,36 @@ URL:https://www.sanctuarymaynard.com/shows/danielle-miraglia-drinks-with-fr
  iends-february-04-2027-794940
 END:VEVENT
 BEGIN:VEVENT
+UID:0e816ecd50f31cfb449f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T173000
+DTEND;TZID=America/New_York:20270205T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/chris-tarantino-february-05-2027-815499\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-february-05-2027
+ -815499
+END:VEVENT
+BEGIN:VEVENT
+UID:9ea0385c67378c4627c5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T183000
+DTEND;TZID=America/New_York:20270205T213000
+SUMMARY:Tim Leavitt
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: 
+ https://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:ae7771116e3a852db62b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
 SUMMARY:Diamante
@@ -1246,7 +1377,7 @@ URL:https://www.axs.com/events/1735963
 END:VEVENT
 BEGIN:VEVENT
 UID:14d038b9a89ac65fe128@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
 SUMMARY:Bob Marley's Birthday Bash with the Duppy Conquerors
@@ -1260,11 +1391,12 @@ URL:https://www.sanctuarymaynard.com/shows/bob-marley-s-birthday-bash-with-
  the-duppy-conquerors-february-05-2027-812602
 END:VEVENT
 BEGIN:VEVENT
-UID:c121f685783417cd34d7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e9a0133aa818abac9250@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
-SUMMARY:Into the Floyd: The Music of Pink Floyd
+SUMMARY:Into the Floyd: An Interstellar Journey Into the Music of Pink Floy
+ d
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
  maynard.com/shows/into-the-floyd-an-interstellar-journey-into-the-music-of
@@ -1275,8 +1407,21 @@ URL:https://www.sanctuarymaynard.com/shows/into-the-floyd-an-interstellar-j
  ourney-into-the-music-of-pink-floyd-february-06-2027-794108
 END:VEVENT
 BEGIN:VEVENT
+UID:9695b544cb0b41d0a243@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T210000
+DTEND;TZID=America/New_York:20270207T000000
+SUMMARY:Playing Dead
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$15\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
+ ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
+ music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:4623e0e4b3101531c3fb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270207T163000
 DTEND;TZID=America/New_York:20270207T193000
 SUMMARY:Mike Oram & Friends
@@ -1290,8 +1435,24 @@ URL:https://www.sanctuarymaynard.com/shows/mike-oram-friends-february-07-20
  27-798464
 END:VEVENT
 BEGIN:VEVENT
+UID:6ee05fb1ea78de3516cf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270207T180000
+DTEND;TZID=America/New_York:20270207T210000
+SUMMARY:Swing Dance with Sergiy Georgiyev & Eddie Scheer’s Swinging All S
+ tars
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/swing-dance-with-sergiy-georgiyev-eddie-scheer-s-swingin
+ g-all-stars-february-07-2027-798160\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/swing-dance-with-sergiy-georgiye
+ v-eddie-scheer-s-swinging-all-stars-february-07-2027-798160
+END:VEVENT
+BEGIN:VEVENT
 UID:1dc5f75b52069ddce765@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270209T180000
 DTEND;TZID=America/New_York:20270209T210000
 SUMMARY:Joe Peck
@@ -1304,7 +1465,7 @@ URL:https://www.sanctuarymaynard.com/shows/joe-peck-february-09-2027-801588
 END:VEVENT
 BEGIN:VEVENT
 UID:b9db60fecd071ff703e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T193000
 DTEND;TZID=America/New_York:20270210T223000
 SUMMARY:Caskets
@@ -1317,7 +1478,7 @@ URL:https://www.axs.com/events/1693790
 END:VEVENT
 BEGIN:VEVENT
 UID:43c310ec90ee8176a49b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T200000
 DTEND;TZID=America/New_York:20270210T230000
 SUMMARY:Souvenirs: The Music of John Prine
@@ -1331,8 +1492,21 @@ URL:https://www.sanctuarymaynard.com/shows/souvenirs-the-music-of-john-prin
  e-february-10-2027-794171
 END:VEVENT
 BEGIN:VEVENT
+UID:a36b7f8b79c0ac94d74f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270212T183000
+DTEND;TZID=America/New_York:20270212T213000
+SUMMARY:2-Pieces Acoustic
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: 
+ https://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:e91ac878105723d5e9c2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T140000
 DTEND;TZID=America/New_York:20270213T170000
 SUMMARY:Britt Connors
@@ -1346,7 +1520,7 @@ URL:https://www.sanctuarymaynard.com/shows/britt-connors-february-13-2027-8
 END:VEVENT
 BEGIN:VEVENT
 UID:31968dbde8768cd2c83b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Little Lies: A Tribute to Fleetwood Mac
@@ -1360,8 +1534,21 @@ URL:https://www.sanctuarymaynard.com/shows/little-lies-a-tribute-to-fleetwo
  od-mac-february-13-2027-812626
 END:VEVENT
 BEGIN:VEVENT
+UID:ce5bb2a0e0982554ccc0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270213T210000
+DTEND;TZID=America/New_York:20270214T000000
+SUMMARY:No Alibi
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$5\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: ht
+ tps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:017cad193e2086423936@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270216T173000
 DTEND;TZID=America/New_York:20270216T203000
 SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish
@@ -1376,7 +1563,7 @@ URL:https://www.sanctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:bd70612603839581c668@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T173000
 DTEND;TZID=America/New_York:20270218T203000
 SUMMARY:Andrea Gillis
@@ -1389,8 +1576,47 @@ URL:https://www.sanctuarymaynard.com/shows/andrea-gillis-february-18-2027-8
  01598
 END:VEVENT
 BEGIN:VEVENT
+UID:776c963186ded73eb294@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270219T183000
+DTEND;TZID=America/New_York:20270219T213000
+SUMMARY:Tony Constas
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: 
+ https://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
+UID:154a8aaafe80965b43d4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T173000
+DTEND;TZID=America/New_York:20270220T203000
+SUMMARY:Zion
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/zion-february-20-2027-822399\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/zion-february-20-2027-822399
+END:VEVENT
+BEGIN:VEVENT
+UID:b6fd8a0bb1c585600e85@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270220T210000
+DTEND;TZID=America/New_York:20270221T000000
+SUMMARY:Ambient Sojourn Band (ASB)
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$5\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: ht
+ tps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:e6f843062fe2bb6596d4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Delta Generators
@@ -1403,7 +1629,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2551
 END:VEVENT
 BEGIN:VEVENT
 UID:4873e674d44846d919d9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Kyle Carey
@@ -1416,7 +1642,7 @@ URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2563
 END:VEVENT
 BEGIN:VEVENT
 UID:50f2707fc65463e5000e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T163000
 DTEND;TZID=America/New_York:20270221T193000
 SUMMARY:The Splinters
@@ -1429,8 +1655,21 @@ URL:https://www.sanctuarymaynard.com/shows/the-splinters-february-21-2027-8
  14071
 END:VEVENT
 BEGIN:VEVENT
+UID:4ff3825b38510b451d58@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270226T183000
+DTEND;TZID=America/New_York:20270226T213000
+SUMMARY:Jeff Thomas
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: 
+ https://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:61530e774c75f2365eb0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T173000
 DTEND;TZID=America/New_York:20270227T203000
 SUMMARY:Risa Lavelle
@@ -1444,7 +1683,7 @@ URL:https://www.sanctuarymaynard.com/shows/risa-lavelle-february-27-2027-79
 END:VEVENT
 BEGIN:VEVENT
 UID:9b0d8fc81cd80d880f15@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T183000
 DTEND;TZID=America/New_York:20270227T213000
 SUMMARY:Chamber
@@ -1457,7 +1696,7 @@ URL:https://www.axs.com/events/1741959
 END:VEVENT
 BEGIN:VEVENT
 UID:dc745f868c42c027c28e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
 SUMMARY:Dave Macklin Band - Peace\, Love & Funk
@@ -1471,8 +1710,21 @@ URL:https://www.sanctuarymaynard.com/shows/dave-macklin-band-peace-love-fun
  k-february-27-2027-814163
 END:VEVENT
 BEGIN:VEVENT
+UID:31784d32ee7f5c36fd6d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270227T210000
+DTEND;TZID=America/New_York:20270228T000000
+SUMMARY:Disco Lemonade
+LOCATION:Dante's at Firefly's\, Marlborough\, MA
+DESCRIPTION:$15\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: h
+ ttps://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbiz
+ music.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.fireflysbbq.com/dantes
+END:VEVENT
+BEGIN:VEVENT
 UID:30f7f81e02d3ccfdce09@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T190000
 DTEND;TZID=America/New_York:20270228T220000
 SUMMARY:Ellis Paul
@@ -1486,7 +1738,7 @@ URL:https://www.sanctuarymaynard.com/shows/ellis-paul-february-28-2027-8149
 END:VEVENT
 BEGIN:VEVENT
 UID:320db7b74fb1a8778788@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Ana Popovic
@@ -1499,7 +1751,7 @@ URL:https://tickets.bullrunrestaurant.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:140bbf25baffa881cc0e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Disco Lemonade
@@ -1511,11 +1763,11 @@ DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
 URL:https://tickets.bullrunrestaurant.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:2204c02ed1b82a5dd1cc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3b4169144268977ab3b4@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T173000
 DTEND;TZID=America/New_York:20270306T203000
-SUMMARY:Bees Deluxe - Barside
+SUMMARY:Bees Deluxe (barside)
 LOCATION:Sanctuary\, Maynard\, MA
 DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  ctuarymaynard.com/shows/bees-deluxe-barside-march-06-2027-750780\nMore sho
@@ -1527,7 +1779,7 @@ URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-march-06-202
 END:VEVENT
 BEGIN:VEVENT
 UID:cbcc46a5d5fedaef8d1d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Ronnie Earl & the Broadcasters
@@ -1540,7 +1792,7 @@ URL:https://tickets.bullrunrestaurant.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0e3c2a85ddb80acb6c8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270310T200000
 DTEND;TZID=America/New_York:20270310T230000
 SUMMARY:Spafford
@@ -1553,7 +1805,7 @@ URL:https://www.sanctuarymaynard.com/shows/spafford-march-10-2027-819051
 END:VEVENT
 BEGIN:VEVENT
 UID:57e8568853214c61e3cf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270311T200000
 DTEND;TZID=America/New_York:20270311T230000
 SUMMARY:Spafford
@@ -1566,7 +1818,7 @@ URL:https://www.sanctuarymaynard.com/shows/spafford-march-11-2027-819052
 END:VEVENT
 BEGIN:VEVENT
 UID:4072789fa69b80c6778e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
 SUMMARY:Rev3rent
@@ -1579,7 +1831,7 @@ URL:https://www.axs.com/events/1730086
 END:VEVENT
 BEGIN:VEVENT
 UID:6e3df17c02dc4ada6b9f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:North Mississippi Allstars
@@ -1592,7 +1844,7 @@ URL:https://tickets.bullrunrestaurant.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c002a94d502f9aa707a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T190000
 DTEND;TZID=America/New_York:20270313T220000
 SUMMARY:Jiluka
@@ -1605,7 +1857,7 @@ URL:https://www.axs.com/events/1742083
 END:VEVENT
 BEGIN:VEVENT
 UID:990bf5f30773d1923156@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Ball In The House
@@ -1618,7 +1870,7 @@ URL:https://tickets.bullrunrestaurant.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:abd69b3f3e0ec7ae9544@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
 SUMMARY:Houses of the Holy - The True Zeppelin Experience
@@ -1633,7 +1885,7 @@ URL:https://www.sanctuarymaynard.com/shows/houses-of-the-holy-the-true-zepp
 END:VEVENT
 BEGIN:VEVENT
 UID:98deb83de5a5acab8c04@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:Struggle Jennings
@@ -1646,7 +1898,7 @@ URL:https://www.axs.com/events/1663425
 END:VEVENT
 BEGIN:VEVENT
 UID:3c7caa6995d8bad0811c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:The Nightflies: Music of Steely Dan
@@ -1661,7 +1913,7 @@ URL:https://www.sanctuarymaynard.com/shows/the-nightflies-music-of-steely-d
 END:VEVENT
 BEGIN:VEVENT
 UID:ac3074935fdcf31621d5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T173000
 DTEND;TZID=America/New_York:20270402T203000
 SUMMARY:Chris Tarantino
@@ -1675,7 +1927,7 @@ URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-april-02-2027-81
 END:VEVENT
 BEGIN:VEVENT
 UID:2cca5da1f5640bc89070@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270407T173000
 DTEND;TZID=America/New_York:20270407T203000
 SUMMARY:John "Fitz" Fitzsimmons
@@ -1689,7 +1941,7 @@ URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-april-07-2
 END:VEVENT
 BEGIN:VEVENT
 UID:77b2ccb944be253b71d2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270418T200000
 DTEND;TZID=America/New_York:20270418T230000
 SUMMARY:Luke Combs UK - Tribute to Luke Combs
@@ -1702,7 +1954,7 @@ URL:https://www.axs.com/events/1754551
 END:VEVENT
 BEGIN:VEVENT
 UID:60330ce9d6fd7d96b957@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270423T200000
 DTEND;TZID=America/New_York:20270423T230000
 SUMMARY:Jay Webb
@@ -1715,7 +1967,7 @@ URL:https://www.axs.com/events/1750764
 END:VEVENT
 BEGIN:VEVENT
 UID:5659e9e1e7bd5b176784@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270605T173000
 DTEND;TZID=America/New_York:20270605T203000
 SUMMARY:Jim Larkin
@@ -1728,7 +1980,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-june-05-2027-812120
 END:VEVENT
 BEGIN:VEVENT
 UID:63abcb520595754cde64@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270626T173000
 DTEND;TZID=America/New_York:20270626T203000
 SUMMARY:Jim Larkin
@@ -1741,7 +1993,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-june-26-2027-812125
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd0984dfff7d6faa0f8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270807T173000
 DTEND;TZID=America/New_York:20270807T203000
 SUMMARY:Jim Larkin
@@ -1754,7 +2006,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-august-07-2027-812124
 END:VEVENT
 BEGIN:VEVENT
 UID:7730fc52677c06efb10b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271016T173000
 DTEND;TZID=America/New_York:20271016T203000
 SUMMARY:Jim Larkin
@@ -1768,7 +2020,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-october-16-2027-81212
 END:VEVENT
 BEGIN:VEVENT
 UID:b48907d3afb696887c70@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271105T173000
 DTEND;TZID=America/New_York:20271105T203000
 SUMMARY:Chris Tarantino
@@ -1782,7 +2034,7 @@ URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-november-05-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:eb6a1e8eac8a719f727e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271204T173000
 DTEND;TZID=America/New_York:20271204T203000
 SUMMARY:Jim Larkin
@@ -1796,7 +2048,7 @@ URL:https://www.sanctuarymaynard.com/shows/jim-larkin-december-04-2027-8121
 END:VEVENT
 BEGIN:VEVENT
 UID:20bc9ae09b87aae77fdd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271219T163000
 DTEND;TZID=America/New_York:20271219T193000
 SUMMARY:The Funktones

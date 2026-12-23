@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d9afb085833af6d6d534@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T140000
 DTEND;TZID=America/New_York:20270102T170000
 SUMMARY:Pleasure Wheel / FEEP / Tyler and the Names
@@ -38,20 +38,5 @@ DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
   Live. Times and prices can change\, so check with the venue before you go.
 URL:https://obrienspubboston.com/show/pleasure-wheel-feep-tyler-and-the-nam
  es/
-END:VEVENT
-BEGIN:VEVENT
-UID:c8199ce68549c5e4468b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270108T200000
-DTEND;TZID=America/New_York:20270108T230000
-SUMMARY:The Ghouls / Tyler and the Names / Our Home the Aviary
-LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
- s://www.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-aviary-
- tickets-2006280417737\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\,
-  so check with the venue before you go.
-URL:https://www.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-
- aviary-tickets-2006280417737
 END:VEVENT
 END:VCALENDAR

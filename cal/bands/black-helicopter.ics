@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:53facc7abb7def03dc91@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Black Helicopter
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-tickets/1
- 5071213\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
- e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+ 5071213?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-t
- ickets/15071213
+ ickets/15071213?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

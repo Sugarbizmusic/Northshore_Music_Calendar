@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a6c8a5c44996430decea@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f67347305d39c3c38c24@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270126T190000
 DTEND;TZID=America/New_York:20270126T220000
-SUMMARY:Rayland Baxter
+SUMMARY:Rayland Baxter w/ Dylan LeBlanc
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1611235\nMore shows: https://route1live.su

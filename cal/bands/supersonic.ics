@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:13b6d1046d7fbb0d8ce4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:da40bd936e47c502f637@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T193000
 DTEND;TZID=America/New_York:20270305T223000
-SUMMARY:SuperSonic - Tribute To Oasis
+SUMMARY:SuperSonic - North America’s Tribute To Oasis w/ Scotia Rose
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1698558\nMore shows: https://route1live.su

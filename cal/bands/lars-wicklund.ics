@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:63ef3744b6c0d08b093d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T180000
 DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Lars Wicklund\, Amanda Thonn\, John Mercer Kane
 LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: https
- ://www.eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kane-ticket
- s-2005321907808\nMore shows: https://route1live.sugarbizmusic.com/venues/t
- he-jungle/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
+DESCRIPTION:free\nVenue: The Jungle\, Somerville\, MA\nDetails: https://www
+ .eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kane-tickets-2005
+ 321907808\nMore shows: https://route1live.sugarbizmusic.com/venues/the-jun
+ gle/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
 URL:https://www.eventbrite.com/e/lars-wicklund-amanda-thonn-john-mercer-kan
  e-tickets-2005321907808
 END:VEVENT

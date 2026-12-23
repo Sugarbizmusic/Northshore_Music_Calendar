@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d4936927cd342b18ae5f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Puzzle\, 3L3D3P
 LOCATION:Paradise Rock Club\, Allston\, MA
-DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
- tps://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkTQbke
- K\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-c
- lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
- the venue before you go.
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkTQbkeK\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
 URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
  TQbkeK
 END:VEVENT

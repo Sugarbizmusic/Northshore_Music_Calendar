@@ -26,23 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:97c9375378031e2ade61@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:8e7bc950f6f020002849@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270204T223000
-SUMMARY:Hayley Jane Band: Heavy In My Headstream Album Release
+SUMMARY:Hayley Jane Band: "Heavy In My Headstream" Album Release Show
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/hayley-jane-band-heavy-in-my-heads
- tream-album-re-hc2iz2\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/hayley-jane-band-heavy-in-my-headstream-album
+ -re-hc2iz2\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/hayley-jane-band-heavy-in-my-heads
  tream-album-re-hc2iz2
 END:VEVENT
 BEGIN:VEVENT
 UID:46979aa508ae523c3532@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Hayley Jane Band

@@ -26,21 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:32a57097f8c152d52490@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
+UID:9f2aee0ef8f2f7b1f161@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:Neighbor
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
- laircambridge.com/events/all\nMore shows: https://route1live.sugarbizmusic
- .com/venues/the-sinclair/\nListed on Route 1 Live. Times and prices can ch
- ange\, so check with the venue before you go.
-URL:https://www.sinclaircambridge.com/events/all
+ laircambridge.com/events/detail/1669136\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1669136
 END:VEVENT
 BEGIN:VEVENT
 UID:3dcb80762ea95b539e0a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Neighbor - Dux & Rob's Final Show

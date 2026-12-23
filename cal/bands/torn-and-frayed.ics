@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Torn And Frayed on Route 1 Live
+X-WR-CALDESC:Upcoming Torn And Frayed shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ec962a9f63422f9cfc94@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%207\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%207
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc6f7a422f25744801c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2021\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2021
+END:VEVENT
+BEGIN:VEVENT
+UID:6099cf8f2283439e1b87@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2018\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2018
+END:VEVENT
+BEGIN:VEVENT
+UID:ed445d388400fa95f8f3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2025\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2025
+END:VEVENT
+BEGIN:VEVENT
+UID:623a2ba6c17b735105e8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=March%204\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%204
+END:VEVENT
+END:VCALENDAR

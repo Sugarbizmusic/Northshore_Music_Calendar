@@ -27,22 +27,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9ad1b8ca1e7f8f973a3b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T173000
 DTEND;TZID=America/New_York:20261226T203000
-SUMMARY:Orville Giddings
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:635a5661536a4587c10c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270129T163000
-DTEND;TZID=America/New_York:20270129T193000
 SUMMARY:Orville Giddings
 LOCATION:The Rhumb Line\, Gloucester\, MA
 DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e1eba7b3984df54b7274@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Legend of Ozzy
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $25 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
- ails: https://thecutlive.com/pages/events/legend-of-ozzy\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$25\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/legend-of-ozzy\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/legend-of-ozzy
 END:VEVENT
 END:VCALENDAR

@@ -26,32 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc900b0ee66fa7c2fc0b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:2a631eba912823400f25@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
-SUMMARY:Dark Desert Eagles ft. Scott Brown & The Diplomats
+SUMMARY:Dark Desert Eagles
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
- tails: https://www.blueoceanhall.com/event/dark-desert-eagles-6/\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/dark-desert-eagles-6/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://www.blueoceanhall.com/event/dark-desert-eagles-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:efcfd73a0c3b5f2676e8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20261231T200000
-DTEND;TZID=America/New_York:20261231T230000
-SUMMARY:Dark Desert Eagles (New Year's Eve\, opener Francoix Simard)
-LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
- tails: https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-g
- uest-gary-cherone-friends/\nMore shows: https://route1live.sugarbizmusic.c
- om/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices
-  can change\, so check with the venue before you go.
-URL:https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest
- -gary-cherone-friends/
 END:VEVENT
 END:VCALENDAR

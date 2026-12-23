@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b176ae984dc9271e7018@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270317T193000
 DTEND;TZID=America/New_York:20270317T223000
 SUMMARY:Dizgo: An Evening With Dizgo
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/dizgo-an-evening-with-dizgo-c0b6cb
- \nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bost
- on/\nListed on Route 1 Live. Times and prices can change\, so check with t
- he venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/dizgo-an-evening-with-dizgo-c0b6cb\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://tickets.citywinery.com/event/dizgo-an-evening-with-dizgo-c0b6cb
 END:VEVENT
 END:VCALENDAR

@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:35585d942af74a11b46e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:142c2d0da98be29fd070@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T190000
 DTEND;TZID=America/New_York:20270307T220000
-SUMMARY:Johnnie Guilbert
+SUMMARY:Johnnie Guilbert w/ Jake Webber
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1700569\nMore shows: https://route1live.su

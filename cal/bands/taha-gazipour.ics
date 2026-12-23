@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d61b564644a8250fa762@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:Taha Gazipour
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
  icketweb.com/event/taha-gazipour-middle-east-cornerbakery-tickets/14323614
- \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
- \nListed on Route 1 Live. Times and prices can change\, so check with the 
- venue before you go.
+ ?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/taha-gazipour-middle-east-cornerbakery-
- tickets/14323614
+ tickets/14323614?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

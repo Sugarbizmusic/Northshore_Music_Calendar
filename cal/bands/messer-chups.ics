@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8f1d703d2f9ea5562124@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Messer Chups with Nicky Diamonds
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$22 ADV / $27 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://app.opendate.io/e/messer-chups-january-16-2027-796017\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:$22 ADV/ $27 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://app.opendate.io/e/messer-chups-january-16-2027-796017\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://app.opendate.io/e/messer-chups-january-16-2027-796017
 END:VEVENT
 END:VCALENDAR

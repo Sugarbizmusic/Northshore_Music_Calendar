@@ -27,20 +27,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:27a3f3eec3096e1f18ee@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T200000
 DTEND;TZID=America/New_York:20270318T230000
 SUMMARY:The Wolff Sisters
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$26.50-$29\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/the-wolff-sisters/\nMore shows: https://route1liv
- e.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times an
- d prices can change\, so check with the venue before you go.
+DESCRIPTION:$26.50 to $29\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/the-wolff-sisters/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/the-wolff-sisters/
 END:VEVENT
 BEGIN:VEVENT
 UID:63ab548216a34432055f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:The Wolff Sisters

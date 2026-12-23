@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bf91a0892b8705c6edb9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270415T190000
 DTEND;TZID=America/New_York:20270415T220000
 SUMMARY:Absolutely
@@ -37,5 +37,20 @@ DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
  ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
  s and prices can change\, so check with the venue before you go.
 URL:https://www.ticketmaster.com/event/01006583C8A10C9E
+END:VEVENT
+BEGIN:VEVENT
+UID:3afa706f341b407489b8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:Absolutely\, NOAH NOAH
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdGkdFI8wr\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
+ kdFI8wr
 END:VEVENT
 END:VCALENDAR

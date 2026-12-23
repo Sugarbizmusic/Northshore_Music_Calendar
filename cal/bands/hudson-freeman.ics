@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3cb70c7180b62d720f8c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:0a3ed07ee5652be16912@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270522T190000
 DTEND;TZID=America/New_York:20270522T220000
-SUMMARY:Hudson Freeman
+SUMMARY:Hudson Freeman w/ James Eichman
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1677262\nMore shows: https://route1live.su

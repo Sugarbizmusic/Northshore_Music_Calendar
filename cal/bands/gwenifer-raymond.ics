@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8e0a4265901998b3aab6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:50c2a83b9629589d2d0f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270419T190000
 DTEND;TZID=America/New_York:20270419T220000
-SUMMARY:Gwenifer Raymond
+SUMMARY:Gwenifer Raymond w/ Beefheart & McQuinn
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1737219\nMore shows: https://route1live.su

@@ -26,10 +26,10 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b5f39a9fce3d949bcd0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
+UID:1aad32a14838ca8eced7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:Luke Winslow-King
 LOCATION:Narrows Center for the Arts\, Fall River\, MA
 DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
@@ -39,5 +39,18 @@ DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails:
  nge\, so check with the venue before you go.
 URL:https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-cent
  er-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:5b8e95e780978dda82b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Luke Winslow-King
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/luke-winslow-king/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/luke-winslow-king/
 END:VEVENT
 END:VCALENDAR

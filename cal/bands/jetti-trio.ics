@@ -26,16 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e5235408ab97e8b81915@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:1564e1365da486e0be71@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T190000
 DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Jetti Trio
+SUMMARY:Jetti Trio (Ugly Sweater Party)
 LOCATION:The Grog\, Newburyport\, MA
 DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
- rite.com/e/jetti-trio-tickets-1998509454577\nMore shows: https://route1liv
- e.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pr
- ices can change\, so check with the venue before you go.
-URL:https://www.eventbrite.com/e/jetti-trio-tickets-1998509454577
+ rite.com/e/jetti-trio-ugly-sweater-party-tickets-1998509454577\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/jetti-trio-ugly-sweater-party-tickets-1998
+ 509454577
 END:VEVENT
 END:VCALENDAR

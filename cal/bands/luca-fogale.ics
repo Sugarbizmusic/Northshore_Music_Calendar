@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d11fea87fc69037e6b59@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Luca Fogale
@@ -42,17 +42,17 @@ URL:https://songkick.com/concerts/43534320-luca-fogale-at-portland-house-of
 END:VEVENT
 BEGIN:VEVENT
 UID:ee52ca746e5ea2965243@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T190000
 DTEND;TZID=America/New_York:20270225T220000
 SUMMARY:Luca Fogale
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-tickets/150541
- 43\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
- t/\nListed on Route 1 Live. Times and prices can change\, so check with th
- e venue before you go.
+ 43?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-ticket
- s/15054143
+ s/15054143?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

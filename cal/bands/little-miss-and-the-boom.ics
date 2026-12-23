@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4f4841b3dd9b7b5a35b4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T193000
 DTEND;TZID=America/New_York:20270212T223000
 SUMMARY:Little Miss and the Boom: A Valentine's Cabaret
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/little-miss-and-the-boom-a-valenti
- nes-cabaret-vk4gt9\nMore shows: https://route1live.sugarbizmusic.com/venue
- s/city-winery-boston/\nListed on Route 1 Live. Times and prices can change
- \, so check with the venue before you go.
+DESCRIPTION:$30\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/little-miss-and-the-boom-a-valentines-cabaret
+ -vk4gt9\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
 URL:https://tickets.citywinery.com/event/little-miss-and-the-boom-a-valenti
  nes-cabaret-vk4gt9
 END:VEVENT

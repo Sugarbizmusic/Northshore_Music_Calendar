@@ -27,17 +27,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:40a27943f95229a5d632@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Ward Hayden & The Outliers New Years Day
 LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:sold out / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails:
-  https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-ticke
- ts-2003915604517\nMore shows: https://route1live.sugarbizmusic.com/venues/
- lizard-lounge/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
+DESCRIPTION:sold out\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https
+ ://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tickets-200
+ 3915604517\nMore shows: https://route1live.sugarbizmusic.com/venues/lizard
+ -lounge/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
 URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tic
  kets-2003915604517
+END:VEVENT
+BEGIN:VEVENT
+UID:e8ffaea2786a0d1c8a40@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270101T200000
+DTEND;TZID=America/New_York:20270101T230000
+SUMMARY:Ward Hayden & The Outliers New Years Day
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$39\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-late-show-ticket
+ s-2004499003479\nMore shows: https://route1live.sugarbizmusic.com/venues/l
+ izard-lounge/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-lat
+ e-show-tickets-2004499003479
 END:VEVENT
 END:VCALENDAR

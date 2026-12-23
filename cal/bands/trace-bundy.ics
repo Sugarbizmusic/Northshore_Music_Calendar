@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fc79514ef9751657c8d4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Trace Bundy\, Shelby Means
@@ -39,5 +39,18 @@ DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
  he venue before you go.
 URL:https://www.songkick.com/concerts/43521263-trace-bundy-at-one-longfello
  w-square
+END:VEVENT
+BEGIN:VEVENT
+UID:68e7b0656b11b988025e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270515T190000
+DTEND;TZID=America/New_York:20270515T220000
+SUMMARY:Trace Bundy
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/tracebundy27/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/tracebundy27/
 END:VEVENT
 END:VCALENDAR

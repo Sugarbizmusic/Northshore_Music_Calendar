@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:102d16d94441e0faa10a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270417T200000
 DTEND;TZID=America/New_York:20270417T230000
 SUMMARY:Harvest & Rust
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/harvest-rust/\nMore shows: https://route1live.
- sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$40.15 to $44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/harvest-rust/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/harvest-rust/
 END:VEVENT
 END:VCALENDAR

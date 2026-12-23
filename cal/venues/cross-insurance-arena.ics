@@ -26,8 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:4a1060a6b75e6508c96d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Cooper Alan
+LOCATION:Cross Insurance Arena\, Portland\, ME
+DESCRIPTION:Venue: Cross Insurance Arena\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43575752-cooper-alan-at-cross-insurance-center\n
+ More shows: https://route1live.sugarbizmusic.com/venues/cross-insurance-ar
+ ena/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43575752-cooper-alan-at-cross-insuran
+ ce-center
+END:VEVENT
+BEGIN:VEVENT
 UID:42e71ef3bff6777e09bd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:MercyMe and Ben Fuller
@@ -42,7 +57,7 @@ URL:https://www.songkick.com/concerts/43469416-mercyme-at-cross-insurance-a
 END:VEVENT
 BEGIN:VEVENT
 UID:34c95d8f69e72708fffd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Jon Pardi\, The Wilder Blue\, and George Birge
@@ -57,7 +72,7 @@ URL:https://www.songkick.com/concerts/43560449-jon-pardi-at-cross-insurance
 END:VEVENT
 BEGIN:VEVENT
 UID:307881131dccb38c12ca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:for KING + COUNTRY

@@ -26,16 +26,29 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d5643d283b5ee7061f80@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:856eaaf60f71260147e2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20270101T010000
+SUMMARY:Samantha Farrell (New Year's Eve)
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:$10 cover\nVenue: Plough & Stars\, Cambridge\, MA\nDetails: htt
+ ps://calendar.ploughandstars.com/events/calendar\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:97c696f8018f0baf10a1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270128T220000
+DTEND;TZID=America/New_York:20270129T010000
 SUMMARY:Samantha Farrell
 LOCATION:Plough & Stars\, Cambridge\, MA
-DESCRIPTION:$10\nVenue: Plough & Stars\, Cambridge\, MA\nDetails: https://c
- alendar.ploughandstars.com/events/calendar\nMore shows: https://route1live
- .sugarbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 END:VCALENDAR

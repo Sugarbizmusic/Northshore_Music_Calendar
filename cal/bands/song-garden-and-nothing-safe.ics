@@ -27,16 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8bb717c3ca2abc2f5076@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T200000
 DTEND;TZID=America/New_York:20270219T230000
 SUMMARY:Song Garden & Nothing Safe
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/song-garden-nothing-safe/\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall
- /\nListed on Route 1 Live. Times and prices can change\, so check with the
-  venue before you go.
-URL:https://www.blueoceanhall.com/event/song-garden-nothing-safe/
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

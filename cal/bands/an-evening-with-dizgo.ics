@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fbc48e5a55ebf24167c3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T200000
 DTEND;TZID=America/New_York:20270318T230000
 SUMMARY:An Evening With Dizgo
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3743281\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3743281\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3743281
 END:VEVENT

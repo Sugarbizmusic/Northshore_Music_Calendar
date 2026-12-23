@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e9cfecc2634ed54e7a40@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Knickerbocker All-Stars
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/knickerbocker-all-stars/\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/knickerbocker-all-stars/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/knickerbocker-all-stars/
 END:VEVENT
 END:VCALENDAR

@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bfe4163286261825fbb5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:20c5cb2e41baae5e811b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T190000
 DTEND;TZID=America/New_York:20270123T220000
-SUMMARY:BLOWW\, Astral Bitch\, Pink Slip\, Evan Greer
+SUMMARY:BLOWW with Astral Bitch\, Pink Slip\, Evan Greer
 LOCATION:Deep Cuts\, Medford\, MA
-DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
- ce.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan-deep-cuts-me
- dford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/dee
- p-cuts/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
+DESCRIPTION:$20\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://dice.fm/
+ event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan-deep-cuts-medford-
+ tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
 URL:https://dice.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan
  -deep-cuts-medford-tickets
 END:VEVENT

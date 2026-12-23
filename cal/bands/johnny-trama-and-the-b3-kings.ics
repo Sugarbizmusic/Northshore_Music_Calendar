@@ -27,9 +27,61 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a9ca95e5efd037f8e446@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T220000
 DTEND;TZID=America/New_York:20261230T010000
+SUMMARY:Johnny Trama and The B3 Kings
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:22d02c4207ad3af3b67a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270105T220000
+DTEND;TZID=America/New_York:20270106T010000
+SUMMARY:Johnny Trama and The B3 Kings
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:9e290fe1f312aad58f2c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270112T220000
+DTEND;TZID=America/New_York:20270113T010000
+SUMMARY:Johnny Trama and The B3 Kings
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:41731600e1930eb261c2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270119T220000
+DTEND;TZID=America/New_York:20270120T010000
+SUMMARY:Johnny Trama and The B3 Kings
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:fac6b859e0d6b308b077@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270126T220000
+DTEND;TZID=America/New_York:20270127T010000
 SUMMARY:Johnny Trama and The B3 Kings
 LOCATION:Plough & Stars\, Cambridge\, MA
 DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend

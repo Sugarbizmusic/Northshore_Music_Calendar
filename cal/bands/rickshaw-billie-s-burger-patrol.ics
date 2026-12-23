@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:47099a05e036a4f5c65e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cfb0f1c6a3f70baa72ee@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T190000
 DTEND;TZID=America/New_York:20270409T220000
-SUMMARY:Rickshaw Billie's Burger Patrol
+SUMMARY:Rickshaw Billie's Burger Patrol w/ MKULTRA
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1704383\nMore shows: https://route1live.su

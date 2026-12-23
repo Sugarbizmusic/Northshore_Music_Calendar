@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:84d4f939eede28345015@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a5de23447a3cd7df379b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T190000
-SUMMARY:Dub Apocalypse
+SUMMARY:Dub Apocalypse (4–6 PM)
 LOCATION:Plough & Stars\, Cambridge\, MA
 DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
  ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
@@ -40,7 +40,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b03d9ddf7e7eb6f6acd6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T213000
 DTEND;TZID=America/New_York:20261228T003000
 SUMMARY:Dub Apocalypse
@@ -53,7 +53,7 @@ URL:https://www.sallyobriensbar.com/music/
 END:VEVENT
 BEGIN:VEVENT
 UID:d52db3e5361953ee6a00@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T163000
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Dub Apocalypse
@@ -64,5 +64,18 @@ DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
   Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.sanctuarymaynard.com/shows/dub-apocalypse-january-10-2027-8
  06594
+END:VEVENT
+BEGIN:VEVENT
+UID:575df2e8d885c55eed6c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dub Apocalypse
+LOCATION:Plough & Stars\, Cambridge\, MA
+DESCRIPTION:Venue: Plough & Stars\, Cambridge\, MA\nDetails: https://calend
+ ar.ploughandstars.com/events/calendar\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/plough-and-stars/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 END:VCALENDAR

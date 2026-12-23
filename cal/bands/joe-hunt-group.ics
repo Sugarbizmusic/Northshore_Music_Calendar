@@ -27,15 +27,28 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:11af73fcd39de07ae803@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T200000
 DTEND;TZID=America/New_York:20270117T230000
 SUMMARY:Joe Hunt Group
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
- onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
- can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/the-lilypad.html
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027-joe-hunt-group\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027-joe-hunt-group
+END:VEVENT
+BEGIN:VEVENT
+UID:7bbba6db3aef09b9e9f8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270221T200000
+DTEND;TZID=America/New_York:20270221T230000
+SUMMARY:Joe Hunt Group
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027-joe-hunt-xw3dr\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027-joe-hunt-xw3dr
 END:VEVENT
 END:VCALENDAR

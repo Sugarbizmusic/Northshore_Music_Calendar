@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d3434f528d08e24c859e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T220000
 SUMMARY:Truffle: Party Gras
 LOCATION:The Stone Church\, Newmarket\, NH
-DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
- etails: https://products.spothopperapp.com/checkout?spotId=475961&external
- ProductId=3754398\nMore shows: https://route1live.sugarbizmusic.com/venues
- /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
- so check with the venue before you go.
+DESCRIPTION:$20 ADV/ $30 DOOR\nVenue: The Stone Church\, Newmarket\, NH\nDe
+ tails: https://products.spothopperapp.com/checkout?spotId=475961&externalP
+ roductId=3754398\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-stone-church/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
 URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
  ctId=3754398
 END:VEVENT

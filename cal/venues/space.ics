@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:548c20bcab820cb3c1c5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Otay:onii\, The HIRS Collective and Fed Ash
@@ -40,7 +40,7 @@ URL:https://songkick.com/concerts/43533571-otayonii-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:0a1536fa60d8d318e5f8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ERGI\, Gloomlurker and Imipolex
@@ -52,8 +52,35 @@ DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://songkick.com/con
 URL:https://songkick.com/concerts/43576043-ergi-at-space
 END:VEVENT
 BEGIN:VEVENT
+UID:3ef4088f9c7f809120e9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Upper Narrows
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43587911-upper-narrows-at-space-gallery\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/space/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43587911-upper-narrows-at-space-galle
+ ry
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad26b0e6633ffcac633@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Mei Semones
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43445788-mei-semones-at-space-gallery\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/space/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43445788-mei-semones-at-space-gallery
+END:VEVENT
+BEGIN:VEVENT
 UID:5dc0b6c3e06599c28af6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Mei Semones
@@ -66,7 +93,7 @@ URL:https://songkick.com/concerts/43442742-mei-semones-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:4c785eafa376b3bd642c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kodomo\, VONDISY
@@ -79,7 +106,7 @@ URL:https://www.songkick.com/concerts/43573897-kodomo-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:83cf3dc08706f7b70076@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Cold Cave
@@ -92,7 +119,7 @@ URL:https://www.songkick.com/concerts/43567241-cold-cave-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:767ee898e4ccba9bf781@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Superchunk\, Tanner York
@@ -105,7 +132,7 @@ URL:https://www.songkick.com/concerts/43522375-superchunk-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:93ae51c3b58f7f995f47@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Efrim Manuel Menuck\, Tashi Dorji\, Bloom One Leg One Eye
@@ -118,7 +145,7 @@ URL:https://www.songkick.com/concerts/43532799-efrim-manuel-menuck-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:3d988d76e235cca3265d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Cel Genesis
@@ -131,7 +158,7 @@ URL:https://www.songkick.com/concerts/43511447-cel-genesis-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:a33fb357c7990e14eb95@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Bay Ledges
@@ -144,7 +171,7 @@ URL:https://www.songkick.com/concerts/43571988-bay-ledges-at-space
 END:VEVENT
 BEGIN:VEVENT
 UID:4023cf2f30636126686a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Marc Ribot

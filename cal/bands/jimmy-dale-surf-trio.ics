@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:952f4969e9a092deb700@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270626T190000
 DTEND;TZID=America/New_York:20270626T220000
 SUMMARY:Jimmy Dale Surf Trio\, The Electric Heaters
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/jimmy-dale-surf-trio-the-middle-east-upstairs-t
- ickets/14394124\nMore shows: https://route1live.sugarbizmusic.com/venues/t
- he-middle-east/\nListed on Route 1 Live. Times and prices can change\, so 
- check with the venue before you go.
+ ickets/14394124?pl=mideastclub&REFID=clientsitewp\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/jimmy-dale-surf-trio-the-middle-east-up
- stairs-tickets/14394124
+ stairs-tickets/14394124?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

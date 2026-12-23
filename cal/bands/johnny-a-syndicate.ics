@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a79042951623941bdce6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Johnny A Syndicate
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/johnny-a-syndicate/\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/johnny-a-syndicate/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/johnny-a-syndicate/
 END:VEVENT
 END:VCALENDAR

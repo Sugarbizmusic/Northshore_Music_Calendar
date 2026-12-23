@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1231af8763fbe066c86e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T170000
 DTEND;TZID=America/New_York:20261227T200000
 SUMMARY:Soloonar\, Mmoron\, Capo Regime
 LOCATION:The Jungle\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: The Jungle\, Somerville\, MA\nDetails: https
- ://www.eventbrite.com/e/soloonarmmoroncapo-regime-tickets-2007163846095\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:free\nVenue: The Jungle\, Somerville\, MA\nDetails: https://www
+ .eventbrite.com/e/soloonarmmoroncapo-regime-tickets-2007163846095\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-jungle/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
 URL:https://www.eventbrite.com/e/soloonarmmoroncapo-regime-tickets-20071638
  46095
 END:VEVENT

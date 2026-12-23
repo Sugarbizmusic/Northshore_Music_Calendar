@@ -27,16 +27,41 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:22a9fa577dae6557339e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270316T193000
 DTEND;TZID=America/New_York:20270316T223000
 SUMMARY:Brendan James
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/brendan-james-qk1nar\nMore shows: 
- https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
+DESCRIPTION:$36\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/brendan-james-qk1nar\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://tickets.citywinery.com/event/brendan-james-qk1nar
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7850ced334e32383ff@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4b060c68de1fc5f1fbe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:Brendan James
+LOCATION:The Music Hall\, Portsmouth\, NH
+DESCRIPTION:Venue: The Music Hall\, Portsmouth\, NH\nDetails: https://www.t
+ hemusichall.org/events/brendan-james-2027/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-music-hall/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.themusichall.org/events/brendan-james-2027/
 END:VEVENT
 END:VCALENDAR

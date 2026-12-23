@@ -27,22 +27,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:784c00f4997566928be3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T190000
 DTEND;TZID=America/New_York:20270204T220000
 SUMMARY:Proleter\, Massive Nightmares\, Primitive Sounds
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/proleter-massive-nightmares-primitive-sounds-mi
- ddle-east-upstairs-tickets/15050893\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
+ ddle-east-upstairs-tickets/15050893?pl=mideastclub&REFID=clientsitewp\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://www.ticketweb.com/event/proleter-massive-nightmares-primitive-s
- ounds-middle-east-upstairs-tickets/15050893
+ ounds-middle-east-upstairs-tickets/15050893?pl=mideastclub&REFID=clientsit
+ ewp
 END:VEVENT
 BEGIN:VEVENT
 UID:c95ab0c35a6e2772a75a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Proleter

@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05b1f2ab6313f81ae7ed@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d3e99d4bf4f37e62e26e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T200000
 DTEND;TZID=America/New_York:20270129T230000
-SUMMARY:Mamma Mania (ABBA Tribute)
+SUMMARY:Mamma Mania
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$33-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDeta
- ils: https://www.blueoceanhall.com/event/mamma-mania/\nMore shows: https:/
- /route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/mamma-mania/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/event/mamma-mania/
 END:VEVENT
 END:VCALENDAR

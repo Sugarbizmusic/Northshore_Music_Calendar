@@ -27,30 +27,28 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e90be19db2124d184df6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
 SUMMARY:Bruce Gertz Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
-  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:7424f07151af13f57123@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T193000
 DTEND;TZID=America/New_York:20270225T223000
 SUMMARY:Bruce Gertz Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
-DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
-  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 END:VCALENDAR

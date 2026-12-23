@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:35c6226456cf09fec2c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270126T200000
 DTEND;TZID=America/New_York:20270126T230000
 SUMMARY:John Kane
 LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:free / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails:
-  https://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:free\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https
+ ://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af
 END:VEVENT
 END:VCALENDAR

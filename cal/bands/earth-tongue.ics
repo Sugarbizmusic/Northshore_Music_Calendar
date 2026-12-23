@@ -27,17 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:fec7ca6fa126ec9bd70c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270707T190000
 DTEND;TZID=America/New_York:20270707T220000
 SUMMARY:Earth Tongue
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$25.73\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
  ://www.ticketweb.com/event/earth-tongue-middle-east-upstairs-tickets/14429
- 784\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-ea
- st/\nListed on Route 1 Live. Times and prices can change\, so check with t
- he venue before you go.
+ 784?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
 URL:https://www.ticketweb.com/event/earth-tongue-middle-east-upstairs-ticke
- ts/14429784
+ ts/14429784?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 END:VCALENDAR

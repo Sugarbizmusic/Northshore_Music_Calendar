@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d76fb56e1ac1b33bac78@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T200000
 DTEND;TZID=America/New_York:20270409T230000
 SUMMARY:YYNOT - Rush Tribute
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/yynot-rush-tribute/\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$40.15 to $44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/yynot-rush-tribute/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/yynot-rush-tribute/
 END:VEVENT
 END:VCALENDAR

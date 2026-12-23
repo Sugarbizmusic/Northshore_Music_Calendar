@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f91c1e514f7f81153fed@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Neon 90's
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $22 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
- ails: https://thecutlive.com/pages/events/neon-90-s-1\nMore shows: https:/
- /route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Tim
- es and prices can change\, so check with the venue before you go.
+DESCRIPTION:$22\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecutl
+ ive.com/pages/events/neon-90-s-1\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/neon-90-s-1
 END:VEVENT
 END:VCALENDAR

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d9d9522d16ac1fd1dec4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T223000
 DTEND;TZID=America/New_York:20270124T013000
 SUMMARY:Float Stanley
 LOCATION:The Bebop\, Boston\, MA
-DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
- bopboston.com/new-events/2027/1/23/float-stanley\nMore shows: https://rout
- e1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:Venue: The Bebop\, Boston\, MA\nDetails: https://www.thebebopbo
+ ston.com/new-events/2027/1/23/float-stanley\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
 URL:https://www.thebebopboston.com/new-events/2027/1/23/float-stanley
 END:VEVENT
 END:VCALENDAR

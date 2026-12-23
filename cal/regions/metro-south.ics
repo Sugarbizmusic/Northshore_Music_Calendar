@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:54c27418c94425d1011b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Playing Dead - Grateful Wednesday Residency
@@ -42,23 +42,38 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
  y-residency-23-dec
 END:VEVENT
 BEGIN:VEVENT
+UID:29555603c969c205c5bb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Adam Ezra Group\, Jeff Kazee
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:8771bef39d2e714c4b10@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T200000
 DTEND;TZID=America/New_York:20261226T230000
 SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles/\nM
- ore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nList
- ed on Route 1 Live. Times and prices can change\, so check with the venue 
- before you go.
+DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles/
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
 URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
  gles/
 END:VEVENT
 BEGIN:VEVENT
 UID:45aa8654567f2ac4f6ac@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T210000
 DTEND;TZID=America/New_York:20261227T000000
 SUMMARY:The Grafters
@@ -72,23 +87,8 @@ URL:https://www.ticketweb.com/event/the-grafters-six-string-grill-stage-tic
  kets/15059963
 END:VEVENT
 BEGIN:VEVENT
-UID:f82bf63ccb502037ff14@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Adam Ezra Group\, Jeff Kazee
-LOCATION:Narrows Center for the Arts\, Fall River\, MA
-DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
- https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-center-f
- or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
- ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-cente
- r-for-the-arts
-END:VEVENT
-BEGIN:VEVENT
 UID:695e0322a9b8d3f37ecc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Boxing Day w/ Hitch & Friends + Larsen
@@ -102,35 +102,35 @@ URL:https://www.soundcheck-studios.com/shows/hitch-holiday-hoe-down-26-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:de35c4cfe686dee0dbb1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T140000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles-2/\
- nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles-
+ 2/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
 URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
  gles-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:d95a0072d4191aacabf6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261227T160000
 DTEND;TZID=America/New_York:20261227T190000
 SUMMARY:Slow Boat Home
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ff847c5f62c88c50c2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Dobbs' Dead - feat. members of Goose\, Dogs In A Pile + more!
@@ -143,36 +143,36 @@ URL:https://www.soundcheck-studios.com/shows/dobbs-dead-28-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:a45287d3f90db13d4984@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Joshua Tree - Tribute to U2
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/joshua-tree-tribute-to-u2/\nMore shows: https://r
- oute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. 
- Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/joshua-tree-tribute-to-u2/\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/joshua-tree-tribute-to-u2/
 END:VEVENT
 BEGIN:VEVENT
-UID:76a26361a9b98728d3da@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:71a80dc7947580648e34@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
-SUMMARY:Pink Tax\, Tara Sunne
+SUMMARY:Pink Tax with Tara Sunne
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:2233c6c4153dd97d1fe9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e896f2c1e36807f70f79@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T140000
 DTEND;TZID=America/New_York:20261231T170000
-SUMMARY:NYE Funday with the Shady Roosters
+SUMMARY:INDIEFERM BREWING PRESENTS NYE FUNDAY With the SHADY ROOSTERS
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
  er.org/event/indieferm-brewing-presents-nye-funday-with-the-shady-roosters
@@ -183,23 +183,23 @@ URL:https://spirecenter.org/event/indieferm-brewing-presents-nye-funday-wit
  h-the-shady-roosters/
 END:VEVENT
 BEGIN:VEVENT
-UID:628d7e002de8f3276bf1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b4382dd73ab3c84587e0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T193000
 DTEND;TZID=America/New_York:20261231T223000
-SUMMARY:Christine Hurley & Friends - A NYE Celebration
+SUMMARY:CHRISTINE HURLEY & FRIENDS – A NYE CELEBRATION!
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/\nMore
-  shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed 
- on Route 1 Live. Times and prices can change\, so check with the venue bef
- ore you go.
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
 URL:https://spirecenter.org/event/christine-hurley-friends-a-nye-celebratio
  n/
 END:VEVENT
 BEGIN:VEVENT
 UID:c2ddc797b9f36dabd9ad@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Booty Vortex - New Year's Eve Celebration!!
@@ -212,7 +212,7 @@ URL:https://www.soundcheck-studios.com/shows/booty-vortex-31-dec
 END:VEVENT
 BEGIN:VEVENT
 UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Little Lies - A Tribute to Fleetwood Mac
@@ -227,33 +227,33 @@ URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:e8396e31afd17ba17381@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T100000
 DTEND;TZID=America/New_York:20270102T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7fb87ebe43be2892e30@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:41e63062ca998770df01@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Playing Dead - A Grateful Dead Tribute: 2027 Kickoff!
@@ -268,36 +268,23 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-dead-tri
 END:VEVENT
 BEGIN:VEVENT
 UID:150abe64887dbea62595@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270103T160000
 DTEND;TZID=America/New_York:20270103T190000
 SUMMARY:Royer's One Man Band
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:38c91088d8947a9bf2ef@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270107T190000
-DTEND;TZID=America/New_York:20270107T220000
-SUMMARY:Drew Dunphy\, Bob Uvello\, Chrissy Ann
-LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
-END:VEVENT
-BEGIN:VEVENT
-UID:2faaa9f77d7af62a8590@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4f098790804d5cab36bd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute
+SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tribute-fr
@@ -308,21 +295,36 @@ URL:https://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tr
  ibute-free-admission-07-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:7d997d5380c8719cd111@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:1aad32a14838ca8eced7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
-SUMMARY:Jinxland\, The Pilgrim Tape Loop Ministry\, The Ruby Grove Band
+SUMMARY:Luke Winslow-King
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-center-
+ for-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narr
+ ows-center-for-the-arts/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-cent
+ er-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:62ca60e1421367ddbd4e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:Jinxland\, The Pilgrim Tape Loop Ministry and the Ruby Grove Band
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:9061e642fb8adf1da23c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T210000
 DTEND;TZID=America/New_York:20270109T000000
 SUMMARY:7 Day Weekend
@@ -336,23 +338,8 @@ URL:https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-ti
  ckets/15102363
 END:VEVENT
 BEGIN:VEVENT
-UID:3b5f39a9fce3d949bcd0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Luke Winslow-King
-LOCATION:Narrows Center for the Arts\, Fall River\, MA
-DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
- https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-center-
- for-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narr
- ows-center-for-the-arts/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-cent
- er-for-the-arts
-END:VEVENT
-BEGIN:VEVENT
 UID:4fcdaaf95c225b6ff9dd@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:The PickPockets w/ The Dylan Wheaton Band
@@ -367,7 +354,7 @@ URL:https://www.soundcheck-studios.com/shows/the-pickpockets-w-the-dylan-wh
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c837a114897d1aaf9a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T170000
 DTEND;TZID=America/New_York:20270109T200000
 SUMMARY:Music Fights MS: Music for a Great Cause
@@ -379,21 +366,36 @@ DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
 URL:https://spirecenter.org/event/music-fights-ms-music-for-a-great-cause/
 END:VEVENT
 BEGIN:VEVENT
-UID:7be378cadf6812c60c19@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c1908b3006275450244e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
-SUMMARY:DS Scrolls\, Highway Hosiery\, Louder Than Milk
+SUMMARY:Ronnie Earl
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-for-t
+ he-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-c
+ enter-for-the-arts/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-fo
+ r-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:525cfb7fe9856a7b9fb3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:DS Scrolls\, Highway Hosiery and Louder Than Milk
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:26212d50c4e1aa4fb75f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T210000
 DTEND;TZID=America/New_York:20270110T000000
 SUMMARY:American Honey
@@ -407,27 +409,12 @@ URL:https://www.ticketweb.com/event/american-honey-six-string-grill-stage-t
  ickets/15102383
 END:VEVENT
 BEGIN:VEVENT
-UID:1d1b3bf8d85ff91488a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9a1b815a4a2845e8f23d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:Ronnie Earl
-LOCATION:Narrows Center for the Arts\, Fall River\, MA
-DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
- https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-for-t
- he-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-c
- enter-for-the-arts/\nListed on Route 1 Live. Times and prices can change\,
-  so check with the venue before you go.
-URL:https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-fo
- r-the-arts
-END:VEVENT
-BEGIN:VEVENT
-UID:eebee6e4c213fd381579@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Ky Farrar Presents Home Sweet Home ft. Late 9\, Major Moment\, Fath
- om Farewell\, Never Gonna Make It\, Scarecrow Hill
+SUMMARY:Ky Farrar Presents Home Sweet Home – ft. Late 9 + Major Moment + 
+ Fathom Farewell + Never Gonna Make It + Scarecrow Hill
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-home-ft-late-9
@@ -441,36 +428,36 @@ URL:https://www.soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-
 END:VEVENT
 BEGIN:VEVENT
 UID:4351193438700eeaa960@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T150000
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:Sado Domestics
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:6c85a5b7617fcfbaba4e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T200000
 DTEND;TZID=America/New_York:20270113T230000
 SUMMARY:Hellbender
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:ac5929d927def64a6744@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6d19c9283c19fb31ae08@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
-SUMMARY:Hawk in the Nest (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: HAWK IN THE NEST
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-hawk-in-the-nest/\nMore shows: https:
@@ -479,10 +466,10 @@ DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
 URL:https://spirecenter.org/event/spire-lobby-series-hawk-in-the-nest/
 END:VEVENT
 BEGIN:VEVENT
-UID:1a76af50de18719b896f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
+UID:4f76a9dc6c91114191bf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270114T200000
+DTEND;TZID=America/New_York:20270114T230000
 SUMMARY:Amythyst Kiah
 LOCATION:Narrows Center for the Arts\, Fall River\, MA
 DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
@@ -494,11 +481,11 @@ URL:https://songkick.com/concerts/43542711-amythyst-kiah-at-narrows-center-
  for-the-arts
 END:VEVENT
 BEGIN:VEVENT
-UID:e9296c481b9e14e8a420@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:76ad330f6f1fd306c81a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Michele Rockwell Band
+SUMMARY:Michele Rockwell Band - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/michele-rockwell-band-free-admission-1
@@ -509,21 +496,21 @@ URL:https://www.soundcheck-studios.com/shows/michele-rockwell-band-free-adm
  ission-14-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:499a7a7182ce6dd33f9d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:56a3832ed632c7c7194d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
-SUMMARY:Eddie Japan\, The Northern Line\, Cold Expectations
+SUMMARY:Eddie Japan\, The Northern Line and Cold Expectations
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:eeac4babe78d2523271a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T210000
 DTEND;TZID=America/New_York:20270116T000000
 SUMMARY:Sugah Rush
@@ -538,7 +525,7 @@ URL:https://www.ticketweb.com/event/sugah-rush-six-string-grill-stage-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:46b0fb7cc8f0520758d1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rebels - The Tom Petty Tribute Band
@@ -552,35 +539,50 @@ URL:https://www.soundcheck-studios.com/shows/rebels-the-tom-petty-tribute-b
  and-15-jan
 END:VEVENT
 BEGIN:VEVENT
+UID:cdfa6ae9f0a34334bcd5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:Entrain
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-the-a
+ rts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-cente
+ r-for-the-arts/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-th
+ e-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:29ec4c52da3087a87849@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Crystal Ship - Tribute to The Doors
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$41.80-$46\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/crystal-ship-tribute-to-the-doors/\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
- 1 Live. Times and prices can change\, so check with the venue before you g
- o.
+DESCRIPTION:$41.80 to $46\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/crystal-ship-tribute-to-the-doors/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://spirecenter.org/event/crystal-ship-tribute-to-the-doors/
 END:VEVENT
 BEGIN:VEVENT
-UID:a7170ffc5ed05841cd68@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:71fb0f379853b12db881@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
-SUMMARY:Douglas Appleman\, Zion Rodman\, Molly Pinto Madigan
+SUMMARY:Douglas Appleman and Zion Rodman and Molly Pinto Madigan
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:60a54102c75043dd9013@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T210000
 DTEND;TZID=America/New_York:20270117T000000
 SUMMARY:The Breeze
@@ -594,23 +596,8 @@ URL:https://www.ticketweb.com/event/the-breeze-six-string-grill-stage-ticke
  ts/15102403
 END:VEVENT
 BEGIN:VEVENT
-UID:910faf89c456152cdbd5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Entrain
-LOCATION:Narrows Center for the Arts\, Fall River\, MA
-DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
- https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-the-a
- rts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-cente
- r-for-the-arts/\nListed on Route 1 Live. Times and prices can change\, so 
- check with the venue before you go.
-URL:https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-th
- e-arts
-END:VEVENT
-BEGIN:VEVENT
 UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AM Gold Yacht Rock
@@ -623,11 +610,11 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
 URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:463ce5ac4268907c6660@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9105e988279465d67462@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T140000
 DTEND;TZID=America/New_York:20270117T170000
-SUMMARY:Sunday Funday with the Shady Roosters
+SUMMARY:INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
  er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
@@ -639,23 +626,37 @@ URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
 END:VEVENT
 BEGIN:VEVENT
 UID:f75e99e673ebfa18a4b1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270117T160000
 DTEND;TZID=America/New_York:20270117T190000
 SUMMARY:Mess Around
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:181ad7bb22d5dcffe3b2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:09368c6c11005b7c4087@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Ruthie & the New Sound / The N Trio
+LOCATION:The Square Root\, Roslindale\, MA
+DESCRIPTION:$10\nVenue: The Square Root\, Roslindale\, MA\nDetails: https:/
+ /www.brianfriedland.com/jazz-sundays--the-square-root.html\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-square-root/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.brianfriedland.com/jazz-sundays--the-square-root.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1569d0b0e34fa6c30d55@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-SUMMARY:Soul Box
+SUMMARY:Soul Box - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan\nMore s
@@ -666,33 +667,33 @@ URL:https://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:e9cfecc2634ed54e7a40@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Knickerbocker All-Stars
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/knickerbocker-all-stars/\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/knickerbocker-all-stars/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/knickerbocker-all-stars/
 END:VEVENT
 BEGIN:VEVENT
-UID:3a7cedb48b421f40c634@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:16b59b5edde7ee6b9451@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
-SUMMARY:Sado-Domestics\, Emily Grogan\, Frank Manzi
+SUMMARY:Sado-Domestics\, Emily Grogan and Frank Manzi
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:b92976bae48a8f0d7410@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270122T210000
 DTEND;TZID=America/New_York:20270123T000000
 SUMMARY:Run for Covers
@@ -707,7 +708,7 @@ URL:https://www.ticketweb.com/event/run-for-covers-six-string-grill-stage-t
 END:VEVENT
 BEGIN:VEVENT
 UID:3dcb80762ea95b539e0a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Neighbor - Dux & Rob's Final Show
@@ -720,20 +721,20 @@ URL:https://www.soundcheck-studios.com/shows/neighbor-22-jan
 END:VEVENT
 BEGIN:VEVENT
 UID:852aab5ef87f4bf4e370@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T200000
 DTEND;TZID=America/New_York:20270123T230000
 SUMMARY:Julien Kasper Trio
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ec5a87db41c57fbfa2a9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T210000
 DTEND;TZID=America/New_York:20270124T000000
 SUMMARY:Amped
@@ -748,7 +749,7 @@ URL:https://www.ticketweb.com/event/amped-six-string-grill-stage-tickets/15
 END:VEVENT
 BEGIN:VEVENT
 UID:5033dbc681741b089851@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Nashville Express: A Tribute to Modern Country Music
@@ -762,26 +763,27 @@ URL:https://www.soundcheck-studios.com/shows/nashville-express-a-tribute-to
  -modern-country-music-23-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:b4dcbdb5e18cf97f27af@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:9b0d9b2e263254c405d1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270124T150000
 DTEND;TZID=America/New_York:20270124T180000
-SUMMARY:The Corvettes Doo Wop Revue
+SUMMARY:SUNDAY SERENADES: The Corvettes Doo Wop Revue
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\nMo
- re shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListe
- d on Route 1 Live. Times and prices can change\, so check with the venue b
- efore you go.
+DESCRIPTION:$39.10 to $43\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
 URL:https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-re
  vue/
 END:VEVENT
 BEGIN:VEVENT
-UID:16e2cd9dcb9d59ced8c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cd6d02768f39a6a3dc74@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:Badfish - A Tribute to Sublime w/ Kash'd Out
+SUMMARY:Badfish - A Tribute to Sublime / Watch Your Mouth 2027 Tour w/ Spec
+ ial Guest: Kash'd Out
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-watch-your-mout
@@ -793,20 +795,20 @@ URL:https://www.soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-w
 END:VEVENT
 BEGIN:VEVENT
 UID:2de3a15669f246a0eab3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T200000
 DTEND;TZID=America/New_York:20270129T230000
 SUMMARY:The Melt
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:d4afd6a3f8c8472b407c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T210000
 DTEND;TZID=America/New_York:20270130T000000
 SUMMARY:Nothing Personal
@@ -821,7 +823,7 @@ URL:https://www.ticketweb.com/event/nothing-personal-six-string-grill-stage
 END:VEVENT
 BEGIN:VEVENT
 UID:33995f63afbdb24050b3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Back to the Start: A Tribute to Coldplay
@@ -836,33 +838,33 @@ URL:https://www.soundcheck-studios.com/shows/back-to-the-start-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:68c877fac4ebe2667737@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:Ellis Paul
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$37.30-$41\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/ellis-paul/\nMore shows: https://route1live.sugar
- bizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and price
- s can change\, so check with the venue before you go.
+DESCRIPTION:$37.30 to $41\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/ellis-paul/\nMore shows: https://route1live.su
+ garbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/ellis-paul/
 END:VEVENT
 BEGIN:VEVENT
-UID:8ab39e0da07e1f522387@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:672a82b86631831af94d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
-SUMMARY:Bogberries\, Willie Sordillo
+SUMMARY:Bogberries and Willie Sordillo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:514052046098945340f5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T210000
 DTEND;TZID=America/New_York:20270131T000000
 SUMMARY:Witzend
@@ -877,7 +879,7 @@ URL:https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:a84e05383abc0243e494@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Club d'Elf\, Duke Levine\, Mister Rourke\, Mike Rivard & Dean Johns
@@ -893,7 +895,7 @@ URL:https://songkick.com/concerts/43461534-club-delf-at-narrows-center-for-
 END:VEVENT
 BEGIN:VEVENT
 UID:289adb0739f5729887f5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
@@ -907,51 +909,38 @@ URL:https://www.soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-
  the-grateful-dead-and-steely-dan-30-jan
 END:VEVENT
 BEGIN:VEVENT
-UID:db18ec21057124193193@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:014cb884660753619346@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T150000
 DTEND;TZID=America/New_York:20270131T180000
-SUMMARY:Rhythm Future Quartet
+SUMMARY:SUNDAY SERENADES: RHYTHM FUTURE QUARTET
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
+DESCRIPTION:$35.50 to $39\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
 URL:https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
 END:VEVENT
 BEGIN:VEVENT
 UID:c79c9093a9b82e7433e1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270203T190000
 DTEND;TZID=America/New_York:20270203T220000
 SUMMARY:Hellbender
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:e66be1d4838b9d51dfcb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270204T190000
-DTEND;TZID=America/New_York:20270204T220000
-SUMMARY:Jobe Freeman\, Homefriend Valentines\, Adam Silver
-LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
-END:VEVENT
-BEGIN:VEVENT
-UID:70422a62b8b63eb55562@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d9c1efa66a7bd3ede3c2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270204T223000
-SUMMARY:Joe Merrick (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: JOE MERRICK on the MAINSTAGE!
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-joe-merrick-on-the-mainstage/\nMore s
@@ -962,35 +951,35 @@ URL:https://spirecenter.org/event/spire-lobby-series-joe-merrick-on-the-mai
  nstage/
 END:VEVENT
 BEGIN:VEVENT
-UID:0eaf5fd5f8dc6d75003d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f0df1d3c54c35d021f2b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
-SUMMARY:Tapestry: The Carole King Songbook
+SUMMARY:TAPESTRY / The Carole King Songbook
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.50-$49\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/tapestry-the-carole-king-songbook/\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
- 1 Live. Times and prices can change\, so check with the venue before you g
- o.
+DESCRIPTION:$44.50 to $49\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/tapestry-the-carole-king-songbook/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://spirecenter.org/event/tapestry-the-carole-king-songbook/
 END:VEVENT
 BEGIN:VEVENT
 UID:e9bcc56f672f720c0ee9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
 SUMMARY:Giuseppe Paradiso
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef15adb7c08228eba09@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T210000
 DTEND;TZID=America/New_York:20270206T000000
 SUMMARY:ZBTB Zac Brown Tribute Band
@@ -1005,7 +994,7 @@ URL:https://www.ticketweb.com/event/zbtb-zac-brown-tribute-six-string-grill
 END:VEVENT
 BEGIN:VEVENT
 UID:452fec9da1dc9a8a7e0f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Gabe Dixon Band
@@ -1020,7 +1009,7 @@ URL:https://songkick.com/concerts/43425952-gabe-dixon-band-at-narrows-cente
 END:VEVENT
 BEGIN:VEVENT
 UID:75614aecca8f72a7499b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Grateful Dub w/ Special Guests Roots of Creation
@@ -1033,33 +1022,48 @@ URL:https://www.soundcheck-studios.com/shows/grateful-dub-05-feb
 END:VEVENT
 BEGIN:VEVENT
 UID:108b5774d089c5a656f3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T100000
 DTEND;TZID=America/New_York:20270206T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ed6be345ab293d8b0536@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Kurt Elling
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43530234-kurt-elling-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43530234-kurt-elling-at-narrows-cente
+ r-for-the-arts
 END:VEVENT
 BEGIN:VEVENT
 UID:91628669269d25d52417@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:9a4ab548dc70abcf0501@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270207T000000
 SUMMARY:Diva & the Playboys
@@ -1074,7 +1078,7 @@ URL:https://www.ticketweb.com/event/diva-the-playboys-six-string-grill-stag
 END:VEVENT
 BEGIN:VEVENT
 UID:a650099394144ca0d4c6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Honeycomb & Jason Leech
@@ -1088,11 +1092,11 @@ URL:https://www.soundcheck-studios.com/shows/honeycomb-jason-leech-w-suppor
  t-tba-06-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:4e48753ef43cc9398841@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4315abd4a9d661ec443b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270207T140000
 DTEND;TZID=America/New_York:20270207T170000
-SUMMARY:Sunday Funday with the Shady Roosters
+SUMMARY:INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
  er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
@@ -1104,46 +1108,46 @@ URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
 END:VEVENT
 BEGIN:VEVENT
 UID:07460620f67df8e241a1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270207T160000
 DTEND;TZID=America/New_York:20270207T190000
 SUMMARY:Royer's One Man Band
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:f782e17179015c5ea90c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T200000
 DTEND;TZID=America/New_York:20270212T230000
 SUMMARY:Soggy Po' Boys
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$30.25-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/soggy-po-boys/\nMore shows: https://route1live
- .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
+DESCRIPTION:$30.25 to $34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/soggy-po-boys/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/soggy-po-boys/
 END:VEVENT
 BEGIN:VEVENT
-UID:cdc89e26c705a70de4aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:8f45ceff57b147085faa@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T200000
 DTEND;TZID=America/New_York:20270212T230000
-SUMMARY:Tad Overbaugh and the Late Arrivals\, The Haymakers\, Torch Red
+SUMMARY:Tad Overbaugh and the Late Arrivals\, The Haymakers and Torch Red
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:2817be08b02c1af3f9b0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T210000
 DTEND;TZID=America/New_York:20270213T000000
 SUMMARY:The Warped Tour Band\, a Tribute To Emo/Pop-Punk
@@ -1157,11 +1161,11 @@ URL:https://www.ticketweb.com/event/the-warped-tour-band-six-string-grill-s
  tage-tickets/15083363
 END:VEVENT
 BEGIN:VEVENT
-UID:eff0d751609508b4a050@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6053789c4a1d5e800ef8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:The Dave Matthews Tribute Band - Burnin' One Tour
+SUMMARY:The Dave Matthews Tribute Band - Burnin’ One Tour
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/the-dave-matthews-tribute-band-burnin-one-to
@@ -1172,21 +1176,21 @@ URL:https://www.soundcheck-studios.com/shows/the-dave-matthews-tribute-band
  -burnin-one-tour-12-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:32a787be51761514f665@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:61f20ff56c8c1b1157fc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
-SUMMARY:Jake D'Ambra
+SUMMARY:Jake D'Ambra and Guest
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:aecac5b936d72d44e9d2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270213T210000
 DTEND;TZID=America/New_York:20270214T000000
 SUMMARY:Bad At Math
@@ -1201,33 +1205,33 @@ URL:https://www.ticketweb.com/event/bad-at-math-six-string-grill-stage-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:ab03ff5065570536e821@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270214T150000
 DTEND;TZID=America/New_York:20270214T180000
 SUMMARY:Sado Domestics
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:65d52802d80a39e3de82@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:cb75e32c64a12c3c5dd3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T200000
 DTEND;TZID=America/New_York:20270219T230000
-SUMMARY:Homefried Valentines\, Blind Joy\, Matt Ricetti Band
+SUMMARY:Homefried Valentines\, Blind Joy and Matt Ricetti Band
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:bf29774e74234a2c81c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270219T210000
 DTEND;TZID=America/New_York:20270220T000000
 SUMMARY:East Coast Combs\, a Tribute To Luke Combs
@@ -1242,7 +1246,7 @@ URL:https://www.ticketweb.com/event/east-coast-combs-a-six-string-grill-sta
 END:VEVENT
 BEGIN:VEVENT
 UID:adb5a2b68315e84a586f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:World on Fire: A Tribute To Stick Figure
@@ -1256,21 +1260,21 @@ URL:https://www.soundcheck-studios.com/shows/world-on-fire-a-stick-figure-t
  ribute-19-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:937b00d4958597d8e50a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6db9b1344d3730277c4c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270220T200000
 DTEND;TZID=America/New_York:20270220T230000
-SUMMARY:Cate Yoder\, Ava Valianti\, Pez
+SUMMARY:Cate Yoder\, Ava Valianti and Pez
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:1756cdf7aaa72a702f8b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270220T210000
 DTEND;TZID=America/New_York:20270221T000000
 SUMMARY:Never In Vegas
@@ -1285,7 +1289,7 @@ URL:https://www.ticketweb.com/event/never-in-vegas-six-string-grill-stage-t
 END:VEVENT
 BEGIN:VEVENT
 UID:6ef2461525fada746ea3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:King Jeremy: A Pearl Jam Anthology w/ Say Hello 2 Heaven
@@ -1299,38 +1303,51 @@ URL:https://www.soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthol
  ogy-w-say-hello-2-heaven-20-feb
 END:VEVENT
 BEGIN:VEVENT
+UID:387bd609bab33729442f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:THE POURMEN
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$30.25\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://s
+ pirecenter.org/event/the-pourmen/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/spire-center/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/the-pourmen/
+END:VEVENT
+BEGIN:VEVENT
 UID:ba8951aa91ae3a340f84@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T150000
 DTEND;TZID=America/New_York:20270221T180000
 SUMMARY:Balourdet Quartet (Classical Serenades)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/classical-serenades-balourdet-quartet/\nMore show
- s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/classical-serenades-balourdet-quartet/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://spirecenter.org/event/classical-serenades-balourdet-quartet/
 END:VEVENT
 BEGIN:VEVENT
 UID:37022292089e9cfc397f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T160000
 DTEND;TZID=America/New_York:20270221T190000
 SUMMARY:Mess Around
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:8346f95dcf5b93aff579@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f6d9c881cfaea1c5ad31@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T193000
 DTEND;TZID=America/New_York:20270225T223000
-SUMMARY:Uncle John's Banjo (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: UNCLE JOHN’S BANJO
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-uncle-johns-banjo/\nMore shows: https
@@ -1339,34 +1356,49 @@ DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
 URL:https://spirecenter.org/event/spire-lobby-series-uncle-johns-banjo/
 END:VEVENT
 BEGIN:VEVENT
+UID:cfc1ae5b57a32d7c7ed5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T200000
+DTEND;TZID=America/New_York:20270225T230000
+SUMMARY:Liz Longley
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43573439-liz-longley-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43573439-liz-longley-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:48a8165d941a73f81bf1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:Ímar
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$32.95-$36.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/%c3%admar/\nMore shows: https://route1live.sug
- arbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
+DESCRIPTION:$32.95 to $36.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/%c3%admar/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/%c3%admar/
 END:VEVENT
 BEGIN:VEVENT
 UID:674e40eebbf301751c77@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:The Melt
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebba7cb02cd08084e7a0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T210000
 DTEND;TZID=America/New_York:20270227T000000
 SUMMARY:Eric Grant Band
@@ -1380,35 +1412,35 @@ URL:https://www.ticketweb.com/event/eric-grant-band-six-string-grill-stage-
  tickets/15102533
 END:VEVENT
 BEGIN:VEVENT
-UID:c158eb72dbd6e1315d84@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:54bebfda0efd3c3cec11@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
-SUMMARY:The Swinging Steaks
+SUMMARY:WEEKEND WITH THE SWINGING STEAKS
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/weekend-with-the-swinging-steaks/\nMore shows:
-  https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$39.25 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/weekend-with-the-swinging-steaks/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
 URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks/
 END:VEVENT
 BEGIN:VEVENT
-UID:7fcdb641e015463ac320@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:13d3e6566a574c72739f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
-SUMMARY:Side Hustle\, The Acemakers\, Nick Vecchio
+SUMMARY:Side Hustle\, The Acemakers and Nick Vecchio
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:69370353abd7bd71fa33@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270227T210000
 DTEND;TZID=America/New_York:20270228T000000
 SUMMARY:Felix Brown Band
@@ -1423,7 +1455,7 @@ URL:https://www.ticketweb.com/event/felix-brown-band-six-string-grill-stage
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2b5c6ba1e123f7d207@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:A Band of Brothers: An Allstar Tribute to the Allman Brothers
@@ -1437,51 +1469,52 @@ URL:https://www.soundcheck-studios.com/shows/band-of-brothers-an-allstar-tr
  ibute-to-the-allman-brothers-27-feb
 END:VEVENT
 BEGIN:VEVENT
-UID:b8f408dbb65b246f84f6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:01057bf295533d522a33@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:WEEKEND WITH THE SWINGING STEAKS PACKAGE
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$66.83 to $73.85\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/weekend-with-the-swinging-steaks-package/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks-package/
+END:VEVENT
+BEGIN:VEVENT
+UID:0b2a3f96f9d1ad919691@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T150000
 DTEND;TZID=America/New_York:20270228T180000
-SUMMARY:The Swinging Steaks
+SUMMARY:WEEKEND WITH THE SWINGING STEAKS
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/weekend-with-the-swinging-steaks-2/\nMore show
- s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$39.25 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/weekend-with-the-swinging-steaks-2/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0f158ee140bf6003399f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270303T190000
 DTEND;TZID=America/New_York:20270303T220000
 SUMMARY:Hellbender
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:fb41a9fd9fb696067321@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270304T190000
-DTEND;TZID=America/New_York:20270304T220000
-SUMMARY:Ollie Gulick\, AJ Crowe\, Mike Murray
-LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
-END:VEVENT
-BEGIN:VEVENT
-UID:9cc134a65770774139cf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d9677ac1ba9f47231eff@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270304T193000
 DTEND;TZID=America/New_York:20270304T223000
-SUMMARY:Rachel Sumner & Traveling Light (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: RACHEL SUMNER & TRAVELING LIGHT
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-rachel-sumner-traveling-light/\nMore 
@@ -1493,34 +1526,34 @@ URL:https://spirecenter.org/event/spire-lobby-series-rachel-sumner-travelin
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd869c6790a8b72130b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:Little Lies - Fleetwood Mac Tribute
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore shows
- : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$39.25 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
 URL:https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
 END:VEVENT
 BEGIN:VEVENT
-UID:4210cc90251f55a42754@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:eb6213f6916c83106734@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
-SUMMARY:Terry Kitchen\, Jim Infantino\, Danielle Miraglia
+SUMMARY:Terry Kitchen\, Jim Infantino and Danielle Miraglia
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:579becb21e6451fe473b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270305T210000
 DTEND;TZID=America/New_York:20270306T000000
 SUMMARY:Beach Nights Band
@@ -1535,46 +1568,61 @@ URL:https://www.ticketweb.com/event/beach-nights-band-six-string-grill-stag
 END:VEVENT
 BEGIN:VEVENT
 UID:48fd6a0016f6cca675d7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T100000
 DTEND;TZID=America/New_York:20270306T130000
 SUMMARY:Zweigelt Duo
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:d11e00f115ce0566f335@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Tom Rush
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43584039-tom-rush-at-narrows-center-for-
+ the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-
+ center-for-the-arts/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43584039-tom-rush-at-narrows-center-f
+ or-the-arts
 END:VEVENT
 BEGIN:VEVENT
 UID:5b8f6aab666e3918d024@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Ana Popović
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$57.15-$63.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/ana-popovi%c4%87/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$57.15 to $63.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/ana-popovi%c4%87/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/ana-popovi%c4%87/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1541690e1f731f9dcec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Monterey Mountain
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:26c6140f184e57f3b13c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270306T210000
 DTEND;TZID=America/New_York:20270307T000000
 SUMMARY:7 Day Weekend
@@ -1589,38 +1637,38 @@ URL:https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-ti
 END:VEVENT
 BEGIN:VEVENT
 UID:c8ccffb2a3ed131ac23e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T150000
 DTEND;TZID=America/New_York:20270307T180000
 SUMMARY:Galvin Cello Quartet (Classical Serenades)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/classical-serenades-galvin-cello-quartet/\nMore s
- hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/classical-serenades-galvin-cello-quartet/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://spirecenter.org/event/classical-serenades-galvin-cello-quartet/
 END:VEVENT
 BEGIN:VEVENT
 UID:b738263e51721ba140c3@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270307T160000
 DTEND;TZID=America/New_York:20270307T190000
 SUMMARY:Royer's One Man Band
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
-UID:10fb236af24248626660@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:94c1eba75243d0e13bfd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270311T193000
 DTEND;TZID=America/New_York:20270311T223000
-SUMMARY:Oneal Armstrong feat. John Cooke w/ James Calandrella (Lobby Series
- )
+SUMMARY:SPIRE LOBBY SERIES: ONEAL ARMSTRONG Featuring John Cooke W/ Special
+  Guest James Calandrella
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-oneal-armstrong-featuring-john-cooke-
@@ -1631,37 +1679,65 @@ URL:https://spirecenter.org/event/spire-lobby-series-oneal-armstrong-featur
  ing-john-cooke-w-special-guest-james-calandrella/
 END:VEVENT
 BEGIN:VEVENT
-UID:b7919120b06fc3f6166f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ed747860dda599b6f5d0@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270311T200000
+DTEND;TZID=America/New_York:20270311T230000
+SUMMARY:Atlanta Rhythm Section
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43573450-atlanta-rhythm-section-at-narro
+ ws-center-for-the-arts\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/narrows-center-for-the-arts/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43573450-atlanta-rhythm-section-at-na
+ rrows-center-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:974775d49b5b68516c30@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270312T200000
 DTEND;TZID=America/New_York:20270312T230000
-SUMMARY:Nicole Burke\, The Responsorial Psalms\, Ren McLean
+SUMMARY:Nicole Burke\, The Responsorial Psalms and Ren McLean
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:e30283ad7cd2033f70a1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T190000
+DTEND;TZID=America/New_York:20270313T220000
+SUMMARY:Jazz Series
+LOCATION:The Square Root\, Roslindale\, MA
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:a79042951623941bdce6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Johnny A Syndicate
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/johnny-a-syndicate/\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/johnny-a-syndicate/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/johnny-a-syndicate/
 END:VEVENT
 BEGIN:VEVENT
-UID:433d4efeda6fd7b1b947@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e5c2b4a1ea2a321a968c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T140000
 DTEND;TZID=America/New_York:20270314T170000
-SUMMARY:Sunday Funday with the Shady Roosters
+SUMMARY:INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
  er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
@@ -1673,48 +1749,48 @@ URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
 END:VEVENT
 BEGIN:VEVENT
 UID:82dc6ecc8d9b66e00d14@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270314T150000
 DTEND;TZID=America/New_York:20270314T180000
 SUMMARY:Sado Domestics
 LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
- onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
- izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
- ces can change\, so check with the venue before you go.
-URL:https://bostonshows.org/venues/square-root.html
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:27a3f3eec3096e1f18ee@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270318T200000
 DTEND;TZID=America/New_York:20270318T230000
 SUMMARY:The Wolff Sisters
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$26.50-$29\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/the-wolff-sisters/\nMore shows: https://route1liv
- e.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times an
- d prices can change\, so check with the venue before you go.
+DESCRIPTION:$26.50 to $29\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/the-wolff-sisters/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/the-wolff-sisters/
 END:VEVENT
 BEGIN:VEVENT
-UID:66dfddc325cd80f86dbe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ce78a5be4df1586e6204@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
-SUMMARY:Every Breath You Take - Tribute to Sting & The Police
+SUMMARY:EVERY BREATH YOU TAKE – A TRIBUTE TO STING & THE POLICE
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.15-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-the-p
- olice/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
- er/\nListed on Route 1 Live. Times and prices can change\, so check with t
- he venue before you go.
+DESCRIPTION:$39.15 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-th
+ e-police/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-c
+ enter/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
 URL:https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-
  the-police/
 END:VEVENT
 BEGIN:VEVENT
 UID:4dbf41d32c91978b5bcf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
 SUMMARY:New Pope\, SWRM and Upper Wilds
@@ -1726,22 +1802,37 @@ DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
 URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:86fe90b29726add1c1e8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270320T200000
+DTEND;TZID=America/New_York:20270320T230000
+SUMMARY:Bill Kirchen
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43573463-bill-kirchen-at-narrows-center-
+ for-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narr
+ ows-center-for-the-arts/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43573463-bill-kirchen-at-narrows-cent
+ er-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:de41939f1f33851bdcc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:Jim Messina & His Band The Road Runners
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$75.25-$83.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/jim-messina-his-band-the-road-runners/\nMore s
- hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
+DESCRIPTION:$75.25 to $83.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/jim-messina-his-band-the-road-runners/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://spirecenter.org/event/jim-messina-his-band-the-road-runners/
 END:VEVENT
 BEGIN:VEVENT
 UID:4da4dcd2c778045401b7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:John Howard Band\, Pneumatics and the New Tellers
@@ -1754,7 +1845,7 @@ URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:a8297dfd63711d9e3afb@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T210000
 DTEND;TZID=America/New_York:20270321T000000
 SUMMARY:The Breeze
@@ -1769,7 +1860,7 @@ URL:https://www.ticketweb.com/event/the-breeze-six-string-grill-stage-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1ed98b5b9afec6cdd5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Prince/Bowie: The Music of Prince & David Bowie
@@ -1783,23 +1874,24 @@ URL:https://www.soundcheck-studios.com/shows/prince-bowie-the-music-of-prin
  ce-david-bowie-20-mar
 END:VEVENT
 BEGIN:VEVENT
-UID:62f162abe68089a8e2d1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:3390fab0721bef2636b9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270321T150000
 DTEND;TZID=America/New_York:20270321T180000
-SUMMARY:Candlelight with Lenny Williams\, Niav Maher & Friends
+SUMMARY:SUNDAY SERENADES: CANDLELIGHT WITH LENNY WILLIAMS\, NIAV MAHER & FR
+ IENDS
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-williams-
- niav-maher-friends/\nMore shows: https://route1live.sugarbizmusic.com/venu
- es/spire-center/\nListed on Route 1 Live. Times and prices can change\, so
-  check with the venue before you go.
+DESCRIPTION:$53.50 to $59\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-willia
+ ms-niav-maher-friends/\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/spire-center/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
 URL:https://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-w
  illiams-niav-maher-friends/
 END:VEVENT
 BEGIN:VEVENT
 UID:963afb9f104fad8fb537@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gyasi
@@ -1811,11 +1903,11 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
 URL:https://www.soundcheck-studios.com/shows/gyasi-21-mar
 END:VEVENT
 BEGIN:VEVENT
-UID:46c58eb6fa4e22912a4b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:40e8c5b867161383890f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270325T193000
 DTEND;TZID=America/New_York:20270325T223000
-SUMMARY:Les Sampou (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: LES SAMPOU
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$27\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-les-sampou/\nMore shows: https://rout
@@ -1824,8 +1916,23 @@ DESCRIPTION:$27\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
 URL:https://spirecenter.org/event/spire-lobby-series-les-sampou/
 END:VEVENT
 BEGIN:VEVENT
+UID:012de582b95378243dc7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270326T190000
+DTEND;TZID=America/New_York:20270326T220000
+SUMMARY:Avi Kaplan
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43530935-avi-kaplan-at-narrows-center-fo
+ r-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrow
+ s-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43530935-avi-kaplan-at-narrows-center
+ -for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:8d54daefc2019e27e31d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270326T210000
 DTEND;TZID=America/New_York:20270327T000000
 SUMMARY:Thirty 6 Red
@@ -1840,7 +1947,7 @@ URL:https://www.ticketweb.com/event/thirty-6-red-six-string-grill-stage-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:fad1c55e49750a9f2af6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Joey Harkum
@@ -1852,8 +1959,23 @@ DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
 URL:https://www.soundcheck-studios.com/shows/joey-harkum-26-mar
 END:VEVENT
 BEGIN:VEVENT
+UID:896060c00d89ff05f7ec@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270327T200000
+DTEND;TZID=America/New_York:20270327T230000
+SUMMARY:The Outlaws
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43558230-outlaws-at-narrows-center-for-t
+ he-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-c
+ enter-for-the-arts/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43558230-outlaws-at-narrows-center-fo
+ r-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:59efbdddcf2950e4d5c8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270327T210000
 DTEND;TZID=America/New_York:20270328T000000
 SUMMARY:Run for Covers
@@ -1868,7 +1990,7 @@ URL:https://www.ticketweb.com/event/run-for-covers-six-string-grill-stage-t
 END:VEVENT
 BEGIN:VEVENT
 UID:d9453ddd1339ad8cb601@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Jason Carter
@@ -1883,20 +2005,20 @@ URL:https://songkick.com/concerts/43472117-jason-carter-at-narrows-center-f
 END:VEVENT
 BEGIN:VEVENT
 UID:403817019aaedbd5ffe9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T200000
 DTEND;TZID=America/New_York:20270402T230000
 SUMMARY:Steve Sweeney
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$31.15-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/steve-sweeney/\nMore shows: https://route1live
- .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
+DESCRIPTION:$31.15 to $34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/steve-sweeney/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/steve-sweeney/
 END:VEVENT
 BEGIN:VEVENT
 UID:0335c8a7afddc4f34e28@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T210000
 DTEND;TZID=America/New_York:20270403T000000
 SUMMARY:Sugah Rush
@@ -1911,7 +2033,7 @@ URL:https://www.ticketweb.com/event/sugah-rush-six-string-grill-stage-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:6fe35f0447a3ffde37c5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270403T210000
 DTEND;TZID=America/New_York:20270404T000000
 SUMMARY:Witzend
@@ -1925,11 +2047,11 @@ URL:https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/
  15102643
 END:VEVENT
 BEGIN:VEVENT
-UID:54da5555c67bad936572@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:b1a355a9f63008663c76@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-SUMMARY:Tool Tribute: Opiate w/ Alice
+SUMMARY:Opiate (Tool tribute) w/ Alice
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
  .soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03-apr\nMore sho
@@ -1940,35 +2062,50 @@ URL:https://www.soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03
  -apr
 END:VEVENT
 BEGIN:VEVENT
-UID:62617b5359dc2d7abd25@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:be29869d9493966e071c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270404T150000
 DTEND;TZID=America/New_York:20270404T180000
-SUMMARY:The Jacob Jolliff Band
+SUMMARY:SUNDAY SERENADES: THE JACOB JOLLIFF BAND
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/\nMore sh
- ows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on 
- Route 1 Live. Times and prices can change\, so check with the venue before
-  you go.
+DESCRIPTION:$39.10 to $43\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
 URL:https://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/
 END:VEVENT
 BEGIN:VEVENT
+UID:53a0a640c4e92e3b09ed@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270406T200000
+DTEND;TZID=America/New_York:20270406T230000
+SUMMARY:Phil Vassar
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43531063-phil-vassar-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43531063-phil-vassar-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:d76fb56e1ac1b33bac78@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T200000
 DTEND;TZID=America/New_York:20270409T230000
 SUMMARY:YYNOT - Rush Tribute
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/yynot-rush-tribute/\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
+DESCRIPTION:$40.15 to $44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/yynot-rush-tribute/\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/yynot-rush-tribute/
 END:VEVENT
 BEGIN:VEVENT
 UID:ead11551910c3532c746@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270409T210000
 DTEND;TZID=America/New_York:20270410T000000
 SUMMARY:Highway Boys - Zach Bryan Tribute Band
@@ -1983,7 +2120,7 @@ URL:https://www.ticketweb.com/event/highway-boys-zach-bryan-six-string-gril
 END:VEVENT
 BEGIN:VEVENT
 UID:d114cb2b80ce2f74fc37@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Nightrain: The Guns & Roses Tribute Experience w/ All Sinners
@@ -1998,7 +2135,7 @@ URL:https://www.soundcheck-studios.com/shows/nightrain-the-guns-roses-tribu
 END:VEVENT
 BEGIN:VEVENT
 UID:9c1dbcd8a4e4994d5511@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270410T210000
 DTEND;TZID=America/New_York:20270411T000000
 SUMMARY:Madhouse
@@ -2012,8 +2149,23 @@ URL:https://www.ticketweb.com/event/madhouse-six-string-grill-stage-tickets
  /15102653
 END:VEVENT
 BEGIN:VEVENT
+UID:abfc95a8aee3272ea4e3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270411T200000
+DTEND;TZID=America/New_York:20270411T230000
+SUMMARY:Paul Thorn
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43552779-paul-thorn-at-narrows-center-fo
+ r-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrow
+ s-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43552779-paul-thorn-at-narrows-center
+ -for-the-arts
+END:VEVENT
+BEGIN:VEVENT
 UID:1389b7b61c4081af1055@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270416T210000
 DTEND;TZID=America/New_York:20270417T000000
 SUMMARY:7 Day Weekend
@@ -2028,7 +2180,7 @@ URL:https://www.ticketweb.com/event/7-day-weekend-six-string-grill-stage-ti
 END:VEVENT
 BEGIN:VEVENT
 UID:80118c60abf969aee3e5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:The Last Revel - Celebrating 10 Years of Hazard & Fate w/ The Last 
@@ -2044,20 +2196,20 @@ URL:https://www.soundcheck-studios.com/shows/the-last-revel-celebrating-10-
 END:VEVENT
 BEGIN:VEVENT
 UID:102d16d94441e0faa10a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270417T200000
 DTEND;TZID=America/New_York:20270417T230000
 SUMMARY:Harvest & Rust
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/harvest-rust/\nMore shows: https://route1live.
- sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$40.15 to $44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/harvest-rust/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/harvest-rust/
 END:VEVENT
 BEGIN:VEVENT
 UID:1569abee4bc08a6c47b0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270417T210000
 DTEND;TZID=America/New_York:20270418T000000
 SUMMARY:Pulse
@@ -2072,23 +2224,23 @@ URL:https://www.ticketweb.com/event/pulse-six-string-grill-stage-tickets/15
 END:VEVENT
 BEGIN:VEVENT
 UID:ef07179d6e3f441608f2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270418T150000
 DTEND;TZID=America/New_York:20270418T180000
 SUMMARY:Story Songs of the 70's: Cat Stevens\, Gordon Lightfoot & Harry Cha
  pin
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.50-$49\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-lightfoo
- t-harry-chapin/\nMore shows: https://route1live.sugarbizmusic.com/venues/s
- pire-center/\nListed on Route 1 Live. Times and prices can change\, so che
- ck with the venue before you go.
+DESCRIPTION:$44.50 to $49\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-light
+ foot-harry-chapin/\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/spire-center/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
 URL:https://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-
  lightfoot-harry-chapin/
 END:VEVENT
 BEGIN:VEVENT
 UID:3f7a0ef9ad01046d427f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:The Furious Bongos: A Tribute to Frank Zappa
@@ -2102,11 +2254,11 @@ URL:https://www.soundcheck-studios.com/shows/the-furious-bongos-a-tribute-t
  o-frank-zappa-20-apr
 END:VEVENT
 BEGIN:VEVENT
-UID:4d3dfd9ba41262c162a6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:8ba6d154226f41e607dd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270422T193000
 DTEND;TZID=America/New_York:20270422T223000
-SUMMARY:Honeysuckle (Lobby Series)
+SUMMARY:SPIRE LOBBY SERIES: HONEYSUCKLE
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
  ecenter.org/event/spire-lobby-series-honeysuckle/\nMore shows: https://rou
@@ -2116,20 +2268,20 @@ URL:https://spirecenter.org/event/spire-lobby-series-honeysuckle/
 END:VEVENT
 BEGIN:VEVENT
 UID:318b15c107f1dc2155bf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270423T200000
 DTEND;TZID=America/New_York:20270423T230000
 SUMMARY:Roomful of Blues
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/roomful-of-blues/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/roomful-of-blues/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/roomful-of-blues/
 END:VEVENT
 BEGIN:VEVENT
 UID:2b73e6ea8c24d45cc4ca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270423T210000
 DTEND;TZID=America/New_York:20270424T000000
 SUMMARY:Never In Vegas
@@ -2144,7 +2296,7 @@ URL:https://www.ticketweb.com/event/never-in-vegas-six-string-grill-stage-t
 END:VEVENT
 BEGIN:VEVENT
 UID:f7477de64fb6216043af@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270424T210000
 DTEND;TZID=America/New_York:20270425T000000
 SUMMARY:American Honey
@@ -2158,26 +2310,39 @@ URL:https://www.ticketweb.com/event/american-honey-six-string-grill-stage-t
  ickets/15102713
 END:VEVENT
 BEGIN:VEVENT
-UID:e121cbc84a7cf705ef22@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:eb9eca2bc1eb85219d24@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270425T150000
 DTEND;TZID=America/New_York:20270425T180000
-SUMMARY:Billy Buss & The Funk Authority
+SUMMARY:SUNDAY SERENADES: BILLY BUSS & THE FUNK AUTHORITY
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$40-$44\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://
- spirecenter.org/event/sunday-serenades-billy-buss-the-funk-authority/\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
-  on Route 1 Live. Times and prices can change\, so check with the venue be
- fore you go.
+DESCRIPTION:$40 to $44\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-authority/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
 URL:https://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-auth
  ority/
 END:VEVENT
 BEGIN:VEVENT
-UID:8e589094284ee203c3e0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a1eb9c6bc5b7e29cb10a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Kyle Smith
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/kyle-smith-30-apr\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/kyle-smith-30-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f86e8ca31f42d7a177@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270502T140000
 DTEND;TZID=America/New_York:20270502T170000
-SUMMARY:Sunday Funday with the Shady Roosters
+SUMMARY:INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS
 LOCATION:Spire Center\, Plymouth\, MA
 DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
  er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
@@ -2188,35 +2353,51 @@ URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
  with-the-shady-roosters-6/
 END:VEVENT
 BEGIN:VEVENT
-UID:591579814feab7edc6e6@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c31764f1ab76290ced3a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270507T200000
+DTEND;TZID=America/New_York:20270507T230000
+SUMMARY:KT Tunstall
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://www.songkick.com/concerts/43543673-kt-tunstall-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43543673-kt-tunstall-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:e70204442b8727063acb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270515T200000
 DTEND;TZID=America/New_York:20270515T230000
-SUMMARY:Shelby Means & High Horse
+SUMMARY:SHELBY MEANS & HIGH HORSE (Co-billing)
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$35.65-$39.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/shelby-means-high-horse-co-billing/\nMore show
- s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
+DESCRIPTION:$35.65 to $39.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/shelby-means-high-horse-co-billing/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
 URL:https://spirecenter.org/event/shelby-means-high-horse-co-billing/
 END:VEVENT
 BEGIN:VEVENT
 UID:b5bf9955fe14049930ad@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270522T200000
 DTEND;TZID=America/New_York:20270522T230000
 SUMMARY:The Janis Joplin Experience
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/the-janis-joplin-experience/\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 L
- ive. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$44.65 to $49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/the-janis-joplin-experience/\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
 URL:https://spirecenter.org/event/the-janis-joplin-experience/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f6f0bd9b8bb46e8a179@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270625T200000
 DTEND;TZID=America/New_York:20270625T230000
 SUMMARY:The Mavericks & Friends
@@ -2231,7 +2412,7 @@ URL:https://themusiccircus.org/event/the-mavericks-friends/south-shore-musi
 END:VEVENT
 BEGIN:VEVENT
 UID:cb30b26194fd4e557d12@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270714T193000
 DTEND;TZID=America/New_York:20270714T223000
 SUMMARY:Foreigner: Celebrating Fifty Years
@@ -2246,7 +2427,7 @@ URL:https://themusiccircus.org/event/foreigner-celebrating-fifty-years/sout
 END:VEVENT
 BEGIN:VEVENT
 UID:c887f508a3f72afc8b00@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270724T193000
 DTEND;TZID=America/New_York:20270724T223000
 SUMMARY:An Evening with The Fab Four
@@ -2261,7 +2442,7 @@ URL:https://themusiccircus.org/event/an-evening-with-the-fab-four-2/south-s
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b5fe7be9abd8f72106@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270731T193000
 DTEND;TZID=America/New_York:20270731T223000
 SUMMARY:KC and The Sunshine Band
@@ -2276,7 +2457,7 @@ URL:https://themusiccircus.org/event/kc-and-the-sunshine-band-2/south-shore
 END:VEVENT
 BEGIN:VEVENT
 UID:7e1f9c1dbe772fa205c7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270805T193000
 DTEND;TZID=America/New_York:20270805T223000
 SUMMARY:The Concert: A Tribute to ABBA

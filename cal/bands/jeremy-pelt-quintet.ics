@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:671b170319bfd3c04bca@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T220000
 SUMMARY:Jeremy Pelt Quintet
 LOCATION:Scullers Jazz Club\, Allston\, MA
-DESCRIPTION:$48–$70 / all ages\nVenue: Scullers Jazz Club\, Allston\, MA\
- nDetails: https://www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jaz
- z-club-tickets/15118193\nMore shows: https://route1live.sugarbizmusic.com/
- venues/scullers-jazz-club/\nListed on Route 1 Live. Times and prices can c
- hange\, so check with the venue before you go.
+DESCRIPTION:$48\nVenue: Scullers Jazz Club\, Allston\, MA\nDetails: https:/
+ /www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jazz-club-tickets/15
+ 118193\nMore shows: https://route1live.sugarbizmusic.com/venues/scullers-j
+ azz-club/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
 URL:https://www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jazz-club-
  tickets/15118193
 END:VEVENT

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ee9381395e969f76e154@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270311T193000
 DTEND;TZID=America/New_York:20270311T223000
 SUMMARY:Knats
 LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$20–$25\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
- //www.lilypadinman.com/home/2027/3/11/knats\nMore shows: https://route1liv
- e.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
+DESCRIPTION:$20\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/3/11/knats\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/2027/3/11/knats
 END:VEVENT
 END:VCALENDAR

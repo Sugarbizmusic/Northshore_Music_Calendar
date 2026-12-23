@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0da987010ff51420bf37@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:96eb23804f4825d0f6dd@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T180000
 DTEND;TZID=America/New_York:20261223T210000
-SUMMARY:Wednesday with Alex Anthony!
+SUMMARY:Alex Anthony (acoustic)
 LOCATION:Minglewood Harborside\, Gloucester\, MA
 DESCRIPTION:Venue: Minglewood Harborside\, Gloucester\, MA\nDetails: https:
  //www.minglewoodharborside.com/events/wednesday-with-alex-anthony-318ffb8e
@@ -42,7 +42,7 @@ URL:https://www.minglewoodharborside.com/events/wednesday-with-alex-anthony
 END:VEVENT
 BEGIN:VEVENT
 UID:5182746e77c142743d8f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261226T210000
 DTEND;TZID=America/New_York:20261227T000000
 SUMMARY:Street Talk (party covers)

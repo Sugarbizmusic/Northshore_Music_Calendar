@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e9296c481b9e14e8a420@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:76ad330f6f1fd306c81a@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Michele Rockwell Band
+SUMMARY:Michele Rockwell Band - FREE Admission
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
  ://www.soundcheck-studios.com/shows/michele-rockwell-band-free-admission-1

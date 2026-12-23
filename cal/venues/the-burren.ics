@@ -26,34 +26,47 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:74695cff25bfcdb9236b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:8e1dc0410a34208b3fa7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261223T190000
 DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Front Room: Grain Thief
+SUMMARY:Grain Thief
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
+ .burren.com/music.html#:~:text=December%2023\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=December%2023
 END:VEVENT
 BEGIN:VEVENT
-UID:9a7a35c90d3058984dce@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ae3d8b97cc42863e2c23@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20261226T220000
+DTEND;TZID=America/New_York:20261227T010000
+SUMMARY:B.A.M.
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
+ n.com/music.html#:~:text=December%2026\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=December%2026
+END:VEVENT
+BEGIN:VEVENT
+UID:ce6bc97516af3af244d2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T220000
-SUMMARY:Front Room: The Django Cadre
+SUMMARY:The Django Cadre
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
+ .burren.com/music.html#:~:text=December%2029\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=December%2029
 END:VEVENT
 BEGIN:VEVENT
 UID:bd5eeed47a867fcda62e@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261229T193000
 DTEND;TZID=America/New_York:20261229T223000
 SUMMARY:Big Rav & Jean Paul Jean Paul
@@ -65,34 +78,47 @@ DESCRIPTION:$19\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1949
 END:VEVENT
 BEGIN:VEVENT
-UID:47603622213cd29add93@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:216d19ac8a2c9f3ecf6e@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T220000
-SUMMARY:Front Room: Grain Thief
+SUMMARY:Grain Thief
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
+ .burren.com/music.html#:~:text=December%2030\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=December%2030
 END:VEVENT
 BEGIN:VEVENT
-UID:d067d544342186e37436@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:02adef3fc793dcbe738c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20270101T010000
-SUMMARY:Front Room: Elephant In The Room
+SUMMARY:Elephant In The Room
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=December%2031\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=December%2031
+END:VEVENT
+BEGIN:VEVENT
+UID:22108f6238ab1aafd76b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270101T220000
+DTEND;TZID=America/New_York:20270102T010000
+SUMMARY:Jimmy's Down
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
+ n.com/music.html#:~:text=January%201\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%201
 END:VEVENT
 BEGIN:VEVENT
 UID:53ec96ca4b871512be0b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T190000
 DTEND;TZID=America/New_York:20270102T220000
 SUMMARY:Double Barrell\, Mill Street
@@ -104,8 +130,21 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1930
 END:VEVENT
 BEGIN:VEVENT
+UID:af1bea6fc85bc30c803d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270103T110000
+DTEND;TZID=America/New_York:20270103T140000
+SUMMARY:Matt Heaton's Burren Boogie: Family Music
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$10\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=1944\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1944
+END:VEVENT
+BEGIN:VEVENT
 UID:33a0ad5a9ab9b65eece4@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270103T193000
 DTEND;TZID=America/New_York:20270103T223000
 SUMMARY:Tiger Moan First Sunday Blues
@@ -117,35 +156,47 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=788
 END:VEVENT
 BEGIN:VEVENT
-UID:3498f56fae5fb7f83ece@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c4494174ad00740acfb1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T220000
-SUMMARY:Front Room: The Django Cadre
+SUMMARY:The Django Cadre
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
+ .burren.com/music.html#:~:text=January%205\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%205
 END:VEVENT
 BEGIN:VEVENT
 UID:3a16d02aacf72f293a9b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T223000
 SUMMARY:Honky Tonk Tuesday with the Talking Hearts
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$24 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=1586\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=1586\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1586
 END:VEVENT
 BEGIN:VEVENT
+UID:738087515cf7bb13d132@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%206\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%206
+END:VEVENT
+BEGIN:VEVENT
 UID:7245635baeaac9d1eaf8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Liz Bounds\, Wilf\, Kiara Nothhaft
@@ -157,21 +208,21 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1945
 END:VEVENT
 BEGIN:VEVENT
-UID:53b4856d72668c419b46@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:ec962a9f63422f9cfc94@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270107T193000
 DTEND;TZID=America/New_York:20270107T223000
-SUMMARY:Front Room: Torn And Frayed
+SUMMARY:Torn And Frayed
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/v
- enues/the-burren/\nListed on Route 1 Live. Times and prices can change\, s
- o check with the venue before you go.
-URL:https://www.burren.com/music.html
+ .burren.com/music.html#:~:text=January%207\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%207
 END:VEVENT
 BEGIN:VEVENT
 UID:a1a8a71137e563037f72@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:Addison Chase\, Sal Weston\, Isaiah Johnson
@@ -183,21 +234,21 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1948
 END:VEVENT
 BEGIN:VEVENT
-UID:c1a1c26714fb32e60840@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a4da3032c4db91b8f3a7@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270108T220000
 DTEND;TZID=America/New_York:20270109T010000
-SUMMARY:Front Room: Broken Heels
+SUMMARY:Broken Heels
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%208\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%208
 END:VEVENT
 BEGIN:VEVENT
 UID:c9d4bd032e07dc8f7bf9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T190000
 DTEND;TZID=America/New_York:20270109T220000
 SUMMARY:The Young Americans - David Bowie's 80th Birthday Celebration
@@ -209,35 +260,47 @@ DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=685
 END:VEVENT
 BEGIN:VEVENT
-UID:1426583682b35c50773a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:2d0300dcfc625ac87c1f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T220000
 DTEND;TZID=America/New_York:20270110T010000
-SUMMARY:Front Room: Closing Time
+SUMMARY:Closing Time
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%209\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%209
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d01f37d1091e3135b1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270110T200000
 DTEND;TZID=America/New_York:20270110T230000
 SUMMARY:JGB Tribute\, The Diamond Blues
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$21 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=822\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$21\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=822\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=822
 END:VEVENT
 BEGIN:VEVENT
+UID:32195607d201b644412b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2013\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2013
+END:VEVENT
+BEGIN:VEVENT
 UID:06c6781d79fc9a9a3c93@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270113T193000
 DTEND;TZID=America/New_York:20270113T223000
 SUMMARY:Rockaway Bound
@@ -250,7 +313,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1929
 END:VEVENT
 BEGIN:VEVENT
 UID:360a980af4b5ae88bc38@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T190000
 DTEND;TZID=America/New_York:20270115T220000
 SUMMARY:Florence and Opaline
@@ -262,21 +325,21 @@ DESCRIPTION:$19\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1079
 END:VEVENT
 BEGIN:VEVENT
-UID:28e6cd50588328957e95@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:c3bea4b131268527ecfb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270115T220000
 DTEND;TZID=America/New_York:20270116T010000
-SUMMARY:Front Room: Inside Out
+SUMMARY:Inside Out
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%2015\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2015
 END:VEVENT
 BEGIN:VEVENT
 UID:378b65e52d56377c1a33@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:John Powhida Infirmary
@@ -288,21 +351,47 @@ DESCRIPTION:$26\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1942
 END:VEVENT
 BEGIN:VEVENT
-UID:31c7b3b782d76343758d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e0e17d52fda1e30b1b8c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270116T220000
 DTEND;TZID=America/New_York:20270117T010000
-SUMMARY:Front Room: Third Man In
+SUMMARY:Third Man In
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%2016\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2016
+END:VEVENT
+BEGIN:VEVENT
+UID:3b1c506246c9d10e9ae1@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270118T120000
+DTEND;TZID=America/New_York:20270118T150000
+SUMMARY:Matt Heaton's Burren Boogie: Family Music Special Monday Edition
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$10\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=1697\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1697
+END:VEVENT
+BEGIN:VEVENT
+UID:f67eff62d668b8de32ea@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2020\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2020
 END:VEVENT
 BEGIN:VEVENT
 UID:20d242392179ef2f0fc7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270120T193000
 DTEND;TZID=America/New_York:20270120T223000
 SUMMARY:Revels Chantey Sing with David Coffin
@@ -315,7 +404,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=862
 END:VEVENT
 BEGIN:VEVENT
 UID:4b94995468d9a98e0adf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Yani Batteau
@@ -327,21 +416,34 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1932
 END:VEVENT
 BEGIN:VEVENT
-UID:7dc075c16a81d5c38e79@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:4dc6f7a422f25744801c@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2021\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2021
+END:VEVENT
+BEGIN:VEVENT
+UID:721be9a037d52d7c74b6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T220000
 DTEND;TZID=America/New_York:20270124T010000
-SUMMARY:Front Room: The Mockingbirds
+SUMMARY:The Mockingbirds
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%2023\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2023
 END:VEVENT
 BEGIN:VEVENT
 UID:e4c7db38aa2023f24e40@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T183000
 DTEND;TZID=America/New_York:20270129T213000
 SUMMARY:Mike Verge\, Daydream
@@ -353,21 +455,21 @@ DESCRIPTION:$26\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1941
 END:VEVENT
 BEGIN:VEVENT
-UID:2536a271210d9c5c5332@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:a71ddf782a6d8a60cfd3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270129T220000
 DTEND;TZID=America/New_York:20270130T010000
-SUMMARY:Front Room: Brick Park
+SUMMARY:Brick Park
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%2029\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2029
 END:VEVENT
 BEGIN:VEVENT
 UID:7b8736fb68f99a44244a@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T190000
 DTEND;TZID=America/New_York:20270130T220000
 SUMMARY:The Byrne Brothers
@@ -379,35 +481,34 @@ DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1946
 END:VEVENT
 BEGIN:VEVENT
-UID:d70dda3695f855bc3bd8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:7cf23f9887eea506f1dc@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T220000
 DTEND;TZID=America/New_York:20270131T010000
-SUMMARY:Front Room: B.A.M.
+SUMMARY:B.A.M.
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=January%2030\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2030
 END:VEVENT
 BEGIN:VEVENT
 UID:cf23c5cdcf60b50386d5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T113000
 DTEND;TZID=America/New_York:20270131T143000
 SUMMARY:The Honey Steelers Brunch
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$24 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=1707\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rou
- te 1 Live. Times and prices can change\, so check with the venue before yo
- u go.
+DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=1707\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1707
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebdb07563a27d33b0b9@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T153000
 DTEND;TZID=America/New_York:20270131T183000
 SUMMARY:Echoes of Brigid 2027 - The Feminine Spirit of Ireland
@@ -420,7 +521,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1514
 END:VEVENT
 BEGIN:VEVENT
 UID:f851ce1065dbfe1dbdc1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T193000
 DTEND;TZID=America/New_York:20270131T223000
 SUMMARY:Jim Kweskin
@@ -432,8 +533,21 @@ DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1511
 END:VEVENT
 BEGIN:VEVENT
+UID:da47c421e802b19e498d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270210T190000
+DTEND;TZID=America/New_York:20270210T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2010\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2010
+END:VEVENT
+BEGIN:VEVENT
 UID:89d02d6816b877a3bcf7@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270210T193000
 DTEND;TZID=America/New_York:20270210T223000
 SUMMARY:Conor Connolly & Pádraig Ó Dubhghaill
@@ -446,7 +560,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1950
 END:VEVENT
 BEGIN:VEVENT
 UID:6c1594ad28342e9fe7ab@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T220000
 SUMMARY:The Ego & The Oracle
@@ -458,21 +572,21 @@ DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1746
 END:VEVENT
 BEGIN:VEVENT
-UID:dc0f242a61dfedd8f1bc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:e564e0cc18337b275240@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T220000
 DTEND;TZID=America/New_York:20270213T010000
-SUMMARY:Front Room: Brick Park
+SUMMARY:Brick Park
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=February%2012\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2012
 END:VEVENT
 BEGIN:VEVENT
 UID:c21a47e4bea3926a33f8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270214T120000
 DTEND;TZID=America/New_York:20270214T150000
 SUMMARY:Dallahan Special Brunch Show
@@ -484,11 +598,11 @@ DESCRIPTION:$36\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1943
 END:VEVENT
 BEGIN:VEVENT
-UID:8c3d441a209debcd72fe@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:bce88417772a795f6c67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270218T190000
 DTEND;TZID=America/New_York:20270218T220000
-SUMMARY:Frank Viele with Liz Reed & Brie Green
+SUMMARY:Frank Viele with Special Guests Liz Reed & Brie Green
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
  urconcerts.showare.com/eventperformances.asp?evt=1938\nMore shows: https:/
@@ -497,8 +611,21 @@ DESCRIPTION:$29\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1938
 END:VEVENT
 BEGIN:VEVENT
+UID:6099cf8f2283439e1b87@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2018\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2018
+END:VEVENT
+BEGIN:VEVENT
 UID:bea289a08bc69c535828@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270221T193000
 DTEND;TZID=America/New_York:20270221T223000
 SUMMARY:Avanza\, FM Collective
@@ -510,11 +637,24 @@ DESCRIPTION:$26\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1937
 END:VEVENT
 BEGIN:VEVENT
-UID:2a765ffb286459520f17@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:6f4b2bfa78867c22b9a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270224T190000
+DTEND;TZID=America/New_York:20270224T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2024\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2024
+END:VEVENT
+BEGIN:VEVENT
+UID:e92023ccb5d2acbc8add@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270224T193000
 DTEND;TZID=America/New_York:20270224T223000
-SUMMARY:Karan Casey
+SUMMARY:Karan Casey TWO NIGHTS
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:$36\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
  urconcerts.showare.com/eventperformances.asp?evt=899\nMore shows: https://
@@ -523,21 +663,34 @@ DESCRIPTION:$36\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=899
 END:VEVENT
 BEGIN:VEVENT
-UID:6e18f5ed7b673bd579db@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:697be670a25e8cbeb466@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270225T190000
 DTEND;TZID=America/New_York:20270225T220000
-SUMMARY:Karan Casey
+SUMMARY:Karan Casey TWO NIGHTS
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:$36\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
  urconcerts.showare.com/eventperformances.asp?evt=899\nMore shows: https://
  route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
  imes and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=899
+END:VEVENT
+BEGIN:VEVENT
+UID:ed445d388400fa95f8f3@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=February%2025\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2025
 END:VEVENT
 BEGIN:VEVENT
 UID:17d3c1d6f3654ef981a2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T190000
 DTEND;TZID=America/New_York:20270226T220000
 SUMMARY:The Ethan Rossiter Band
@@ -549,24 +702,25 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=674
 END:VEVENT
 BEGIN:VEVENT
-UID:2d84b29a8ff3a1e3a533@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:d5a6d3033e8e2a116c67@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270226T220000
 DTEND;TZID=America/New_York:20270227T010000
-SUMMARY:Front Room: Jimmy's Down
+SUMMARY:Jimmy's Down
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=February%2026\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=February%2026
 END:VEVENT
 BEGIN:VEVENT
-UID:ae0513356b513453ffec@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:de695c3cce41a13dc6d6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270228T200000
 DTEND;TZID=America/New_York:20270228T230000
-SUMMARY:The Diamond Blues: JGB-style tribute to The Harder They Come
+SUMMARY:The Diamond Blues Pay a JGB\, Grateful Dead Style Tribute to The Ha
+ rder They Come featuring Members of Grateful Dub
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:$21\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
  urconcerts.showare.com/eventperformances.asp?evt=1241\nMore shows: https:/
@@ -576,21 +730,46 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1241
 END:VEVENT
 BEGIN:VEVENT
 UID:d24f677b6813861886aa@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270303T180000
 DTEND;TZID=America/New_York:20270303T210000
 SUMMARY:Dervish
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:$44 / all ages\nVenue: The Burren\, Somerville\, MA\nDetails: h
- ttps://24hourconcerts.showare.com/eventperformances.asp?evt=994\nMore show
- s: https://route1live.sugarbizmusic.com/venues/the-burren/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
+DESCRIPTION:$44\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=994\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=994
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5300f9b3a46a9deb69@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270303T190000
+DTEND;TZID=America/New_York:20270303T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=March%203\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%203
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb102086b4de61a6503@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270303T203000
+DTEND;TZID=America/New_York:20270303T233000
+SUMMARY:Dervish
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$44\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=994\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=994
 END:VEVENT
 BEGIN:VEVENT
 UID:240e35de1a7de268a72f@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270304T190000
 DTEND;TZID=America/New_York:20270304T220000
 SUMMARY:Hrushka\, Wendy Lucas
@@ -602,8 +781,34 @@ DESCRIPTION:$24\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1934
 END:VEVENT
 BEGIN:VEVENT
+UID:623a2ba6c17b735105e8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Torn And Frayed
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=March%204\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%204
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1cc457897a655235e6@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270310T190000
+DTEND;TZID=America/New_York:20270310T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=March%2010\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%2010
+END:VEVENT
+BEGIN:VEVENT
 UID:8b3b3aef6682b447b8a8@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270310T193000
 DTEND;TZID=America/New_York:20270310T223000
 SUMMARY:Cathal Hayden\, Dónal Murphy & Patrick Doocey
@@ -615,34 +820,177 @@ DESCRIPTION:$36\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
 URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1933
 END:VEVENT
 BEGIN:VEVENT
-UID:6de701791bca75e4df6b@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270312T220000
-DTEND;TZID=America/New_York:20270313T010000
-SUMMARY:Front Room: Closing Time
+UID:bdbd92399360f8424811@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:St. Patrick's Day Special Variety Show
 LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
-UID:83b6e71d176c1c142b3c@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=America/New_York:20270313T220000
-DTEND;TZID=America/New_York:20270314T010000
-SUMMARY:Front Room: Third Man In
+UID:310c6046935ab8c4605d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270312T220000
+DTEND;TZID=America/New_York:20270313T010000
+SUMMARY:Closing Time
 LOCATION:The Burren\, Somerville\, MA
 DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
- n.com/music.html\nMore shows: https://route1live.sugarbizmusic.com/venues/
- the-burren/\nListed on Route 1 Live. Times and prices can change\, so chec
- k with the venue before you go.
-URL:https://www.burren.com/music.html
+ n.com/music.html#:~:text=March%2012\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%2012
+END:VEVENT
+BEGIN:VEVENT
+UID:91b85d222318178286d9@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T120000
+DTEND;TZID=America/New_York:20270313T150000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:670149319a55eef975e5@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T140000
+DTEND;TZID=America/New_York:20270313T170000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:2504afde52bced96b528@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270313T220000
+DTEND;TZID=America/New_York:20270314T010000
+SUMMARY:Third Man In
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:Venue: The Burren\, Somerville\, MA\nDetails: https://www.burre
+ n.com/music.html#:~:text=March%2013\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%2013
+END:VEVENT
+BEGIN:VEVENT
+UID:7c57ae8eb60d9722aa4d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270314T170000
+DTEND;TZID=America/New_York:20270314T200000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:43a647fe6bb1c4cade32@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T110000
+DTEND;TZID=America/New_York:20270317T140000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:8ae1c5db723a62e9fae2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T130000
+DTEND;TZID=America/New_York:20270317T160000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd771f9311fb7202700@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T150000
+DTEND;TZID=America/New_York:20270317T180000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:beac65af40479807e98d@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T170000
+DTEND;TZID=America/New_York:20270317T200000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:48c3c4b8dba5fcc630a2@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T190000
+DTEND;TZID=America/New_York:20270317T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=March%2017\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=March%2017
+END:VEVENT
+BEGIN:VEVENT
+UID:33e68f542345698526fe@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270317T190000
+DTEND;TZID=America/New_York:20270317T220000
+SUMMARY:St. Patrick's Day Special Variety Show
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:$34\nVenue: The Burren\, Somerville\, MA\nDetails: https://24ho
+ urconcerts.showare.com/eventperformances.asp?evt=797\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
+END:VEVENT
+BEGIN:VEVENT
+UID:93f56934e82ee2964eff@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270421T190000
+DTEND;TZID=America/New_York:20270421T220000
+SUMMARY:Grain Thief
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=April%2021\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=April%2021
 END:VEVENT
 BEGIN:VEVENT
 UID:74fd013ed844efd4a4dc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270421T193000
 DTEND;TZID=America/New_York:20270421T223000
 SUMMARY:Louise Mulcahy

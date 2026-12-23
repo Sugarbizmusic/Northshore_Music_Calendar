@@ -26,16 +26,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:7db364b452b6e9f68baf@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T223000
+SUMMARY:Gabe Dixon
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/gabe-dixon/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://jimmysoncongress.com/event/gabe-dixon/
+END:VEVENT
+BEGIN:VEVENT
 UID:d8fb53e460604c824af0@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270212T200000
 DTEND;TZID=America/New_York:20270212T230000
 SUMMARY:Gabe Dixon
 LOCATION:The Cut\, Gloucester\, MA
-DESCRIPTION:GA $31.45 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\n
- Details: https://thecutlive.com/pages/events/gabe-dixon\nMore shows: https
- ://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
+DESCRIPTION:$31.45\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thec
+ utlive.com/pages/events/gabe-dixon\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
 URL:https://thecutlive.com/pages/events/gabe-dixon
 END:VEVENT
 END:VCALENDAR

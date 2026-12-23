@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:15d9386a4df6ba29db97@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T173000
 DTEND;TZID=America/New_York:20270101T203000
 SUMMARY:Chris Tarantino
@@ -41,8 +41,23 @@ URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-january-01-2027-
  758140
 END:VEVENT
 BEGIN:VEVENT
+UID:0e816ecd50f31cfb449f@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270205T173000
+DTEND;TZID=America/New_York:20270205T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/chris-tarantino-february-05-2027-815499\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-february-05-2027
+ -815499
+END:VEVENT
+BEGIN:VEVENT
 UID:ac3074935fdcf31621d5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270402T173000
 DTEND;TZID=America/New_York:20270402T203000
 SUMMARY:Chris Tarantino
@@ -56,7 +71,7 @@ URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-april-02-2027-81
 END:VEVENT
 BEGIN:VEVENT
 UID:b48907d3afb696887c70@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20271105T173000
 DTEND;TZID=America/New_York:20271105T203000
 SUMMARY:Chris Tarantino

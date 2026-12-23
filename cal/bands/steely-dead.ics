@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4e322170d794c47ed565@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Steely Dead
@@ -42,7 +42,7 @@ URL:https://songkick.com/concerts/43581690-steely-dead-at-portland-house-of
 END:VEVENT
 BEGIN:VEVENT
 UID:289adb0739f5729887f5@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
@@ -57,7 +57,7 @@ URL:https://www.soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-
 END:VEVENT
 BEGIN:VEVENT
 UID:76ec10d1324726be8a87@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270131T200000
 DTEND;TZID=America/New_York:20270131T230000
 SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan

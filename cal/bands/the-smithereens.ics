@@ -26,17 +26,31 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:15d0a3551fd02b3468aa@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T223000
+SUMMARY:The Smithereens with special guest vocalist Wesley Stace
+LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
+DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
+ tps://jimmysoncongress.com/event/the-smithereens/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://jimmysoncongress.com/event/the-smithereens/
+END:VEVENT
+BEGIN:VEVENT
 UID:1a77b9c08728481177bc@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T223000
 SUMMARY:The Smithereens with guest vocalist John Wesley Harding
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$60 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/the-smithereens-w-guest-vocalist-j
- ohn-wesley-har-sgoryc\nMore shows: https://route1live.sugarbizmusic.com/ve
- nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
+DESCRIPTION:$60\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/the-smithereens-w-guest-vocalist-john-wesley-
+ har-sgoryc\nMore shows: https://route1live.sugarbizmusic.com/venues/city-w
+ inery-boston/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
 URL:https://tickets.citywinery.com/event/the-smithereens-w-guest-vocalist-j
  ohn-wesley-har-sgoryc
 END:VEVENT

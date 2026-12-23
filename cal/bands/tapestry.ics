@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tapestry on Route 1 Live
-X-WR-CALDESC:Upcoming Tapestry shows
+X-WR-CALNAME:TAPESTRY on Route 1 Live
+X-WR-CALDESC:Upcoming TAPESTRY shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0eaf5fd5f8dc6d75003d@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:f0df1d3c54c35d021f2b@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
-SUMMARY:Tapestry: The Carole King Songbook
+SUMMARY:TAPESTRY / The Carole King Songbook
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$44.50-$49\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
- ://spirecenter.org/event/tapestry-the-carole-king-songbook/\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
- 1 Live. Times and prices can change\, so check with the venue before you g
- o.
+DESCRIPTION:$44.50 to $49\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/tapestry-the-carole-king-songbook/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
 URL:https://spirecenter.org/event/tapestry-the-carole-king-songbook/
 END:VEVENT
 END:VCALENDAR

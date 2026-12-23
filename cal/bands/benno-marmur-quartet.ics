@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benno Marmur Quartet on Route 1 Live
+X-WR-CALDESC:Upcoming Benno Marmur Quartet shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6737d28627da8f9fed97@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=America/New_York:20270421T180000
+DTEND;TZID=America/New_York:20270421T210000
+SUMMARY:Benno Marmur Quartet – Cellar Live Album Release Concert
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$30\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/4/21/benno-marmur-quartet-cellar-live-album-rel
+ ease-concert\nMore shows: https://route1live.sugarbizmusic.com/venues/the-
+ lilypad/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/4/21/benno-marmur-quartet-cellar
+ -live-album-release-concert
+END:VEVENT
+END:VCALENDAR

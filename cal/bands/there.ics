@@ -26,11 +26,11 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b66cd5bf07bba8c932cf@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:7d73aa27f681493739a8@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
-SUMMARY:There\, There (A Tribute to Radiohead)
+SUMMARY:There\, There (A Tribute to Radiohead) w/ Doc Emmett
 LOCATION:The Sinclair\, Cambridge\, MA
 DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
  laircambridge.com/events/detail/1659839\nMore shows: https://route1live.su

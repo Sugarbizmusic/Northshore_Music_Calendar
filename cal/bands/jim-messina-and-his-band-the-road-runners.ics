@@ -27,16 +27,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:de41939f1f33851bdcc2@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:Jim Messina & His Band The Road Runners
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$75.25-$83.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/jim-messina-his-band-the-road-runners/\nMore s
- hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
+DESCRIPTION:$75.25 to $83.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/jim-messina-his-band-the-road-runners/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
 URL:https://spirecenter.org/event/jim-messina-his-band-the-road-runners/
 END:VEVENT
 END:VCALENDAR

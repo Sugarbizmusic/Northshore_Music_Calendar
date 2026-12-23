@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d61326e79d818908e591@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+UID:0049b49294553bc46bdb@route1live.sugarbizmusic.com
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
-SUMMARY:The Brothers Doobie (Doobie Brothers Tribute)
+SUMMARY:The Brothers Doobie
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
- etails: https://www.blueoceanhall.com/event/the-brothers-doobie/\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nLi
- sted on Route 1 Live. Times and prices can change\, so check with the venu
- e before you go.
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/the-brothers-doobie/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/event/the-brothers-doobie/
 END:VEVENT
 END:VCALENDAR

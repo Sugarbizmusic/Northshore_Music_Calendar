@@ -27,21 +27,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d5a0e14d292612bfdae1@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270324T193000
 DTEND;TZID=America/New_York:20270324T223000
 SUMMARY:Low Cut Connie (solo)
 LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
- s: https://tickets.citywinery.com/event/low-cut-connie-solo-9ulplx\nMore s
- hows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nLis
- ted on Route 1 Live. Times and prices can change\, so check with the venue
-  before you go.
+DESCRIPTION:$24\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
+ tickets.citywinery.com/event/low-cut-connie-solo-9ulplx\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
 URL:https://tickets.citywinery.com/event/low-cut-connie-solo-9ulplx
 END:VEVENT
 BEGIN:VEVENT
 UID:2f94e8de337f41c50d98@route1live.sugarbizmusic.com
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Low Cut Connie
