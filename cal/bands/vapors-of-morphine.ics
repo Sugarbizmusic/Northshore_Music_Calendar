@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vapors of Morphine on Route 1 Live
+X-WR-CALDESC:Upcoming Vapors of Morphine shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b3d968bd634860f1e08b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270219T193000
+DTEND;TZID=America/New_York:20270219T223000
+SUMMARY:Vapors of Morphine
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh
+END:VEVENT
+BEGIN:VEVENT
+UID:22b5507a21a58515d8ba@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Vapors of Morphine
+LOCATION:Bayside Bowl\, Portland\, ME
+DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://www.songk
+ ick.com/concerts/43552173-vapors-of-morphine-at-bayside-bowl\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.songkick.com/concerts/43552173-vapors-of-morphine-at-baysid
+ e-bowl
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gino Gallo on Route 1 Live
+X-WR-CALDESC:Upcoming Gino Gallo shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9887f1e1db163c5b898@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T213000
+DTEND;TZID=America/New_York:20261227T003000
+SUMMARY:Gino Gallo\, Zucchii
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/gino-gallo-zucchii-middle-east-cornerbakery-tickets/151
+ 03603\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
+ east/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.ticketweb.com/event/gino-gallo-zucchii-middle-east-cornerba
+ kery-tickets/15103603
+END:VEVENT
+END:VCALENDAR

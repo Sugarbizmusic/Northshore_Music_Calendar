@@ -1,0 +1,239 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vinegar Hill Music Theatre on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Vinegar Hill Music Theatre\, Arundel
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:16948690e0d9b18bfcdf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270430T200000
+DTEND;TZID=America/New_York:20270430T230000
+SUMMARY:The Mallett Brothers Band
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$35 adv / $45 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 926\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274926
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab6f398a4e69bb0d952@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270507T200000
+DTEND;TZID=America/New_York:20270507T230000
+SUMMARY:Vyntyge Skynyrd
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25-30 adv / $35-40 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/273799\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/273799
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9f8478463dccafc272@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270515T200000
+DTEND;TZID=America/New_York:20270515T230000
+SUMMARY:Sans Souci
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 058\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274058
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5bc06bf5d413788b44@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270522T200000
+DTEND;TZID=America/New_York:20270522T230000
+SUMMARY:St. Alfonzo - A Tribute to Frank Zappa
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20-25 adv / $30-35 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/268736\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/268736
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc2406366a7577538e6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270528T200000
+DTEND;TZID=America/New_York:20270528T230000
+SUMMARY:Toby McAllister & The Sierra Sounds and Bailey's Mistake with Nora 
+ Haynes
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20-25 adv / $30-35 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274401\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274401
+END:VEVENT
+BEGIN:VEVENT
+UID:f63560716d0b3b7af0e5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270529T200000
+DTEND;TZID=America/New_York:20270529T230000
+SUMMARY:Livingston Taylor
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$60-65 adv / $70-75 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274057\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274057
+END:VEVENT
+BEGIN:VEVENT
+UID:a8a913034ff9eb0f04bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270612T200000
+DTEND;TZID=America/New_York:20270612T230000
+SUMMARY:Studio Two
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$30-35 adv / $40-45 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274259\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274259
+END:VEVENT
+BEGIN:VEVENT
+UID:54153d99295f8353c9d3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270624T200000
+DTEND;TZID=America/New_York:20270624T230000
+SUMMARY:Foreside Funk
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20 adv / $30 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 701\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274701
+END:VEVENT
+BEGIN:VEVENT
+UID:f650dd740f9c17ba2cdf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270627T200000
+DTEND;TZID=America/New_York:20270627T230000
+SUMMARY:Tom DiMenna: Story Songs of the 70s
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$35-40 adv / $45-50 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274279\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274279
+END:VEVENT
+BEGIN:VEVENT
+UID:561cc505337aa436f796@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270723T200000
+DTEND;TZID=America/New_York:20270723T230000
+SUMMARY:Bearly Dead
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 749\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274749
+END:VEVENT
+BEGIN:VEVENT
+UID:f18252d32b79551be4a9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270724T200000
+DTEND;TZID=America/New_York:20270724T230000
+SUMMARY:Classic Rock Orchestra (Night One)
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$50-55 adv / $60-65 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274750\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274750
+END:VEVENT
+BEGIN:VEVENT
+UID:d9bdc1ad8a5bf5328053@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270725T190000
+DTEND;TZID=America/New_York:20270725T220000
+SUMMARY:Classic Rock Orchestra (Night Two)
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$50-55 adv / $60-65 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274751\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274751
+END:VEVENT
+BEGIN:VEVENT
+UID:270163bbd58362077cc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270805T190000
+DTEND;TZID=America/New_York:20270805T220000
+SUMMARY:Deep Blue C Studio Orchestra
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25-30 adv / $35-40 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274799\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274799
+END:VEVENT
+BEGIN:VEVENT
+UID:64e5bdb0cdf7ffdfaaa8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270813T200000
+DTEND;TZID=America/New_York:20270813T230000
+SUMMARY:Everybody Knows: Neil Young Tribute
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$30-35 adv / $40-45 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274454\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274454
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfce107bea206124320@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270911T200000
+DTEND;TZID=America/New_York:20270911T230000
+SUMMARY:Max Chase & Friends and SoulColour & Friends
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20 adv / $30 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 797\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274797
+END:VEVENT
+END:VCALENDAR

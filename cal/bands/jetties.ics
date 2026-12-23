@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jetties on Route 1 Live
+X-WR-CALDESC:Upcoming Jetties shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f97b43dd214615cda8ac@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:Star Family Singers / Beetsblog / Miss Bones / Jetties
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-family-s
+ ingers-beetsblog\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-lilypad/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-fami
+ ly-singers-beetsblog
+END:VEVENT
+END:VCALENDAR

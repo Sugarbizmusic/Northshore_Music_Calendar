@@ -19,6 +19,7 @@
 .sfoot .flogo{line-height:0}.sfoot .flogo img{width:40px;height:auto}
 .sfoot .flinks{display:flex;flex-wrap:wrap;gap:8px 20px}.sfoot .flinks a{color:#fff;text-decoration:none}.sfoot .flinks a:hover{color:#ff3d6e;text-decoration:underline}
 .sfoot .ver{color:#a5a5ad;margin-left:auto}
+.sfoot .fbrowse{order:9;flex-basis:100%;flex-direction:row!important;gap:6px 16px!important;font-size:13px}.sfoot .fbrowse a{color:#a5a5ad!important}.sfoot .fbrowse a:hover{color:#ff3d6e!important}
 .sfoot .fnote{margin-top:14px}.sfoot .fnote p{margin:0 0 4px;color:#a5a5ad;font-size:13px}
 @media(max-width:640px){.sfoot .fbar{align-items:flex-start}.sfoot .flinks{flex-direction:column;gap:10px}.sfoot .ver{margin-left:0;width:100%}.sbar .mhome span{font-size:22px}}
 @media(max-width:480px){.sbar .mhome span{display:none}}

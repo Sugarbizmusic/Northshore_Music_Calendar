@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Narrows Center for the Arts on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Narrows Center for the Arts\, Fall Rive
+ r
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f82bf63ccb502037ff14@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Adam Ezra Group\, Jeff Kazee
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:3b5f39a9fce3d949bcd0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Luke Winslow-King
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-center-
+ for-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narr
+ ows-center-for-the-arts/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43511989-luke-winslowking-at-narrows-cent
+ er-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:1d1b3bf8d85ff91488a9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ronnie Earl
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-for-t
+ he-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-c
+ enter-for-the-arts/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://songkick.com/concerts/43511991-ronnie-earl-at-narrows-center-fo
+ r-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:1a76af50de18719b896f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Amythyst Kiah
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43542711-amythyst-kiah-at-narrows-center-for
+ -the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows
+ -center-for-the-arts/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://songkick.com/concerts/43542711-amythyst-kiah-at-narrows-center-
+ for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:910faf89c456152cdbd5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Entrain
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-the-a
+ rts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-cente
+ r-for-the-arts/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://songkick.com/concerts/43511994-entrain-at-narrows-center-for-th
+ e-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:a84e05383abc0243e494@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Club d'Elf\, Duke Levine\, Mister Rourke\, Mike Rivard & Dean Johns
+ ton
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43461534-club-delf-at-narrows-center-for-the
+ -arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-cen
+ ter-for-the-arts/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://songkick.com/concerts/43461534-club-delf-at-narrows-center-for-
+ the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:452fec9da1dc9a8a7e0f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:The Gabe Dixon Band
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43425952-gabe-dixon-band-at-narrows-center-f
+ or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
+ ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43425952-gabe-dixon-band-at-narrows-cente
+ r-for-the-arts
+END:VEVENT
+BEGIN:VEVENT
+UID:d9453ddd1339ad8cb601@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Jason Carter
+LOCATION:Narrows Center for the Arts\, Fall River\, MA
+DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
+ https://songkick.com/concerts/43472117-jason-carter-at-narrows-center-for-
+ the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narrows-
+ center-for-the-arts/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://songkick.com/concerts/43472117-jason-carter-at-narrows-center-f
+ or-the-arts
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AM Gold Yacht Rock on Route 1 Live
+X-WR-CALDESC:Upcoming AM Gold Yacht Rock shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7e4f3005a9d89b5583ea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:AM Gold Yacht Rock
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$29.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AM Gold Yacht Rock
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan
+END:VEVENT
+END:VCALENDAR

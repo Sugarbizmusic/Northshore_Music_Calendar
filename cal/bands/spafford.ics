@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spafford on Route 1 Live
+X-WR-CALDESC:Upcoming Spafford shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a479a30af31f44cef21b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Spafford
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43580952-spafford-at-aura\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43580952-spafford-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:a0e3c2a85ddb80acb6c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T200000
+DTEND;TZID=America/New_York:20270310T230000
+SUMMARY:Spafford
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/spafford-march-10-2027-819051\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/spafford-march-10-2027-819051
+END:VEVENT
+BEGIN:VEVENT
+UID:57e8568853214c61e3cf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T200000
+DTEND;TZID=America/New_York:20270311T230000
+SUMMARY:Spafford
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/spafford-march-11-2027-819052\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/spafford-march-11-2027-819052
+END:VEVENT
+END:VCALENDAR

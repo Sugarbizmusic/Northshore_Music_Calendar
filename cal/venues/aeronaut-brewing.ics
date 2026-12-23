@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aeronaut Brewing on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Aeronaut Brewing\, Somerville
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e71cd7c8f3405e17dfde@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T223000
+SUMMARY:Adventure Time Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:e90be19db2124d184df6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T223000
+SUMMARY:Bruce Gertz Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:0d9fc9acf19c641c6052@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T143000
+DTEND;TZID=America/New_York:20270117T173000
+SUMMARY:Dylan Block
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:59642ce4e79c71f853a9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Chris Rivelli Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:63a757be0076d128ebd1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Dave Fox Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:184afb1c36fbfa73c2bd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T193000
+DTEND;TZID=America/New_York:20270204T223000
+SUMMARY:Bill Jones Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ae4a7e5bc8cc7c6c6d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T143000
+DTEND;TZID=America/New_York:20270207T173000
+SUMMARY:CoastWise Radio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8ff01c9fc3b9885b05@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T193000
+DTEND;TZID=America/New_York:20270211T223000
+SUMMARY:Adventure Time Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:21b834cd62d274bc0700@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T193000
+DTEND;TZID=America/New_York:20270217T223000
+SUMMARY:Orkest
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:6931cac0b9452cb2d82e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Chris Rivelli Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:5ea4156025a4bca35f57@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T143000
+DTEND;TZID=America/New_York:20270221T173000
+SUMMARY:Molly McKeon
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:7424f07151af13f57123@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:Bruce Gertz Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:b2f72c1f6a9b77945b2c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T143000
+DTEND;TZID=America/New_York:20270228T173000
+SUMMARY:Joe Everett's Jamboree
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:42bd1e9d418614dfabe4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Dave Fox Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb9c1e252cd85dbb2c6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T143000
+DTEND;TZID=America/New_York:20270307T173000
+SUMMARY:Temple Mountain
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf0ead214f435f70383@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T193000
+DTEND;TZID=America/New_York:20270311T223000
+SUMMARY:Bill Jones Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:fae5bc8e4b65fa2a9736@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T143000
+DTEND;TZID=America/New_York:20270314T173000
+SUMMARY:Nathaniel Braddock's Done Gone
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:3924863320ab302bd461@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T193000
+DTEND;TZID=America/New_York:20270318T223000
+SUMMARY:Adventure Time Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free / 21+\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails:
+  https://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+END:VCALENDAR

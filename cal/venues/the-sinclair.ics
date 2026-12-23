@@ -1,0 +1,951 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Sinclair on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Sinclair\, Cambridge
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ba985d3d717b7f7fa9fd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Jill McCracken Album Release Show
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1542177\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1542177
+END:VEVENT
+BEGIN:VEVENT
+UID:b66cd5bf07bba8c932cf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T193000
+DTEND;TZID=America/New_York:20270109T223000
+SUMMARY:There\, There (A Tribute to Radiohead)
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1659839\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1659839
+END:VEVENT
+BEGIN:VEVENT
+UID:743d22b48e6589e460a0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T220000
+SUMMARY:Jess Williamson
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1639057\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1639057
+END:VEVENT
+BEGIN:VEVENT
+UID:32a57097f8c152d52490@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Neighbor
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/all\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/the-sinclair/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/all
+END:VEVENT
+BEGIN:VEVENT
+UID:f60677699f9da000bd7f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T220000
+SUMMARY:The Jack Wharff Band
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1705114\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1705114
+END:VEVENT
+BEGIN:VEVENT
+UID:47690da01df01e6b688f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T220000
+SUMMARY:Jake Minch
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1687078\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1687078
+END:VEVENT
+BEGIN:VEVENT
+UID:a6c8a5c44996430decea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T220000
+SUMMARY:Rayland Baxter
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1611235\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1611235
+END:VEVENT
+BEGIN:VEVENT
+UID:75638ab9b36a476dce05@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Bruce in the USA
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1716603\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1716603
+END:VEVENT
+BEGIN:VEVENT
+UID:73249a5d22395d49f94b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T193000
+DTEND;TZID=America/New_York:20270203T223000
+SUMMARY:Ciarán
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1692571\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1692571
+END:VEVENT
+BEGIN:VEVENT
+UID:35fc38c6d54aef6de426@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T183000
+DTEND;TZID=America/New_York:20270204T213000
+SUMMARY:Something In The Way Pre Party w/ Bren Lukens
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1613667\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1613667
+END:VEVENT
+BEGIN:VEVENT
+UID:3561fe166718d161cab3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T213000
+DTEND;TZID=America/New_York:20270206T003000
+SUMMARY:Something In The Way Late Show w/ Saetia
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1726513\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1726513
+END:VEVENT
+BEGIN:VEVENT
+UID:5d76fc4b89c07851c251@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T180000
+DTEND;TZID=America/New_York:20270206T210000
+SUMMARY:Marian Hill
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1602498\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1602498
+END:VEVENT
+BEGIN:VEVENT
+UID:81029330ab3c7d272304@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T220000
+SUMMARY:Silverada
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1651927\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1651927
+END:VEVENT
+BEGIN:VEVENT
+UID:9cebc20d2e40b6b1f219@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T223000
+SUMMARY:Cloud Nothings
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1681419\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1681419
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a78cafff6b87a798a8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T190000
+DTEND;TZID=America/New_York:20270212T220000
+SUMMARY:CG5 Presents: The GAMER Tour
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1661591\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1661591
+END:VEVENT
+BEGIN:VEVENT
+UID:c63c894e065a831b7419@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Snail Mail (Solo)
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1721123\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1721123
+END:VEVENT
+BEGIN:VEVENT
+UID:d3dc80d31f2b58f2b225@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T190000
+DTEND;TZID=America/New_York:20270220T220000
+SUMMARY:Jayski and the Dawn featuring Jay Lane
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1722434\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1722434
+END:VEVENT
+BEGIN:VEVENT
+UID:e7fbbc7483500ce094dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T180000
+DTEND;TZID=America/New_York:20270221T210000
+SUMMARY:strongboi
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1475858\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1475858
+END:VEVENT
+BEGIN:VEVENT
+UID:54b4286a1cbacb2c1868@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270223T190000
+DTEND;TZID=America/New_York:20270223T220000
+SUMMARY:Rare Americans
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1644849\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1644849
+END:VEVENT
+BEGIN:VEVENT
+UID:3017d7ec6a261c4bb5f6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270224T190000
+DTEND;TZID=America/New_York:20270224T220000
+SUMMARY:Mei Semones
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1632094\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1632094
+END:VEVENT
+BEGIN:VEVENT
+UID:bd010341224e6c101612@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T220000
+SUMMARY:paris jackson
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1688906\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1688906
+END:VEVENT
+BEGIN:VEVENT
+UID:edcf053dfaf0b00db6fe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T190000
+DTEND;TZID=America/New_York:20270226T220000
+SUMMARY:Fai Laci
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1662621\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1662621
+END:VEVENT
+BEGIN:VEVENT
+UID:f2626f4347deb975e7ba@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T190000
+DTEND;TZID=America/New_York:20270227T220000
+SUMMARY:MOD SUN
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1701026\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1701026
+END:VEVENT
+BEGIN:VEVENT
+UID:27d1e93cb392200ee9dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T200000
+DTEND;TZID=America/New_York:20270228T230000
+SUMMARY:Comeback Kid
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1744552\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1744552
+END:VEVENT
+BEGIN:VEVENT
+UID:6867bc472c0014434236@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270303T190000
+DTEND;TZID=America/New_York:20270303T220000
+SUMMARY:Roar
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1688883\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1688883
+END:VEVENT
+BEGIN:VEVENT
+UID:d4694bc711c4fc97ee1f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270304T190000
+DTEND;TZID=America/New_York:20270304T220000
+SUMMARY:Tate Butts
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1669626\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1669626
+END:VEVENT
+BEGIN:VEVENT
+UID:13b6d1046d7fbb0d8ce4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T193000
+DTEND;TZID=America/New_York:20270305T223000
+SUMMARY:SuperSonic - Tribute To Oasis
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1698558\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1698558
+END:VEVENT
+BEGIN:VEVENT
+UID:35585d942af74a11b46e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T190000
+DTEND;TZID=America/New_York:20270307T220000
+SUMMARY:Johnnie Guilbert
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1700569\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1700569
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c38b05f0d223b30e83@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T190000
+DTEND;TZID=America/New_York:20270310T220000
+SUMMARY:Gang Of Four
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1680085\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1680085
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea416f7df7897180dc8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T190000
+DTEND;TZID=America/New_York:20270311T220000
+SUMMARY:Flower Face
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1691129\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1691129
+END:VEVENT
+BEGIN:VEVENT
+UID:399690973515dbd8587a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:DeathbyRomy
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1637053\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1637053
+END:VEVENT
+BEGIN:VEVENT
+UID:16447b65db93491da277@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T190000
+DTEND;TZID=America/New_York:20270314T220000
+SUMMARY:Two Lanes
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1680070\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1680070
+END:VEVENT
+BEGIN:VEVENT
+UID:2104338fe493fc6560ac@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T190000
+DTEND;TZID=America/New_York:20270317T220000
+SUMMARY:Radio Free Alice
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1695002\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1695002
+END:VEVENT
+BEGIN:VEVENT
+UID:5391f513f9bd5699e48a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T190000
+DTEND;TZID=America/New_York:20270318T220000
+SUMMARY:The Brothers Comatose
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1698564\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1698564
+END:VEVENT
+BEGIN:VEVENT
+UID:dfddb563afb68f11c3a4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T220000
+SUMMARY:Jake Swamp and the Pine
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1722442\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1722442
+END:VEVENT
+BEGIN:VEVENT
+UID:45407f2fd7975c9eb7bc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270321T190000
+DTEND;TZID=America/New_York:20270321T220000
+SUMMARY:Paco Versailles
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1622978\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1622978
+END:VEVENT
+BEGIN:VEVENT
+UID:da496f649f28c0ab4457@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270324T190000
+DTEND;TZID=America/New_York:20270324T220000
+SUMMARY:Caroline Rose
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1662902\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1662902
+END:VEVENT
+BEGIN:VEVENT
+UID:1abf7f8595d42f5120c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270325T183000
+DTEND;TZID=America/New_York:20270325T213000
+SUMMARY:Haken
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1646479\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1646479
+END:VEVENT
+BEGIN:VEVENT
+UID:6a87c68fc487df4c7c82@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270326T190000
+DTEND;TZID=America/New_York:20270326T220000
+SUMMARY:Jersey
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1663113\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1663113
+END:VEVENT
+BEGIN:VEVENT
+UID:abfda51815c8bdfed255@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T190000
+DTEND;TZID=America/New_York:20270327T220000
+SUMMARY:Addison Groove Project
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1701018\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1701018
+END:VEVENT
+BEGIN:VEVENT
+UID:9a12150d8cddf53b48b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T190000
+DTEND;TZID=America/New_York:20270401T220000
+SUMMARY:Young Franco
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1746991\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1746991
+END:VEVENT
+BEGIN:VEVENT
+UID:c1d8ec94b7c3a23c7d16@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T190000
+DTEND;TZID=America/New_York:20270402T220000
+SUMMARY:Teenage Fanclub
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1704044\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1704044
+END:VEVENT
+BEGIN:VEVENT
+UID:b50b7256d987d0e75dc0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270406T190000
+DTEND;TZID=America/New_York:20270406T220000
+SUMMARY:John Splithoff
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1625004\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1625004
+END:VEVENT
+BEGIN:VEVENT
+UID:47099a05e036a4f5c65e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T190000
+DTEND;TZID=America/New_York:20270409T220000
+SUMMARY:Rickshaw Billie's Burger Patrol
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1704383\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1704383
+END:VEVENT
+BEGIN:VEVENT
+UID:f65b040451e0bd910a36@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270411T190000
+DTEND;TZID=America/New_York:20270411T220000
+SUMMARY:Vincent Lima
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1661449\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1661449
+END:VEVENT
+BEGIN:VEVENT
+UID:cd1eb06e723a78754ce5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270412T190000
+DTEND;TZID=America/New_York:20270412T220000
+SUMMARY:Susannah Joffe
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1671940\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1671940
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6e94575ff2c5e4f285@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270413T190000
+DTEND;TZID=America/New_York:20270413T220000
+SUMMARY:Bayaan
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1724272\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1724272
+END:VEVENT
+BEGIN:VEVENT
+UID:6bac216fe2ac00e2c40f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:DIIV
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1673599\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1673599
+END:VEVENT
+BEGIN:VEVENT
+UID:7b1e243241e9dd4eb665@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270416T190000
+DTEND;TZID=America/New_York:20270416T220000
+SUMMARY:MC4D
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1688753\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1688753
+END:VEVENT
+BEGIN:VEVENT
+UID:1560b73f9a41d2bb45ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T190000
+DTEND;TZID=America/New_York:20270418T220000
+SUMMARY:Delta Sleep
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1704374\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1704374
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0a4265901998b3aab6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270419T190000
+DTEND;TZID=America/New_York:20270419T220000
+SUMMARY:Gwenifer Raymond
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1737219\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1737219
+END:VEVENT
+BEGIN:VEVENT
+UID:8b82253fda4c7e0029da@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T190000
+DTEND;TZID=America/New_York:20270420T220000
+SUMMARY:Gatta Morta
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1733055\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1733055
+END:VEVENT
+BEGIN:VEVENT
+UID:d81177a538c9c757964e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270422T190000
+DTEND;TZID=America/New_York:20270422T220000
+SUMMARY:MC4D
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1718985\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1718985
+END:VEVENT
+BEGIN:VEVENT
+UID:cac34bf21c927265d397@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T190000
+DTEND;TZID=America/New_York:20270423T220000
+SUMMARY:cleopatrick
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1640222\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1640222
+END:VEVENT
+BEGIN:VEVENT
+UID:a81fc8f92beb7866c67e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270424T190000
+DTEND;TZID=America/New_York:20270424T220000
+SUMMARY:The Sheepdogs
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1646473\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1646473
+END:VEVENT
+BEGIN:VEVENT
+UID:303ac005e52c1aa0bf55@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270425T190000
+DTEND;TZID=America/New_York:20270425T220000
+SUMMARY:Ken Yates
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1644898\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1644898
+END:VEVENT
+BEGIN:VEVENT
+UID:0711b56b1d2e3ea95f36@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270426T190000
+DTEND;TZID=America/New_York:20270426T220000
+SUMMARY:Temples
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1736886\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1736886
+END:VEVENT
+BEGIN:VEVENT
+UID:b779850f38cfcd4b6690@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270427T193000
+DTEND;TZID=America/New_York:20270427T223000
+SUMMARY:Marc Scibilia
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1734561\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1734561
+END:VEVENT
+BEGIN:VEVENT
+UID:60798aceb71a600a6199@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270430T190000
+DTEND;TZID=America/New_York:20270430T220000
+SUMMARY:Friendly Fires
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1699780\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1699780
+END:VEVENT
+BEGIN:VEVENT
+UID:9a63fccf2d20383e846b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270501T190000
+DTEND;TZID=America/New_York:20270501T220000
+SUMMARY:Stop Light Observations
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1724281\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1724281
+END:VEVENT
+BEGIN:VEVENT
+UID:48d796a5fc42a7a3ab4a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270502T190000
+DTEND;TZID=America/New_York:20270502T220000
+SUMMARY:Madra Salach
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1580764\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1580764
+END:VEVENT
+BEGIN:VEVENT
+UID:61754758905ca7e4e2f3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270503T190000
+DTEND;TZID=America/New_York:20270503T220000
+SUMMARY:Leo Middea
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1688775\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1688775
+END:VEVENT
+BEGIN:VEVENT
+UID:ae76202ee4fda0729fd4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270506T190000
+DTEND;TZID=America/New_York:20270506T220000
+SUMMARY:Lancey Foux
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1705123\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1705123
+END:VEVENT
+BEGIN:VEVENT
+UID:6599ee395c6cd2143268@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270508T190000
+DTEND;TZID=America/New_York:20270508T220000
+SUMMARY:Getdown Services
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1692167\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1692167
+END:VEVENT
+BEGIN:VEVENT
+UID:452f2e5bbe1344b3dbed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270509T183000
+DTEND;TZID=America/New_York:20270509T213000
+SUMMARY:Gurriers
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1676776\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1676776
+END:VEVENT
+BEGIN:VEVENT
+UID:7d55a48558e6f2c5ed19@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270512T190000
+DTEND;TZID=America/New_York:20270512T220000
+SUMMARY:Ron Gallo
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1706177\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1706177
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a703b84f075dd0b72d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270513T190000
+DTEND;TZID=America/New_York:20270513T220000
+SUMMARY:Macseal
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1733007\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1733007
+END:VEVENT
+BEGIN:VEVENT
+UID:b0c1012aa991e66dce59@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270514T190000
+DTEND;TZID=America/New_York:20270514T220000
+SUMMARY:Clap Your Hands Say Yeah
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1662889\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1662889
+END:VEVENT
+BEGIN:VEVENT
+UID:3cb70c7180b62d720f8c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270522T190000
+DTEND;TZID=America/New_York:20270522T220000
+SUMMARY:Hudson Freeman
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1677262\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1677262
+END:VEVENT
+BEGIN:VEVENT
+UID:feb9dca6b15b4005ef40@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270618T193000
+DTEND;TZID=America/New_York:20270618T223000
+SUMMARY:Windhand
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1722449\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1722449
+END:VEVENT
+BEGIN:VEVENT
+UID:55ecedf5a07adaf9ebe0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270918T190000
+DTEND;TZID=America/New_York:20270918T220000
+SUMMARY:Bon Entendeur
+LOCATION:The Sinclair\, Cambridge\, MA
+DESCRIPTION:Venue: The Sinclair\, Cambridge\, MA\nDetails: https://www.sinc
+ laircambridge.com/events/detail/1738764\nMore shows: https://route1live.su
+ garbizmusic.com/venues/the-sinclair/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.sinclaircambridge.com/events/detail/1738764
+END:VEVENT
+END:VCALENDAR

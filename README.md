@@ -22,6 +22,10 @@ Filter by region, venue, town or tracked band, search by band name, and tap a to
 - `og-image.png` is the share picture. `robots.txt`, `sitemap.xml` and `llms.txt` describe the site for search and AI crawlers; `scripts/build.py` refreshes the sitemap date on each scan.
 - The admin page is marked noindex and is not listed in the sitemap or robots.txt.
 
+## Venue, town, region and band pages
+
+`scripts/pages.py` builds static pages from shows.json and promos.json: `regions/<slug>/`, `towns/<slug>/`, `venues/<slug>/`, `bands/<slug>/`, the directory pages `regions/`, `towns/`, `venues/`, `bands/` and `calendars/`, the calendar feeds in `cal/` (all, per region, per venue, per band), and `sitemap.xml`. `scripts/build.py` runs it at the end of every scan, so these folders are generated: don't edit them by hand, change `scripts/pages.py` or `pages.css` instead. To rebuild only the pages (for example after a promos.json change), run `python3 scripts/pages.py`.
+
 ## Updating
 
 Every step of an update, including how to read each venue's site and how to push, is in `SOURCES.md` under "How a scheduled run works". In short: rescan into `data/raw/`, run `python3 scripts/build.py`, then pull, keep the `CNAME` file, commit and push.

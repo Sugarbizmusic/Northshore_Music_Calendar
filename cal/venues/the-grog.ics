@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Grog on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Grog\, Newburyport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e5235408ab97e8b81915@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T220000
+SUMMARY:Jetti Trio
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/jetti-trio-tickets-1998509454577\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/jetti-trio-tickets-1998509454577
+END:VEVENT
+BEGIN:VEVENT
+UID:3c02bb9c740f55b74436@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:James Stark
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/james-stark-tickets-2005173440739\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/james-stark-tickets-2005173440739
+END:VEVENT
+BEGIN:VEVENT
+UID:c0cab7cf7df787b753bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T220000
+SUMMARY:Jump Street
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/jump-street-tickets-2005408088577\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/jump-street-tickets-2005408088577
+END:VEVENT
+BEGIN:VEVENT
+UID:166f864727798b92ab35@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Bonus CAT
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/bonus-cat-tickets-2005408430600\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/bonus-cat-tickets-2005408430600
+END:VEVENT
+BEGIN:VEVENT
+UID:dcde0ef9b7d2f025e661@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T220000
+SUMMARY:Red Tail Hawk
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/red-tail-hawk-tickets-2005415185805\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/red-tail-hawk-tickets-2005415185805
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6c10596a33a95d9806@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T220000
+SUMMARY:Dead to the Core
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/dead-to-the-core-tickets-2005415702350\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2005415702350
+END:VEVENT
+BEGIN:VEVENT
+UID:c15c7562d358068108f6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Line's End featuring Millie Manning
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/lines-end-featuring-millie-manning-tickets-2005416078475\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-grog/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.eventbrite.com/e/lines-end-featuring-millie-manning-tickets
+ -2005416078475
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa5fbf1a27f89122261@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:Maddi Ryan Band
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/maddi-ryan-band-tickets-2005416684287\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/maddi-ryan-band-tickets-2005416684287
+END:VEVENT
+BEGIN:VEVENT
+UID:778bf3e2e729404bb37c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:Krewe De Groove
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/krewe-de-groove-tickets-2005416881878\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/krewe-de-groove-tickets-2005416881878
+END:VEVENT
+BEGIN:VEVENT
+UID:23843a56cbac68bd16e7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Lazy Susan
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/lazy-susan-tickets-2005417029319\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/lazy-susan-tickets-2005417029319
+END:VEVENT
+END:VCALENDAR

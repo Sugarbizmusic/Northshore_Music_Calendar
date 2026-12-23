@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Witzend on Route 1 Live
+X-WR-CALDESC:Upcoming Witzend shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:514052046098945340f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T210000
+DTEND;TZID=America/New_York:20270131T000000
+SUMMARY:Witzend
+LOCATION:Six String Grill & Stage\, Foxborough\, MA
+DESCRIPTION:Venue: Six String Grill & Stage\, Foxborough\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/151024
+ 83\nMore shows: https://route1live.sugarbizmusic.com/venues/six-string-gri
+ ll-and-stage/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/
+ 15102483
+END:VEVENT
+BEGIN:VEVENT
+UID:6fe35f0447a3ffde37c5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T210000
+DTEND;TZID=America/New_York:20270404T000000
+SUMMARY:Witzend
+LOCATION:Six String Grill & Stage\, Foxborough\, MA
+DESCRIPTION:Venue: Six String Grill & Stage\, Foxborough\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/151026
+ 43\nMore shows: https://route1live.sugarbizmusic.com/venues/six-string-gri
+ ll-and-stage/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.ticketweb.com/event/witzend-six-string-grill-stage-tickets/
+ 15102643
+END:VEVENT
+END:VCALENDAR

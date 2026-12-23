@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Uncle John's Banjo on Route 1 Live
+X-WR-CALDESC:Upcoming Uncle John's Banjo shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8346f95dcf5b93aff579@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:Uncle John's Banjo (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-uncle-johns-banjo/\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-uncle-johns-banjo/
+END:VEVENT
+END:VCALENDAR

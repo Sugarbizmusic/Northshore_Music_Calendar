@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Matrix Rave on Route 1 Live
+X-WR-CALDESC:Upcoming The Matrix Rave shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:457bb37c1b33aa8982c7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T210000
+DTEND;TZID=America/New_York:20270306T000000
+SUMMARY:The Matrix Rave
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-tickets/
+ 15044793\nMore shows: https://route1live.sugarbizmusic.com/venues/the-midd
+ le-east/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-
+ tickets/15044793
+END:VEVENT
+END:VCALENDAR

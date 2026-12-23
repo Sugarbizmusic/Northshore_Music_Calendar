@@ -1,0 +1,795 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brighton Music Hall on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Brighton Music Hall\, Allston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1b8bd8a44e0a922990f1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Pigeons Playing Ping Pong: NYE 2026
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/010064F5E3C3C6AF\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010064F5E3C3C6AF
+END:VEVENT
+BEGIN:VEVENT
+UID:787b4a3717f7eb4be4c1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Slip Bizkit A Tribute To Nu Metal
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006566D22C4F78\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006566D22C4F78
+END:VEVENT
+BEGIN:VEVENT
+UID:2b6dd94d75a0029f369f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T183000
+DTEND;TZID=America/New_York:20270122T213000
+SUMMARY:Mollie Elizabeth
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100654CE498F79D\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654CE498F79D
+END:VEVENT
+BEGIN:VEVENT
+UID:e919304dbcb25147aac1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T183000
+DTEND;TZID=America/New_York:20270124T213000
+SUMMARY:Wolves In The Throne Room
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100653CF4C9C396\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653CF4C9C396
+END:VEVENT
+BEGIN:VEVENT
+UID:cda6e6858a0a8e76ad47@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270126T190000
+DTEND;TZID=America/New_York:20270126T220000
+SUMMARY:Seb Lowe
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100652FDBC67E23\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652FDBC67E23
+END:VEVENT
+BEGIN:VEVENT
+UID:93df438472c0f0c3d417@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T220000
+SUMMARY:TMOTV: The Music Of Tom Verlaine
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006549A111B587\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006549A111B587
+END:VEVENT
+BEGIN:VEVENT
+UID:7e8a02343be064575fb4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T190000
+DTEND;TZID=America/New_York:20270204T220000
+SUMMARY:Bronwyn
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100653CA4F8B4E2\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653CA4F8B4E2
+END:VEVENT
+BEGIN:VEVENT
+UID:82ecba380fa2f4e03612@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T190000
+DTEND;TZID=America/New_York:20270205T220000
+SUMMARY:Bella Poarch
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006542EECE3E15\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006542EECE3E15
+END:VEVENT
+BEGIN:VEVENT
+UID:a3cd609052b13fd5470c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T220000
+SUMMARY:Reggae Winter Splash ft Mighty Mystic
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/010065389E7E19D7\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065389E7E19D7
+END:VEVENT
+BEGIN:VEVENT
+UID:0db32e6fa06c8ec554fa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T223000
+SUMMARY:The Lemonheads
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100652A99F0DC61\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652A99F0DC61
+END:VEVENT
+BEGIN:VEVENT
+UID:140f428469c363e1e992@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Reprise - Recreating Iconic Phish Shows
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656DD6562130\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656DD6562130
+END:VEVENT
+BEGIN:VEVENT
+UID:19bdebd0f52f72073124@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T190000
+DTEND;TZID=America/New_York:20270212T220000
+SUMMARY:Bo Staloch
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100652FD6C06A18\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652FD6C06A18
+END:VEVENT
+BEGIN:VEVENT
+UID:daf652b9b3e76cfa3ffd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T190000
+DTEND;TZID=America/New_York:20270213T220000
+SUMMARY:Jon Spencer
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006538CDEC1437\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006538CDEC1437
+END:VEVENT
+BEGIN:VEVENT
+UID:1519867361fcea709fbd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Asaf Avidan
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006569F277326F\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006569F277326F
+END:VEVENT
+BEGIN:VEVENT
+UID:629ef7964f7aea5d5904@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T190000
+DTEND;TZID=America/New_York:20270217T220000
+SUMMARY:Sorcha Richardson
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006576DAD8C6C7\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006576DAD8C6C7
+END:VEVENT
+BEGIN:VEVENT
+UID:214ffe44973737e5a4e1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T220000
+SUMMARY:Claud
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100652AA169F80D\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652AA169F80D
+END:VEVENT
+BEGIN:VEVENT
+UID:ce82ebe2886850a470e4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T190000
+DTEND;TZID=America/New_York:20270220T220000
+SUMMARY:Miranda Rae & Zuri
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006588AEABA4A8\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006588AEABA4A8
+END:VEVENT
+BEGIN:VEVENT
+UID:a5091541b508229bbab8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270223T190000
+DTEND;TZID=America/New_York:20270223T220000
+SUMMARY:galdive & rum.gold
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006562D197D3B4\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006562D197D3B4
+END:VEVENT
+BEGIN:VEVENT
+UID:91a2b9c7d04a24783a76@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T220000
+SUMMARY:Protect: Ball Hog For Life
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006587C14A9F86\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006587C14A9F86
+END:VEVENT
+BEGIN:VEVENT
+UID:44de29b28f38fe8da472@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T190000
+DTEND;TZID=America/New_York:20270227T220000
+SUMMARY:Romare
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006531DAC11475\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006531DAC11475
+END:VEVENT
+BEGIN:VEVENT
+UID:dbb975affdb5ca795bbf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270302T190000
+DTEND;TZID=America/New_York:20270302T220000
+SUMMARY:Katherine Li
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006558DBB2278D\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006558DBB2278D
+END:VEVENT
+BEGIN:VEVENT
+UID:da93e61a87042a404eca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270303T190000
+DTEND;TZID=America/New_York:20270303T220000
+SUMMARY:Death From Above 1979
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/010064A6ADE97E8E\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010064A6ADE97E8E
+END:VEVENT
+BEGIN:VEVENT
+UID:a0d63174af0001ffba4b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:Adam Doleac
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006587BA4490F6\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006587BA4490F6
+END:VEVENT
+BEGIN:VEVENT
+UID:b4cf4a8bf0ce4974fafe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T180000
+DTEND;TZID=America/New_York:20270306T210000
+SUMMARY:Millington plus Suckerpunch!
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006563BD69A0A8\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006563BD69A0A8
+END:VEVENT
+BEGIN:VEVENT
+UID:32f5e1f3826dd943d217@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T183000
+DTEND;TZID=America/New_York:20270307T213000
+SUMMARY:Kami Kehoe
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100658BD27F8F64\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100658BD27F8F64
+END:VEVENT
+BEGIN:VEVENT
+UID:746e235aadb7f8326350@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270309T190000
+DTEND;TZID=America/New_York:20270309T220000
+SUMMARY:Gabriel Jacoby
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656CD7A9176F\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656CD7A9176F
+END:VEVENT
+BEGIN:VEVENT
+UID:b6750965d8fdbf2456d0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T190000
+DTEND;TZID=America/New_York:20270311T220000
+SUMMARY:All My Friends Tour With Pivot Gang
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006566D5665AD8\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006566D5665AD8
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ac9b33ee0e0e3e12ea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:Kaitlin Butts
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656CD35F0F54\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656CD35F0F54
+END:VEVENT
+BEGIN:VEVENT
+UID:b1353c8b37959ede2494@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T190000
+DTEND;TZID=America/New_York:20270314T220000
+SUMMARY:Amira Elfeky
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656BB9ACC878\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656BB9ACC878
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c014c7f7f85068edc5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270316T190000
+DTEND;TZID=America/New_York:20270316T220000
+SUMMARY:Andrea Bejar
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100657BCA25EECA\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100657BCA25EECA
+END:VEVENT
+BEGIN:VEVENT
+UID:f47e29a6e8656101381a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T190000
+DTEND;TZID=America/New_York:20270317T220000
+SUMMARY:Himra
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006572DF6440FB\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006572DF6440FB
+END:VEVENT
+BEGIN:VEVENT
+UID:115cef8282de946912b4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T190000
+DTEND;TZID=America/New_York:20270318T220000
+SUMMARY:Tommy Lefroy
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100654CD89BDEB2\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654CD89BDEB2
+END:VEVENT
+BEGIN:VEVENT
+UID:cf1ca642ccc7f2d25e8e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T190000
+DTEND;TZID=America/New_York:20270319T220000
+SUMMARY:Jack & Jack
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100654ED13A2D9D\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654ED13A2D9D
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3b6f3b8dad4b36a88e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270321T180000
+DTEND;TZID=America/New_York:20270321T210000
+SUMMARY:Midrift
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656AC47DDAB6\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656AC47DDAB6
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ca031306c5008cd8b7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270324T190000
+DTEND;TZID=America/New_York:20270324T220000
+SUMMARY:Alex Sampson
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100654EE1D15F4A\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654EE1D15F4A
+END:VEVENT
+BEGIN:VEVENT
+UID:c40ba784e3703f25aefa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270325T190000
+DTEND;TZID=America/New_York:20270325T220000
+SUMMARY:Marcy Playground & Wheatus
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006563B04B8919\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006563B04B8919
+END:VEVENT
+BEGIN:VEVENT
+UID:61768eede983e0df30a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270330T190000
+DTEND;TZID=America/New_York:20270330T220000
+SUMMARY:Shayfer James
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006576DF42CEF8\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006576DF42CEF8
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb6b66fd470cc961603@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270331T190000
+DTEND;TZID=America/New_York:20270331T220000
+SUMMARY:Arthur Hill
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006519955E97EA\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006519955E97EA
+END:VEVENT
+BEGIN:VEVENT
+UID:618bbf76d188e2093cb3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270408T190000
+DTEND;TZID=America/New_York:20270408T220000
+SUMMARY:Temper City
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006556D02E76E5\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006556D02E76E5
+END:VEVENT
+BEGIN:VEVENT
+UID:a8a8c34b707c9ab5e3f8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T190000
+DTEND;TZID=America/New_York:20270409T220000
+SUMMARY:Will Linley
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006583C5FDFB9A\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006583C5FDFB9A
+END:VEVENT
+BEGIN:VEVENT
+UID:d2290feca35f034ff0b9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T190000
+DTEND;TZID=America/New_York:20270410T220000
+SUMMARY:Rec Hall
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100655ECA175B38\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100655ECA175B38
+END:VEVENT
+BEGIN:VEVENT
+UID:c1cdfe94b16525991a95@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270411T190000
+DTEND;TZID=America/New_York:20270411T220000
+SUMMARY:Greyson Chance
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/010065829F877977\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065829F877977
+END:VEVENT
+BEGIN:VEVENT
+UID:2d9bcc4b034256a5b5a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270412T190000
+DTEND;TZID=America/New_York:20270412T220000
+SUMMARY:ASH
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656DD11C15BE\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656DD11C15BE
+END:VEVENT
+BEGIN:VEVENT
+UID:bf91a0892b8705c6edb9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:Absolutely
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006583C8A10C9E\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006583C8A10C9E
+END:VEVENT
+BEGIN:VEVENT
+UID:c1044a08f2e91883c4f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270416T190000
+DTEND;TZID=America/New_York:20270416T220000
+SUMMARY:We Three
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006549D11240FF\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006549D11240FF
+END:VEVENT
+BEGIN:VEVENT
+UID:0de18b8aa657c8f2ebee@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270417T190000
+DTEND;TZID=America/New_York:20270417T220000
+SUMMARY:James McMurtry
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006576D017B4F6\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006576D017B4F6
+END:VEVENT
+BEGIN:VEVENT
+UID:d5c48302d9d3d7146015@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T190000
+DTEND;TZID=America/New_York:20270418T220000
+SUMMARY:deca joins
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100654FD1FE48AC\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654FD1FE48AC
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0528cf8492de1311d8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270419T190000
+DTEND;TZID=America/New_York:20270419T220000
+SUMMARY:Rio Romeo
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656AE3CE2888\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656AE3CE2888
+END:VEVENT
+BEGIN:VEVENT
+UID:234a1fd68cb968cd7bf8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T190000
+DTEND;TZID=America/New_York:20270420T220000
+SUMMARY:Shadowgrass
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/010065639F836BD6\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065639F836BD6
+END:VEVENT
+BEGIN:VEVENT
+UID:57136fc742820b518ee2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T190000
+DTEND;TZID=America/New_York:20270423T220000
+SUMMARY:Jacob Banks
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100657BD05C09EA\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100657BD05C09EA
+END:VEVENT
+BEGIN:VEVENT
+UID:86b2fb10be555f0a7376@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270425T190000
+DTEND;TZID=America/New_York:20270425T220000
+SUMMARY:Cursive
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656AA860A15B\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656AA860A15B
+END:VEVENT
+BEGIN:VEVENT
+UID:feaa28cfbb52df8335d0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270429T190000
+DTEND;TZID=America/New_York:20270429T220000
+SUMMARY:Broken by the Scream
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006558E3123854\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006558E3123854
+END:VEVENT
+BEGIN:VEVENT
+UID:ab194a10c8c24997159a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270501T190000
+DTEND;TZID=America/New_York:20270501T220000
+SUMMARY:Keo
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100653CBDF7F713\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653CBDF7F713
+END:VEVENT
+BEGIN:VEVENT
+UID:c0db3b5359e20d3dff2b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270502T190000
+DTEND;TZID=America/New_York:20270502T220000
+SUMMARY:YENDRY
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006541EAA04707\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006541EAA04707
+END:VEVENT
+BEGIN:VEVENT
+UID:8ad40312c6b7e63f5367@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270503T190000
+DTEND;TZID=America/New_York:20270503T220000
+SUMMARY:Midnight Generation
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006564B0238BE7\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006564B0238BE7
+END:VEVENT
+BEGIN:VEVENT
+UID:d4c3387678396f9e48f1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270514T180000
+DTEND;TZID=America/New_York:20270514T210000
+SUMMARY:Korpiklaani
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100658ED96CE23E\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100658ED96CE23E
+END:VEVENT
+BEGIN:VEVENT
+UID:289d918c02e97ccf92b5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270515T190000
+DTEND;TZID=America/New_York:20270515T220000
+SUMMARY:76th Street
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656BAF8FB4B5\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656BAF8FB4B5
+END:VEVENT
+BEGIN:VEVENT
+UID:41b5da4836099f1b6c2c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270525T190000
+DTEND;TZID=America/New_York:20270525T220000
+SUMMARY:Nicole Atkins
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006587BB6092BF\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006587BB6092BF
+END:VEVENT
+BEGIN:VEVENT
+UID:5fab59a25b67f2889479@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270615T190000
+DTEND;TZID=America/New_York:20270615T220000
+SUMMARY:NATANYA
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/01006576D5B8BDFF\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006576D5B8BDFF
+END:VEVENT
+END:VCALENDAR

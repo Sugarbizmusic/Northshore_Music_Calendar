@@ -1,0 +1,492 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Stone Church on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Stone Church\, Newmarket
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a1bd9ba6716b2fd7915d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Let It Shine: a NYE Celebration with Not Fade Away Band
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $40 / Door $50\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3593046\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3593046
+END:VEVENT
+BEGIN:VEVENT
+UID:046aa64ae6123e0721a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T200000
+DTEND;TZID=America/New_York:20270107T230000
+SUMMARY:Joe Zippo Kelly Memorial Show w/ TREE\, Rebelmatic and Prolieum
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15 ADV\nVenue: The Stone Church\, Newmarket\, NH\nDetails: htt
+ ps://products.spothopperapp.com/checkout?spotId=475961&externalProductId=3
+ 726222\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-
+ church/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3726222
+END:VEVENT
+BEGIN:VEVENT
+UID:1190fd7479ffd2659aa7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:Slacktide with The Form
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3740608\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3740608
+END:VEVENT
+BEGIN:VEVENT
+UID:e1f7332b0e0dfd1df3e7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T160000
+DTEND;TZID=America/New_York:20270109T190000
+SUMMARY:Legends of The Lounge Series: Gabbi Toribio
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37540
+ 51\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3754051
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b11662ee419c2b6089@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:The Bounce & Southside Blues wsg Taylor O'Donnell
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $20 / Door $25\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3640730\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3640730
+END:VEVENT
+BEGIN:VEVENT
+UID:a5b70fb0d7ece5a2962e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T160000
+DTEND;TZID=America/New_York:20270110T190000
+SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
+ //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
+ ts
+END:VEVENT
+BEGIN:VEVENT
+UID:d282857453f0e11ba451@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T200000
+DTEND;TZID=America/New_York:20270114T230000
+SUMMARY:Wake Up Mama: An Allman Brothers Tribute
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $15 / Door $20\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3677248\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3677248
+END:VEVENT
+BEGIN:VEVENT
+UID:ee62affdd9244c38ce8e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:Twice As Hard - A Black Crowes Tribute
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3746027\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3746027
+END:VEVENT
+BEGIN:VEVENT
+UID:eeba48d0efa7f7504095@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T160000
+DTEND;TZID=America/New_York:20270116T190000
+SUMMARY:Legends of The Lounge Series: Cam Martin
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37405
+ 19\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3740519
+END:VEVENT
+BEGIN:VEVENT
+UID:8f1d703d2f9ea5562124@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:Messer Chups with Nicky Diamonds
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$22 ADV / $27 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://app.opendate.io/e/messer-chups-january-16-2027-796017\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://app.opendate.io/e/messer-chups-january-16-2027-796017
+END:VEVENT
+BEGIN:VEVENT
+UID:04155454c5d0325f49b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T160000
+DTEND;TZID=America/New_York:20270117T190000
+SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
+ //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
+ ts
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b66f98d082698055ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T200000
+DTEND;TZID=America/New_York:20270121T230000
+SUMMARY:Weed Inc
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15 ADV / $20 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3743578\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3743578
+END:VEVENT
+BEGIN:VEVENT
+UID:30511b0510938b8c1306@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Little Lies (Tribute to Fleetwood Mac)
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $25 / Door $35\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3578585\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3578585
+END:VEVENT
+BEGIN:VEVENT
+UID:c98617df72b561a94974@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T160000
+DTEND;TZID=America/New_York:20270123T190000
+SUMMARY:Legends of The Lounge Series: Lucas McCain
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37435
+ 89\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3743589
+END:VEVENT
+BEGIN:VEVENT
+UID:1eda2b653f0e953a793b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T230000
+SUMMARY:Camarojuana
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $15 / Door $20\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3669759\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3669759
+END:VEVENT
+BEGIN:VEVENT
+UID:a2cf03ed8283338bf87d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T160000
+DTEND;TZID=America/New_York:20270124T190000
+SUMMARY:Irish Matinee: Jim Prendergast & Audrey Budington
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:Free\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:
+ //stonechurchrocks.com/newmarket-the-stone-church-music-club-events\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-stone-church/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://stonechurchrocks.com/newmarket-the-stone-church-music-club-even
+ ts
+END:VEVENT
+BEGIN:VEVENT
+UID:b2587a7a8b8227c2a057@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T200000
+DTEND;TZID=America/New_York:20270129T230000
+SUMMARY:Reckoners
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3741205\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3741205
+END:VEVENT
+BEGIN:VEVENT
+UID:1361d4b8d57ddcc4beca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T160000
+DTEND;TZID=America/New_York:20270130T190000
+SUMMARY:Legends of The Lounge Series: Paige & Ella
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37749
+ 09\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3774909
+END:VEVENT
+BEGIN:VEVENT
+UID:b4b0244420bfabadf521@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Thanks To Gravity
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3669811\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3669811
+END:VEVENT
+BEGIN:VEVENT
+UID:d3434f528d08e24c859e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T220000
+SUMMARY:Truffle: Party Gras
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3754398\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3754398
+END:VEVENT
+BEGIN:VEVENT
+UID:16fcb548fef53076e932@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T200000
+DTEND;TZID=America/New_York:20270211T230000
+SUMMARY:Ramble On Rose
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15 ADV / $20 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3754387\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3754387
+END:VEVENT
+BEGIN:VEVENT
+UID:1f62f9e9511fa4c2ecdf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:All Night Boogie Band & G-Wagon
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3790678\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3790678
+END:VEVENT
+BEGIN:VEVENT
+UID:d21c6e658736704a3581@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Echoes of Floyd
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3788092\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3788092
+END:VEVENT
+BEGIN:VEVENT
+UID:7371e7b9e7ab7fbcaa9e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:Acoustica
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3774394\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3774394
+END:VEVENT
+BEGIN:VEVENT
+UID:02897cfccde10c5404c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T160000
+DTEND;TZID=America/New_York:20270227T190000
+SUMMARY:Legends of the Lounge Series: Timbear
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37944
+ 29\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3794429
+END:VEVENT
+BEGIN:VEVENT
+UID:44510fc9ce377509636a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Dead Man's Waltz
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3750396\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3750396
+END:VEVENT
+BEGIN:VEVENT
+UID:7800fbeecc6eeb4a2175@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Haggis X-1
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $25 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3768887\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3768887
+END:VEVENT
+BEGIN:VEVENT
+UID:fbc48e5a55ebf24167c3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:An Evening With Dizgo
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$20 ADV / $30 Door\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3743281\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3743281
+END:VEVENT
+BEGIN:VEVENT
+UID:3cbf25c42342b6d0f10e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T200000
+DTEND;TZID=America/New_York:20270327T230000
+SUMMARY:Joey Harkum
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3660715\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3660715
+END:VEVENT
+BEGIN:VEVENT
+UID:65e23a81e6165ac8e927@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T160000
+DTEND;TZID=America/New_York:20270410T190000
+SUMMARY:Legends of the Lounge: Elijah Clark
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:$15\nVenue: The Stone Church\, Newmarket\, NH\nDetails: https:/
+ /products.spothopperapp.com/checkout?spotId=475961&externalProductId=37882
+ 69\nMore shows: https://route1live.sugarbizmusic.com/venues/the-stone-chur
+ ch/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3788269
+END:VEVENT
+BEGIN:VEVENT
+UID:ada63afefad75ffc77db@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270424T200000
+DTEND;TZID=America/New_York:20270424T230000
+SUMMARY:Gavin Marengi
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3740377\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3740377
+END:VEVENT
+END:VCALENDAR

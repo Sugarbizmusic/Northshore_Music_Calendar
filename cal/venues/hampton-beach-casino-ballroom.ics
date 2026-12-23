@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hampton Beach Casino Ballroom on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Hampton Beach Casino Ballroom\, Hampton
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d161a1d2f47800b6653@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:One Night of Queen (Gary Mullen & The Works)
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/one-night-of-queen-2027-04-16\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/hampton-beach-casino-bal
+ lroom/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.casinoballroom.com/events/one-night-of-queen-2027-04-16
+END:VEVENT
+BEGIN:VEVENT
+UID:4953a3b95f21f50101a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Toy Factory Project
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/toy-factory-project\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/hampton-beach-casino-ballroom/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.casinoballroom.com/events/toy-factory-project
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0194effc1bb61c3c67@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Tesla
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/tesla\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/hampton-beach-casino-ballroom/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.casinoballroom.com/events/tesla
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2a5d913b6f5bdd6a8d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Tesla
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/tesla-2027-04-24\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/hampton-beach-casino-ballroom/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://www.casinoballroom.com/events/tesla-2027-04-24
+END:VEVENT
+BEGIN:VEVENT
+UID:edc9db4af155521d3087@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Hairball
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/hairball\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/hampton-beach-casino-ballroom/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.casinoballroom.com/events/hairball
+END:VEVENT
+BEGIN:VEVENT
+UID:b1980828aaa0e9ac2877@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Our Last Night
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:sold out\nVenue: Hampton Beach Casino Ballroom\, Hampton\, NH\n
+ Details: https://www.casinoballroom.com/events/our-last-night\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/hampton-beach-casino-ballroom
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.casinoballroom.com/events/our-last-night
+END:VEVENT
+BEGIN:VEVENT
+UID:2f050e4a28e2edb164e5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Our Last Night
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:sold out\nVenue: Hampton Beach Casino Ballroom\, Hampton\, NH\n
+ Details: https://www.casinoballroom.com/events/our-last-night-2027-06-06\n
+ More shows: https://route1live.sugarbizmusic.com/venues/hampton-beach-casi
+ no-ballroom/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.casinoballroom.com/events/our-last-night-2027-06-06
+END:VEVENT
+BEGIN:VEVENT
+UID:cd390b6671929bc234a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Voyage - Celebrating the Music of Journey
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/voyage-celebrating-the-music-of-journ
+ ey-2027-06-19\nMore shows: https://route1live.sugarbizmusic.com/venues/ham
+ pton-beach-casino-ballroom/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.casinoballroom.com/events/voyage-celebrating-the-music-of-j
+ ourney-2027-06-19
+END:VEVENT
+END:VCALENDAR

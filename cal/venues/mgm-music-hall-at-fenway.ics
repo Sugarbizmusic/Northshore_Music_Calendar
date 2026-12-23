@@ -1,0 +1,639 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MGM Music Hall at Fenway on Route 1 Live
+X-WR-CALDESC:Upcoming live music at MGM Music Hall at Fenway\, Boston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:66a2f19cb1378dd79d30@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Gov't Mule
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010064E8A046D797\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010064E8A046D797
+END:VEVENT
+BEGIN:VEVENT
+UID:f487bb39806db2487357@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T200000
+DTEND;TZID=America/New_York:20270117T230000
+SUMMARY:Stella Lefty
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065139846C5C8\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065139846C5C8
+END:VEVENT
+BEGIN:VEVENT
+UID:d154c2b2a96dc968237c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T230000
+SUMMARY:The Xscape Room Tour
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100656B51791A20\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656B51791A20
+END:VEVENT
+BEGIN:VEVENT
+UID:aed8275070a5979e3020@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Boyz II Men
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006542E51CE0F2\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006542E51CE0F2
+END:VEVENT
+BEGIN:VEVENT
+UID:603c8f49b911aa163f3c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Dylan Scott
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006529B9C35B4C\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006529B9C35B4C
+END:VEVENT
+BEGIN:VEVENT
+UID:17f6450576451f00f8f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T190000
+DTEND;TZID=America/New_York:20270210T220000
+SUMMARY:Alan Walker
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065238D249734\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065238D249734
+END:VEVENT
+BEGIN:VEVENT
+UID:be5d63a67a20b94c1a86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:FLO
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653BF322C42F\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653BF322C42F
+END:VEVENT
+BEGIN:VEVENT
+UID:223e27135997f64607dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:State Radio
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653EB99F6C97\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653EB99F6C97
+END:VEVENT
+BEGIN:VEVENT
+UID:431ccf0e73d66d82a196@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T200000
+DTEND;TZID=America/New_York:20270215T230000
+SUMMARY:2hollis
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065509A289D8A\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065509A289D8A
+END:VEVENT
+BEGIN:VEVENT
+UID:3e49eb27399b89b4dc0e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T200000
+DTEND;TZID=America/New_York:20270221T230000
+SUMMARY:Styx
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100654DB009EB8D\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654DB009EB8D
+END:VEVENT
+BEGIN:VEVENT
+UID:c79199484c3f159b402e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:GusterMania Live at MGM!
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100656ADDBE19DB\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656ADDBE19DB
+END:VEVENT
+BEGIN:VEVENT
+UID:20d05f07658c0fc817b0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270302T200000
+DTEND;TZID=America/New_York:20270302T230000
+SUMMARY:Remi Wolf
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006546DEE3F4C9\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006546DEE3F4C9
+END:VEVENT
+BEGIN:VEVENT
+UID:a7ce450b64d138b60642@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270303T200000
+DTEND;TZID=America/New_York:20270303T230000
+SUMMARY:Remi Wolf
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006546DEF6F505\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006546DEF6F505
+END:VEVENT
+BEGIN:VEVENT
+UID:e3cea3bfd7c8430a4258@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Brit Floyd
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006529B5F9491B\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006529B5F9491B
+END:VEVENT
+BEGIN:VEVENT
+UID:824c79f38ad9246201fd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:NEEDTOBREATHE
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100652A1103BD3F\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652A1103BD3F
+END:VEVENT
+BEGIN:VEVENT
+UID:42aa05b7c5e2ffa533af@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T190000
+DTEND;TZID=America/New_York:20270306T220000
+SUMMARY:Meshuggah
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065549BD86898\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065549BD86898
+END:VEVENT
+BEGIN:VEVENT
+UID:5d2e76bd40ec73c8fa71@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T193000
+DTEND;TZID=America/New_York:20270307T223000
+SUMMARY:Polyphia
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010064C9E15F4752\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010064C9E15F4752
+END:VEVENT
+BEGIN:VEVENT
+UID:391a13a156929550d815@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:Westlife
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100656518978775\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656518978775
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8d2e8bfa0391e2b7cf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:Dropkick Murphys
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006533FFA73B59\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006533FFA73B59
+END:VEVENT
+BEGIN:VEVENT
+UID:e57e1f80c8f4f432acba@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T140000
+DTEND;TZID=America/New_York:20270313T170000
+SUMMARY:Mini Concert with Dropkick Murphys
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006533FFB73BBA\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006533FFB73BBA
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5dcc3f45729ec882bd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T190000
+DTEND;TZID=America/New_York:20270313T220000
+SUMMARY:Dropkick Murphys
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006533FFB23B9E\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006533FFB23B9E
+END:VEVENT
+BEGIN:VEVENT
+UID:95d1e58a27acb7fb70a4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T160000
+DTEND;TZID=America/New_York:20270314T190000
+SUMMARY:Dropkick Murphys
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006537BF0F93CE\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006537BF0F93CE
+END:VEVENT
+BEGIN:VEVENT
+UID:fa4ce151a88c0d9c95de@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270316T200000
+DTEND;TZID=America/New_York:20270316T230000
+SUMMARY:Ashe
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100655CB8F657C4\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100655CB8F657C4
+END:VEVENT
+BEGIN:VEVENT
+UID:4e79b4514ec3450f2825@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Dashboard Confessional
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065675097B93A\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065675097B93A
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a1c5c7938e9f3f4e17@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:jigitz x oskar med k
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100658D16EAB492\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100658D16EAB492
+END:VEVENT
+BEGIN:VEVENT
+UID:6e649d5c4a8dfebacc5e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T200000
+DTEND;TZID=America/New_York:20270327T230000
+SUMMARY:Jay Wheeler
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006545A6FAA9EE\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006545A6FAA9EE
+END:VEVENT
+BEGIN:VEVENT
+UID:21e885e8a47447ecfe64@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:Santana
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006569A02C7032\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006569A02C7032
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f1082b4cbebf6f06cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270407T200000
+DTEND;TZID=America/New_York:20270407T230000
+SUMMARY:Death Cab for Cutie
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100652AF54DC3B9\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652AF54DC3B9
+END:VEVENT
+BEGIN:VEVENT
+UID:150a572d3377b8b3a5d6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270408T200000
+DTEND;TZID=America/New_York:20270408T230000
+SUMMARY:Death Cab for Cutie
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100652AF550C3CE\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652AF550C3CE
+END:VEVENT
+BEGIN:VEVENT
+UID:ee4b50f951e6a8f5dcff@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270414T200000
+DTEND;TZID=America/New_York:20270414T230000
+SUMMARY:Cleo Sol
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065729949B21E\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065729949B21E
+END:VEVENT
+BEGIN:VEVENT
+UID:11dcfd280c1cc6cced20@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:BeBe & CeCe Winans
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006569D613E3AE\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006569D613E3AE
+END:VEVENT
+BEGIN:VEVENT
+UID:417dfc66e5e13c138166@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T200000
+DTEND;TZID=America/New_York:20270420T230000
+SUMMARY:Sam Fender
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100656601C51D70\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656601C51D70
+END:VEVENT
+BEGIN:VEVENT
+UID:971c602f846c8846bc72@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270422T200000
+DTEND;TZID=America/New_York:20270422T230000
+SUMMARY:Fontaines D.C.
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006535BB7D169E\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006535BB7D169E
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a80bb22fe82e70cdb8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T200000
+DTEND;TZID=America/New_York:20270423T230000
+SUMMARY:Fontaines D.C.
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006535BB8316A8\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006535BB8316A8
+END:VEVENT
+BEGIN:VEVENT
+UID:b5fc01da95d370c54650@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270427T200000
+DTEND;TZID=America/New_York:20270427T230000
+SUMMARY:A Perfect Circle with The Cult
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653799BEDB6D\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653799BEDB6D
+END:VEVENT
+BEGIN:VEVENT
+UID:7266ec9a8b3143637f5a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270429T193000
+DTEND;TZID=America/New_York:20270429T223000
+SUMMARY:Judas Priest
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006584E3AF4242\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006584E3AF4242
+END:VEVENT
+BEGIN:VEVENT
+UID:5d5bf062074214cad771@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270501T190000
+DTEND;TZID=America/New_York:20270501T220000
+SUMMARY:Carpenter Brut
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006579C0859DA9\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006579C0859DA9
+END:VEVENT
+BEGIN:VEVENT
+UID:e4303be23a027a4cda32@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270503T200000
+DTEND;TZID=America/New_York:20270503T230000
+SUMMARY:Angine de Poitrine
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100654FCFA64145\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654FCFA64145
+END:VEVENT
+BEGIN:VEVENT
+UID:0873d26644dd4e230016@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270511T183000
+DTEND;TZID=America/New_York:20270511T213000
+SUMMARY:PRESIDENT
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100656A11BAC219\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656A11BAC219
+END:VEVENT
+BEGIN:VEVENT
+UID:6206458083a304c92ab8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270514T200000
+DTEND;TZID=America/New_York:20270514T230000
+SUMMARY:BUNT.
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653DDEB590D9\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653DDEB590D9
+END:VEVENT
+BEGIN:VEVENT
+UID:743de26fbd434b0b0070@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270519T193000
+DTEND;TZID=America/New_York:20270519T223000
+SUMMARY:Carly Rae Jepsen
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653AF339EDA9\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653AF339EDA9
+END:VEVENT
+BEGIN:VEVENT
+UID:b8d4160aac91a494e9c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270523T200000
+DTEND;TZID=America/New_York:20270523T230000
+SUMMARY:The Warning
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100652ADA331C76\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100652ADA331C76
+END:VEVENT
+BEGIN:VEVENT
+UID:0cba27bd2d28d734259b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270528T190000
+DTEND;TZID=America/New_York:20270528T220000
+SUMMARY:Mayday Parade
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010065833906106A\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065833906106A
+END:VEVENT
+BEGIN:VEVENT
+UID:a692246618770f9c418b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270529T200000
+DTEND;TZID=America/New_York:20270529T230000
+SUMMARY:Two Friends
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006562FBF6428F\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006562FBF6428F
+END:VEVENT
+BEGIN:VEVENT
+UID:9f29fb9e664cf9e65861@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270601T200000
+DTEND;TZID=America/New_York:20270601T230000
+SUMMARY:FKJ
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/010064BBF09E93E6\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010064BBF09E93E6
+END:VEVENT
+BEGIN:VEVENT
+UID:420cd11079cc75d5bcb9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270724T200000
+DTEND;TZID=America/New_York:20270724T230000
+SUMMARY:Leon Bridges
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100653A130EF7AC\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100653A130EF7AC
+END:VEVENT
+BEGIN:VEVENT
+UID:4139e725a58e04cdc23c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270815T190000
+DTEND;TZID=America/New_York:20270815T220000
+SUMMARY:Sienna Spiro
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/0100654ED90A44F7\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100654ED90A44F7
+END:VEVENT
+END:VCALENDAR

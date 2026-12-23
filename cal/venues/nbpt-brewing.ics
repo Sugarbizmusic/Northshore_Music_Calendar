@@ -1,0 +1,225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NBPT Brewing on Route 1 Live
+X-WR-CALDESC:Upcoming live music at NBPT Brewing\, Newburyport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f85ae6da7237db81c168@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Two Towns Band
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/two-towns-band\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/two-towns-band
+END:VEVENT
+BEGIN:VEVENT
+UID:820f313d393f243dc284@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Steve Trapper & Shira Moss
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/steve-trapper-shira-moss-1\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/steve-trapper-shira-moss-1
+END:VEVENT
+BEGIN:VEVENT
+UID:2ffb41b988e8d7d64c4e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Allegra & the Daydreamers
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/allegra-the-daydreamers\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/allegra-the-daydreamers
+END:VEVENT
+BEGIN:VEVENT
+UID:480141d46efbd9dd49c0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T180000
+SUMMARY:Joppa Jam
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst
+END:VEVENT
+BEGIN:VEVENT
+UID:dba77414f1e5b70837a4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Cole Davidson
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/cole-davidson\nMore shows: https://route1live.su
+ garbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/cole-davidson
+END:VEVENT
+BEGIN:VEVENT
+UID:311be805e5adaa17b121@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Funny Feelingz
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/funny-feelingz-4\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/funny-feelingz-4
+END:VEVENT
+BEGIN:VEVENT
+UID:0180b0a1bbfefaa2eee4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Massive Prophet NYE party complete with grilled cheese
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/massive-prophet-nye-party-complete-with-grilled-
+ cheese\nMore shows: https://route1live.sugarbizmusic.com/venues/nbpt-brewi
+ ng/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.nbptbrewing.com/events-list/massive-prophet-nye-party-compl
+ ete-with-grilled-cheese
+END:VEVENT
+BEGIN:VEVENT
+UID:cd3d22482cbf353d009c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Way Up South
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2241216bffa3f3d441@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T140000
+DTEND;TZID=America/New_York:20270102T170000
+SUMMARY:ATLAS
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/atlas\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/atlas
+END:VEVENT
+BEGIN:VEVENT
+UID:17da50a26fdcade131b0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T210000
+SUMMARY:The Fool's Agenda
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/the-fools-agenda-5\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/the-fools-agenda-5
+END:VEVENT
+BEGIN:VEVENT
+UID:fb99cc4413361cd9d83b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T180000
+DTEND;TZID=America/New_York:20270123T210000
+SUMMARY:Sugar Business 2027 Kickoff
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Free\nVenue: NBPT Brewing\, Newburyport\, MA\nDetails: https://
+ route1live.sugarbizmusic.com/#promo-pmxxeq0r2\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://route1live.sugarbizmusic.com/#promo-pmxxeq0r2
+END:VEVENT
+BEGIN:VEVENT
+UID:70b099f4eb64bf42d20b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T180000
+DTEND;TZID=America/New_York:20270409T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:4b7ccb5b4b4e09d2b32a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Sugar Business
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:922aca7ba0d87a89ba05@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271030T180000
+DTEND;TZID=America/New_York:20271030T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:b24ff1406ab806c1699d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271217T180000
+DTEND;TZID=America/New_York:20271217T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+END:VCALENDAR

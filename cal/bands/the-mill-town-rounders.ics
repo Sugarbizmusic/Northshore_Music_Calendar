@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Mill Town Rounders on Route 1 Live
+X-WR-CALDESC:Upcoming The Mill Town Rounders shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c5affc05896885d102c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T230000
+SUMMARY:The Mill Town Rounders
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-mill-town-rounders-january-06-2027-794106\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.sanctuarymaynard.com/shows/the-mill-town-rounders-january-0
+ 6-2027-794106
+END:VEVENT
+END:VCALENDAR

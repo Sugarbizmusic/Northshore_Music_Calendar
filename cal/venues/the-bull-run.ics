@@ -1,0 +1,210 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Bull Run on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Bull Run\, Shirley
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:1ae20df0789216ccfa8e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:The Matt Swanton Band
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2542\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2542
+END:VEVENT
+BEGIN:VEVENT
+UID:eee0622595227ddd3d3f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve with The Fools + The Atlantic Avenue Band
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2537\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2537
+END:VEVENT
+BEGIN:VEVENT
+UID:a9c85798072510b9805e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:The Corvettes Doo Wop Revue
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2543\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2543
+END:VEVENT
+BEGIN:VEVENT
+UID:ff1c1667028eb3ba148c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:DeadBeat with Mark Karan and Wally Ingram
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2544\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2544
+END:VEVENT
+BEGIN:VEVENT
+UID:1d297894987034e08cde@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Anthony Geraci
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2481\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2481
+END:VEVENT
+BEGIN:VEVENT
+UID:e6b950e3ebeb784d914e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Danny Klein's Full House
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2545\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2545
+END:VEVENT
+BEGIN:VEVENT
+UID:34144109039e8dde1b6d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Erin Harpe & Countryman Jim - Front Porch Blues
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2546\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2546
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f843062fe2bb6596d4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Delta Generators
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2551\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2551
+END:VEVENT
+BEGIN:VEVENT
+UID:4873e674d44846d919d9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Kyle Carey
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2563\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2563
+END:VEVENT
+BEGIN:VEVENT
+UID:320db7b74fb1a8778788@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ana Popovic
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-bull-run/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:140bbf25baffa881cc0e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Disco Lemonade
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-bull-run/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:cbcc46a5d5fedaef8d1d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Ronnie Earl & the Broadcasters
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-bull-run/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3df17c02dc4ada6b9f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:North Mississippi Allstars
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-bull-run/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:990bf5f30773d1923156@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Ball In The House
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-bull-run/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/
+END:VEVENT
+END:VCALENDAR

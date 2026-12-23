@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Bebop on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Bebop\, Boston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5cce7df7d209ee153fa4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Cory Phillipps
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2026/12/26/cory-phillipps\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2026/12/26/cory-phillipps
+END:VEVENT
+BEGIN:VEVENT
+UID:9e26eae997b9cb798d8c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T230000
+SUMMARY:Sean Caulfield
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2027/1/2/sean-caulfield\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/2/sean-caulfield
+END:VEVENT
+BEGIN:VEVENT
+UID:84d3c207e03d52be8be1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T220000
+SUMMARY:Andrew Geano
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2027/1/9/andrew-geano\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/9/andrew-geano
+END:VEVENT
+BEGIN:VEVENT
+UID:bbb4df20d9ce81c58e6c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Cam Cotham
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2027/1/16/cam-cotham\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/16/cam-cotham
+END:VEVENT
+BEGIN:VEVENT
+UID:170de16104c23d39355e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T223000
+DTEND;TZID=America/New_York:20270117T013000
+SUMMARY:Superpink
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
+ bopboston.com/new-events/2027/1/16/superpink\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/16/superpink
+END:VEVENT
+BEGIN:VEVENT
+UID:5df21d6d793756ab59d1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:Theo Linebaugh
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2027/1/23/theo-linebaugh\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/23/theo-linebaugh
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d9522d16ac1fd1dec4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T223000
+DTEND;TZID=America/New_York:20270124T013000
+SUMMARY:Float Stanley
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
+ bopboston.com/new-events/2027/1/23/float-stanley\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/23/float-stanley
+END:VEVENT
+BEGIN:VEVENT
+UID:014709d7c4559f2afb6c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T190000
+DTEND;TZID=America/New_York:20270130T220000
+SUMMARY:Rob Thackery
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:all ages\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.
+ thebebopboston.com/new-events/2027/1/30/rob-thackery\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/30/rob-thackery
+END:VEVENT
+BEGIN:VEVENT
+UID:4181a0544ff9c7131d6f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T223000
+DTEND;TZID=America/New_York:20270131T013000
+SUMMARY:Street Talk
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
+ bopboston.com/new-events/2027/1/30/street-talk\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/30/street-talk
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fire on Route 1 Live
+X-WR-CALDESC:Upcoming Fire shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6a7a562a02d55dbd88b0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Fire\, Escape! / Dowsing Rod / King Puck
+LOCATION:O'Brien's Pub\, Allston\, MA
+DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
+ bboston.com/show/fire-escape-dowsing-rod-king-puck/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://obrienspubboston.com/show/fire-escape-dowsing-rod-king-puck/
+END:VEVENT
+END:VCALENDAR

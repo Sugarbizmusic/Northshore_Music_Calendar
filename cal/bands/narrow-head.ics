@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Narrow Head on Route 1 Live
+X-WR-CALDESC:Upcoming Narrow Head shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a40fd3ac5d4e6209653e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T220000
+SUMMARY:Narrow Head\, Soul Blind\, Seko
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east-downsta
+ irs-tickets/14448724\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east
+ -downstairs-tickets/14448724
+END:VEVENT
+END:VCALENDAR

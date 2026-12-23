@@ -1,0 +1,482 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Soundcheck Studios on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Soundcheck Studios\, Pembroke
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54c27418c94425d1011b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Playing Dead - Grateful Wednesday Residency
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/playing-dead-grateful-wednesday-residency-23
+ -dec\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-s
+ tudios/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
+ y-residency-23-dec
+END:VEVENT
+BEGIN:VEVENT
+UID:695e0322a9b8d3f37ecc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Boxing Day w/ Hitch & Friends + Larsen
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/hitch-holiday-hoe-down-26-dec\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://www.soundcheck-studios.com/shows/hitch-holiday-hoe-down-26-dec
+END:VEVENT
+BEGIN:VEVENT
+UID:e9ff847c5f62c88c50c2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Dobbs' Dead - feat. members of Goose\, Dogs In A Pile + more!
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/dobbs-dead-28-dec\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/dobbs-dead-28-dec
+END:VEVENT
+BEGIN:VEVENT
+UID:c2ddc797b9f36dabd9ad@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Booty Vortex - New Year's Eve Celebration!!
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/booty-vortex-31-dec\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/booty-vortex-31-dec
+END:VEVENT
+BEGIN:VEVENT
+UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Little Lies - A Tribute to Fleetwood Mac
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tribute-01-jan\n
+ More shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
+ ibute-01-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:41e63062ca998770df01@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Playing Dead - A Grateful Dead Tribute: 2027 Kickoff!
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/playing-dead-grateful-dead-tribute-2027-kick
+ -off-02-jan\nMore shows: https://route1live.sugarbizmusic.com/venues/sound
+ check-studios/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-dead-tri
+ bute-2027-kick-off-02-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:2faaa9f77d7af62a8590@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Oh Kee Pa Orchestra: A Phish Tribute
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
+ ://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tribute-fr
+ ee-admission-07-jan\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/soundcheck-studios/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/oh-kee-pa-orchestra-a-phish-tr
+ ibute-free-admission-07-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:4fcdaaf95c225b6ff9dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:The PickPockets w/ The Dylan Wheaton Band
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/the-pickpockets-w-the-dylan-wheaton-band-08-
+ jan\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-st
+ udios/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/the-pickpockets-w-the-dylan-wh
+ eaton-band-08-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:eebee6e4c213fd381579@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Ky Farrar Presents Home Sweet Home ft. Late 9\, Major Moment\, Fath
+ om Farewell\, Never Gonna Make It\, Scarecrow Hill
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-home-ft-late-9
+ -major-moment-fathom-farewell-never-gonna-make-it-scarecrow-hill-09-jan\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.soundcheck-studios.com/shows/ky-farrar-presents-home-sweet-
+ home-ft-late-9-major-moment-fathom-farewell-never-gonna-make-it-scarecrow-
+ hill-09-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:e9296c481b9e14e8a420@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Michele Rockwell Band
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
+ ://www.soundcheck-studios.com/shows/michele-rockwell-band-free-admission-1
+ 4-jan\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-
+ studios/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/michele-rockwell-band-free-adm
+ ission-14-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:46b0fb7cc8f0520758d1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Rebels - The Tom Petty Tribute Band
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/rebels-the-tom-petty-tribute-band-15-jan\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.soundcheck-studios.com/shows/rebels-the-tom-petty-tribute-b
+ and-15-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AM Gold Yacht Rock
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:181ad7bb22d5dcffe3b2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Soul Box
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Free\nVenue: Soundcheck Studios\, Pembroke\, MA\nDetails: https
+ ://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.soundcheck-studios.com/shows/soul-box-free-admission-21-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:3dcb80762ea95b539e0a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Neighbor - Dux & Rob's Final Show
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/neighbor-22-jan\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/neighbor-22-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:5033dbc681741b089851@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Nashville Express: A Tribute to Modern Country Music
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/nashville-express-a-tribute-to-modern-countr
+ y-music-23-jan\nMore shows: https://route1live.sugarbizmusic.com/venues/so
+ undcheck-studios/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/nashville-express-a-tribute-to
+ -modern-country-music-23-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:16e2cd9dcb9d59ced8c7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Badfish - A Tribute to Sublime w/ Kash'd Out
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-watch-your-mout
+ h-2027-tour-w-special-guest-kash-d-out-28-jan\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/badfish-a-tribute-to-sublime-w
+ atch-your-mouth-2027-tour-w-special-guest-kash-d-out-28-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:33995f63afbdb24050b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Back to the Start: A Tribute to Coldplay
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/back-to-the-start-a-tribute-to-coldplay-29-j
+ an\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-stu
+ dios/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/back-to-the-start-a-tribute-to
+ -coldplay-29-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:289adb0739f5729887f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-the-grateful-d
+ ead-and-steely-dan-30-jan\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/soundcheck-studios/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-
+ the-grateful-dead-and-steely-dan-30-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:75614aecca8f72a7499b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Grateful Dub w/ Special Guests Roots of Creation
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/grateful-dub-05-feb\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/grateful-dub-05-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:a650099394144ca0d4c6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Honeycomb & Jason Leech
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/honeycomb-jason-leech-w-support-tba-06-feb\n
+ More shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.soundcheck-studios.com/shows/honeycomb-jason-leech-w-suppor
+ t-tba-06-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:eff0d751609508b4a050@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:The Dave Matthews Tribute Band - Burnin' One Tour
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/the-dave-matthews-tribute-band-burnin-one-to
+ ur-12-feb\nMore shows: https://route1live.sugarbizmusic.com/venues/soundch
+ eck-studios/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/the-dave-matthews-tribute-band
+ -burnin-one-tour-12-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:adb5a2b68315e84a586f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:World on Fire: A Tribute To Stick Figure
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/world-on-fire-a-stick-figure-tribute-19-feb\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studio
+ s/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.soundcheck-studios.com/shows/world-on-fire-a-stick-figure-t
+ ribute-19-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef2461525fada746ea3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:King Jeremy: A Pearl Jam Anthology w/ Say Hello 2 Heaven
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthology-w-say-hell
+ o-2-heaven-20-feb\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /soundcheck-studios/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthol
+ ogy-w-say-hello-2-heaven-20-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2b5c6ba1e123f7d207@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:A Band of Brothers: An Allstar Tribute to the Allman Brothers
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/band-of-brothers-an-allstar-tribute-to-the-a
+ llman-brothers-27-feb\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/soundcheck-studios/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/band-of-brothers-an-allstar-tr
+ ibute-to-the-allman-brothers-27-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:1e1ed98b5b9afec6cdd5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Prince/Bowie: The Music of Prince & David Bowie
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/prince-bowie-the-music-of-prince-david-bowie
+ -20-mar\nMore shows: https://route1live.sugarbizmusic.com/venues/soundchec
+ k-studios/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/prince-bowie-the-music-of-prin
+ ce-david-bowie-20-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:963afb9f104fad8fb537@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Gyasi
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/gyasi-21-mar\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/gyasi-21-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:fad1c55e49750a9f2af6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Joey Harkum
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/joey-harkum-26-mar\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/joey-harkum-26-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:54da5555c67bad936572@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Tool Tribute: Opiate w/ Alice
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03-apr\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://www.soundcheck-studios.com/shows/tool-tribute-opiate-w-alice-03
+ -apr
+END:VEVENT
+BEGIN:VEVENT
+UID:d114cb2b80ce2f74fc37@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Nightrain: The Guns & Roses Tribute Experience w/ All Sinners
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/nightrain-the-guns-roses-tribute-experience-
+ w-all-sinners-09-apr\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/soundcheck-studios/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/nightrain-the-guns-roses-tribu
+ te-experience-w-all-sinners-09-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:80118c60abf969aee3e5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:The Last Revel - Celebrating 10 Years of Hazard & Fate w/ The Last 
+ Wild Buffalo
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/the-last-revel-celebrating-10-years-of-hazar
+ d-fate-16-apr\nMore shows: https://route1live.sugarbizmusic.com/venues/sou
+ ndcheck-studios/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/the-last-revel-celebrating-10-
+ years-of-hazard-fate-16-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:3f7a0ef9ad01046d427f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:The Furious Bongos: A Tribute to Frank Zappa
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/the-furious-bongos-a-tribute-to-frank-zappa-
+ 20-apr\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck
+ -studios/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/the-furious-bongos-a-tribute-t
+ o-frank-zappa-20-apr
+END:VEVENT
+END:VCALENDAR

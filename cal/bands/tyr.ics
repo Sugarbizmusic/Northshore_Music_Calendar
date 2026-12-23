@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tyr on Route 1 Live
+X-WR-CALDESC:Upcoming Tyr shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:24bcffe498e6475edd5a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T180000
+DTEND;TZID=America/New_York:20270310T210000
+SUMMARY:Tyr\, Dynazty\, Dominum\, Edge of Paradise
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$35.50\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-east-downsta
+ irs-tickets/15062453\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-east
+ -downstairs-tickets/15062453
+END:VEVENT
+END:VCALENDAR

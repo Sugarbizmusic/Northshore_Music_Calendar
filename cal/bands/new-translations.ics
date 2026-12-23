@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Translations on Route 1 Live
+X-WR-CALDESC:Upcoming New Translations shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db13a97e1d753705ee2a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T190000
+DTEND;TZID=America/New_York:20270401T220000
+SUMMARY:New Translations
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/new-translations-middle-east-upstairs-tickets/15089153\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.ticketweb.com/event/new-translations-middle-east-upstairs-t
+ ickets/15089153
+END:VEVENT
+BEGIN:VEVENT
+UID:653e7782bd7cdee0f4fe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:New Translations
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43581882-new-translations-at-portland-house-of
+ -music-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /portland-house-of-music/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581882-new-translations-at-portland
+ -house-of-music-and-events
+END:VEVENT
+END:VCALENDAR

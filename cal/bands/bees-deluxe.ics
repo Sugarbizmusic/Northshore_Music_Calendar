@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bees Deluxe on Route 1 Live
+X-WR-CALDESC:Upcoming Bees Deluxe shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5f6780718d7a268fa9ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T173000
+DTEND;TZID=America/New_York:20270129T203000
+SUMMARY:Bees Deluxe - Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/bees-deluxe-barside-january-29-2027-750774\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-january-29-2
+ 027-750774
+END:VEVENT
+BEGIN:VEVENT
+UID:2204c02ed1b82a5dd1cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T173000
+DTEND;TZID=America/New_York:20270306T203000
+SUMMARY:Bees Deluxe - Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/bees-deluxe-barside-march-06-2027-750780\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-march-06-202
+ 7-750780
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Remembering Bobby — An Evening on Route 1 Live
+X-WR-CALDESC:Upcoming Remembering Bobby — An Evening shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:03b405ec311e7c6cac12@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Remembering Bobby — An Evening with Playing Dead
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/remembering-bobby-an-evening-with-playing-dead-january-0
+ 9-2027-736571\nMore shows: https://route1live.sugarbizmusic.com/venues/san
+ ctuary/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/remembering-bobby-an-evening-wit
+ h-playing-dead-january-09-2027-736571
+END:VEVENT
+END:VCALENDAR

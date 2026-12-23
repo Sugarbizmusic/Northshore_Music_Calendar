@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gill Aharon Trio on Route 1 Live
+X-WR-CALDESC:Upcoming Gill Aharon Trio shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6428cbe417b2071bd77f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T201500
+DTEND;TZID=America/New_York:20261223T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb35bbe08c11cad3a4d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T201500
+DTEND;TZID=America/New_York:20261230T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ff589fdc4243a664fee0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T201500
+DTEND;TZID=America/New_York:20270106T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a4faf6860a54dcf63dad@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T201500
+DTEND;TZID=America/New_York:20270113T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:95d7ddfca71685bdd20b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270120T201500
+DTEND;TZID=America/New_York:20270120T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:25713833533c20207c08@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T201500
+DTEND;TZID=America/New_York:20270127T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1c4808403a6001a48f1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T201500
+DTEND;TZID=America/New_York:20270203T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:baa3037a174f6c751a42@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T201500
+DTEND;TZID=America/New_York:20270210T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5c62a7b61abc740d8887@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T201500
+DTEND;TZID=America/New_York:20270217T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6af27f93cad60c315247@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270224T201500
+DTEND;TZID=America/New_York:20270224T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+END:VCALENDAR

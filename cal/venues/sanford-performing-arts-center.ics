@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sanford Performing Arts Center on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Sanford Performing Arts Center\, Sanfor
+ d
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6ac07e019b1d7ac7e564@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Naturally 7
+LOCATION:Sanford Performing Arts Center\, Sanford\, ME
+DESCRIPTION:Venue: Sanford Performing Arts Center\, Sanford\, ME\nDetails: 
+ https://songkick.com/concerts/43527476-naturally-7-at-sanford-high-school-
+ performing-arts-center\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/sanford-performing-arts-center/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43527476-naturally-7-at-sanford-high-scho
+ ol-performing-arts-center
+END:VEVENT
+END:VCALENDAR

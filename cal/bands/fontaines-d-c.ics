@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fontaines D.C. on Route 1 Live
+X-WR-CALDESC:Upcoming Fontaines D.C. shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:971c602f846c8846bc72@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270422T200000
+DTEND;TZID=America/New_York:20270422T230000
+SUMMARY:Fontaines D.C.
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006535BB7D169E\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006535BB7D169E
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a80bb22fe82e70cdb8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T200000
+DTEND;TZID=America/New_York:20270423T230000
+SUMMARY:Fontaines D.C.
+LOCATION:MGM Music Hall at Fenway\, Boston\, MA
+DESCRIPTION:Venue: MGM Music Hall at Fenway\, Boston\, MA\nDetails: https:/
+ /www.ticketmaster.com/event/01006535BB8316A8\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/mgm-music-hall-at-fenway/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/01006535BB8316A8
+END:VEVENT
+END:VCALENDAR

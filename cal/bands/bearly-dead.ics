@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bearly Dead on Route 1 Live
+X-WR-CALDESC:Upcoming Bearly Dead shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a62fb0be863767ee5a86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Bearly Dead
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/bearly-dead-december-26-2026-727197\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/bearly-dead-december-26-2026-727
+ 197
+END:VEVENT
+BEGIN:VEVENT
+UID:561cc505337aa436f796@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270723T200000
+DTEND;TZID=America/New_York:20270723T230000
+SUMMARY:Bearly Dead
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 749\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274749
+END:VEVENT
+END:VCALENDAR

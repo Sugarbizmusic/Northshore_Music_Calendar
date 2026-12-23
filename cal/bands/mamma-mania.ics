@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mamma Mania on Route 1 Live
+X-WR-CALDESC:Upcoming Mamma Mania shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:05b1f2ab6313f81ae7ed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T200000
+DTEND;TZID=America/New_York:20270129T230000
+SUMMARY:Mamma Mania (ABBA Tribute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$33-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDeta
+ ils: https://www.blueoceanhall.com/event/mamma-mania/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.blueoceanhall.com/event/mamma-mania/
+END:VEVENT
+END:VCALENDAR

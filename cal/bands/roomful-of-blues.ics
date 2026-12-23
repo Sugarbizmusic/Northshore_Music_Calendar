@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roomful of Blues on Route 1 Live
+X-WR-CALDESC:Upcoming Roomful of Blues shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:339185c32c192dece7fe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:Roomful of Blues
+LOCATION:Tupelo Music Hall\, Derry\, NH
+DESCRIPTION:Venue: Tupelo Music Hall\, Derry\, NH\nDetails: https://www.axs
+ .com/events/1493916\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/tupelo-music-hall/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://www.axs.com/events/1493916
+END:VEVENT
+BEGIN:VEVENT
+UID:2280df828ab578f5640d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:Roomful of Blues
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/roomful-of-blues-1lahzc\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://tickets.citywinery.com/event/roomful-of-blues-1lahzc
+END:VEVENT
+BEGIN:VEVENT
+UID:318b15c107f1dc2155bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T200000
+DTEND;TZID=America/New_York:20270423T230000
+SUMMARY:Roomful of Blues
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/roomful-of-blues/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/roomful-of-blues/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1612 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Middle East on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Middle East\, Cambridge
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c4f862b26019fb052670@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Amelia Dyer\, Kurtain Hanger\, Mortal Injury\, Slit\, Outnumbered
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$17.77\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/amelia-dyer-kurtain-hanger-mortal-middle-east-u
+ pstairs-tickets/15075743\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/amelia-dyer-kurtain-hanger-mortal-middl
+ e-east-upstairs-tickets/15075743
+END:VEVENT
+BEGIN:VEVENT
+UID:a78dccbfda350d2156f0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T210000
+DTEND;TZID=America/New_York:20261223T000000
+SUMMARY:Oh Kee Pa Orchestra
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-tickets/14806853\n
+ More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.ticketweb.com/event/oh-kee-pa-orchestra-middle-east-zuzu-ti
+ ckets/14806853
+END:VEVENT
+BEGIN:VEVENT
+UID:995737adeb6afee2e774@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T213000
+DTEND;TZID=America/New_York:20261223T003000
+SUMMARY:Mood
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031624\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 4031624
+END:VEVENT
+BEGIN:VEVENT
+UID:843d630518ebe2574de0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Tripper Gore\, Witchspire\, 3-Phase
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle-east-ups
+ tairs-tickets/15117503\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle-
+ east-upstairs-tickets/15117503
+END:VEVENT
+BEGIN:VEVENT
+UID:d82e3c4fe0c0bdff388b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T210000
+DTEND;TZID=America/New_York:20261224T000000
+SUMMARY:A Wobbly Christmas (Wobbly Fam)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/wobbly-fam-presents-a-wobbly-middle-east-zuzu-tickets/1
+ 4725623\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
+ e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.ticketweb.com/event/wobbly-fam-presents-a-wobbly-middle-eas
+ t-zuzu-tickets/14725623
+END:VEVENT
+BEGIN:VEVENT
+UID:6811efc2a517e85393f0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261224T170000
+DTEND;TZID=America/New_York:20261224T200000
+SUMMARY:Three Dollar Mix
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/three-dollar-mix-middle-east-cornerbakery-tickets/14280
+ 614\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-ea
+ st/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.ticketweb.com/event/three-dollar-mix-middle-east-cornerbake
+ ry-tickets/14280614
+END:VEVENT
+BEGIN:VEVENT
+UID:5d9bca410f9fd81b2b76@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T220000
+SUMMARY:Black & White And Party (The Cultural Collective)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-cultural-collective-presents-black-middle-e
+ ast-upstairs-tickets/14308714\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/the-cultural-collective-presents-black-
+ middle-east-upstairs-tickets/14308714
+END:VEVENT
+BEGIN:VEVENT
+UID:a9887f1e1db163c5b898@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T213000
+DTEND;TZID=America/New_York:20261227T003000
+SUMMARY:Gino Gallo\, Zucchii
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/gino-gallo-zucchii-middle-east-cornerbakery-tickets/151
+ 03603\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
+ east/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.ticketweb.com/event/gino-gallo-zucchii-middle-east-cornerba
+ kery-tickets/15103603
+END:VEVENT
+BEGIN:VEVENT
+UID:1122d7e8c49132cc641d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T170000
+DTEND;TZID=America/New_York:20261227T200000
+SUMMARY:Ollie Gullick
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/-ollie-gullick-middle-east-cornerbakery-tickets/1432332
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.ticketweb.com/event/-ollie-gullick-middle-east-cornerbakery
+ -tickets/14323324
+END:VEVENT
+BEGIN:VEVENT
+UID:07da7c56940ed4e25872@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T220000
+SUMMARY:Eamon Greene\, Wendy Lucas\, Kate Loraine
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/eamon-greene-wendy-lucas-middle-east-upstairs-t
+ ickets/15065103\nMore shows: https://route1live.sugarbizmusic.com/venues/t
+ he-middle-east/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.ticketweb.com/event/eamon-greene-wendy-lucas-middle-east-up
+ stairs-tickets/15065103
+END:VEVENT
+BEGIN:VEVENT
+UID:55ff5ce093fdedad1095@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T230000
+SUMMARY:The Freestyle Clinic w/ Seti Tzu
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/the-freestyle-clinic-w-seti-middle-east-cornerbakery-ti
+ ckets/14118994\nMore shows: https://route1live.sugarbizmusic.com/venues/th
+ e-middle-east/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://www.ticketweb.com/event/the-freestyle-clinic-w-seti-middle-east
+ -cornerbakery-tickets/14118994
+END:VEVENT
+BEGIN:VEVENT
+UID:13db83fc76399cddcb5e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T210000
+DTEND;TZID=America/New_York:20261228T000000
+SUMMARY:MetaFaction\, Girthworm\, Sons of Greenwich\, Witches Tears
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/metafaction-middle-east-zuzu-tickets/14089504\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.ticketweb.com/event/metafaction-middle-east-zuzu-tickets/14
+ 089504
+END:VEVENT
+BEGIN:VEVENT
+UID:a8107e9f23966cf71f6e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Juhraj\, Grizzlies
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$20.86\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/juhraj-grizzlies-middle-east-upstairs-tickets/1
+ 4429644\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
+ e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.ticketweb.com/event/juhraj-grizzlies-middle-east-upstairs-t
+ ickets/14429644
+END:VEVENT
+BEGIN:VEVENT
+UID:43772a69a307e6aa5f72@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T213000
+DTEND;TZID=America/New_York:20261230T003000
+SUMMARY:Mood
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/14031574\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 4031574
+END:VEVENT
+BEGIN:VEVENT
+UID:b35349b4b492a4144731@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Ritual Grief\, The Spiral Continuum\, Screams of Hockomock\, Gravew
+ raith
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middle-east-u
+ pstairs-tickets/14400844\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middl
+ e-east-upstairs-tickets/14400844
+END:VEVENT
+BEGIN:VEVENT
+UID:15b7aabee2a1e7c92e59@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Splintered NYE
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/splintered-nye-middle-east-upstairs-tickets/144
+ 41714\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
+ east/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.ticketweb.com/event/splintered-nye-middle-east-upstairs-tic
+ kets/14441714
+END:VEVENT
+BEGIN:VEVENT
+UID:d9eb0482dce649d545aa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Diode
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/diode-sonia-tickets/14429194\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194
+END:VEVENT
+BEGIN:VEVENT
+UID:fcd7aad5d9ab255bd076@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:Mourning Night NYE – Y2K27
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/mourning-night-nye-middle-east-downstairs-ticke
+ ts/14447554\nMore shows: https://route1live.sugarbizmusic.com/venues/the-m
+ iddle-east/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://www.ticketweb.com/event/mourning-night-nye-middle-east-downstai
+ rs-tickets/14447554
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e7452a2d3a3c6f8cb0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:BASS64 w/ Boba Lee\, DJ Yunomi\, Finnymax and more
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/livecode-boston-presents-bass64-w-middle-east-zuzu-tick
+ ets/15110843\nMore shows: https://route1live.sugarbizmusic.com/venues/the-
+ middle-east/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.ticketweb.com/event/livecode-boston-presents-bass64-w-middl
+ e-east-zuzu-tickets/15110843
+END:VEVENT
+BEGIN:VEVENT
+UID:d61b564644a8250fa762@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T200000
+SUMMARY:Taha Gazipour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/taha-gazipour-middle-east-cornerbakery-tickets/14323614
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/taha-gazipour-middle-east-cornerbakery-
+ tickets/14323614
+END:VEVENT
+BEGIN:VEVENT
+UID:53facc7abb7def03dc91@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T230000
+SUMMARY:Black Helicopter
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-tickets/1
+ 5071213\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
+ e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-t
+ ickets/15071213
+END:VEVENT
+BEGIN:VEVENT
+UID:240cd2ac3cef5fc60334@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T210000
+DTEND;TZID=America/New_York:20270103T000000
+SUMMARY:Global Entry
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/global-entry-middle-east-cornerbakery-tickets/15052073\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-t
+ ickets/15052073
+END:VEVENT
+BEGIN:VEVENT
+UID:ec03845a1d101b65b1dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270105T210000
+DTEND;TZID=America/New_York:20270106T000000
+SUMMARY:Mood
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052223\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 5052223
+END:VEVENT
+BEGIN:VEVENT
+UID:39372243d32cdbc65225@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270105T213000
+DTEND;TZID=America/New_York:20270106T003000
+SUMMARY:Punk-A-Cana: Weigh Boat\, The Grommets\, Zach Hunhoff\, Shank Paint
+ ers
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mike-messina-presents-punk-a-middle-east-zuzu-tickets/1
+ 4353914\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
+ e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.ticketweb.com/event/mike-messina-presents-punk-a-middle-eas
+ t-zuzu-tickets/14353914
+END:VEVENT
+BEGIN:VEVENT
+UID:06c3610dd0e3caa32489@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
+SUMMARY:Otay:oni\, HIRRS\, Fed Ash
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upstairs-tick
+ ets/15070793\nMore shows: https://route1live.sugarbizmusic.com/venues/the-
+ middle-east/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upsta
+ irs-tickets/15070793
+END:VEVENT
+BEGIN:VEVENT
+UID:27b5c8d119e691ee9305@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T210000
+DTEND;TZID=America/New_York:20270108T000000
+SUMMARY:Patchwork
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/patchwork-middle-east-zuzu-tickets/14403284\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://www.ticketweb.com/event/patchwork-middle-east-zuzu-tickets/1440
+ 3284
+END:VEVENT
+BEGIN:VEVENT
+UID:358799e9d0f982277654@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:DUUNES\, The Broken View\, Jessica Woodlee
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/duunes-the-broken-view-middle-east-upstairs-tic
+ kets/14408504\nMore shows: https://route1live.sugarbizmusic.com/venues/the
+ -middle-east/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.ticketweb.com/event/duunes-the-broken-view-middle-east-upst
+ airs-tickets/14408504
+END:VEVENT
+BEGIN:VEVENT
+UID:c82fa65b3e29e27937e3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Scattered Remnants\, Anthropophagous\, Worm Altar\, Morgue
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/scattered-remnants-anthropophagous-worm-altar-m
+ iddle-east-upstairs-tickets/14447804\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/scattered-remnants-anthropophagous-worm
+ -altar-middle-east-upstairs-tickets/14447804
+END:VEVENT
+BEGIN:VEVENT
+UID:b344912dfbcae3e7ed82@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T210000
+DTEND;TZID=America/New_York:20270111T000000
+SUMMARY:Housewerk
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/housewerk-middle-east-zuzu-tickets/14407244\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://www.ticketweb.com/event/housewerk-middle-east-zuzu-tickets/1440
+ 7244
+END:VEVENT
+BEGIN:VEVENT
+UID:325d267a1d46bb4255b1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T220000
+SUMMARY:Keenan TreVon — Flowers After Dark Tour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/keenan-trevon-middle-east-upstairs-tickets/1431
+ 6594\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/keenan-trevon-middle-east-upstairs-tick
+ ets/14316594
+END:VEVENT
+BEGIN:VEVENT
+UID:2599130ba2a81a38ea59@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270112T210000
+DTEND;TZID=America/New_York:20270113T000000
+SUMMARY:Mood
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/mood-middle-east-cornerbakery-tickets/15052233\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
+ 5052233
+END:VEVENT
+BEGIN:VEVENT
+UID:62811162658b46a8e23e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T193000
+DTEND;TZID=America/New_York:20270115T223000
+SUMMARY:Slamwich\, Iron Gate\, Martial Law\, Altar
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/slamwich-iron-gate-martial-law-middle-east-upst
+ airs-tickets/15061893\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/the-middle-east/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/slamwich-iron-gate-martial-law-middle-e
+ ast-upstairs-tickets/15061893
+END:VEVENT
+BEGIN:VEVENT
+UID:7ba1df24a29ee943f1dc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T203000
+DTEND;TZID=America/New_York:20270115T233000
+SUMMARY:House of Heavy
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/house-of-heavy-middle-east-downstairs-tickets/1
+ 5083763\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middl
+ e-east/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.ticketweb.com/event/house-of-heavy-middle-east-downstairs-t
+ ickets/15083763
+END:VEVENT
+BEGIN:VEVENT
+UID:8cd90c5450b233ae3b70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Wikka\, Turbo Goth\, Morgan Cole Brown
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$25.73\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-east-upstai
+ rs-tickets/14317864\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/the-middle-east/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-eas
+ t-upstairs-tickets/14317864
+END:VEVENT
+BEGIN:VEVENT
+UID:cc3a5ce397f01ff02172@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Drown\, King Jeremy\, Stone Temple Posers
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-east-down
+ stairs-tickets/15100243\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-e
+ ast-downstairs-tickets/15100243
+END:VEVENT
+BEGIN:VEVENT
+UID:5d7d5c5a8c0c3049ce6f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T211500
+DTEND;TZID=America/New_York:20270117T001500
+SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll\,
+  Source
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/nightshift-dungeon-sessions-ft-rhythmatic-middle-east-c
+ ornerbakery-tickets/15083583\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythmat
+ ic-middle-east-cornerbakery-tickets/15083583
+END:VEVENT
+BEGIN:VEVENT
+UID:b3e90a195541602ba69e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T120000
+DTEND;TZID=America/New_York:20270117T150000
+SUMMARY:Sin Against Sin\, Outta Pocket\, Special Move\, Back of Tha Neck\, 
+ Quick to Judge
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-east-upstai
+ rs-tickets/14453704\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/the-middle-east/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-eas
+ t-upstairs-tickets/14453704
+END:VEVENT
+BEGIN:VEVENT
+UID:6267e8d7c22583314b7e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T190000
+DTEND;TZID=America/New_York:20270117T220000
+SUMMARY:Sevalynn\, The Greying\, KNIVES\, Neverless.am\, Last Sight
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/killing-it-entertainment-presents-sevalynn-midd
+ le-east-upstairs-tickets/15056703\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-middle-east/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/killing-it-entertainment-presents-seval
+ ynn-middle-east-upstairs-tickets/15056703
+END:VEVENT
+BEGIN:VEVENT
+UID:d515ae7ceb276efca273@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T220000
+SUMMARY:Dead Pioneers\, Neighborhood Shit\, Dizeaze\, Cartridge
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/dead-pioneers-neighborhood-shit-dizeaze-sonia-t
+ ickets/14312434\nMore shows: https://route1live.sugarbizmusic.com/venues/t
+ he-middle-east/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.ticketweb.com/event/dead-pioneers-neighborhood-shit-dizeaze
+ -sonia-tickets/14312434
+END:VEVENT
+BEGIN:VEVENT
+UID:b80f40c65d3459f8e170@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T203000
+DTEND;TZID=America/New_York:20270122T233000
+SUMMARY:Folk Night Out: Indie Folk DJ Night
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/folk-night-out-an-middle-east-downstairs-ticket
+ s/14451194\nMore shows: https://route1live.sugarbizmusic.com/venues/the-mi
+ ddle-east/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://www.ticketweb.com/event/folk-night-out-an-middle-east-downstair
+ s-tickets/14451194
+END:VEVENT
+BEGIN:VEVENT
+UID:8784047698e0dde74fc4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T210000
+DTEND;TZID=America/New_York:20270123T000000
+SUMMARY:Toonz From the Crypt III Album Release Party
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$19.83\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/toonz-from-the-crypt-iii-sonia-tickets/15100503
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/toonz-from-the-crypt-iii-sonia-tickets/
+ 15100503
+END:VEVENT
+BEGIN:VEVENT
+UID:04f04bf7b6de3769c91e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270126T183000
+DTEND;TZID=America/New_York:20270126T213000
+SUMMARY:Never Easy\, Wayside\, Postdrome
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/never-easy-wayside-postdrome-middle-east-upstai
+ rs-tickets/14321704\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/the-middle-east/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.ticketweb.com/event/never-easy-wayside-postdrome-middle-eas
+ t-upstairs-tickets/14321704
+END:VEVENT
+BEGIN:VEVENT
+UID:1c78a15ae8b670734a74@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T220000
+SUMMARY:The Jet Black Band\, Laslau\, Jasper Derrick
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$20.86\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-upstairs-
+ tickets/15092933\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-middle-east/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-u
+ pstairs-tickets/15092933
+END:VEVENT
+BEGIN:VEVENT
+UID:28c32ec7951640523113@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Boy Golden
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/boy-golden-middle-east-upstairs-tickets/1431417
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.ticketweb.com/event/boy-golden-middle-east-upstairs-tickets
+ /14314174
+END:VEVENT
+BEGIN:VEVENT
+UID:45dc558ea619e25a3998@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T213000
+DTEND;TZID=America/New_York:20270130T003000
+SUMMARY:Blisspop Presents: Hot in Herre
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$25.73\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-east-down
+ stairs-tickets/14438554\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-e
+ ast-downstairs-tickets/14438554
+END:VEVENT
+BEGIN:VEVENT
+UID:163b4da98b036e710ea2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T210000
+DTEND;TZID=America/New_York:20270131T000000
+SUMMARY:Rat Rave! w/ The Rat Queen\, Itzy Bitzy\, DJ Proto\, Maddog
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/rat-rave-w-the-rat-middle-east-upstairs-tickets
+ /15083883\nMore shows: https://route1live.sugarbizmusic.com/venues/the-mid
+ dle-east/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
+URL:https://www.ticketweb.com/event/rat-rave-w-the-rat-middle-east-upstairs
+ -tickets/15083883
+END:VEVENT
+BEGIN:VEVENT
+UID:3bf7110ff8d4a28bd509@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T220000
+DTEND;TZID=America/New_York:20270131T010000
+SUMMARY:Deluge ft. Single Grind\, Gavin Quinn
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/nu-nrg-presents-deluge-ft-middle-east-zuzu-tickets/1510
+ 3773\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/nu-nrg-presents-deluge-ft-middle-east-z
+ uzu-tickets/15103773
+END:VEVENT
+BEGIN:VEVENT
+UID:200de1da4a954b39aa7c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T220000
+SUMMARY:Hot Freaks
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664
+END:VEVENT
+BEGIN:VEVENT
+UID:4eae0eb48efb275e1b4e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T190000
+DTEND;TZID=America/New_York:20270204T220000
+SUMMARY:Ve'ondre Mitchell\, Benicio Bryant\, Blood Sisters
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/veondre-mitchell-benicio-bryant-blood-middle-ea
+ st-downstairs-tickets/14373124\nMore shows: https://route1live.sugarbizmus
+ ic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/veondre-mitchell-benicio-bryant-blood-m
+ iddle-east-downstairs-tickets/14373124
+END:VEVENT
+BEGIN:VEVENT
+UID:784c00f4997566928be3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T190000
+DTEND;TZID=America/New_York:20270204T220000
+SUMMARY:Proleter\, Massive Nightmares\, Primitive Sounds
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/proleter-massive-nightmares-primitive-sounds-mi
+ ddle-east-upstairs-tickets/15050893\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/proleter-massive-nightmares-primitive-s
+ ounds-middle-east-upstairs-tickets/15050893
+END:VEVENT
+BEGIN:VEVENT
+UID:56df052f6eb527ae80cb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:That 1 Guy
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/that-1-guy-middle-east-upstairs-tickets/1442644
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.ticketweb.com/event/that-1-guy-middle-east-upstairs-tickets
+ /14426444
+END:VEVENT
+BEGIN:VEVENT
+UID:f774372099bf49f84140@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T220000
+SUMMARY:Joker's Republic\, The Pomps\, The New Limits
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/jokers-republic-the-pomps-the-middle-east-upsta
+ irs-tickets/14349524\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/jokers-republic-the-pomps-the-middle-ea
+ st-upstairs-tickets/14349524
+END:VEVENT
+BEGIN:VEVENT
+UID:71ba81218b8f0690e9f0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T190000
+DTEND;TZID=America/New_York:20270207T220000
+SUMMARY:The Band Feel
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-band-feel-middle-east-upstairs-tickets/1440
+ 7674\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/the-band-feel-middle-east-upstairs-tick
+ ets/14407674
+END:VEVENT
+BEGIN:VEVENT
+UID:90f4c0a813440a2d3b07@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270209T190000
+DTEND;TZID=America/New_York:20270209T220000
+SUMMARY:Starbenders
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/starbenders-middle-east-upstairs-tickets/143685
+ 04\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
+ t/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.ticketweb.com/event/starbenders-middle-east-upstairs-ticket
+ s/14368504
+END:VEVENT
+BEGIN:VEVENT
+UID:fd3fcc8683c1f002b114@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Amelia Day\, Sarah Gross
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upstairs-tic
+ kets/15056963\nMore shows: https://route1live.sugarbizmusic.com/venues/the
+ -middle-east/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upst
+ airs-tickets/15056963
+END:VEVENT
+BEGIN:VEVENT
+UID:98b08f7aa78caa4f2188@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T190000
+DTEND;TZID=America/New_York:20270212T220000
+SUMMARY:Nat & Alex Wolff: The Soon Tour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/15071373\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/150713
+ 73
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac25f27b0b1a53abfc5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T190000
+DTEND;TZID=America/New_York:20270213T220000
+SUMMARY:ZepAlive
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/zepalive-middle-east-upstairs-tickets/14394084\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.ticketweb.com/event/zepalive-middle-east-upstairs-tickets/1
+ 4394084
+END:VEVENT
+BEGIN:VEVENT
+UID:90b2ad567cdf5bc8ecf1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T180000
+DTEND;TZID=America/New_York:20270217T210000
+SUMMARY:Dying Fetus\, Cryptopsy\, Gorgasm (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/grayskull-booking-presents-dying-sonia-ticket
+ s/14447844\nMore shows: https://route1live.sugarbizmusic.com/venues/the-mi
+ ddle-east/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://www.ticketweb.com/event/grayskull-booking-presents-dying-sonia-
+ tickets/14447844
+END:VEVENT
+BEGIN:VEVENT
+UID:dd3111030fe6441dba6c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T190000
+DTEND;TZID=America/New_York:20270217T220000
+SUMMARY:Myles Bullen\, Troll 2
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstairs-ticke
+ ts/14429524\nMore shows: https://route1live.sugarbizmusic.com/venues/the-m
+ iddle-east/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstai
+ rs-tickets/14429524
+END:VEVENT
+BEGIN:VEVENT
+UID:e20bead094e1a05370d1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270218T190000
+DTEND;TZID=America/New_York:20270218T220000
+SUMMARY:Ronobir
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$38.59\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14438474\n
+ More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14
+ 438474
+END:VEVENT
+BEGIN:VEVENT
+UID:0a62793b1c132454bf7f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T190000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Lydia Loveless
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tickets/150
+ 91203\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
+ east/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tic
+ kets/15091203
+END:VEVENT
+BEGIN:VEVENT
+UID:983ab01652dec5e3b089@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T220000
+SUMMARY:Surfer Girl\, South Summit\, JOBY!
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/surfer-girl-south-summit-joby-middle-east-downs
+ tairs-tickets/14349244\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/surfer-girl-south-summit-joby-middle-ea
+ st-downstairs-tickets/14349244
+END:VEVENT
+BEGIN:VEVENT
+UID:ee52ca746e5ea2965243@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T220000
+SUMMARY:Luca Fogale
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-tickets/150541
+ 43\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
+ t/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-ticket
+ s/15054143
+END:VEVENT
+BEGIN:VEVENT
+UID:66b26ebd027dd7f264f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Jonathan Richman feat. Tommy Larkins (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-up
+ stairs-tickets/14431084\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431084
+END:VEVENT
+BEGIN:VEVENT
+UID:457bb37c1b33aa8982c7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T210000
+DTEND;TZID=America/New_York:20270306T000000
+SUMMARY:The Matrix Rave
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-tickets/
+ 15044793\nMore shows: https://route1live.sugarbizmusic.com/venues/the-midd
+ le-east/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-
+ tickets/15044793
+END:VEVENT
+BEGIN:VEVENT
+UID:dc67b706d308cd081b20@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Jonathan Richman feat. Tommy Larkins (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-up
+ stairs-tickets/14431094\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431094
+END:VEVENT
+BEGIN:VEVENT
+UID:81a3056b3fbfd857deb5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T180000
+DTEND;TZID=America/New_York:20270307T210000
+SUMMARY:Indie Movie Soundtrack Live
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$36.01\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/indie-movie-soundtrack-live-middle-east-downsta
+ irs-tickets/15060403\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/indie-movie-soundtrack-live-middle-east
+ -downstairs-tickets/15060403
+END:VEVENT
+BEGIN:VEVENT
+UID:2e3dc8465b10c88e2500@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T200000
+DTEND;TZID=America/New_York:20270307T230000
+SUMMARY:Jonathan Richman feat. Tommy Larkins (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-up
+ stairs-tickets/14431104\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431104
+END:VEVENT
+BEGIN:VEVENT
+UID:60d2488bae6083e46060@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270308T200000
+DTEND;TZID=America/New_York:20270308T230000
+SUMMARY:Jonathan Richman feat. Tommy Larkins (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-up
+ stairs-tickets/14431114\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431114
+END:VEVENT
+BEGIN:VEVENT
+UID:e508e8628daeda292c2e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270309T200000
+DTEND;TZID=America/New_York:20270309T230000
+SUMMARY:Jonathan Richman feat. Tommy Larkins (sold out)
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Sold out\nVenue: The Middle East\, Cambridge\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-east-up
+ stairs-tickets/14431124\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
+ ast-upstairs-tickets/14431124
+END:VEVENT
+BEGIN:VEVENT
+UID:24bcffe498e6475edd5a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T180000
+DTEND;TZID=America/New_York:20270310T210000
+SUMMARY:Tyr\, Dynazty\, Dominum\, Edge of Paradise
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$35.50\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-east-downsta
+ irs-tickets/15062453\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-east
+ -downstairs-tickets/15062453
+END:VEVENT
+BEGIN:VEVENT
+UID:d7d6038b9f1ebe50dd50@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:Henry Jamison
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/henry-jamison-middle-east-upstairs-tickets/1509
+ 3683\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/henry-jamison-middle-east-upstairs-tick
+ ets/15093683
+END:VEVENT
+BEGIN:VEVENT
+UID:86e542abfdbb170e4cb2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:CLRS Presents
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$19.83\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/clrs-presents-middle-east-upstairs-tickets/1441
+ 6374\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/clrs-presents-middle-east-upstairs-tick
+ ets/14416374
+END:VEVENT
+BEGIN:VEVENT
+UID:36116421abda2a5dcfaa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T183000
+DTEND;TZID=America/New_York:20270314T213000
+SUMMARY:SOAK\, Land of Talk
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/15044163\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/1504416
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a86bd3fb825122584b0c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270316T190000
+DTEND;TZID=America/New_York:20270316T220000
+SUMMARY:Anna Shoemaker
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$25.73\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/anna-shoemaker-middle-east-upstairs-tickets/143
+ 14564\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-
+ east/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.ticketweb.com/event/anna-shoemaker-middle-east-upstairs-tic
+ kets/14314564
+END:VEVENT
+BEGIN:VEVENT
+UID:cfa6870cb996ed13dbde@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T183000
+DTEND;TZID=America/New_York:20270318T213000
+SUMMARY:Niko Rubio
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/niko-rubio-sonia-tickets/15104193\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/niko-rubio-sonia-tickets/15104193
+END:VEVENT
+BEGIN:VEVENT
+UID:a40fd3ac5d4e6209653e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T220000
+SUMMARY:Narrow Head\, Soul Blind\, Seko
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east-downsta
+ irs-tickets/14448724\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east
+ -downstairs-tickets/14448724
+END:VEVENT
+BEGIN:VEVENT
+UID:c729382cbf163c7f176e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270323T190000
+DTEND;TZID=America/New_York:20270323T220000
+SUMMARY:Brooke Alexx: Dream Girl Tour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tickets/1428
+ 9654\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-e
+ ast/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tick
+ ets/14289654
+END:VEVENT
+BEGIN:VEVENT
+UID:6b2e97b728fe3ac4f752@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270323T190000
+DTEND;TZID=America/New_York:20270323T220000
+SUMMARY:Call It Off
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/call-it-off-middle-east-upstairs-tickets/144037
+ 54\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
+ t/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.ticketweb.com/event/call-it-off-middle-east-upstairs-ticket
+ s/14403754
+END:VEVENT
+BEGIN:VEVENT
+UID:22937c6cf53e38b2dac6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270324T190000
+DTEND;TZID=America/New_York:20270324T220000
+SUMMARY:Doom Gong
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/15091353
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/
+ 15091353
+END:VEVENT
+BEGIN:VEVENT
+UID:071a21103affb26a5f9d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T190000
+DTEND;TZID=America/New_York:20270327T220000
+SUMMARY:SZN4
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/szn4-middle-east-downstairs-tickets/15071523\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.ticketweb.com/event/szn4-middle-east-downstairs-tickets/150
+ 71523
+END:VEVENT
+BEGIN:VEVENT
+UID:f2b8879b59ab970ab358@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270328T190000
+DTEND;TZID=America/New_York:20270328T220000
+SUMMARY:Martin Luke Brown
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/martin-luke-brown-middle-east-upstairs-tickets/
+ 15103753\nMore shows: https://route1live.sugarbizmusic.com/venues/the-midd
+ le-east/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.ticketweb.com/event/martin-luke-brown-middle-east-upstairs-
+ tickets/15103753
+END:VEVENT
+BEGIN:VEVENT
+UID:b1968fa4f8d6ad74b4b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270330T190000
+DTEND;TZID=America/New_York:20270330T220000
+SUMMARY:Couch Dog
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/couch-dog-middle-east-upstairs-tickets/15100203
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/couch-dog-middle-east-upstairs-tickets/
+ 15100203
+END:VEVENT
+BEGIN:VEVENT
+UID:db13a97e1d753705ee2a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T190000
+DTEND;TZID=America/New_York:20270401T220000
+SUMMARY:New Translations
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/new-translations-middle-east-upstairs-tickets/15089153\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.ticketweb.com/event/new-translations-middle-east-upstairs-t
+ ickets/15089153
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6bb0af2d1ac242b6b7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T193000
+DTEND;TZID=America/New_York:20270402T223000
+SUMMARY:Marielle Kraft
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$30.88\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153
+END:VEVENT
+BEGIN:VEVENT
+UID:7f2fa84cc019b53af83c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270404T190000
+DTEND;TZID=America/New_York:20270404T220000
+SUMMARY:Nero's Day at Disneyland
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/15089063\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/1
+ 5089063
+END:VEVENT
+BEGIN:VEVENT
+UID:1931ad2903bdf2024cbb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270407T190000
+DTEND;TZID=America/New_York:20270407T220000
+SUMMARY:Heartbent
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets/15075773
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets/
+ 15075773
+END:VEVENT
+BEGIN:VEVENT
+UID:199f4ba05836335f1f1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270407T190000
+DTEND;TZID=America/New_York:20270407T220000
+SUMMARY:The Backfires
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$29.85\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843
+END:VEVENT
+BEGIN:VEVENT
+UID:10c4ed6e89fd16d25267@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T200000
+DTEND;TZID=America/New_York:20270410T230000
+SUMMARY:Dark Spring Boston Festival
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/dark-spring-boston-festival-middle-east-upstair
+ s-tickets/14360454\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/the-middle-east/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.ticketweb.com/event/dark-spring-boston-festival-middle-east
+ -upstairs-tickets/14360454
+END:VEVENT
+BEGIN:VEVENT
+UID:974efe055716c362704d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270414T190000
+DTEND;TZID=America/New_York:20270414T220000
+SUMMARY:VEAUX
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/14447734\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/1444
+ 7734
+END:VEVENT
+BEGIN:VEVENT
+UID:a51e88bab2b64fc37119@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:Uncle Strut
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-tickets/144299
+ 74\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-eas
+ t/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-ticket
+ s/14429974
+END:VEVENT
+BEGIN:VEVENT
+UID:cda6651cbe97264ebc8d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270415T190000
+DTEND;TZID=America/New_York:20270415T220000
+SUMMARY:Guitar Wolf – Coelacanth Galaxy Tour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/guitar-wolf-coelacanth-sonia-tickets/15121203\n
+ More shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.ticketweb.com/event/guitar-wolf-coelacanth-sonia-tickets/15
+ 121203
+END:VEVENT
+BEGIN:VEVENT
+UID:f638785b73020af149a9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270416T190000
+DTEND;TZID=America/New_York:20270416T220000
+SUMMARY:Billy Marchiafava: The Billy Show
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/billy-marchiafava-the-billy-show-middle-east-up
+ stairs-tickets/15120163\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-middle-east/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/billy-marchiafava-the-billy-show-middle
+ -east-upstairs-tickets/15120163
+END:VEVENT
+BEGIN:VEVENT
+UID:b8468040c9e3cc4c1eff@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270416T190000
+DTEND;TZID=America/New_York:20270416T220000
+SUMMARY:David J (Bauhaus / Love & Rockets)\, Dusty Gannon
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$40.10\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/15118813\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/1511
+ 8813
+END:VEVENT
+BEGIN:VEVENT
+UID:f9df1283548ee7441289@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270417T190000
+DTEND;TZID=America/New_York:20270417T220000
+SUMMARY:The Free Label
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/the-free-label-middle-east-upstairs-tickets/15089243\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.ticketweb.com/event/the-free-label-middle-east-upstairs-tic
+ kets/15089243
+END:VEVENT
+BEGIN:VEVENT
+UID:5c78bcda5a039e010513@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T190000
+DTEND;TZID=America/New_York:20270420T220000
+SUMMARY:Hotel Mira\, Pretty Bitter\, Lisa Heller
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-east-downs
+ tairs-tickets/14401494\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/the-middle-east/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-ea
+ st-downstairs-tickets/14401494
+END:VEVENT
+BEGIN:VEVENT
+UID:3d61d472d132459a628a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T190000
+DTEND;TZID=America/New_York:20270420T220000
+SUMMARY:Nico Play
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets/15089113
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets/
+ 15089113
+END:VEVENT
+BEGIN:VEVENT
+UID:52c4eb66a4faf19091dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270421T183000
+DTEND;TZID=America/New_York:20270421T213000
+SUMMARY:Bay Ledges
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573
+END:VEVENT
+BEGIN:VEVENT
+UID:87d7a481523393f33695@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T183000
+DTEND;TZID=America/New_York:20270423T213000
+SUMMARY:Seven Spires\, Aether Realm\, Lords of The Trident
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/grayskull-booking-presents-seven-sonia-tickets/
+ 15083733\nMore shows: https://route1live.sugarbizmusic.com/venues/the-midd
+ le-east/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.ticketweb.com/event/grayskull-booking-presents-seven-sonia-
+ tickets/15083733
+END:VEVENT
+BEGIN:VEVENT
+UID:5a3f31f3cccec8d78574@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270425T183000
+DTEND;TZID=America/New_York:20270425T213000
+SUMMARY:mike watt & the missingmen
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443
+END:VEVENT
+BEGIN:VEVENT
+UID:909ea4c5ed0d86997e13@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270425T190000
+DTEND;TZID=America/New_York:20270425T220000
+SUMMARY:Mega Ran\, Spaceman Bob\, Schäffer the Darklord
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$32.42\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/mega-ran-spaceman-bob-schffer-middle-east-upsta
+ irs-tickets/14453264\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/the-middle-east/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketweb.com/event/mega-ran-spaceman-bob-schffer-middle-ea
+ st-upstairs-tickets/14453264
+END:VEVENT
+BEGIN:VEVENT
+UID:f7b2277e76393c33df85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270429T190000
+DTEND;TZID=America/New_York:20270429T220000
+SUMMARY:Babes In Canyon
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324
+END:VEVENT
+BEGIN:VEVENT
+UID:16ac93dcb0a0e7a6b788@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270505T190000
+DTEND;TZID=America/New_York:20270505T220000
+SUMMARY:Enjambre
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$54.04\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/enjambre-middle-east-downstairs-tickets/1440956
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.ticketweb.com/event/enjambre-middle-east-downstairs-tickets
+ /14409564
+END:VEVENT
+BEGIN:VEVENT
+UID:c2621161cad129b27d82@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270612T190000
+DTEND;TZID=America/New_York:20270612T220000
+SUMMARY:Alfie Jukes – Funny Little Feeling Tour
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/alfie-jukes-funny-middle-east-upstairs-tickets/
+ 14407374\nMore shows: https://route1live.sugarbizmusic.com/venues/the-midd
+ le-east/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.ticketweb.com/event/alfie-jukes-funny-middle-east-upstairs-
+ tickets/14407374
+END:VEVENT
+BEGIN:VEVENT
+UID:952f4969e9a092deb700@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270626T190000
+DTEND;TZID=America/New_York:20270626T220000
+SUMMARY:Jimmy Dale Surf Trio\, The Electric Heaters
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/jimmy-dale-surf-trio-the-middle-east-upstairs-t
+ ickets/14394124\nMore shows: https://route1live.sugarbizmusic.com/venues/t
+ he-middle-east/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.ticketweb.com/event/jimmy-dale-surf-trio-the-middle-east-up
+ stairs-tickets/14394124
+END:VEVENT
+BEGIN:VEVENT
+UID:fec7ca6fa126ec9bd70c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270707T190000
+DTEND;TZID=America/New_York:20270707T220000
+SUMMARY:Earth Tongue
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$25.73\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/earth-tongue-middle-east-upstairs-tickets/14429
+ 784\nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-ea
+ st/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.ticketweb.com/event/earth-tongue-middle-east-upstairs-ticke
+ ts/14429784
+END:VEVENT
+END:VCALENDAR

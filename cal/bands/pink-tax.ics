@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pink Tax on Route 1 Live
+X-WR-CALDESC:Upcoming Pink Tax shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:76a26361a9b98728d3da@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T230000
+SUMMARY:Pink Tax\, Tara Sunne
+LOCATION:The Square Root\, Roslindale\, MA
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
+ onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/square-root.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a876c68d68e4e620b188@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T183000
+DTEND;TZID=America/New_York:20270116T213000
+SUMMARY:Pink Tax
+LOCATION:The Cantab Lounge\, Cambridge\, MA
+DESCRIPTION:$10 / 21+\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: 
+ https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://tunehatch.com/shows/4caa8bd3-0f32-4a57-bbfc-fe69d0cec81e
+END:VEVENT
+END:VCALENDAR

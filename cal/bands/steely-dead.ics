@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Steely Dead on Route 1 Live
+X-WR-CALDESC:Upcoming Steely Dead shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4e322170d794c47ed565@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Steely Dead
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43581690-steely-dead-at-portland-house-of-music-an
+ d-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland
+ -house-of-music/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://songkick.com/concerts/43581690-steely-dead-at-portland-house-of
+ -music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:289adb0739f5729887f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-the-grateful-d
+ ead-and-steely-dan-30-jan\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/soundcheck-studios/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/steely-dead-a-sonic-fusion-of-
+ the-grateful-dead-and-steely-dan-30-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:76ec10d1324726be8a87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T200000
+DTEND;TZID=America/New_York:20270131T230000
+SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-stee
+ ly-dan-january-31-2027-794110\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/steely-dead-a-sonic-fusion-of-th
+ e-grateful-dead-and-steely-dan-january-31-2027-794110
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Thirty 6 Red on Route 1 Live
+X-WR-CALDESC:Upcoming Thirty 6 Red shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8d54daefc2019e27e31d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270326T210000
+DTEND;TZID=America/New_York:20270327T000000
+SUMMARY:Thirty 6 Red
+LOCATION:Six String Grill & Stage\, Foxborough\, MA
+DESCRIPTION:Venue: Six String Grill & Stage\, Foxborough\, MA\nDetails: htt
+ ps://www.ticketweb.com/event/thirty-6-red-six-string-grill-stage-tickets/1
+ 5102593\nMore shows: https://route1live.sugarbizmusic.com/venues/six-strin
+ g-grill-and-stage/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.ticketweb.com/event/thirty-6-red-six-string-grill-stage-tic
+ kets/15102593
+END:VEVENT
+END:VCALENDAR

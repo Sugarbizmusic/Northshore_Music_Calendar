@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bogberries on Route 1 Live
+X-WR-CALDESC:Upcoming Bogberries shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8ab39e0da07e1f522387@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Bogberries\, Willie Sordillo
+LOCATION:The Square Root\, Roslindale\, MA
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://bost
+ onshows.org/venues/square-root.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-square-root/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/square-root.html
+END:VEVENT
+END:VCALENDAR

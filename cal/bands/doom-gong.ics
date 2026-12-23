@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Doom Gong on Route 1 Live
+X-WR-CALDESC:Upcoming Doom Gong shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:81f3b2d913c20377d327@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Doom Gong
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43581862-doom-gong-at-portland-house-of-music-
+ and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portla
+ nd-house-of-music/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581862-doom-gong-at-portland-house-
+ of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:22937c6cf53e38b2dac6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270324T190000
+DTEND;TZID=America/New_York:20270324T220000
+SUMMARY:Doom Gong
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:$27.79\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
+ ://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/15091353
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-middle-east/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/
+ 15091353
+END:VEVENT
+END:VCALENDAR

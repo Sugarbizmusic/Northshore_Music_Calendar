@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Racketeers on Route 1 Live
+X-WR-CALDESC:Upcoming The Racketeers shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:df788b7edc8709f79181@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T220000
+SUMMARY:The Racketeers\, 'Bald Guys\, Andy California
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-deep-cuts-med
+ ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
+ -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://dice.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-
+ deep-cuts-medford-tickets
+END:VEVENT
+END:VCALENDAR

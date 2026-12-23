@@ -14,6 +14,15 @@
 - [Upcoming shows](https://route1live.sugarbizmusic.com/shows.json): JSON with "updated" (date of the last scan) and "rows". Each row is [date (YYYY-MM-DD), time, venue, town, region, title, price, show page URL, tracked flag, venue URL, band, band social URL, social kind, promo id].
 - [Promoted events](https://route1live.sugarbizmusic.com/promos.json): JSON list of featured events with title, band, date, time, venue, town, region, details, photos and ticket info. Each one has a page at https://route1live.sugarbizmusic.com/#promo-<id>.
 
+## Browse pages
+
+- [Regions](https://route1live.sugarbizmusic.com/regions/): one page per region with this weekend's shows and everything coming up.
+- [Towns](https://route1live.sugarbizmusic.com/towns/): "Live music in <town>" pages, for example [Newburyport, MA](https://route1live.sugarbizmusic.com/towns/newburyport/) and [Portsmouth, NH](https://route1live.sugarbizmusic.com/towns/portsmouth/).
+- [Venues](https://route1live.sugarbizmusic.com/venues/): one page per venue with its upcoming shows.
+- [Bands](https://route1live.sugarbizmusic.com/bands/): one page per band or artist with an upcoming show.
+- [Calendar feeds](https://route1live.sugarbizmusic.com/calendars/): subscribable .ics feeds for all shows, each region, each venue and each band (cal/regions/<slug>.ics, cal/venues/<slug>.ics, cal/bands/<slug>.ics, cal/all.ics).
+These pages are rebuilt from the show data after every scan.
+
 ## Notes
 
 - Times are local Eastern time.

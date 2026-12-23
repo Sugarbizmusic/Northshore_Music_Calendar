@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jerry Bergonzi Quartet on Route 1 Live
+X-WR-CALDESC:Upcoming Jerry Bergonzi Quartet shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4a8ce248fcca707f5156@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T203000
+DTEND;TZID=America/New_York:20261228T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a296f49f5f332abe1a0f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T203000
+DTEND;TZID=America/New_York:20270104T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:31fbe83b57c78b3eef92@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T203000
+DTEND;TZID=America/New_York:20270111T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a17c964454c9ab0924c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T203000
+DTEND;TZID=America/New_York:20270118T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:80c336126d0dc2df2d86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T203000
+DTEND;TZID=America/New_York:20270125T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:df25634532ffa1cf7945@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T203000
+DTEND;TZID=America/New_York:20270201T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:da5c3a5844bae0e0dc5e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270208T203000
+DTEND;TZID=America/New_York:20270208T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc0a2fab78afa1baa3e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T203000
+DTEND;TZID=America/New_York:20270215T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f83934003d65bfe312b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270222T203000
+DTEND;TZID=America/New_York:20270222T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+END:VCALENDAR

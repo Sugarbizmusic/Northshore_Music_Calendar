@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diamante on Route 1 Live
+X-WR-CALDESC:Upcoming Diamante shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae7771116e3a852db62b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Diamante
+LOCATION:Off the Rails\, Worcester\, MA
+DESCRIPTION:Venue: Off the Rails\, Worcester\, MA\nDetails: https://www.axs
+ .com/events/1735963\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/off-the-rails/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.axs.com/events/1735963
+END:VEVENT
+BEGIN:VEVENT
+UID:facd3e211ca2e72af4a8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Diamante
+LOCATION:Wally's\, Hampton\, NH
+DESCRIPTION:Venue: Wally's\, Hampton\, NH\nDetails: https://www.ticketmaste
+ r.com/event/010065717F5E3BC1\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/wally-s/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/010065717F5E3BC1
+END:VEVENT
+END:VCALENDAR

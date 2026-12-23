@@ -1,0 +1,1278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:City Winery Boston on Route 1 Live
+X-WR-CALDESC:Upcoming live music at City Winery Boston\, Boston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f71bb5f05ca6d3cd0cfb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T193000
+DTEND;TZID=America/New_York:20261222T223000
+SUMMARY:Sons of Serendip "Christmas: Beyond the Lights"
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/sons-of-serendip-christmas-beyond-
+ the-lights-nv1okr\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /city-winery-boston/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/sons-of-serendip-christmas-beyond-
+ the-lights-nv1okr
+END:VEVENT
+BEGIN:VEVENT
+UID:b966f6e8e4f113c75616@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T193000
+DTEND;TZID=America/New_York:20261223T223000
+SUMMARY:Rotimi
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/rotimi-dcln92\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://tickets.citywinery.com/event/rotimi-dcln92
+END:VEVENT
+BEGIN:VEVENT
+UID:2d8bbf197a78040bea59@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T193000
+DTEND;TZID=America/New_York:20261226T223000
+SUMMARY:Dar Williams
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$57 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/dar-williams-opkuld\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/dar-williams-opkuld
+END:VEVENT
+BEGIN:VEVENT
+UID:fc609718d0245be70bc6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T193000
+DTEND;TZID=America/New_York:20261227T223000
+SUMMARY:Dar Williams
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$57 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/dar-williams-rrjnvg\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/dar-williams-rrjnvg
+END:VEVENT
+BEGIN:VEVENT
+UID:023b62c3797f1429d88e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T193000
+DTEND;TZID=America/New_York:20261228T223000
+SUMMARY:Bobby Amaru & VEDA Live and Unplugged
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/bobby-amaru-veda-live-and-unplugge
+ d-1517fg\nMore shows: https://route1live.sugarbizmusic.com/venues/city-win
+ ery-boston/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://tickets.citywinery.com/event/bobby-amaru-veda-live-and-unplugge
+ d-1517fg
+END:VEVENT
+BEGIN:VEVENT
+UID:e84c3f9a1d54c00b1f40@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T193000
+DTEND;TZID=America/New_York:20261229T223000
+SUMMARY:Juliana Hatfield
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/juliana-hatfield-275wkn\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://tickets.citywinery.com/event/juliana-hatfield-275wkn
+END:VEVENT
+BEGIN:VEVENT
+UID:5d17a3b2d4ca1eb2d84d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T193000
+DTEND;TZID=America/New_York:20261230T223000
+SUMMARY:Deer Tick: War Elephant 20th Anniversary Show with Al Olender
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$72 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/deer-tick-war-elephant-20th-annive
+ rsary-show-w-a-uclruu\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/deer-tick-war-elephant-20th-annive
+ rsary-show-w-a-uclruu
+END:VEVENT
+BEGIN:VEVENT
+UID:874e2c8fa61239f8160d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T211500
+DTEND;TZID=America/New_York:20270101T001500
+SUMMARY:Deer Tick: New Year's Eve Party with James Felice
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$78 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/deer-tick-new-years-eve-2027-party
+ -w-james-felic-977jrj\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/deer-tick-new-years-eve-2027-party
+ -w-james-felic-977jrj
+END:VEVENT
+BEGIN:VEVENT
+UID:566ca3d55d3f3e538edb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T223000
+SUMMARY:No Static: Celebrating the 50th anniversary of Aja
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-fujcoh\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-fujcoh
+END:VEVENT
+BEGIN:VEVENT
+UID:20668c5b8b7c78585b75@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:No Static: Celebrating the 50th anniversary of Aja
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-4siaxu\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-4siaxu
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c15f6a234504fd40b1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270103T193000
+DTEND;TZID=America/New_York:20270103T223000
+SUMMARY:Chrisette Michele
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$60 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/chrisette-michelle-sbwyqf\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/chrisette-michelle-sbwyqf
+END:VEVENT
+BEGIN:VEVENT
+UID:305b8b43cf6ebf162a80@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270103T193000
+DTEND;TZID=America/New_York:20270103T223000
+SUMMARY:Uncrowned: A Tribute to Ida Cox
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/uncrowned-a-tribute-to-ida-cox-uin
+ lto\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-b
+ oston/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://tickets.citywinery.com/event/uncrowned-a-tribute-to-ida-cox-uin
+ lto
+END:VEVENT
+BEGIN:VEVENT
+UID:76ce9a0bd85397492a9f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T193000
+DTEND;TZID=America/New_York:20270104T223000
+SUMMARY:Brandon Santini
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/brandon-santini-cgw6eb\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://tickets.citywinery.com/event/brandon-santini-cgw6eb
+END:VEVENT
+BEGIN:VEVENT
+UID:ff1787528e38c74360e4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T193000
+DTEND;TZID=America/New_York:20270104T223000
+SUMMARY:Trey Daniels
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/trey-daniels-qdpdfs\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/trey-daniels-qdpdfs
+END:VEVENT
+BEGIN:VEVENT
+UID:22228f12221db00bd58e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T223000
+SUMMARY:LaRoyce Hawkins & Friends
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/laroyce-hawkins-friends-qirigk\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://tickets.citywinery.com/event/laroyce-hawkins-friends-qirigk
+END:VEVENT
+BEGIN:VEVENT
+UID:cf8559518b99f77e6d03@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T193000
+DTEND;TZID=America/New_York:20270108T223000
+SUMMARY:Acoustica: A Tribute to MTV Unplugged
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/acoustica-a-tribute-to-mtv-unplugg
+ ed-dsuefu\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wi
+ nery-boston/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://tickets.citywinery.com/event/acoustica-a-tribute-to-mtv-unplugg
+ ed-dsuefu
+END:VEVENT
+BEGIN:VEVENT
+UID:8afe33a43784fe782a11@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T193000
+DTEND;TZID=America/New_York:20270109T223000
+SUMMARY:LoVeSeXy tribute 2 the Music of Prince
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/lovesexy-tribute-2-the-music-of-pr
+ ince-xhnbvr\nMore shows: https://route1live.sugarbizmusic.com/venues/city-
+ winery-boston/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://tickets.citywinery.com/event/lovesexy-tribute-2-the-music-of-pr
+ ince-xhnbvr
+END:VEVENT
+BEGIN:VEVENT
+UID:a0f605c9da9cac811f3b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T193000
+DTEND;TZID=America/New_York:20270109T223000
+SUMMARY:Musicians Playground
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/musicians-playground-ejn0jz\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://tickets.citywinery.com/event/musicians-playground-ejn0jz
+END:VEVENT
+BEGIN:VEVENT
+UID:ef4c5333618876276bc0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T193000
+DTEND;TZID=America/New_York:20270110T223000
+SUMMARY:Starman: The Bowie Tribute
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/starman-the-bowie-tribute-0nl7hq\n
+ More shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://tickets.citywinery.com/event/starman-the-bowie-tribute-0nl7hq
+END:VEVENT
+BEGIN:VEVENT
+UID:1a68488a62c6305c0e6d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T193000
+DTEND;TZID=America/New_York:20270110T223000
+SUMMARY:Tender Misfit with Llynks
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/tender-misfit-i5oluz\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://tickets.citywinery.com/event/tender-misfit-i5oluz
+END:VEVENT
+BEGIN:VEVENT
+UID:823f2be5716de62d90aa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T193000
+DTEND;TZID=America/New_York:20270113T223000
+SUMMARY:Crushville Presents: Stevie Wonder vs Earth\, Wind & Fire
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/crushville-presents-stevie-wonder-
+ vs-earth-wind--iqefie\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/crushville-presents-stevie-wonder-
+ vs-earth-wind--iqefie
+END:VEVENT
+BEGIN:VEVENT
+UID:218d2c5732808868b0b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T193000
+DTEND;TZID=America/New_York:20270113T223000
+SUMMARY:Linda Sikhakhane Quartet
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/linda-sikhakhane-quartet-zpqdjl\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://tickets.citywinery.com/event/linda-sikhakhane-quartet-zpqdjl
+END:VEVENT
+BEGIN:VEVENT
+UID:d3ac9cfe24db0900b78e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T223000
+SUMMARY:Fred Wesley and The New JBs
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/fred-wesley-and-the-new-jbs-36kohw
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bost
+ on/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://tickets.citywinery.com/event/fred-wesley-and-the-new-jbs-36kohw
+END:VEVENT
+BEGIN:VEVENT
+UID:57c3a9b7a54f0c191f88@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T193000
+DTEND;TZID=America/New_York:20270115T223000
+SUMMARY:Either/Orchestra
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/either-orchestra-9wsv52\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://tickets.citywinery.com/event/either-orchestra-9wsv52
+END:VEVENT
+BEGIN:VEVENT
+UID:fc0f9af5306b885aa228@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T193000
+DTEND;TZID=America/New_York:20270116T223000
+SUMMARY:Air Traffic Controller with Why Try?
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/air-traffic-controller-w-why-try-m
+ 9t6sm\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery
+ -boston/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://tickets.citywinery.com/event/air-traffic-controller-w-why-try-m
+ 9t6sm
+END:VEVENT
+BEGIN:VEVENT
+UID:d4267c721e665959f599@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T210000
+SUMMARY:Torrence Nelson
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/torrence-nelson-peesdo\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://tickets.citywinery.com/event/torrence-nelson-peesdo
+END:VEVENT
+BEGIN:VEVENT
+UID:26a2c836d04e8b846e80@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T193000
+DTEND;TZID=America/New_York:20270118T223000
+SUMMARY:Fancy Hagood & Harper O'Neill
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bosto
+ n/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://tickets.citywinery.com/event/fancy-hagood-harper-oneill-1j8rvr
+END:VEVENT
+BEGIN:VEVENT
+UID:0505c1ccb44f9570ff50@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270119T193000
+DTEND;TZID=America/New_York:20270119T223000
+SUMMARY:Rhythm of the Saints: A Tribute to Paul Simon
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-
+ paul-simon-57fcwz\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /city-winery-boston/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-
+ paul-simon-57fcwz
+END:VEVENT
+BEGIN:VEVENT
+UID:ffec80acfd000fabdbe4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:The 90s Unplugged
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$48 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/the-90s-unplugged-gv6kw1\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://tickets.citywinery.com/event/the-90s-unplugged-gv6kw1
+END:VEVENT
+BEGIN:VEVENT
+UID:7d4da8442e7e7dc38789@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T223000
+SUMMARY:Cris Jacobs presents The Workingman's Dead
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/cris-jacobs-presents-the-workingma
+ ns-dead-vy7gmm\nMore shows: https://route1live.sugarbizmusic.com/venues/ci
+ ty-winery-boston/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://tickets.citywinery.com/event/cris-jacobs-presents-the-workingma
+ ns-dead-vy7gmm
+END:VEVENT
+BEGIN:VEVENT
+UID:4d47ad13e152541ffcbf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T193000
+DTEND;TZID=America/New_York:20270122T223000
+SUMMARY:Simone Green
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/simone-green-735uvk\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/simone-green-735uvk
+END:VEVENT
+BEGIN:VEVENT
+UID:1a77b9c08728481177bc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T193000
+DTEND;TZID=America/New_York:20270123T223000
+SUMMARY:The Smithereens with guest vocalist John Wesley Harding
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$60 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/the-smithereens-w-guest-vocalist-j
+ ohn-wesley-har-sgoryc\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/the-smithereens-w-guest-vocalist-j
+ ohn-wesley-har-sgoryc
+END:VEVENT
+BEGIN:VEVENT
+UID:bf7b4d0c81e0bc787068@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T120000
+DTEND;TZID=America/New_York:20270124T150000
+SUMMARY:PureSoul Presents: Mary J Blige\, Brandy & Monica: A Tribute
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/puresoul-presents-mary-j-blige-bra
+ ndy-monica-a-t-3q61n8\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/puresoul-presents-mary-j-blige-bra
+ ndy-monica-a-t-3q61n8
+END:VEVENT
+BEGIN:VEVENT
+UID:d649f8b3c7875841ab00@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T193000
+DTEND;TZID=America/New_York:20270124T223000
+SUMMARY:Sean U & Doug Jones
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/sean-u-doug-jones-8vul3s\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://tickets.citywinery.com/event/sean-u-doug-jones-8vul3s
+END:VEVENT
+BEGIN:VEVENT
+UID:26b358843f9a0fe863e2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T193000
+DTEND;TZID=America/New_York:20270127T223000
+SUMMARY:Tyler Hilton with Max Bartos
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/tyler-hilton-w-max-bartos-vkbpqi\n
+ More shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://tickets.citywinery.com/event/tyler-hilton-w-max-bartos-vkbpqi
+END:VEVENT
+BEGIN:VEVENT
+UID:4b69f73245cb26bc27f0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270128T200000
+DTEND;TZID=America/New_York:20270128T230000
+SUMMARY:Queer Sounds with Rachel Rose\, Mark Lipman\, Mimi Fonseca and Maya
+  Salafiya
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$28 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/queer-sounds-feat-rachel-rose-mark
+ -lipman-mimi-f-a2510f\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/queer-sounds-feat-rachel-rose-mark
+ -lipman-mimi-f-a2510f
+END:VEVENT
+BEGIN:VEVENT
+UID:d66bf8d1549b371d2374@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T193000
+DTEND;TZID=America/New_York:20270129T223000
+SUMMARY:Knorrwood Presents: Over the Hills & Far Away
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/knorrwood-presents-over-the-hills-
+ far-away-bawndm\nMore shows: https://route1live.sugarbizmusic.com/venues/c
+ ity-winery-boston/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/knorrwood-presents-over-the-hills-
+ far-away-bawndm
+END:VEVENT
+BEGIN:VEVENT
+UID:4f613b63978d70d81be1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T193000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Jesse Clegg & Msaki
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/jesse-clegg-msaki-ar42cd\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://tickets.citywinery.com/event/jesse-clegg-msaki-ar42cd
+END:VEVENT
+BEGIN:VEVENT
+UID:f1af508f91be31e6ee85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T193000
+DTEND;TZID=America/New_York:20270130T223000
+SUMMARY:Moondance - The Ultimate Van Morrison Tribute Concert
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/moondance-kzxwv8\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://tickets.citywinery.com/event/moondance-kzxwv8
+END:VEVENT
+BEGIN:VEVENT
+UID:64b0cf1b98150dcfe7a3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T193000
+DTEND;TZID=America/New_York:20270131T223000
+SUMMARY:Kindred The Family Soul
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/kindred-the-family-soul-zy7acz\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://tickets.citywinery.com/event/kindred-the-family-soul-zy7acz
+END:VEVENT
+BEGIN:VEVENT
+UID:ac7c016126ffd4837c5f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T193000
+DTEND;TZID=America/New_York:20270202T223000
+SUMMARY:Corduroy Cadets
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/corduroy-cadets-live-in-concert-rg
+ kxhx\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-
+ boston/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://tickets.citywinery.com/event/corduroy-cadets-live-in-concert-rg
+ kxhx
+END:VEVENT
+BEGIN:VEVENT
+UID:5853d24843925bbd2175@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T193000
+DTEND;TZID=America/New_York:20270203T223000
+SUMMARY:Crooked Fingers: Swet Deth\, Dignity and Shame Tour
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/crooked-fingers-swet-deth-dignity-
+ and-shame-tour-n3t6uu\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/crooked-fingers-swet-deth-dignity-
+ and-shame-tour-n3t6uu
+END:VEVENT
+BEGIN:VEVENT
+UID:97c9375378031e2ade61@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T193000
+DTEND;TZID=America/New_York:20270204T223000
+SUMMARY:Hayley Jane Band: Heavy In My Headstream Album Release
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/hayley-jane-band-heavy-in-my-heads
+ tream-album-re-hc2iz2\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/hayley-jane-band-heavy-in-my-heads
+ tream-album-re-hc2iz2
+END:VEVENT
+BEGIN:VEVENT
+UID:d00063f6f737261ba12b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T193000
+DTEND;TZID=America/New_York:20270205T223000
+SUMMARY:Little Lies: A Tribute to Fleetwood Mac
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
+ -mac-ijf7vc\nMore shows: https://route1live.sugarbizmusic.com/venues/city-
+ winery-boston/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
+ -mac-ijf7vc
+END:VEVENT
+BEGIN:VEVENT
+UID:8a3c98fc6b0f4476af6c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:Dustin Lowman & His Back Pages
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/dustin-lowman-his-back-pages-e7wlh
+ l\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bos
+ ton/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://tickets.citywinery.com/event/dustin-lowman-his-back-pages-e7wlh
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:2280df828ab578f5640d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:Roomful of Blues
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/roomful-of-blues-1lahzc\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://tickets.citywinery.com/event/roomful-of-blues-1lahzc
+END:VEVENT
+BEGIN:VEVENT
+UID:82e598cc40ac59756502@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T193000
+DTEND;TZID=America/New_York:20270207T223000
+SUMMARY:Yacht Lobsters
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/yacht-lobsters-bhsk0m\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/yacht-lobsters-bhsk0m
+END:VEVENT
+BEGIN:VEVENT
+UID:7a4ef0164798dc80f353@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270209T193000
+DTEND;TZID=America/New_York:20270209T223000
+SUMMARY:PureSoul presents: A Tribute to Sade
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/puresoul-presents-a-tribute-to-sad
+ e-9vgcpf\nMore shows: https://route1live.sugarbizmusic.com/venues/city-win
+ ery-boston/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://tickets.citywinery.com/event/puresoul-presents-a-tribute-to-sad
+ e-9vgcpf
+END:VEVENT
+BEGIN:VEVENT
+UID:4f4841b3dd9b7b5a35b4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T193000
+DTEND;TZID=America/New_York:20270212T223000
+SUMMARY:Little Miss and the Boom: A Valentine's Cabaret
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/little-miss-and-the-boom-a-valenti
+ nes-cabaret-vk4gt9\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/city-winery-boston/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/little-miss-and-the-boom-a-valenti
+ nes-cabaret-vk4gt9
+END:VEVENT
+BEGIN:VEVENT
+UID:7a6e18333d5bc14cedb6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T193000
+DTEND;TZID=America/New_York:20270212T223000
+SUMMARY:The Speed of Sound
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/the-speed-of-sound-qkauno\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/the-speed-of-sound-qkauno
+END:VEVENT
+BEGIN:VEVENT
+UID:04d3e69777c826025619@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T193000
+DTEND;TZID=America/New_York:20270213T223000
+SUMMARY:Jon Bryant: The Harbour Tour
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/city-winery-presents-jon-bryant-th
+ e-harbour-tour-q3f9dh\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/city-winery-presents-jon-bryant-th
+ e-harbour-tour-q3f9dh
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4f359bad8383982d03@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270218T193000
+DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Evrencan Gündüz
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$60 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/evrencan-gunduz-4xx60y\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://tickets.citywinery.com/event/evrencan-gunduz-4xx60y
+END:VEVENT
+BEGIN:VEVENT
+UID:b3d968bd634860f1e08b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270219T193000
+DTEND;TZID=America/New_York:20270219T223000
+SUMMARY:Vapors of Morphine
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/vapors-of-morphine-g9jzhh
+END:VEVENT
+BEGIN:VEVENT
+UID:0e8eb66465f91c2acb5b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T193000
+DTEND;TZID=America/New_York:20270220T223000
+SUMMARY:The Winehouse Project
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/the-winehouse-project-bbvnwf\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://tickets.citywinery.com/event/the-winehouse-project-bbvnwf
+END:VEVENT
+BEGIN:VEVENT
+UID:59798f55cf7ec7bd7238@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T193000
+DTEND;TZID=America/New_York:20270221T223000
+SUMMARY:Gadan\, Enda Scahill (We Banjo 3)
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/gadan-feat-enda-scahill-we-banjo-3
+ -vfuaz9\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://tickets.citywinery.com/event/gadan-feat-enda-scahill-we-banjo-3
+ -vfuaz9
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5f6ff81be8af03bee1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270223T193000
+DTEND;TZID=America/New_York:20270223T223000
+SUMMARY:On The Lash
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/on-the-lash-jvclie\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://tickets.citywinery.com/event/on-the-lash-jvclie
+END:VEVENT
+BEGIN:VEVENT
+UID:c651e40c68b7caeefb07@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T223000
+SUMMARY:Lez Zeppelin performs Led Zeppelin's 1977 MSG Show
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/lez-zeppelin-performs-led-zeppelin
+ s-1977-msg-sho-rq9drp\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/lez-zeppelin-performs-led-zeppelin
+ s-1977-msg-sho-rq9drp
+END:VEVENT
+BEGIN:VEVENT
+UID:c29d4e3a35104c2df6f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T223000
+SUMMARY:A.J. Croce And Friends
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -vhnrdw\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -vhnrdw
+END:VEVENT
+BEGIN:VEVENT
+UID:ab64ffe164ce9b6192c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T193000
+DTEND;TZID=America/New_York:20270228T223000
+SUMMARY:A.J. Croce And Friends
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -mmtx4j\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -mmtx4j
+END:VEVENT
+BEGIN:VEVENT
+UID:509a2e45e5a052bf14d0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270302T193000
+DTEND;TZID=America/New_York:20270302T223000
+SUMMARY:Abbots Cross
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/abbots-cross-i7zepy\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/abbots-cross-i7zepy
+END:VEVENT
+BEGIN:VEVENT
+UID:f67eb925cf4a0a881ff8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270303T193000
+DTEND;TZID=America/New_York:20270303T223000
+SUMMARY:Charlie Hunter & Ella Feingold
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$38 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/charlie-hunter-ella-feingold-hwwzx
+ 4\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bos
+ ton/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://tickets.citywinery.com/event/charlie-hunter-ella-feingold-hwwzx
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9a61712defe81956c7b0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Jon Regen with His All-Star Band
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$38 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/jon-regen-and-his-all-star-band-68
+ za49\nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-
+ boston/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://tickets.citywinery.com/event/jon-regen-and-his-all-star-band-68
+ za49
+END:VEVENT
+BEGIN:VEVENT
+UID:aee2217fda2ed193803e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T193000
+DTEND;TZID=America/New_York:20270305T223000
+SUMMARY:Cory Branan
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/cory-branan-9aher4\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://tickets.citywinery.com/event/cory-branan-9aher4
+END:VEVENT
+BEGIN:VEVENT
+UID:9a38731c957991fc5bfc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T170000
+DTEND;TZID=America/New_York:20270306T200000
+SUMMARY:John Violinist
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/john-violinist-dh7h6f\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/john-violinist-dh7h6f
+END:VEVENT
+BEGIN:VEVENT
+UID:a8424b5b916853245efe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T203000
+DTEND;TZID=America/New_York:20270306T233000
+SUMMARY:John Violinist
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/john-violinist-hv6dne\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/john-violinist-hv6dne
+END:VEVENT
+BEGIN:VEVENT
+UID:effe0c450bc089dae112@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T120000
+DTEND;TZID=America/New_York:20270307T150000
+SUMMARY:John Violinist
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/john-violinist-1q9c5x\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/john-violinist-1q9c5x
+END:VEVENT
+BEGIN:VEVENT
+UID:245b136e63d0ac487bc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T160000
+DTEND;TZID=America/New_York:20270307T190000
+SUMMARY:John Violinist
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/john-violinist-ju9iq8\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/john-violinist-ju9iq8
+END:VEVENT
+BEGIN:VEVENT
+UID:f0df319864fc004a3440@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T193000
+DTEND;TZID=America/New_York:20270310T223000
+SUMMARY:Atlanta Rhythm Section
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$58 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/atlanta-rhythm-section-0emlpx\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://tickets.citywinery.com/event/atlanta-rhythm-section-0emlpx
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8be6ddf0c41e998d52@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T193000
+DTEND;TZID=America/New_York:20270311T223000
+SUMMARY:Shower The People
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/shower-the-people-3d42f7\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://tickets.citywinery.com/event/shower-the-people-3d42f7
+END:VEVENT
+BEGIN:VEVENT
+UID:fee6081d11920f7240fd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T193000
+DTEND;TZID=America/New_York:20270313T223000
+SUMMARY:Nick Heyward
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$45 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/nick-heyward-d42elw\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/nick-heyward-d42elw
+END:VEVENT
+BEGIN:VEVENT
+UID:22a9fa577dae6557339e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270316T193000
+DTEND;TZID=America/New_York:20270316T223000
+SUMMARY:Brendan James
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/brendan-james-qk1nar\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://tickets.citywinery.com/event/brendan-james-qk1nar
+END:VEVENT
+BEGIN:VEVENT
+UID:088889054dc0e99d6b87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270316T193000
+DTEND;TZID=America/New_York:20270316T223000
+SUMMARY:Valerie June
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/valerie-june-r9bks9\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/valerie-june-r9bks9
+END:VEVENT
+BEGIN:VEVENT
+UID:b176ae984dc9271e7018@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Dizgo: An Evening With Dizgo
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/dizgo-an-evening-with-dizgo-c0b6cb
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/city-winery-bost
+ on/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://tickets.citywinery.com/event/dizgo-an-evening-with-dizgo-c0b6cb
+END:VEVENT
+BEGIN:VEVENT
+UID:694b26161093ab7a4b71@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T193000
+DTEND;TZID=America/New_York:20270319T223000
+SUMMARY:Augustana\, String Quartet
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$42 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/augustana-4kdkaa\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://tickets.citywinery.com/event/augustana-4kdkaa
+END:VEVENT
+BEGIN:VEVENT
+UID:dfc421365491debac773@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270321T193000
+DTEND;TZID=America/New_York:20270321T223000
+SUMMARY:Brandy Clark\, The Carlile Family Band
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$66 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/brandy-clark-100e9r\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://tickets.citywinery.com/event/brandy-clark-100e9r
+END:VEVENT
+BEGIN:VEVENT
+UID:974a9ac6121756e9b365@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270323T193000
+DTEND;TZID=America/New_York:20270323T223000
+SUMMARY:The Walker Roaders
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/the-walker-roaders-rn2d50\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/the-walker-roaders-rn2d50
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a0e14d292612bfdae1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270324T193000
+DTEND;TZID=America/New_York:20270324T223000
+SUMMARY:Low Cut Connie (solo)
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/low-cut-connie-solo-9ulplx\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://tickets.citywinery.com/event/low-cut-connie-solo-9ulplx
+END:VEVENT
+BEGIN:VEVENT
+UID:02fb53ba24b5c21aa6c3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270325T193000
+DTEND;TZID=America/New_York:20270325T223000
+SUMMARY:Reed Turchi
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$27 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/reed-turchi-v9nge3\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://tickets.citywinery.com/event/reed-turchi-v9nge3
+END:VEVENT
+BEGIN:VEVENT
+UID:1dd08be20d8683958cd9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270331T193000
+DTEND;TZID=America/New_York:20270331T223000
+SUMMARY:Yasmin Williams
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/yasmin-williams-tt1e9u\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://tickets.citywinery.com/event/yasmin-williams-tt1e9u
+END:VEVENT
+BEGIN:VEVENT
+UID:48a16849c48792499221@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T193000
+DTEND;TZID=America/New_York:20270401T223000
+SUMMARY:Lou Antonucci: You\, Me\, & Harry\, Celebrating Harry Chapin
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$24 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/lou-antonucci-you-me-harry-celebra
+ ting-harry-cha-vu7kfp\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/lou-antonucci-you-me-harry-celebra
+ ting-harry-cha-vu7kfp
+END:VEVENT
+BEGIN:VEVENT
+UID:05142f1e6f6c4339e638@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T193000
+DTEND;TZID=America/New_York:20270403T223000
+SUMMARY:Jeffrey Gaines
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/jeffrey-gaines-365tak\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/jeffrey-gaines-365tak
+END:VEVENT
+BEGIN:VEVENT
+UID:34359f95be70b02e9531@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270408T193000
+DTEND;TZID=America/New_York:20270408T223000
+SUMMARY:Josh Joplin Group
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$38 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/josh-joplin-cmxz2g\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://tickets.citywinery.com/event/josh-joplin-cmxz2g
+END:VEVENT
+BEGIN:VEVENT
+UID:9b42f516eb62eac4847f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T170000
+DTEND;TZID=America/New_York:20270410T200000
+SUMMARY:Sergio Mendes Band
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/sergio-mendes-band-a0lbd1\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/sergio-mendes-band-a0lbd1
+END:VEVENT
+BEGIN:VEVENT
+UID:b0a026f86920e6f80b86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T203000
+DTEND;TZID=America/New_York:20270410T233000
+SUMMARY:Sergio Mendes Band
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/sergio-mendes-band-smnr72\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/sergio-mendes-band-smnr72
+END:VEVENT
+BEGIN:VEVENT
+UID:6867bc50a190da92bbf6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270416T193000
+DTEND;TZID=America/New_York:20270416T223000
+SUMMARY:Dylan Chambers
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$21 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/dylan-chambers-0o3x2v\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://tickets.citywinery.com/event/dylan-chambers-0o3x2v
+END:VEVENT
+BEGIN:VEVENT
+UID:2ad916deea730bd18324@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T193000
+DTEND;TZID=America/New_York:20270418T223000
+SUMMARY:Wish We Were Floyd
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$54 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/wish-we-were-floyd-o5rvzc\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/city-winery-boston/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://tickets.citywinery.com/event/wish-we-were-floyd-o5rvzc
+END:VEVENT
+BEGIN:VEVENT
+UID:b56d4eb3fa9ec67a72ba@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270530T193000
+DTEND;TZID=America/New_York:20270530T223000
+SUMMARY:Zoso
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/zoso-a2r4g5\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/zoso-a2r4g5
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dark Desert Eagles on Route 1 Live
+X-WR-CALDESC:Upcoming Dark Desert Eagles shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cc900b0ee66fa7c2fc0b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T230000
+SUMMARY:Dark Desert Eagles ft. Scott Brown & The Diplomats
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
+ tails: https://www.blueoceanhall.com/event/dark-desert-eagles-6/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.blueoceanhall.com/event/dark-desert-eagles-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:efcfd73a0c3b5f2676e8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Dark Desert Eagles (New Year's Eve\, opener Francoix Simard)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
+ tails: https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-g
+ uest-gary-cherone-friends/\nMore shows: https://route1live.sugarbizmusic.c
+ om/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest
+ -gary-cherone-friends/
+END:VEVENT
+END:VCALENDAR

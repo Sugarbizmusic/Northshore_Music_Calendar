@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elan Mehler Trio on Route 1 Live
+X-WR-CALDESC:Upcoming Elan Mehler Trio shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e7edf06763a4f2d397ec@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f102f51f0952086feee8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://www.lilypadinman.com/home/hcw3yfyh3bnf77z\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z
+END:VEVENT
+BEGIN:VEVENT
+UID:0885d19ee5ce7c2b5df1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d91efa680052d400ca85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e43366d40cb441df80c6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:13d699e4fc810429737d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8c4a015a1fe813db8a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270208T190000
+DTEND;TZID=America/New_York:20270208T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ec48fff66a97ee24ef22@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8df645e2c5a0eb15fe50@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+END:VCALENDAR

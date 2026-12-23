@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:King Jeremy on Route 1 Live
+X-WR-CALDESC:Upcoming King Jeremy shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c93a9a8ff5d8159eb939@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:King Jeremy: A Pearl Jam Anthology
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/king-jeremy-a-pearl-jam-anthology-13-feb\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13
+ -feb
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef2461525fada746ea3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:King Jeremy: A Pearl Jam Anthology w/ Say Hello 2 Heaven
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthology-w-say-hell
+ o-2-heaven-20-feb\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /soundcheck-studios/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/king-jeremy-a-pearl-jam-anthol
+ ogy-w-say-hello-2-heaven-20-feb
+END:VEVENT
+END:VCALENDAR

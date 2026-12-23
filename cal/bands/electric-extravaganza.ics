@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Electric Extravaganza on Route 1 Live
+X-WR-CALDESC:Upcoming Electric Extravaganza shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e8109104299f6f2ab3a4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Electric Extravaganza (20+ local artists)
+LOCATION:Electric Haze\, Worcester\, MA
+DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://www.the
+ haze.com/calendar/\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/electric-haze/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.thehaze.com/calendar/
+END:VEVENT
+END:VCALENDAR

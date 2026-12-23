@@ -1,0 +1,1202 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sanctuary on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Sanctuary\, Maynard
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f00c026b344663a34e70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T173000
+DTEND;TZID=America/New_York:20261222T203000
+SUMMARY:Johnny Trama & The B3 Kings
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/johnny-trama-the-b3-kings-december-22-2026-814039\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://www.sanctuarymaynard.com/shows/johnny-trama-the-b3-kings-decemb
+ er-22-2026-814039
+END:VEVENT
+BEGIN:VEVENT
+UID:f0b72dbd8e58ef81bd87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T200000
+DTEND;TZID=America/New_York:20261222T230000
+SUMMARY:Grateful Tuesdays
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/grateful-tuesdays-december-22-2026-717013\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-december-22-20
+ 26-717013
+END:VEVENT
+BEGIN:VEVENT
+UID:551dd253b995b9c136b9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T173000
+DTEND;TZID=America/New_York:20261223T203000
+SUMMARY:"John Prine Christmas in Prison singalong party" with Ben Arnold an
+ d friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/john-prine-christmas-in-prison-singalong-party-wit
+ h-ben-arnold-and-friends-december-23-2026-796053\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/john-prine-christmas-in-prison-s
+ ingalong-party-with-ben-arnold-and-friends-december-23-2026-796053
+END:VEVENT
+BEGIN:VEVENT
+UID:d0a145c906a2b10a0f19@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T143000
+DTEND;TZID=America/New_York:20261226T173000
+SUMMARY:Joseph Armanetti
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/joseph-armanetti-december-26-2026-820683\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.sanctuarymaynard.com/shows/joseph-armanetti-december-26-202
+ 6-820683
+END:VEVENT
+BEGIN:VEVENT
+UID:118cd9747eb656c2a321@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T173000
+DTEND;TZID=America/New_York:20261226T203000
+SUMMARY:Autumn Hollow - Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/autumn-hollow-barside-december-26-2026-803305\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.sanctuarymaynard.com/shows/autumn-hollow-barside-december-2
+ 6-2026-803305
+END:VEVENT
+BEGIN:VEVENT
+UID:a62fb0be863767ee5a86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Bearly Dead
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/bearly-dead-december-26-2026-727197\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/bearly-dead-december-26-2026-727
+ 197
+END:VEVENT
+BEGIN:VEVENT
+UID:1f3d90aab6be917b576a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T163000
+DTEND;TZID=America/New_York:20261227T193000
+SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-haggerty-kevin-barry-de
+ cember-27-2026-702629\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/sanctuary/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
+ rty-kevin-barry-december-27-2026-702629
+END:VEVENT
+BEGIN:VEVENT
+UID:db7f9a6efddea6f38d65@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T230000
+SUMMARY:Big Yellow Taxi
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/big-yellow-taxi-december-27-2026-794349\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/big-yellow-taxi-december-27-2026
+ -794349
+END:VEVENT
+BEGIN:VEVENT
+UID:6ee0356c9cc55f2e2be9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T173000
+DTEND;TZID=America/New_York:20261229T203000
+SUMMARY:Sarah Mendelsohn & Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/sarah-mendelsohn-friends-december-29-2026-814048\n
+ More shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.sanctuarymaynard.com/shows/sarah-mendelsohn-friends-decembe
+ r-29-2026-814048
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c1ef3aaed2b8d4f8d2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T230000
+SUMMARY:Grateful Tuesdays
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/grateful-tuesdays-december-29-2026-717019\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-december-29-20
+ 26-717019
+END:VEVENT
+BEGIN:VEVENT
+UID:0af0ae389033804f232b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T173000
+DTEND;TZID=America/New_York:20261230T203000
+SUMMARY:Slim Sonny
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/slim-sonny-december-30-2026-819228\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/slim-sonny-december-30-2026-8192
+ 28
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7051d9e20b9357b8c2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T230000
+SUMMARY:The Coalboilers
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-coalboilers-december-30-2026-710439\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.sanctuarymaynard.com/shows/the-coalboilers-december-30-2026
+ -710439
+END:VEVENT
+BEGIN:VEVENT
+UID:605d34706c16f7ee22ca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T203000
+SUMMARY:Sarah Levecque
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/sarah-levecque-december-31-2026-702659\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.sanctuarymaynard.com/shows/sarah-levecque-december-31-2026-
+ 702659
+END:VEVENT
+BEGIN:VEVENT
+UID:5ccd3982a7b448255887@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:Disco Lemonade's Midnight Masquerade
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/disco-lemonade-s-midnight-masquerade-december-31-2026-79
+ 4205\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.sanctuarymaynard.com/shows/disco-lemonade-s-midnight-masque
+ rade-december-31-2026-794205
+END:VEVENT
+BEGIN:VEVENT
+UID:15d9386a4df6ba29db97@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/chris-tarantino-january-01-2027-758140\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-january-01-2027-
+ 758140
+END:VEVENT
+BEGIN:VEVENT
+UID:3e0e256e1755e0733304@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T173000
+DTEND;TZID=America/New_York:20270102T203000
+SUMMARY:Better Late
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/better-late-january-02-2027-762463\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/better-late-january-02-2027-7624
+ 63
+END:VEVENT
+BEGIN:VEVENT
+UID:8b8c890ad0f94d301ceb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T230000
+SUMMARY:Entrain
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/entrain-a-funky-world-jam-ska-reggae-rock-stew-with-enou
+ gh-drums-to-sink-a-battleship-january-02-2027-794187\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/entrain-a-funky-world-jam-ska-re
+ ggae-rock-stew-with-enough-drums-to-sink-a-battleship-january-02-2027-7941
+ 87
+END:VEVENT
+BEGIN:VEVENT
+UID:d31c105742a6eb3872b2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270103T163000
+DTEND;TZID=America/New_York:20270103T193000
+SUMMARY:Mike Oram & Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/mike-oram-friends-january-03-2027-798476\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.sanctuarymaynard.com/shows/mike-oram-friends-january-03-202
+ 7-798476
+END:VEVENT
+BEGIN:VEVENT
+UID:712405e7e905f4862bb6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T203000
+SUMMARY:Sons of Levin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/sons-of-levin-january-05-2027-758187\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/sons-of-levin-january-05-2027-75
+ 8187
+END:VEVENT
+BEGIN:VEVENT
+UID:2a8f659bd9484e26b48e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270105T200000
+DTEND;TZID=America/New_York:20270105T230000
+SUMMARY:Grateful Tuesdays
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/grateful-tuesdays-january-05-2027-797002\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/grateful-tuesdays-january-05-202
+ 7-797002
+END:VEVENT
+BEGIN:VEVENT
+UID:0c018334376aec9d76cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T173000
+DTEND;TZID=America/New_York:20270106T203000
+SUMMARY:John "Fitz" Fitzsimmons
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/john-fitz-fitzsimmons-january-06-2027-746284\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-january-06
+ -2027-746284
+END:VEVENT
+BEGIN:VEVENT
+UID:c5affc05896885d102c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T200000
+DTEND;TZID=America/New_York:20270106T230000
+SUMMARY:The Mill Town Rounders
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-mill-town-rounders-january-06-2027-794106\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.sanctuarymaynard.com/shows/the-mill-town-rounders-january-0
+ 6-2027-794106
+END:VEVENT
+BEGIN:VEVENT
+UID:42074d2c22edb20ae077@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T203000
+SUMMARY:Danielle Miraglia - Drinks with Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/danielle-miraglia-drinks-with-friends-january-07-2
+ 027-794941\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctu
+ ary/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/danielle-miraglia-drinks-with-fr
+ iends-january-07-2027-794941
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b6d7412a38970011b2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T173000
+DTEND;TZID=America/New_York:20270108T203000
+SUMMARY:John Ferrara (Of Consider the Source)
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/john-ferrara-of-consider-the-source-january-08-202
+ 7-784335\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuar
+ y/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/john-ferrara-of-consider-the-sou
+ rce-january-08-2027-784335
+END:VEVENT
+BEGIN:VEVENT
+UID:da988a21b86425d1f4a8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:A Band of Brothers: Ultimate Allman Brothers Tribute Band
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/a-band-of-brothers-ultimate-allman-brothers-tribute-band
+ -january-08-2027-806705\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/sanctuary/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/a-band-of-brothers-ultimate-allm
+ an-brothers-tribute-band-january-08-2027-806705
+END:VEVENT
+BEGIN:VEVENT
+UID:de5153b7e582d236c878@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T140000
+DTEND;TZID=America/New_York:20270109T170000
+SUMMARY:Britt Connors
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/britt-connors-january-09-2027-800371\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/britt-connors-january-09-2027-80
+ 0371
+END:VEVENT
+BEGIN:VEVENT
+UID:03b405ec311e7c6cac12@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Remembering Bobby — An Evening with Playing Dead
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/remembering-bobby-an-evening-with-playing-dead-january-0
+ 9-2027-736571\nMore shows: https://route1live.sugarbizmusic.com/venues/san
+ ctuary/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/remembering-bobby-an-evening-wit
+ h-playing-dead-january-09-2027-736571
+END:VEVENT
+BEGIN:VEVENT
+UID:d52db3e5361953ee6a00@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T163000
+DTEND;TZID=America/New_York:20270110T193000
+SUMMARY:Dub Apocalypse
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/dub-apocalypse-january-10-2027-806594\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/dub-apocalypse-january-10-2027-8
+ 06594
+END:VEVENT
+BEGIN:VEVENT
+UID:ba4dc3ba60fa85787b8b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270112T180000
+DTEND;TZID=America/New_York:20270112T210000
+SUMMARY:Joe Peck
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/joe-peck-january-12-2027-801581\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/joe-peck-january-12-2027-801581
+END:VEVENT
+BEGIN:VEVENT
+UID:f61ad54f937f2ea53d1f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T173000
+DTEND;TZID=America/New_York:20270113T203000
+SUMMARY:Chica Fuego
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/chica-fuego-january-13-2027-809612\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/chica-fuego-january-13-2027-8096
+ 12
+END:VEVENT
+BEGIN:VEVENT
+UID:746ca62439197a1dfa10@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T200000
+DTEND;TZID=America/New_York:20270113T230000
+SUMMARY:Souvenirs: The Music of John Prine
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/souvenirs-the-music-of-john-prine-january-13-2027-794169
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://www.sanctuarymaynard.com/shows/souvenirs-the-music-of-john-prin
+ e-january-13-2027-794169
+END:VEVENT
+BEGIN:VEVENT
+UID:232be27fe6795a2b73be@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T173000
+DTEND;TZID=America/New_York:20270114T203000
+SUMMARY:Hazel Road
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/hazel-road-january-14-2027-758123\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/hazel-road-january-14-2027-75812
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:4d204434deb54998fd42@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T203000
+SUMMARY:Michelle Willson
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/michelle-willson-january-15-2027-747531\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.sanctuarymaynard.com/shows/michelle-willson-january-15-2027
+ -747531
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d66b9c1336bacc0083@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:Fleetwood Heart - A Tribute to Fleetwood Mac\, Stevie Nicks & Heart
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/fleetwood-heart-a-tribute-to-fleetwood-mac-stevie-nicks-
+ heart-january-15-2027-798074\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/fleetwood-heart-a-tribute-to-fle
+ etwood-mac-stevie-nicks-heart-january-15-2027-798074
+END:VEVENT
+BEGIN:VEVENT
+UID:209295058315b1a4efec@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T173000
+DTEND;TZID=America/New_York:20270116T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/jim-larkin-january-16-2027-812111\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-january-16-2027-81211
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:b57eba29e19ea508119e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:Night Zero
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/night-zero-january-16-2027-787782\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/night-zero-january-16-2027-78778
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:8b1078225718a719a2cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T163000
+DTEND;TZID=America/New_York:20270117T193000
+SUMMARY:The Funktones
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-funktones-january-17-2027-790435\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/the-funktones-january-17-2027-79
+ 0435
+END:VEVENT
+BEGIN:VEVENT
+UID:9e891eeda295e6983063@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T200000
+DTEND;TZID=America/New_York:20270117T230000
+SUMMARY:Bobby Rush
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/3x-grammy-award-winning-blues-legend-bobby-rush-january-
+ 17-2027-812846\nMore shows: https://route1live.sugarbizmusic.com/venues/sa
+ nctuary/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/3x-grammy-award-winning-blues-le
+ gend-bobby-rush-january-17-2027-812846
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f51b2b179efa8fa696@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270119T173000
+DTEND;TZID=America/New_York:20270119T203000
+SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to-phish-january-19-
+ 2027-801566\nMore shows: https://route1live.sugarbizmusic.com/venues/sanct
+ uary/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to
+ -phish-january-19-2027-801566
+END:VEVENT
+BEGIN:VEVENT
+UID:08b34d91df6cebdffc11@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T173000
+DTEND;TZID=America/New_York:20270121T203000
+SUMMARY:Andrea Gillis
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/andrea-gillis-january-21-2027-801596\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/andrea-gillis-january-21-2027-80
+ 1596
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3d1abe964adb7ab002@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T173000
+DTEND;TZID=America/New_York:20270123T203000
+SUMMARY:Simple Twist of Fate
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/simple-twist-of-fate-january-23-2027-814038\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.sanctuarymaynard.com/shows/simple-twist-of-fate-january-23-
+ 2027-814038
+END:VEVENT
+BEGIN:VEVENT
+UID:505c2b49778ddd5cf4ab@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T193000
+DTEND;TZID=America/New_York:20270123T223000
+SUMMARY:Dead Mans Waltz with Sans Souci
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/dead-mans-waltz-with-sans-souci-january-23-2027-810178\n
+ More shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.sanctuarymaynard.com/shows/dead-mans-waltz-with-sans-souci-
+ january-23-2027-810178
+END:VEVENT
+BEGIN:VEVENT
+UID:0c4f2f314c95f6d2ff2f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T163000
+DTEND;TZID=America/New_York:20270124T193000
+SUMMARY:Daydream
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/daydream-january-24-2027-809518\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/daydream-january-24-2027-809518
+END:VEVENT
+BEGIN:VEVENT
+UID:1cf8a9248f65ee282165@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T173000
+DTEND;TZID=America/New_York:20270127T203000
+SUMMARY:Lori Z Jazz Trio
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/lori-z-jazz-trio-featuring-lori-zuroff-on-vocals-m
+ olly-flannery-on-piano-and-bill-mccormack-on-bass-january-27-2027-803146\n
+ More shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.sanctuarymaynard.com/shows/lori-z-jazz-trio-featuring-lori-
+ zuroff-on-vocals-molly-flannery-on-piano-and-bill-mccormack-on-bass-januar
+ y-27-2027-803146
+END:VEVENT
+BEGIN:VEVENT
+UID:dd8ab5d71fb52be5c17e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T200000
+DTEND;TZID=America/New_York:20270127T230000
+SUMMARY:Organ Fairchild
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/organ-fairchild-january-27-2027-806734\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/organ-fairchild-january-27-2027-
+ 806734
+END:VEVENT
+BEGIN:VEVENT
+UID:3159c031c297dd7233ec@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T200000
+DTEND;TZID=America/New_York:20270127T230000
+SUMMARY:The Coalboilers
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-coalboilers-january-27-2027-814823\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.sanctuarymaynard.com/shows/the-coalboilers-january-27-2027-
+ 814823
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa519c05dfb604c8292@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270128T173000
+DTEND;TZID=America/New_York:20270128T203000
+SUMMARY:Sarah Levecque Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/sarah-levecque-barside-5-30pm-7-30pm-january-28-20
+ 27-702658\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctua
+ ry/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/sarah-levecque-barside-5-30pm-7-
+ 30pm-january-28-2027-702658
+END:VEVENT
+BEGIN:VEVENT
+UID:5f6780718d7a268fa9ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T173000
+DTEND;TZID=America/New_York:20270129T203000
+SUMMARY:Bees Deluxe - Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/bees-deluxe-barside-january-29-2027-750774\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-january-29-2
+ 027-750774
+END:VEVENT
+BEGIN:VEVENT
+UID:3d05a26f894d6f93d7f3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Booty Vortex
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/booty-vortex-january-30-2027-812082\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/booty-vortex-january-30-2027-812
+ 082
+END:VEVENT
+BEGIN:VEVENT
+UID:792c7e6a41cba66cfb84@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T163000
+DTEND;TZID=America/New_York:20270131T193000
+SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry: Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-haggerty-kevin-barry-ba
+ rside-january-31-2027-801657\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
+ rty-kevin-barry-barside-january-31-2027-801657
+END:VEVENT
+BEGIN:VEVENT
+UID:76ec10d1324726be8a87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T200000
+DTEND;TZID=America/New_York:20270131T230000
+SUMMARY:Steely Dead - A Sonic Fusion of the Grateful Dead and Steely Dan
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-stee
+ ly-dan-january-31-2027-794110\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/steely-dead-a-sonic-fusion-of-th
+ e-grateful-dead-and-steely-dan-january-31-2027-794110
+END:VEVENT
+BEGIN:VEVENT
+UID:3822d900c6e5e2f2ad03@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T173000
+DTEND;TZID=America/New_York:20270202T203000
+SUMMARY:Sons of Levin - BARSIDE
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/sons-of-levin-barside-february-02-2027-758195\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.sanctuarymaynard.com/shows/sons-of-levin-barside-february-0
+ 2-2027-758195
+END:VEVENT
+BEGIN:VEVENT
+UID:ddbf8616494af2425e1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T173000
+DTEND;TZID=America/New_York:20270203T203000
+SUMMARY:John "Fitz" Fitzsimmons
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/john-fitz-fitzsimmons-february-03-2027-809634\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-february-0
+ 3-2027-809634
+END:VEVENT
+BEGIN:VEVENT
+UID:c83e9aa34d0db8009a19@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T173000
+DTEND;TZID=America/New_York:20270204T203000
+SUMMARY:Danielle Miraglia - Drinks with Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/danielle-miraglia-drinks-with-friends-february-04-
+ 2027-794940\nMore shows: https://route1live.sugarbizmusic.com/venues/sanct
+ uary/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/danielle-miraglia-drinks-with-fr
+ iends-february-04-2027-794940
+END:VEVENT
+BEGIN:VEVENT
+UID:14d038b9a89ac65fe128@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Bob Marley's Birthday Bash with the Duppy Conquerors
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/bob-marley-s-birthday-bash-with-the-duppy-conquerors-feb
+ ruary-05-2027-812602\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/sanctuary/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/bob-marley-s-birthday-bash-with-
+ the-duppy-conquerors-february-05-2027-812602
+END:VEVENT
+BEGIN:VEVENT
+UID:c121f685783417cd34d7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Into the Floyd: The Music of Pink Floyd
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/into-the-floyd-an-interstellar-journey-into-the-music-of
+ -pink-floyd-february-06-2027-794108\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/into-the-floyd-an-interstellar-j
+ ourney-into-the-music-of-pink-floyd-february-06-2027-794108
+END:VEVENT
+BEGIN:VEVENT
+UID:4623e0e4b3101531c3fb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T163000
+DTEND;TZID=America/New_York:20270207T193000
+SUMMARY:Mike Oram & Friends
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/mike-oram-friends-february-07-2027-798464\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.sanctuarymaynard.com/shows/mike-oram-friends-february-07-20
+ 27-798464
+END:VEVENT
+BEGIN:VEVENT
+UID:1dc5f75b52069ddce765@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270209T180000
+DTEND;TZID=America/New_York:20270209T210000
+SUMMARY:Joe Peck
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/joe-peck-february-09-2027-801588\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/joe-peck-february-09-2027-801588
+END:VEVENT
+BEGIN:VEVENT
+UID:43c310ec90ee8176a49b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T200000
+DTEND;TZID=America/New_York:20270210T230000
+SUMMARY:Souvenirs: The Music of John Prine
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/souvenirs-the-music-of-john-prine-february-10-2027-79417
+ 1\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.sanctuarymaynard.com/shows/souvenirs-the-music-of-john-prin
+ e-february-10-2027-794171
+END:VEVENT
+BEGIN:VEVENT
+UID:e91ac878105723d5e9c2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T140000
+DTEND;TZID=America/New_York:20270213T170000
+SUMMARY:Britt Connors
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/britt-connors-february-13-2027-800398\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/britt-connors-february-13-2027-8
+ 00398
+END:VEVENT
+BEGIN:VEVENT
+UID:31968dbde8768cd2c83b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Little Lies: A Tribute to Fleetwood Mac
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/little-lies-a-tribute-to-fleetwood-mac-february-13-2027-
+ 812626\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/little-lies-a-tribute-to-fleetwo
+ od-mac-february-13-2027-812626
+END:VEVENT
+BEGIN:VEVENT
+UID:017cad193e2086423936@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270216T173000
+DTEND;TZID=America/New_York:20270216T203000
+SUMMARY:Oh Kee Pa Orchestra: A Tribute to Phish
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to-phish-february-16
+ -2027-801568\nMore shows: https://route1live.sugarbizmusic.com/venues/sanc
+ tuary/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/oh-kee-pa-orchestra-a-tribute-to
+ -phish-february-16-2027-801568
+END:VEVENT
+BEGIN:VEVENT
+UID:bd70612603839581c668@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270218T173000
+DTEND;TZID=America/New_York:20270218T203000
+SUMMARY:Andrea Gillis
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/andrea-gillis-february-18-2027-801598\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/andrea-gillis-february-18-2027-8
+ 01598
+END:VEVENT
+BEGIN:VEVENT
+UID:50f2707fc65463e5000e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T163000
+DTEND;TZID=America/New_York:20270221T193000
+SUMMARY:The Splinters
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-splinters-february-21-2027-814071\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/the-splinters-february-21-2027-8
+ 14071
+END:VEVENT
+BEGIN:VEVENT
+UID:61530e774c75f2365eb0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T173000
+DTEND;TZID=America/New_York:20270227T203000
+SUMMARY:Risa Lavelle
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/risa-lavelle-february-27-2027-795994\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/risa-lavelle-february-27-2027-79
+ 5994
+END:VEVENT
+BEGIN:VEVENT
+UID:dc745f868c42c027c28e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Dave Macklin Band - Peace\, Love & Funk
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/dave-macklin-band-peace-love-funk-february-27-2027-81416
+ 3\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.sanctuarymaynard.com/shows/dave-macklin-band-peace-love-fun
+ k-february-27-2027-814163
+END:VEVENT
+BEGIN:VEVENT
+UID:30f7f81e02d3ccfdce09@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T190000
+DTEND;TZID=America/New_York:20270228T220000
+SUMMARY:Ellis Paul
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/ellis-paul-february-28-2027-814980\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/ellis-paul-february-28-2027-8149
+ 80
+END:VEVENT
+BEGIN:VEVENT
+UID:2204c02ed1b82a5dd1cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T173000
+DTEND;TZID=America/New_York:20270306T203000
+SUMMARY:Bees Deluxe - Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/bees-deluxe-barside-march-06-2027-750780\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.sanctuarymaynard.com/shows/bees-deluxe-barside-march-06-202
+ 7-750780
+END:VEVENT
+BEGIN:VEVENT
+UID:a0e3c2a85ddb80acb6c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T200000
+DTEND;TZID=America/New_York:20270310T230000
+SUMMARY:Spafford
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/spafford-march-10-2027-819051\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/spafford-march-10-2027-819051
+END:VEVENT
+BEGIN:VEVENT
+UID:57e8568853214c61e3cf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T200000
+DTEND;TZID=America/New_York:20270311T230000
+SUMMARY:Spafford
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/spafford-march-11-2027-819052\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/spafford-march-11-2027-819052
+END:VEVENT
+BEGIN:VEVENT
+UID:abd69b3f3e0ec7ae9544@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Houses of the Holy - The True Zeppelin Experience
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/houses-of-the-holy-the-true-zeppelin-experience-march-19
+ -2027-814747\nMore shows: https://route1live.sugarbizmusic.com/venues/sanc
+ tuary/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/houses-of-the-holy-the-true-zepp
+ elin-experience-march-19-2027-814747
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7caa6995d8bad0811c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T200000
+DTEND;TZID=America/New_York:20270320T230000
+SUMMARY:The Nightflies: Music of Steely Dan
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/the-nightflies-music-of-steely-dan-march-20-2027-736686\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://www.sanctuarymaynard.com/shows/the-nightflies-music-of-steely-d
+ an-march-20-2027-736686
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3074935fdcf31621d5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T173000
+DTEND;TZID=America/New_York:20270402T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/chris-tarantino-april-02-2027-815497\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-april-02-2027-81
+ 5497
+END:VEVENT
+BEGIN:VEVENT
+UID:2cca5da1f5640bc89070@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270407T173000
+DTEND;TZID=America/New_York:20270407T203000
+SUMMARY:John "Fitz" Fitzsimmons
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/john-fitz-fitzsimmons-april-07-2027-809635\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/john-fitz-fitzsimmons-april-07-2
+ 027-809635
+END:VEVENT
+BEGIN:VEVENT
+UID:5659e9e1e7bd5b176784@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270605T173000
+DTEND;TZID=America/New_York:20270605T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/jim-larkin-june-05-2027-812120\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-june-05-2027-812120
+END:VEVENT
+BEGIN:VEVENT
+UID:63abcb520595754cde64@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270626T173000
+DTEND;TZID=America/New_York:20270626T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/jim-larkin-june-26-2027-812125\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-june-26-2027-812125
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd0984dfff7d6faa0f8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270807T173000
+DTEND;TZID=America/New_York:20270807T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/jim-larkin-august-07-2027-812124\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-august-07-2027-812124
+END:VEVENT
+BEGIN:VEVENT
+UID:7730fc52677c06efb10b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271016T173000
+DTEND;TZID=America/New_York:20271016T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/jim-larkin-october-16-2027-812123\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-october-16-2027-81212
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b48907d3afb696887c70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271105T173000
+DTEND;TZID=America/New_York:20271105T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/chris-tarantino-november-05-2027-815498\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-november-05-2027
+ -815498
+END:VEVENT
+BEGIN:VEVENT
+UID:eb6a1e8eac8a719f727e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271204T173000
+DTEND;TZID=America/New_York:20271204T203000
+SUMMARY:Jim Larkin
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/jim-larkin-december-04-2027-812122\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/jim-larkin-december-04-2027-8121
+ 22
+END:VEVENT
+BEGIN:VEVENT
+UID:20bc9ae09b87aae77fdd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271219T163000
+DTEND;TZID=America/New_York:20271219T193000
+SUMMARY:The Funktones
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/the-funktones-december-19-2027-790443\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/the-funktones-december-19-2027-7
+ 90443
+END:VEVENT
+END:VCALENDAR

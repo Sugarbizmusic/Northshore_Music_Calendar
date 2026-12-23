@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sunday Funday on Route 1 Live
+X-WR-CALDESC:Upcoming Sunday Funday shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:463ce5ac4268907c6660@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T140000
+DTEND;TZID=America/New_York:20270117T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-3/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e48753ef43cc9398841@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T140000
+DTEND;TZID=America/New_York:20270207T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-4/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:433d4efeda6fd7b1b947@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T140000
+DTEND;TZID=America/New_York:20270314T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-5/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e589094284ee203c3e0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270502T140000
+DTEND;TZID=America/New_York:20270502T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-6/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-6/
+END:VEVENT
+END:VCALENDAR

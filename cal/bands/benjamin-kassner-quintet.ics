@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benjamin Kassner Quintet on Route 1 Live
+X-WR-CALDESC:Upcoming Benjamin Kassner Quintet shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2a480d057b18fb80987f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:69ad33b85dda15a27932@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261224T190000
+DTEND;TZID=America/New_York:20261224T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:05c41010a567990c2d58@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe5df19dc71fd1dd949@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T190000
+DTEND;TZID=America/New_York:20261231T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:86447f8533faa70cf0bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d07a33b613d5b5723c9e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:0b747436ee90b3dd5ca2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e6129a42bbf9a4a8cc70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T220000
+SUMMARY:Benjamin Kassner Quintet
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:Free / 21+\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https:/
+ /bostonshows.org/venues/wallys-cafe.html\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/wally-s-cafe/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/wallys-cafe.html
+END:VEVENT
+END:VCALENDAR

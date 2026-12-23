@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Corvettes Doo Wop Revue on Route 1 Live
+X-WR-CALDESC:Upcoming The Corvettes Doo Wop Revue shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a9c85798072510b9805e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:The Corvettes Doo Wop Revue
+LOCATION:The Bull Run\, Shirley\, MA
+DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
+ llrunrestaurant.com/ordertickets.asp?p=2543\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2543
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dcbdb5e18cf97f27af@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T150000
+DTEND;TZID=America/New_York:20270124T180000
+SUMMARY:The Corvettes Doo Wop Revue
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-re
+ vue/
+END:VEVENT
+END:VCALENDAR

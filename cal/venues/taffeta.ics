@@ -1,0 +1,260 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Taffeta on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Taffeta\, Lowell
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3bd697522943a01b4ef2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T230000
+SUMMARY:Dot Dot Curve :)
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/dot-dot-curve-from-this-day-forward-02-jan\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/dot-dot-curve-from-this-day-forward-
+ 02-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:959f61dc50f25316b44e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T183000
+DTEND;TZID=America/New_York:20270109T213000
+SUMMARY:Mad Shows Presents: Bonginator and Frog Mallet
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/mad-shows-presents-bonginator-and-frog-mallet-09-jan\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/mad-shows-presents-bonginator-and-fr
+ og-mallet-09-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b021573bffbfdb04b2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:When Without
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/when-without-15-jan\nMore shows: https://route1live.sugarbizmus
+ ic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/when-without-15-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:a6254f71a8a3d0d3e9c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T193000
+DTEND;TZID=America/New_York:20270116T223000
+SUMMARY:Unplugged (MTV Unplugged Tribute)
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/unplugged-mtv-unplugged-tribute-16-jan-4ec09\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-j
+ an-4ec09
+END:VEVENT
+BEGIN:VEVENT
+UID:4ebff79a2e68280ce342@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Walshy + FIXCOOP
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/walshy-30-jan\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/taffeta/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/walshy-30-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:71fbad553875900698ca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:The Back Alley - Back At Home Tour 2027
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/the-back-alley-06-feb\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/the-back-alley-06-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:c93a9a8ff5d8159eb939@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:King Jeremy: A Pearl Jam Anthology
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/king-jeremy-a-pearl-jam-anthology-13-feb\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13
+ -feb
+END:VEVENT
+BEGIN:VEVENT
+UID:08b29471f9df796b2bb2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T190000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Youth Fountain w/ Not My Weekend
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/youth-fountain-21-feb\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/youth-fountain-21-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:321189002de1e58e4bc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270223T183000
+DTEND;TZID=America/New_York:20270223T213000
+SUMMARY:Nervosa: Slave Machine Tour 2027 w Castrator\, Embryonic Autopsy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/nervosa-slave-machine-tour-2027-w-castrator-embryonic-autopsy-2
+ 3-feb\nMore shows: https://route1live.sugarbizmusic.com/venues/taffeta/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-ca
+ strator-embryonic-autopsy-23-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:c036f53fc150c9830a6b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:Obey Your Master - Metallica Tribute
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/obey-your-master-metallica-tribute-26-feb\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/obey-your-master-metallica-tribute-2
+ 6-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:66ec23d6a3319364eb02@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Foxtails & Tysk Tysk Task & Andro Queen
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/foxtails-tysk-tysk-task-andro-queen-27-feb\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/foxtails-tysk-tysk-task-andro-queen-
+ 27-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e9af732c1a164354ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T183000
+DTEND;TZID=America/New_York:20270228T213000
+SUMMARY:Patience in Suffering
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/patience-in-suffering-28-feb\nMore shows: https://route1live.su
+ garbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/patience-in-suffering-28-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:40417dd161d8bab26271@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Bar Dust: A Tribute to The Pogues
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/bar-dust-a-tribute-to-the-pogues-05-mar\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/bar-dust-a-tribute-to-the-pogues-05-
+ mar
+END:VEVENT
+BEGIN:VEVENT
+UID:eefea88301ff38abe985@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Touch The Flame: The U2 Tribute Experience
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/touch-the-flame-the-u2-tribute-experience-13-mar\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/touch-the-flame-the-u2-tribute-exper
+ ience-13-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:b11ed838534cdcd8681c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T193000
+DTEND;TZID=America/New_York:20270318T223000
+SUMMARY:VentanA & Deadly Apples
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/ventana-deadly-apples-aeternum-25-nov\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/ventana-deadly-apples-aeternum-25-no
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a8041b86b8012933a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:Sun & Steel and The Priest: A Night of Iron Maiden and Judas Priest
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/sun-steel-the-priest-03-apr\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/sun-steel-the-priest-03-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:a83b44a1ef333fdf2584@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270427T193000
+DTEND;TZID=America/New_York:20270427T223000
+SUMMARY:Priest & Julien-K
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/priest-julien-k-27-apr\nMore shows: https://route1live.sugarbiz
+ music.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/priest-julien-k-27-apr
+END:VEVENT
+END:VCALENDAR

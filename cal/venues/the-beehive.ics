@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Beehive on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Beehive\, Boston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f9aed176f874d11736a5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Nadia Washington
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/nadia-washington\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/nadia-washington
+END:VEVENT
+BEGIN:VEVENT
+UID:9d2f4743ff9e658ed308@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Jason Palmer
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/jason-palmer\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/jason-palmer
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae8b8a61c99f5e85e0c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Chris Stovall Brown
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/chris-stovall-brown-3\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/chris-stovall-brown-3
+END:VEVENT
+BEGIN:VEVENT
+UID:a571c7fceb11fe610dcd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Mr. Nick
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/mr-nick\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/mr-nick
+END:VEVENT
+BEGIN:VEVENT
+UID:91d4bea50969ba913b1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T193000
+DTEND;TZID=America/New_York:20261227T223000
+SUMMARY:Sunday Blues with Bruce Bears & Friends
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/sunday-blues-with-bruce-bears-friends-2026-12-27-1
+ 9-30\nMore shows: https://route1live.sugarbizmusic.com/venues/the-beehive/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bea
+ rs-friends-2026-12-27-19-30
+END:VEVENT
+BEGIN:VEVENT
+UID:9fcbe2f58da350e3c983@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Manuel Kaufman
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/manuel-kaufman\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/manuel-kaufman
+END:VEVENT
+BEGIN:VEVENT
+UID:4eea00818faa2e2d7c4a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bruce Bartlett Trio
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/bruce-bartlett-trio-2\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/bruce-bartlett-trio-2
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae120e8b4d59e35feeb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Pop Into The Chemist
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/pop-into-the-chemist-3\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/pop-into-the-chemist-3
+END:VEVENT
+END:VCALENDAR

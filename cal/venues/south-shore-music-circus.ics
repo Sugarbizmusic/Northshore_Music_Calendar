@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Shore Music Circus on Route 1 Live
+X-WR-CALDESC:Upcoming live music at South Shore Music Circus\, Cohasset
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8f6f0bd9b8bb46e8a179@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270625T200000
+DTEND;TZID=America/New_York:20270625T230000
+SUMMARY:The Mavericks & Friends
+LOCATION:South Shore Music Circus\, Cohasset\, MA
+DESCRIPTION:Venue: South Shore Music Circus\, Cohasset\, MA\nDetails: https
+ ://themusiccircus.org/event/the-mavericks-friends/south-shore-music-circus
+ /cohasset-massachusetts/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/south-shore-music-circus/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://themusiccircus.org/event/the-mavericks-friends/south-shore-musi
+ c-circus/cohasset-massachusetts/
+END:VEVENT
+BEGIN:VEVENT
+UID:cb30b26194fd4e557d12@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270714T193000
+DTEND;TZID=America/New_York:20270714T223000
+SUMMARY:Foreigner: Celebrating Fifty Years
+LOCATION:South Shore Music Circus\, Cohasset\, MA
+DESCRIPTION:Venue: South Shore Music Circus\, Cohasset\, MA\nDetails: https
+ ://themusiccircus.org/event/foreigner-celebrating-fifty-years/south-shore-
+ music-circus/cohasset-massachusetts/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/south-shore-music-circus/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://themusiccircus.org/event/foreigner-celebrating-fifty-years/sout
+ h-shore-music-circus/cohasset-massachusetts/
+END:VEVENT
+BEGIN:VEVENT
+UID:c887f508a3f72afc8b00@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270724T193000
+DTEND;TZID=America/New_York:20270724T223000
+SUMMARY:An Evening with The Fab Four
+LOCATION:South Shore Music Circus\, Cohasset\, MA
+DESCRIPTION:Venue: South Shore Music Circus\, Cohasset\, MA\nDetails: https
+ ://themusiccircus.org/event/an-evening-with-the-fab-four-2/south-shore-mus
+ ic-circus/cohasset-massachusetts/\nMore shows: https://route1live.sugarbiz
+ music.com/venues/south-shore-music-circus/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://themusiccircus.org/event/an-evening-with-the-fab-four-2/south-s
+ hore-music-circus/cohasset-massachusetts/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b5fe7be9abd8f72106@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270731T193000
+DTEND;TZID=America/New_York:20270731T223000
+SUMMARY:KC and The Sunshine Band
+LOCATION:South Shore Music Circus\, Cohasset\, MA
+DESCRIPTION:Venue: South Shore Music Circus\, Cohasset\, MA\nDetails: https
+ ://themusiccircus.org/event/kc-and-the-sunshine-band-2/south-shore-music-c
+ ircus/cohasset-massachusetts/\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/south-shore-music-circus/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://themusiccircus.org/event/kc-and-the-sunshine-band-2/south-shore
+ -music-circus/cohasset-massachusetts/
+END:VEVENT
+BEGIN:VEVENT
+UID:7e1f9c1dbe772fa205c7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270805T193000
+DTEND;TZID=America/New_York:20270805T223000
+SUMMARY:The Concert: A Tribute to ABBA
+LOCATION:South Shore Music Circus\, Cohasset\, MA
+DESCRIPTION:Venue: South Shore Music Circus\, Cohasset\, MA\nDetails: https
+ ://themusiccircus.org/event/the-concert-a-tribute-to-abba-2/south-shore-mu
+ sic-circus/cohasset-massachusetts/\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/south-shore-music-circus/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://themusiccircus.org/event/the-concert-a-tribute-to-abba-2/south-
+ shore-music-circus/cohasset-massachusetts/
+END:VEVENT
+END:VCALENDAR

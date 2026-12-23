@@ -1,0 +1,756 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Lilypad on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Lilypad\, Cambridge
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:401738690fa2bc214def@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Bruce Gertz Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://www.lilypadinman.com/home/bruce-gertz-quartet-december\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/bruce-gertz-quartet-december
+END:VEVENT
+BEGIN:VEVENT
+UID:50c831397a50d31bb488@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T220000
+DTEND;TZID=America/New_York:20261223T010000
+SUMMARY:Day Drooler
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2026/12/22/day-drooler\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2026/12/22/day-drooler
+END:VEVENT
+BEGIN:VEVENT
+UID:6428cbe417b2071bd77f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T201500
+DTEND;TZID=America/New_York:20261223T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:53bd4b14ea016f525349@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T190000
+DTEND;TZID=America/New_York:20261227T220000
+SUMMARY:CHACRA BLUES
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2026/12/27/chacra-blues\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2026/12/27/chacra-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:e7edf06763a4f2d397ec@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4a8ce248fcca707f5156@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T203000
+DTEND;TZID=America/New_York:20261228T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:32b8260d26f3e2be06b4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T220000
+DTEND;TZID=America/New_York:20261229T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8a748df3d564a078568f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T171500
+DTEND;TZID=America/New_York:20261230T201500
+SUMMARY:Untidy 20th Anniversary Show featuring Hallway
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2026/12/30/untidy-20th-anniversary-show-f
+ eat-hallway\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/2026/12/30/untidy-20th-anniversary-sh
+ ow-feat-hallway
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb35bbe08c11cad3a4d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T201500
+DTEND;TZID=America/New_York:20261230T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f97b43dd214615cda8ac@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:Star Family Singers / Beetsblog / Miss Bones / Jetties
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-family-s
+ ingers-beetsblog\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-lilypad/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-fami
+ ly-singers-beetsblog
+END:VEVENT
+BEGIN:VEVENT
+UID:8b80525aed4a9fe88034@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270103T180000
+DTEND;TZID=America/New_York:20270103T210000
+SUMMARY:Tipton-Tsiganov-Lockwood-Barata Quartet: Inimigos do fim!
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/3/inimigos-do-fim\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/3/inimigos-do-fim
+END:VEVENT
+BEGIN:VEVENT
+UID:f102f51f0952086feee8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T190000
+DTEND;TZID=America/New_York:20270104T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://www.lilypadinman.com/home/hcw3yfyh3bnf77z\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z
+END:VEVENT
+BEGIN:VEVENT
+UID:a296f49f5f332abe1a0f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T203000
+DTEND;TZID=America/New_York:20270104T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6f2f2d718c675e537f3c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T220000
+DTEND;TZID=America/New_York:20270105T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:b67135a2cf53c47ca66d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T213000
+SUMMARY:Bert Seager's Heart of Hearing
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5–$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetai
+ ls: https://bostonshows.org/venues/the-lilypad.html\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ff589fdc4243a664fee0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T201500
+DTEND;TZID=America/New_York:20270106T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:87ec7c861fd0416668b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Construction Party featuring Dave Rempis
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15–$20 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://www.lilypadinman.com/home/2027/1/8/construction-party-featuri
+ ng-dave-rempis\nMore shows: https://route1live.sugarbizmusic.com/venues/th
+ e-lilypad/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/8/construction-party-featuring
+ -dave-rempis
+END:VEVENT
+BEGIN:VEVENT
+UID:eaacd8c7f460e9731cd1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T193000
+DTEND;TZID=America/New_York:20270109T223000
+SUMMARY:foodbaby
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/9/foodbaby\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/9/foodbaby
+END:VEVENT
+BEGIN:VEVENT
+UID:0e798e3e93fee0d5bfc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T150000
+DTEND;TZID=America/New_York:20270110T180000
+SUMMARY:Jake Leckie Quintet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$20 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDeta
+ ils: https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
+END:VEVENT
+BEGIN:VEVENT
+UID:485611fa0e81569aa198@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T183000
+DTEND;TZID=America/New_York:20270110T213000
+SUMMARY:Emma Blanc - Resection EP Anniversary Show
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15 / all ages\nVenue: The Lilypad\, Cambridge\, MA\nDetails: h
+ ttps://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-anniver
+ sary-show\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lil
+ ypad/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-ann
+ iversary-show
+END:VEVENT
+BEGIN:VEVENT
+UID:0885d19ee5ce7c2b5df1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T190000
+DTEND;TZID=America/New_York:20270111T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:31fbe83b57c78b3eef92@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T203000
+DTEND;TZID=America/New_York:20270111T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:1304b351d7893af58f33@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T220000
+DTEND;TZID=America/New_York:20270112T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a4faf6860a54dcf63dad@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T201500
+DTEND;TZID=America/New_York:20270113T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:32c0f65874ce9612816b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T180000
+DTEND;TZID=America/New_York:20270117T210000
+SUMMARY:Allan Chase Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:11af73fcd39de07ae803@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T200000
+DTEND;TZID=America/New_York:20270117T230000
+SUMMARY:Joe Hunt Group
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:d91efa680052d400ca85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T190000
+DTEND;TZID=America/New_York:20270118T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:a17c964454c9ab0924c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T203000
+DTEND;TZID=America/New_York:20270118T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:acfa605940dfb2739659@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T220000
+DTEND;TZID=America/New_York:20270119T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:95d7ddfca71685bdd20b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270120T201500
+DTEND;TZID=America/New_York:20270120T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e43366d40cb441df80c6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T190000
+DTEND;TZID=America/New_York:20270125T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:80c336126d0dc2df2d86@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T203000
+DTEND;TZID=America/New_York:20270125T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:4d61868053da007473db@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T220000
+DTEND;TZID=America/New_York:20270126T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:25713833533c20207c08@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T201500
+DTEND;TZID=America/New_York:20270127T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6cc6e1dcfe8cb9c58e10@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T191500
+DTEND;TZID=America/New_York:20270129T221500
+SUMMARY:Barabas: Orbit Album Launch Concert
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$22\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch-concert\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://www.lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch-
+ concert
+END:VEVENT
+BEGIN:VEVENT
+UID:13d699e4fc810429737d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T190000
+DTEND;TZID=America/New_York:20270201T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:df25634532ffa1cf7945@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T203000
+DTEND;TZID=America/New_York:20270201T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:caaba1cc799aa0439475@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T220000
+DTEND;TZID=America/New_York:20270202T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:41e5467d1a1ef59fcf6b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T220000
+DTEND;TZID=America/New_York:20270203T010000
+SUMMARY:Nathaniel Plocinski Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet
+END:VEVENT
+BEGIN:VEVENT
+UID:1c4808403a6001a48f1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T201500
+DTEND;TZID=America/New_York:20270203T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8c4a015a1fe813db8a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270208T190000
+DTEND;TZID=America/New_York:20270208T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:da5c3a5844bae0e0dc5e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270208T203000
+DTEND;TZID=America/New_York:20270208T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:448648179dec5cee4432@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270208T220000
+DTEND;TZID=America/New_York:20270209T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:baa3037a174f6c751a42@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270210T201500
+DTEND;TZID=America/New_York:20270210T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ec48fff66a97ee24ef22@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T190000
+DTEND;TZID=America/New_York:20270215T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc0a2fab78afa1baa3e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T203000
+DTEND;TZID=America/New_York:20270215T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:99bf0f1377aa61a1cc2c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270215T220000
+DTEND;TZID=America/New_York:20270216T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5c62a7b61abc740d8887@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270217T201500
+DTEND;TZID=America/New_York:20270217T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:8df645e2c5a0eb15fe50@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270222T190000
+DTEND;TZID=America/New_York:20270222T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:f83934003d65bfe312b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270222T203000
+DTEND;TZID=America/New_York:20270222T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:86ff6622a0e0268f9bed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270222T220000
+DTEND;TZID=America/New_York:20270223T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10–$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //bostonshows.org/venues/the-lilypad.html\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:6af27f93cad60c315247@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270224T201500
+DTEND;TZID=America/New_York:20270224T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://bost
+ onshows.org/venues/the-lilypad.html\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://bostonshows.org/venues/the-lilypad.html
+END:VEVENT
+BEGIN:VEVENT
+UID:5e78d22d5ff9fd2bba64@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T193000
+DTEND;TZID=America/New_York:20270306T223000
+SUMMARY:Kate Yeager
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15–$18\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //www.lilypadinman.com/home/2027/3/6/kate-yeager\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9381395e969f76e154@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T193000
+DTEND;TZID=America/New_York:20270311T223000
+SUMMARY:Knats
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$20–$25\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //www.lilypadinman.com/home/2027/3/11/knats\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/3/11/knats
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f867a7b59f5db696b4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270323T190000
+DTEND;TZID=America/New_York:20270323T220000
+SUMMARY:Ryley Walker
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$20–$25\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https:
+ //www.lilypadinman.com/home/2027/ryley-walker\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/ryley-walker
+END:VEVENT
+END:VCALENDAR

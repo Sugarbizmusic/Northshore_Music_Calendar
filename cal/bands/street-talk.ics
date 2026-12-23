@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Street Talk on Route 1 Live
+X-WR-CALDESC:Upcoming Street Talk shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5182746e77c142743d8f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261227T000000
+SUMMARY:Street Talk (party covers)
+LOCATION:Minglewood Harborside\, Gloucester\, MA
+DESCRIPTION:Venue: Minglewood Harborside\, Gloucester\, MA\nDetails: https:
+ //www.minglewoodharborside.com/events/street-talk-0553196f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/minglewood-harborside/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.minglewoodharborside.com/events/street-talk-0553196f
+END:VEVENT
+BEGIN:VEVENT
+UID:4181a0544ff9c7131d6f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T223000
+DTEND;TZID=America/New_York:20270131T013000
+SUMMARY:Street Talk
+LOCATION:The Bebop\, Boston\, MA
+DESCRIPTION:21+\nVenue: The Bebop\, Boston\, MA\nDetails: https://www.thebe
+ bopboston.com/new-events/2027/1/30/street-talk\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-bebop/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.thebebopboston.com/new-events/2027/1/30/street-talk
+END:VEVENT
+END:VCALENDAR

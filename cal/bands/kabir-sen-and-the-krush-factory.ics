@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kabir Sen & The Krush Factory on Route 1 Live
+X-WR-CALDESC:Upcoming Kabir Sen & The Krush Factory shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c70ee145d25b3fcfa088@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T210000
+DTEND;TZID=America/New_York:20270103T000000
+SUMMARY:Kabir Sen & The Krush Factory
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
+ s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088345000
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
+ 8345000
+END:VEVENT
+BEGIN:VEVENT
+UID:05d78e6f74783de6781a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T210000
+DTEND;TZID=America/New_York:20270207T000000
+SUMMARY:Kabir Sen & The Krush Factory
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
+ s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088346003
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
+ 8346003
+END:VEVENT
+BEGIN:VEVENT
+UID:e3266890c5c65af1d03d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T210000
+DTEND;TZID=America/New_York:20270307T000000
+SUMMARY:Kabir Sen & The Krush Factory
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
+ s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088347006
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
+ 8347006
+END:VEVENT
+BEGIN:VEVENT
+UID:344014489ad5e99e7f88@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T210000
+DTEND;TZID=America/New_York:20270404T000000
+SUMMARY:Kabir Sen & The Krush Factory
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$17 / 21+\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: http
+ s://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088348009
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/lizard-lounge/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
+ 8348009
+END:VEVENT
+END:VCALENDAR

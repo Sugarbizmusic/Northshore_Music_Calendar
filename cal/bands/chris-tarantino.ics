@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chris Tarantino on Route 1 Live
+X-WR-CALDESC:Upcoming Chris Tarantino shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15d9386a4df6ba29db97@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T173000
+DTEND;TZID=America/New_York:20270101T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/chris-tarantino-january-01-2027-758140\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-january-01-2027-
+ 758140
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3074935fdcf31621d5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T173000
+DTEND;TZID=America/New_York:20270402T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/chris-tarantino-april-02-2027-815497\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-april-02-2027-81
+ 5497
+END:VEVENT
+BEGIN:VEVENT
+UID:b48907d3afb696887c70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271105T173000
+DTEND;TZID=America/New_York:20271105T203000
+SUMMARY:Chris Tarantino
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/chris-tarantino-november-05-2027-815498\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/chris-tarantino-november-05-2027
+ -815498
+END:VEVENT
+END:VCALENDAR

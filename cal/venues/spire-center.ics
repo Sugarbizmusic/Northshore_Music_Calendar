@@ -1,0 +1,658 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spire Center on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Spire Center\, Plymouth
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8771bef39d2e714c4b10@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles/\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
+ gles/
+END:VEVENT
+BEGIN:VEVENT
+UID:de35c4cfe686dee0dbb1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T140000
+DTEND;TZID=America/New_York:20261227T170000
+SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles-2/\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
+ gles-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a45287d3f90db13d4984@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T230000
+SUMMARY:Joshua Tree - Tribute to U2
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$38.20-$42\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/joshua-tree-tribute-to-u2/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/joshua-tree-tribute-to-u2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2233c6c4153dd97d1fe9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T140000
+DTEND;TZID=America/New_York:20261231T170000
+SUMMARY:NYE Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-nye-funday-with-the-shady-roosters
+ /\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-nye-funday-wit
+ h-the-shady-roosters/
+END:VEVENT
+BEGIN:VEVENT
+UID:628d7e002de8f3276bf1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T193000
+DTEND;TZID=America/New_York:20261231T223000
+SUMMARY:Christine Hurley & Friends - A NYE Celebration
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/christine-hurley-friends-a-nye-celebration/\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://spirecenter.org/event/christine-hurley-friends-a-nye-celebratio
+ n/
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c837a114897d1aaf9a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T170000
+DTEND;TZID=America/New_York:20270109T200000
+SUMMARY:Music Fights MS: Music for a Great Cause
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/music-fights-ms-music-for-a-great-cause/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/music-fights-ms-music-for-a-great-cause/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac5929d927def64a6744@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T223000
+SUMMARY:Hawk in the Nest (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-hawk-in-the-nest/\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-hawk-in-the-nest/
+END:VEVENT
+BEGIN:VEVENT
+UID:29ec4c52da3087a87849@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:Crystal Ship - Tribute to The Doors
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$41.80-$46\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/crystal-ship-tribute-to-the-doors/\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://spirecenter.org/event/crystal-ship-tribute-to-the-doors/
+END:VEVENT
+BEGIN:VEVENT
+UID:463ce5ac4268907c6660@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T140000
+DTEND;TZID=America/New_York:20270117T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-3/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:e9cfecc2634ed54e7a40@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Knickerbocker All-Stars
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/knickerbocker-all-stars/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/knickerbocker-all-stars/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dcbdb5e18cf97f27af@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T150000
+DTEND;TZID=America/New_York:20270124T180000
+SUMMARY:The Corvettes Doo Wop Revue
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-re
+ vue/
+END:VEVENT
+BEGIN:VEVENT
+UID:68c877fac4ebe2667737@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Ellis Paul
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$37.30-$41\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/ellis-paul/\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/ellis-paul/
+END:VEVENT
+BEGIN:VEVENT
+UID:db18ec21057124193193@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T150000
+DTEND;TZID=America/New_York:20270131T180000
+SUMMARY:Rhythm Future Quartet
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$35.50-$39\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:70422a62b8b63eb55562@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T193000
+DTEND;TZID=America/New_York:20270204T223000
+SUMMARY:Joe Merrick (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-joe-merrick-on-the-mainstage/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://spirecenter.org/event/spire-lobby-series-joe-merrick-on-the-mai
+ nstage/
+END:VEVENT
+BEGIN:VEVENT
+UID:0eaf5fd5f8dc6d75003d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T200000
+DTEND;TZID=America/New_York:20270205T230000
+SUMMARY:Tapestry: The Carole King Songbook
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.50-$49\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/tapestry-the-carole-king-songbook/\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://spirecenter.org/event/tapestry-the-carole-king-songbook/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e48753ef43cc9398841@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270207T140000
+DTEND;TZID=America/New_York:20270207T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-4/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:f782e17179015c5ea90c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:Soggy Po' Boys
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$30.25-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/soggy-po-boys/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/soggy-po-boys/
+END:VEVENT
+BEGIN:VEVENT
+UID:ba8951aa91ae3a340f84@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T150000
+DTEND;TZID=America/New_York:20270221T180000
+SUMMARY:Balourdet Quartet (Classical Serenades)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/classical-serenades-balourdet-quartet/\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://spirecenter.org/event/classical-serenades-balourdet-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:8346f95dcf5b93aff579@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T193000
+DTEND;TZID=America/New_York:20270225T223000
+SUMMARY:Uncle John's Banjo (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$22\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-uncle-johns-banjo/\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-uncle-johns-banjo/
+END:VEVENT
+BEGIN:VEVENT
+UID:48a8165d941a73f81bf1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:Ímar
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$32.95-$36.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/%c3%admar/\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/%c3%admar/
+END:VEVENT
+BEGIN:VEVENT
+UID:c158eb72dbd6e1315d84@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:The Swinging Steaks
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/weekend-with-the-swinging-steaks/\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8f408dbb65b246f84f6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T150000
+DTEND;TZID=America/New_York:20270228T180000
+SUMMARY:The Swinging Steaks
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/weekend-with-the-swinging-steaks-2/\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc134a65770774139cf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270304T193000
+DTEND;TZID=America/New_York:20270304T223000
+SUMMARY:Rachel Sumner & Traveling Light (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-rachel-sumner-traveling-light/\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://spirecenter.org/event/spire-lobby-series-rachel-sumner-travelin
+ g-light/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd869c6790a8b72130b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Little Lies - Fleetwood Mac Tribute
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b8f6aab666e3918d024@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Ana Popović
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$57.15-$63.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/ana-popovi%c4%87/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/ana-popovi%c4%87/
+END:VEVENT
+BEGIN:VEVENT
+UID:c8ccffb2a3ed131ac23e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270307T150000
+DTEND;TZID=America/New_York:20270307T180000
+SUMMARY:Galvin Cello Quartet (Classical Serenades)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/classical-serenades-galvin-cello-quartet/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://spirecenter.org/event/classical-serenades-galvin-cello-quartet/
+END:VEVENT
+BEGIN:VEVENT
+UID:10fb236af24248626660@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T193000
+DTEND;TZID=America/New_York:20270311T223000
+SUMMARY:Oneal Armstrong feat. John Cooke w/ James Calandrella (Lobby Series
+ )
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-oneal-armstrong-featuring-john-cooke-
+ w-special-guest-james-calandrella/\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-oneal-armstrong-featur
+ ing-john-cooke-w-special-guest-james-calandrella/
+END:VEVENT
+BEGIN:VEVENT
+UID:a79042951623941bdce6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Johnny A Syndicate
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/johnny-a-syndicate/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/johnny-a-syndicate/
+END:VEVENT
+BEGIN:VEVENT
+UID:433d4efeda6fd7b1b947@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T140000
+DTEND;TZID=America/New_York:20270314T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-5/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:27a3f3eec3096e1f18ee@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T200000
+DTEND;TZID=America/New_York:20270318T230000
+SUMMARY:The Wolff Sisters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$26.50-$29\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/the-wolff-sisters/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/the-wolff-sisters/
+END:VEVENT
+BEGIN:VEVENT
+UID:66dfddc325cd80f86dbe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:Every Breath You Take - Tribute to Sting & The Police
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.15-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-the-p
+ olice/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/every-breath-you-take-a-tribute-to-sting-
+ the-police/
+END:VEVENT
+BEGIN:VEVENT
+UID:de41939f1f33851bdcc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T200000
+DTEND;TZID=America/New_York:20270320T230000
+SUMMARY:Jim Messina & His Band The Road Runners
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$75.25-$83.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/jim-messina-his-band-the-road-runners/\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://spirecenter.org/event/jim-messina-his-band-the-road-runners/
+END:VEVENT
+BEGIN:VEVENT
+UID:62f162abe68089a8e2d1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270321T150000
+DTEND;TZID=America/New_York:20270321T180000
+SUMMARY:Candlelight with Lenny Williams\, Niav Maher & Friends
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$53.50-$59\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-williams-
+ niav-maher-friends/\nMore shows: https://route1live.sugarbizmusic.com/venu
+ es/spire-center/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://spirecenter.org/event/sunday-serenades-candlelight-with-lenny-w
+ illiams-niav-maher-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:46c58eb6fa4e22912a4b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270325T193000
+DTEND;TZID=America/New_York:20270325T223000
+SUMMARY:Les Sampou (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$27\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-les-sampou/\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-les-sampou/
+END:VEVENT
+BEGIN:VEVENT
+UID:403817019aaedbd5ffe9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T200000
+DTEND;TZID=America/New_York:20270402T230000
+SUMMARY:Steve Sweeney
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$31.15-$34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/steve-sweeney/\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/steve-sweeney/
+END:VEVENT
+BEGIN:VEVENT
+UID:62617b5359dc2d7abd25@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270404T150000
+DTEND;TZID=America/New_York:20270404T180000
+SUMMARY:The Jacob Jolliff Band
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.10-$43\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on 
+ Route 1 Live. Times and prices can change\, so check with the venue before
+  you go.
+URL:https://spirecenter.org/event/sunday-serenades-the-jacob-jolliff-band/
+END:VEVENT
+BEGIN:VEVENT
+UID:d76fb56e1ac1b33bac78@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T200000
+DTEND;TZID=America/New_York:20270409T230000
+SUMMARY:YYNOT - Rush Tribute
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/yynot-rush-tribute/\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/yynot-rush-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:102d16d94441e0faa10a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270417T200000
+DTEND;TZID=America/New_York:20270417T230000
+SUMMARY:Harvest & Rust
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$40.15-$44.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/harvest-rust/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/harvest-rust/
+END:VEVENT
+BEGIN:VEVENT
+UID:ef07179d6e3f441608f2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T150000
+DTEND;TZID=America/New_York:20270418T180000
+SUMMARY:Story Songs of the 70's: Cat Stevens\, Gordon Lightfoot & Harry Cha
+ pin
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.50-$49\nVenue: Spire Center\, Plymouth\, MA\nDetails: https
+ ://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-lightfoo
+ t-harry-chapin/\nMore shows: https://route1live.sugarbizmusic.com/venues/s
+ pire-center/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://spirecenter.org/event/story-song-of-the-70s-cat-stevens-gordon-
+ lightfoot-harry-chapin/
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3dfd9ba41262c162a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270422T193000
+DTEND;TZID=America/New_York:20270422T223000
+SUMMARY:Honeysuckle (Lobby Series)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$17\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spir
+ ecenter.org/event/spire-lobby-series-honeysuckle/\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-lobby-series-honeysuckle/
+END:VEVENT
+BEGIN:VEVENT
+UID:318b15c107f1dc2155bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T200000
+DTEND;TZID=America/New_York:20270423T230000
+SUMMARY:Roomful of Blues
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/roomful-of-blues/\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/roomful-of-blues/
+END:VEVENT
+BEGIN:VEVENT
+UID:e121cbc84a7cf705ef22@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270425T150000
+DTEND;TZID=America/New_York:20270425T180000
+SUMMARY:Billy Buss & The Funk Authority
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$40-$44\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://
+ spirecenter.org/event/sunday-serenades-billy-buss-the-funk-authority/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://spirecenter.org/event/sunday-serenades-billy-buss-the-funk-auth
+ ority/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e589094284ee203c3e0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270502T140000
+DTEND;TZID=America/New_York:20270502T170000
+SUMMARY:Sunday Funday with the Shady Roosters
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:Venue: Spire Center\, Plymouth\, MA\nDetails: https://spirecent
+ er.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roost
+ ers-6/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-cent
+ er/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-
+ with-the-shady-roosters-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:591579814feab7edc6e6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270515T200000
+DTEND;TZID=America/New_York:20270515T230000
+SUMMARY:Shelby Means & High Horse
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$35.65-$39.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/shelby-means-high-horse-co-billing/\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://spirecenter.org/event/shelby-means-high-horse-co-billing/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5bf9955fe14049930ad@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270522T200000
+DTEND;TZID=America/New_York:20270522T230000
+SUMMARY:The Janis Joplin Experience
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$44.65-$49.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/the-janis-joplin-experience/\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/the-janis-joplin-experience/
+END:VEVENT
+END:VCALENDAR

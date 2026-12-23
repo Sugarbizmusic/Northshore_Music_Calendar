@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:No Static on Route 1 Live
+X-WR-CALDESC:Upcoming No Static shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:566ca3d55d3f3e538edb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T193000
+DTEND;TZID=America/New_York:20270101T223000
+SUMMARY:No Static: Celebrating the 50th anniversary of Aja
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-fujcoh\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-fujcoh
+END:VEVENT
+BEGIN:VEVENT
+UID:20668c5b8b7c78585b75@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T193000
+DTEND;TZID=America/New_York:20270102T223000
+SUMMARY:No Static: Celebrating the 50th anniversary of Aja
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$36 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-4siaxu\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/city-winery-boston/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
+ iversary-of-aj-4siaxu
+END:VEVENT
+BEGIN:VEVENT
+UID:a98a382d73a640e83b49@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:No Static - A Tribute to Steeley Dan - Aja's 50th Anniversary
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $39 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-d
+ an-ajas-50th-anniversary\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-dan-
+ ajas-50th-anniversary
+END:VEVENT
+END:VCALENDAR

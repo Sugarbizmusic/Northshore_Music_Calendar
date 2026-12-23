@@ -1,0 +1,417 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:One Longfellow Square on Route 1 Live
+X-WR-CALDESC:Upcoming live music at One Longfellow Square\, Portland
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:210d89cb200749580f85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Victor Jones
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43537841-victor-jones-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://songkick.com/concerts/43537841-victor-jones-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:5db38762af1b75f43390@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Open the Door for Three
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43477311-open-the-door-for-three-at-one-longfellow-s
+ quare\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfel
+ low-square/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://songkick.com/concerts/43477311-open-the-door-for-three-at-one-l
+ ongfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:be53c5a97ab79c82e45a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Heather Lynn
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43459121-heather-lynn-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://songkick.com/concerts/43459121-heather-lynn-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:6772d997170d476ff9e8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Sam Burton
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43532983-sam-burton-at-one-longfellow-square\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://songkick.com/concerts/43532983-sam-burton-at-one-longfellow-squ
+ are
+END:VEVENT
+BEGIN:VEVENT
+UID:752c82c4b1b82d01352e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:January
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43568831-january-at-one-longfellow-square\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://songkick.com/concerts/43568831-january-at-one-longfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:98e3c3a994e41369e312@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Red Skies
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43499966-red-skies-at-one-longfellow-square\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://songkick.com/concerts/43499966-red-skies-at-one-longfellow-squa
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:f108c52768e1c8af87f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Thomas Charles Clukey
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43459122-thomas-charles-clukey-at-one-longfellow-squ
+ are\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfello
+ w-square/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
+URL:https://songkick.com/concerts/43459122-thomas-charles-clukey-at-one-lon
+ gfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:042af6621cca891ad87e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sam Grisman Project
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43509574-sam-grisman-project-at-one-longfellow-squar
+ e\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-
+ square/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://songkick.com/concerts/43509574-sam-grisman-project-at-one-longf
+ ellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:48a5294c7e026be0b0dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:February
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43568847-february-at-one-longfellow-square\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://songkick.com/concerts/43568847-february-at-one-longfellow-squar
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:798a7499c925eb453f92@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Antje Duvekot\, Seth Glier
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43501861-antje-duvekot-at-one-longfellow-square\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://songkick.com/concerts/43501861-antje-duvekot-at-one-longfellow-
+ square
+END:VEVENT
+BEGIN:VEVENT
+UID:57785acce4a1a00ca976@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Cat Stevens
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43489165-cat-stevens-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43489165-cat-stevens-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:e7eea2414c76279c659f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:The Gabe Dixon Band
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43425965-gabe-dixon-band-at-one-longfellow-square\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squa
+ re/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://songkick.com/concerts/43425965-gabe-dixon-band-at-one-longfello
+ w-square
+END:VEVENT
+BEGIN:VEVENT
+UID:4d05c9edf954646607a2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Flamy Grant\, Sweet Petunia
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43579302-flamy-grant-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43579302-flamy-grant-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:9508ef5906125c2c8695@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Frank Viele
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43509852-frank-viele-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43509852-frank-viele-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:4cc063142accf5077e8c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Griffin House
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43527045-griffin-house-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43527045-griffin-house-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:15960c429c12bddf27b1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alisa Amador\, Andrea Cruz
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43524545-alisa-amador-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43524545-alisa-amador-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:eb177edbe4e475878f80@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Dar Williams
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549434-dar-williams-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43549434-dar-williams-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:f004d374a79c872da121@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Dar Williams
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549435-dar-williams-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43549435-dar-williams-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:810efcbaa5a87c43a6ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:MARCH (NL)
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43568850-march-nl-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.songkick.com/concerts/43568850-march-nl-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:474c542f895aa343cd79@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Jake Swamp and The Pine
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43552347-jake-swamp-and-the-pine-at-one-longfell
+ ow-square\nMore shows: https://route1live.sugarbizmusic.com/venues/one-lon
+ gfellow-square/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.songkick.com/concerts/43552347-jake-swamp-and-the-pine-at-o
+ ne-longfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:2f94e8de337f41c50d98@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Low Cut Connie
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549442-low-cut-connie-at-one-longfellow-square
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-s
+ quare/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.songkick.com/concerts/43549442-low-cut-connie-at-one-longfe
+ llow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:7490030e3784f8f55ee4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Peter Case\, Sid Griffin
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43565956-peter-case-at-one-longfellow-square\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squar
+ e/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.songkick.com/concerts/43565956-peter-case-at-one-longfellow
+ -square
+END:VEVENT
+BEGIN:VEVENT
+UID:32870c13ead7b9024791@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Soggy Po Boys
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43581567-soggy-po-boys-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43581567-soggy-po-boys-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:0706008817f23706b294@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:April
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43584605-april-at-one-longfellow-square\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.songkick.com/concerts/43584605-april-at-one-longfellow-squa
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd27d089cd526b75f3f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:The Kingston Trio
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43567766-kingston-trio-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43567766-kingston-trio-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:fc79514ef9751657c8d4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Trace Bundy\, Shelby Means
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43521263-trace-bundy-at-one-longfellow-square\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squa
+ re/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.songkick.com/concerts/43521263-trace-bundy-at-one-longfello
+ w-square
+END:VEVENT
+END:VCALENDAR

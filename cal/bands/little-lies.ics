@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Little Lies on Route 1 Live
+X-WR-CALDESC:Upcoming Little Lies shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Little Lies - A Tribute to Fleetwood Mac
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tribute-01-jan\n
+ More shows: https://route1live.sugarbizmusic.com/venues/soundcheck-studios
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
+ ibute-01-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:30511b0510938b8c1306@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Little Lies (Tribute to Fleetwood Mac)
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $25 / Door $35\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3578585\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3578585
+END:VEVENT
+BEGIN:VEVENT
+UID:d00063f6f737261ba12b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T193000
+DTEND;TZID=America/New_York:20270205T223000
+SUMMARY:Little Lies: A Tribute to Fleetwood Mac
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$30 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
+ -mac-ijf7vc\nMore shows: https://route1live.sugarbizmusic.com/venues/city-
+ winery-boston/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
+ -mac-ijf7vc
+END:VEVENT
+BEGIN:VEVENT
+UID:31968dbde8768cd2c83b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Little Lies: A Tribute to Fleetwood Mac
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/little-lies-a-tribute-to-fleetwood-mac-february-13-2027-
+ 812626\nMore shows: https://route1live.sugarbizmusic.com/venues/sanctuary/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/little-lies-a-tribute-to-fleetwo
+ od-mac-february-13-2027-812626
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd869c6790a8b72130b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Little Lies - Fleetwood Mac Tribute
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$39.25-$43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
+ tps://spirecenter.org/event/little-lies-fleetwood-mac-tribute/\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
+END:VEVENT
+END:VCALENDAR

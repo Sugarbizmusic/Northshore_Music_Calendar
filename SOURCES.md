@@ -134,7 +134,7 @@ A run needs nothing outside this repository. Work in a fresh clone (or git pull 
 3. Keep data/raw/raw9.txt (the band's own date list) as it is unless the band's own list changes.
 4. Tracked bands: search each tracked band (list above; the match words are TRACKS in scripts/build.py) for new public dates at venues not scanned here. A tracked band's show at a scanned venue is picked up automatically from the title.
 5. Band links: look up about 30 bands per run that still have a search link, Metro North acts first (run the snippet below to list them), using the method above. Add only links you are confident about to data/band_links.json, keyed by the exact band name the page shows. Note doubtful matches under "Band link notes" below instead.
-6. Run python3 scripts/build.py. It prints the show count, writes shows.json and data/shows-full.json, and stamps today's date.
+6. Run python3 scripts/build.py. It prints the show count, writes shows.json and data/shows-full.json, stamps today's date, then runs scripts/pages.py, which rebuilds the venue, town, region and band pages, the calendar feeds in cal/ and sitemap.xml. Commit all of those generated folders (regions/, towns/, venues/, bands/, calendars/, cal/) together with shows.json; git add -A picks them up.
 7. Push as described under "Pushing" below.
 
 Where each venue's shows live (one section per venue, header #key|source page):

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spirit Ghost on Route 1 Live
+X-WR-CALDESC:Upcoming Spirit Ghost shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7ca2c31d84d7adfe4053@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Spirit Ghost\, Black Beach\, Justin Schaefers
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$12 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-jan-deep-cuts-m
+ edford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/de
+ ep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://dice.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-ja
+ n-deep-cuts-medford-tickets
+END:VEVENT
+END:VCALENDAR

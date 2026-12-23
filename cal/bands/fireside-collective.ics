@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fireside Collective on Route 1 Live
+X-WR-CALDESC:Upcoming Fireside Collective shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e027750a9bc9bf5c4d85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fireside Collective
+LOCATION:Oxbow Live\, Portland\, ME
+DESCRIPTION:Venue: Oxbow Live\, Portland\, ME\nDetails: https://songkick.co
+ m/concerts/43501763-fireside-collective-at-oxbow-live\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/oxbow-live/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43501763-fireside-collective-at-oxbow-liv
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:a6bb00a22620b0dc5257@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T190000
+DTEND;TZID=America/New_York:20270131T220000
+SUMMARY:Fireside Collective
+LOCATION:Electric Haze\, Worcester\, MA
+DESCRIPTION:Venue: Electric Haze\, Worcester\, MA\nDetails: https://thetick
+ eting.co/e/firesidecollectivehaze\nMore shows: https://route1live.sugarbiz
+ music.com/venues/electric-haze/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://theticketing.co/e/firesidecollectivehaze
+END:VEVENT
+END:VCALENDAR

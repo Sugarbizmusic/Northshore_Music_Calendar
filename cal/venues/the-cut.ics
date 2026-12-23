@@ -1,0 +1,353 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Cut on Route 1 Live
+X-WR-CALDESC:Upcoming live music at The Cut\, Gloucester
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e58cc03869f35180bc01@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:Dead to the Core NYE Show
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $22 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/dead-to-the-core-nye-show\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://thecutlive.com/pages/events/dead-to-the-core-nye-show
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4060f3e1673f830b77@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T200000
+SUMMARY:Battle of The Bands - Gloucester Alumni
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/battle-of-the-bands-gloucester-a
+ lumni\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://thecutlive.com/pages/events/battle-of-the-bands-gloucester-alum
+ ni
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e4395e9f6e5ee5ddda@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:WhiskeyTalk FREE Show at The Cut
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:Free\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecut
+ live.com/pages/events/whiskey-talk-free-show-at-the-cut\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/whiskey-talk-free-show-at-the-cut
+END:VEVENT
+BEGIN:VEVENT
+UID:e1eba7b3984df54b7274@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Legend of Ozzy
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $25 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/legend-of-ozzy\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/legend-of-ozzy
+END:VEVENT
+BEGIN:VEVENT
+UID:998a5c72bb394b18e918@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:The Beautiful Losers -- A Tribute to Bob Seger & The Silver Bullet 
+ Band
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $34 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-beautiful-losers-a-tribute-t
+ o-bob-seger-the-silver-bullet-band-1\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/the-beautiful-losers-a-tribute-to-b
+ ob-seger-the-silver-bullet-band-1
+END:VEVENT
+BEGIN:VEVENT
+UID:6ba4aa04da709109c0e2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270119T200000
+DTEND;TZID=America/New_York:20270119T230000
+SUMMARY:Albert Lee with Special Guests\, The Cryers
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $40\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thec
+ utlive.com/pages/events/albert-lee\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/albert-lee
+END:VEVENT
+BEGIN:VEVENT
+UID:9a496104fe6a05a9952e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:John Jerome and his Island Cowboy Band - Record Release Bash
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/john-jerome-and-his-island-cowbo
+ y-band-record-release-bash\nMore shows: https://route1live.sugarbizmusic.c
+ om/venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/john-jerome-and-his-island-cowboy-b
+ and-record-release-bash
+END:VEVENT
+BEGIN:VEVENT
+UID:a09c47fd0ed5f1bb0a57@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T230000
+SUMMARY:Groove Party 2027 with Big Ol' Dirty Bucket & The Crab Elastic
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:Free\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecut
+ live.com/pages/events/groove-party-2027-with-big-ol-dirty-bucket-the-crab-
+ elastic\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://thecutlive.com/pages/events/groove-party-2027-with-big-ol-dirty
+ -bucket-the-crab-elastic
+END:VEVENT
+BEGIN:VEVENT
+UID:aa14b485a07974eb6378@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Will Evans with Steve Rondo
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/will-evans\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/will-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:f6e6e579444904d198c2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Jambalaya Horns Mardi Gras Party
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/jambalaya-horns-mardi-gras-party
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://thecutlive.com/pages/events/jambalaya-horns-mardi-gras-party
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc35654b974dacb91a0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T193000
+DTEND;TZID=America/New_York:20270211T223000
+SUMMARY:Share the Love with Reve Elegant
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/share-the-love-with-reve-elegant
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://thecutlive.com/pages/events/share-the-love-with-reve-elegant
+END:VEVENT
+BEGIN:VEVENT
+UID:d8fb53e460604c824af0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:Gabe Dixon
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $31.45 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\n
+ Details: https://thecutlive.com/pages/events/gabe-dixon\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/gabe-dixon
+END:VEVENT
+BEGIN:VEVENT
+UID:6418b6645b310cd11174@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Herland Brothers - Yacht Rock
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/herland-brothers-yacht-rock\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://thecutlive.com/pages/events/herland-brothers-yacht-rock
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3a77af0c573e43b7a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T200000
+DTEND;TZID=America/New_York:20270220T230000
+SUMMARY:Altan at The Cut
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $34 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/altan-at-the-cut\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/altan-at-the-cut
+END:VEVENT
+BEGIN:VEVENT
+UID:a98a382d73a640e83b49@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:No Static - A Tribute to Steeley Dan - Aja's 50th Anniversary
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $39 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-d
+ an-ajas-50th-anniversary\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-dan-
+ ajas-50th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:32651e2563abe29e61f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Rhythm of the Saints Paul Simon Tribute
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-
+ tribute\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-tri
+ bute
+END:VEVENT
+BEGIN:VEVENT
+UID:f91c1e514f7f81153fed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Neon 90's
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $22 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/neon-90-s-1\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/neon-90-s-1
+END:VEVENT
+BEGIN:VEVENT
+UID:c10271ea9acabdebe98c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T193000
+DTEND;TZID=America/New_York:20270314T223000
+SUMMARY:Story Songs of the 70's with Tom DiMenna
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom
+ -di-menna\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom-di
+ -menna
+END:VEVENT
+BEGIN:VEVENT
+UID:15b740b0a684e8c779bb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Texas Flood - A Tribute to Stevie Ray Vaughan
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-
+ ray-vaughan\nMore shows: https://route1live.sugarbizmusic.com/venues/the-c
+ ut/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-ray
+ -vaughan
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8b0c1ffd75942c75c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:The Clements Brothers 2027 Show
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-clements-brothers-2027-show\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://thecutlive.com/pages/events/the-clements-brothers-2027-show
+END:VEVENT
+BEGIN:VEVENT
+UID:aedbe14e794ca805ef3c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T200000
+DTEND;TZID=America/New_York:20270418T230000
+SUMMARY:Etana
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/etana\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/etana
+END:VEVENT
+BEGIN:VEVENT
+UID:9c893cf48f81f58de976@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270519T200000
+DTEND;TZID=America/New_York:20270519T230000
+SUMMARY:JOURNEYMAN Presents 50 Years of SLOWHAND
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/journeyman-presents-50-years-of-
+ slowhand\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://thecutlive.com/pages/events/journeyman-presents-50-years-of-slo
+ whand
+END:VEVENT
+BEGIN:VEVENT
+UID:46d91af3a8b459fad815@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270717T200000
+DTEND;TZID=America/New_York:20270717T230000
+SUMMARY:Western Standard Time Ska Orchestra & The Dubtone Orchestra
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $32 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-dubtone-orchestra-and-wester
+ n-standard-time-ska-orchestra\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/the-dubtone-orchestra-and-western-s
+ tandard-time-ska-orchestra
+END:VEVENT
+END:VCALENDAR

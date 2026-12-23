@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Joey Harkum on Route 1 Live
+X-WR-CALDESC:Upcoming Joey Harkum shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fad1c55e49750a9f2af6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Joey Harkum
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/joey-harkum-26-mar\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/joey-harkum-26-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:3cbf25c42342b6d0f10e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T200000
+DTEND;TZID=America/New_York:20270327T230000
+SUMMARY:Joey Harkum
+LOCATION:The Stone Church\, Newmarket\, NH
+DESCRIPTION:ADV $20 / Door $30\nVenue: The Stone Church\, Newmarket\, NH\nD
+ etails: https://products.spothopperapp.com/checkout?spotId=475961&external
+ ProductId=3660715\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-stone-church/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
+ ctId=3660715
+END:VEVENT
+END:VCALENDAR

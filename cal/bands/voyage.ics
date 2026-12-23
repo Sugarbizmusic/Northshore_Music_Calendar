@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Voyage on Route 1 Live
+X-WR-CALDESC:Upcoming Voyage shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cd390b6671929bc234a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Voyage - Celebrating the Music of Journey
+LOCATION:Hampton Beach Casino Ballroom\, Hampton\, NH
+DESCRIPTION:Venue: Hampton Beach Casino Ballroom\, Hampton\, NH\nDetails: h
+ ttps://www.casinoballroom.com/events/voyage-celebrating-the-music-of-journ
+ ey-2027-06-19\nMore shows: https://route1live.sugarbizmusic.com/venues/ham
+ pton-beach-casino-ballroom/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.casinoballroom.com/events/voyage-celebrating-the-music-of-j
+ ourney-2027-06-19
+END:VEVENT
+END:VCALENDAR

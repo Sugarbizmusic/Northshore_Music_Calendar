@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:A.J. Croce And Friends on Route 1 Live
+X-WR-CALDESC:Upcoming A.J. Croce And Friends shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c29d4e3a35104c2df6f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T193000
+DTEND;TZID=America/New_York:20270227T223000
+SUMMARY:A.J. Croce And Friends
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -vhnrdw\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -vhnrdw
+END:VEVENT
+BEGIN:VEVENT
+UID:ab64ffe164ce9b6192c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T193000
+DTEND;TZID=America/New_York:20270228T223000
+SUMMARY:A.J. Croce And Friends
+LOCATION:City Winery Boston\, Boston\, MA
+DESCRIPTION:$81 / all ages\nVenue: City Winery Boston\, Boston\, MA\nDetail
+ s: https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -mmtx4j\nMore shows: https://route1live.sugarbizmusic.com/venues/city-wine
+ ry-boston/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://tickets.citywinery.com/event/aj-croce-presents-croce-in-concert
+ -mmtx4j
+END:VEVENT
+END:VCALENDAR

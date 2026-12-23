@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Funktones on Route 1 Live
+X-WR-CALDESC:Upcoming The Funktones shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8b1078225718a719a2cc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T163000
+DTEND;TZID=America/New_York:20270117T193000
+SUMMARY:The Funktones
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/the-funktones-january-17-2027-790435\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/the-funktones-january-17-2027-79
+ 0435
+END:VEVENT
+BEGIN:VEVENT
+UID:20bc9ae09b87aae77fdd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271219T163000
+DTEND;TZID=America/New_York:20271219T193000
+SUMMARY:The Funktones
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
+ maynard.com/shows/the-funktones-december-19-2027-790443\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/the-funktones-december-19-2027-7
+ 90443
+END:VEVENT
+END:VCALENDAR

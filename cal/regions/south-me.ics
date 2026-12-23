@@ -1,0 +1,2010 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Route 1 Live: South ME
+X-WR-CALDESC:Live music in southern Maine\, from Route 1 Live
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ae9948dd2c3fdda8d135@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Cozy Throne\, Two Minutes Out\, and Peach Hat
+LOCATION:Flask Lounge\, Portland\, ME
+DESCRIPTION:Venue: Flask Lounge\, Portland\, ME\nDetails: https://songkick.
+ com/concerts/43566168-cozy-throne-at-flask-lounge\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/flask-lounge/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43566168-cozy-throne-at-flask-lounge
+END:VEVENT
+BEGIN:VEVENT
+UID:681e69f5917c3ac3ab87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Weakened Friends
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43533956-weakened-friends-at-portland-house-of-mus
+ ic-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/por
+ tland-house-of-music/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://songkick.com/concerts/43533956-weakened-friends-at-portland-hou
+ se-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:dac88141cb9d5c2d5566@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Kitchen Dwellers
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43363058-kitchen-dwellers-at-state-theatre\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43363058-kitchen-dwellers-at-state-theatr
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:548c20bcab820cb3c1c5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Otay:onii\, The HIRS Collective and Fed Ash
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://songkick.com/con
+ certs/43533571-otayonii-at-space\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/space/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43533571-otayonii-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:210d89cb200749580f85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Victor Jones
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43537841-victor-jones-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://songkick.com/concerts/43537841-victor-jones-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:121ec699d8a751e4f9cb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Climate Aid - The Black Ram Guitar Festival: James McMurtry\, Betty
+ Soo\, GoldenOak
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/festivals/3815657-climate-aid-the-black-ram-guitar/id/43539370-climat
+ e-aid--the-black-ram-guitar-festival-2027\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://songkick.com/festivals/3815657-climate-aid-the-black-ram-guitar
+ /id/43539370-climate-aid--the-black-ram-guitar-festival-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac07e019b1d7ac7e564@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Naturally 7
+LOCATION:Sanford Performing Arts Center\, Sanford\, ME
+DESCRIPTION:Venue: Sanford Performing Arts Center\, Sanford\, ME\nDetails: 
+ https://songkick.com/concerts/43527476-naturally-7-at-sanford-high-school-
+ performing-arts-center\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/sanford-performing-arts-center/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43527476-naturally-7-at-sanford-high-scho
+ ol-performing-arts-center
+END:VEVENT
+BEGIN:VEVENT
+UID:5db38762af1b75f43390@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Open the Door for Three
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43477311-open-the-door-for-three-at-one-longfellow-s
+ quare\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfel
+ low-square/\nListed on Route 1 Live. Times and prices can change\, so chec
+ k with the venue before you go.
+URL:https://songkick.com/concerts/43477311-open-the-door-for-three-at-one-l
+ ongfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:aeae3c65b94124db81c5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Grace Potter and Pokey LaFarge
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43510587-grace-potter-at-state-theatre\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43510587-grace-potter-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:be53c5a97ab79c82e45a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Heather Lynn
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43459121-heather-lynn-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://songkick.com/concerts/43459121-heather-lynn-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:6772d997170d476ff9e8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Sam Burton
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43532983-sam-burton-at-one-longfellow-square\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\n
+ Listed on Route 1 Live. Times and prices can change\, so check with the ve
+ nue before you go.
+URL:https://songkick.com/concerts/43532983-sam-burton-at-one-longfellow-squ
+ are
+END:VEVENT
+BEGIN:VEVENT
+UID:e580fba20b6f30aef85e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Dominic Lavoie
+LOCATION:Blue\, Portland\, ME
+DESCRIPTION:Venue: Blue\, Portland\, ME\nDetails: https://songkick.com/conc
+ erts/43563458-dominic-lavoie-at-blue-portland-maine\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/blue/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43563458-dominic-lavoie-at-blue-portland-
+ maine
+END:VEVENT
+BEGIN:VEVENT
+UID:752c82c4b1b82d01352e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:January
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43568831-january-at-one-longfellow-square\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://songkick.com/concerts/43568831-january-at-one-longfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:98e3c3a994e41369e312@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Red Skies
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43499966-red-skies-at-one-longfellow-square\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://songkick.com/concerts/43499966-red-skies-at-one-longfellow-squa
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:9377c2985bf0ec160461@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Billy Prine
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43490773-billy-prine-at-portland-house-of-music-an
+ d-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland
+ -house-of-music/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://songkick.com/concerts/43490773-billy-prine-at-portland-house-of
+ -music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:0a1536fa60d8d318e5f8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ERGI\, Gloomlurker and Imipolex
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://songkick.com/con
+ certs/43576043-ergi-at-space\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/space/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://songkick.com/concerts/43576043-ergi-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:e027750a9bc9bf5c4d85@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fireside Collective
+LOCATION:Oxbow Live\, Portland\, ME
+DESCRIPTION:Venue: Oxbow Live\, Portland\, ME\nDetails: https://songkick.co
+ m/concerts/43501763-fireside-collective-at-oxbow-live\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/oxbow-live/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43501763-fireside-collective-at-oxbow-liv
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:4e322170d794c47ed565@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Steely Dead
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43581690-steely-dead-at-portland-house-of-music-an
+ d-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland
+ -house-of-music/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://songkick.com/concerts/43581690-steely-dead-at-portland-house-of
+ -music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:94a5ff2b4bf06c98bc42@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Covered In Bees\, SYTHE\, Unabomber (ME)\, Hemlocks Curse
+LOCATION:Geno's Rock Club\, Portland\, ME
+DESCRIPTION:Venue: Geno's Rock Club\, Portland\, ME\nDetails: https://songk
+ ick.com/concerts/43580287-covered-in-bees-at-genos-rock-club\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/geno-s-rock-club/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://songkick.com/concerts/43580287-covered-in-bees-at-genos-rock-cl
+ ub
+END:VEVENT
+BEGIN:VEVENT
+UID:f108c52768e1c8af87f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Thomas Charles Clukey
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43459122-thomas-charles-clukey-at-one-longfellow-squ
+ are\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfello
+ w-square/\nListed on Route 1 Live. Times and prices can change\, so check 
+ with the venue before you go.
+URL:https://songkick.com/concerts/43459122-thomas-charles-clukey-at-one-lon
+ gfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:d1469e7f79c5240defe7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Reprise
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43534139-reprise-at-portland-house-of-music-and-ev
+ ents\nMore shows: https://route1live.sugarbizmusic.com/venues/portland-hou
+ se-of-music/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://songkick.com/concerts/43534139-reprise-at-portland-house-of-mus
+ ic-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:857dbb2eb7e20981ed49@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Driftwood
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43572562-driftwood-at-portland-house-of-music-and-
+ events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland-h
+ ouse-of-music/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://songkick.com/concerts/43572562-driftwood-at-portland-house-of-m
+ usic-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:9012a39ff1553f9ce44a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Bronwyn Keith-Hynes
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43449572-bronwyn-keithhynes-at-portland-house-of-m
+ usic-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/p
+ ortland-house-of-music/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43449572-bronwyn-keithhynes-at-portland-h
+ ouse-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:c95ab0c35a6e2772a75a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Proleter
+LOCATION:Bayside Bowl\, Portland\, ME
+DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://songkick.
+ com/concerts/43439800-proleter-at-bayside-bowl\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43439800-proleter-at-bayside-bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:f1a0d28730b9c5115b70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Kalen and C-Dot 416
+LOCATION:Bayside Bowl\, Portland\, ME
+DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://songkick.
+ com/concerts/43534910-kalen-at-bayside-bowl\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43534910-kalen-at-bayside-bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:042af6621cca891ad87e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sam Grisman Project
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43509574-sam-grisman-project-at-one-longfellow-squar
+ e\nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-
+ square/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://songkick.com/concerts/43509574-sam-grisman-project-at-one-longf
+ ellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:48a5294c7e026be0b0dd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:February
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43568847-february-at-one-longfellow-square\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://songkick.com/concerts/43568847-february-at-one-longfellow-squar
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:f5dee0c7cc016489cf46@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:WonkyWilla
+LOCATION:Live at Madrid's\, Portland\, ME
+DESCRIPTION:Venue: Live at Madrid's\, Portland\, ME\nDetails: https://songk
+ ick.com/concerts/43527867-wonkywilla-at-live-at-madrids\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/live-at-madrid-s/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://songkick.com/concerts/43527867-wonkywilla-at-live-at-madrids
+END:VEVENT
+BEGIN:VEVENT
+UID:1f401a55b71e36c5ebe5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Goldfinger\, Zebrahead\, Big D And The Kids Table\, sullvn
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43549742-goldfinger-at-state-theatre\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43549742-goldfinger-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:798a7499c925eb453f92@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Antje Duvekot\, Seth Glier
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43501861-antje-duvekot-at-one-longfellow-square\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://songkick.com/concerts/43501861-antje-duvekot-at-one-longfellow-
+ square
+END:VEVENT
+BEGIN:VEVENT
+UID:d36166bc96eb9d021897@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Amelia Day
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43542970-amelia-day-at-portland-house-of-music-and
+ -events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland-
+ house-of-music/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://songkick.com/concerts/43542970-amelia-day-at-portland-house-of-
+ music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:685568c3ecf758488959@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:The Temptations
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43523426-temptations-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43523426-temptations-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:57785acce4a1a00ca976@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Cat Stevens
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43489165-cat-stevens-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43489165-cat-stevens-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:e7eea2414c76279c659f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:The Gabe Dixon Band
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43425965-gabe-dixon-band-at-one-longfellow-square\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squa
+ re/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://songkick.com/concerts/43425965-gabe-dixon-band-at-one-longfello
+ w-square
+END:VEVENT
+BEGIN:VEVENT
+UID:4d05c9edf954646607a2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Flamy Grant\, Sweet Petunia
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43579302-flamy-grant-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43579302-flamy-grant-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:f71a9cc1d0dabfa35c89@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Greensky Bluegrass and Clay Street Unit
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43487577-greensky-bluegrass-at-state-theatre\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://songkick.com/concerts/43487577-greensky-bluegrass-at-state-thea
+ tre
+END:VEVENT
+BEGIN:VEVENT
+UID:9508ef5906125c2c8695@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Frank Viele
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ songkick.com/concerts/43509852-frank-viele-at-one-longfellow-square\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://songkick.com/concerts/43509852-frank-viele-at-one-longfellow-sq
+ uare
+END:VEVENT
+BEGIN:VEVENT
+UID:d11fea87fc69037e6b59@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Luca Fogale
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43534320-luca-fogale-at-portland-house-of-music-an
+ d-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland
+ -house-of-music/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://songkick.com/concerts/43534320-luca-fogale-at-portland-house-of
+ -music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:1d1073eff8d1636123c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Sammy Rae & the Friends\, August Ponthier
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://songkick
+ .com/concerts/43522034-sammy-rae-and-the-friends-at-state-theatre\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://songkick.com/concerts/43522034-sammy-rae-and-the-friends-at-sta
+ te-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:4cc063142accf5077e8c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Griffin House
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43527045-griffin-house-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43527045-griffin-house-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:2feeeaa0eaf6101d5b24@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Dame Atlas
+LOCATION:Oxbow Blending & Bottling\, Portland\, ME
+DESCRIPTION:Venue: Oxbow Blending & Bottling\, Portland\, ME\nDetails: http
+ s://www.songkick.com/concerts/43378615-dame-atlas-at-oxbow-blending-and-bo
+ ttling\nMore shows: https://route1live.sugarbizmusic.com/venues/oxbow-blen
+ ding-and-bottling/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43378615-dame-atlas-at-oxbow-blending
+ -and-bottling
+END:VEVENT
+BEGIN:VEVENT
+UID:5dc0b6c3e06599c28af6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Mei Semones
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://songkick.com/con
+ certs/43442742-mei-semones-at-space\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://songkick.com/concerts/43442742-mei-semones-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:e181281f4307b2a2e601@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Yoke Lore
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43549701-yoke-lore-at-aura\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43549701-yoke-lore-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:4c785eafa376b3bd642c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Kodomo\, VONDISY
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43573897-kodomo-at-space\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43573897-kodomo-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:15960c429c12bddf27b1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alisa Amador\, Andrea Cruz
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43524545-alisa-amador-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43524545-alisa-amador-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:b8bf6f47df3ec8d2333a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Cory Wong and Dodie\, PREP
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43441482-cory-wong-at-state-theatre\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43441482-cory-wong-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:d392325f4f30849251ab@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Gaelic Storm
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43487627-gaelic-storm-at-state-theatre\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43487627-gaelic-storm-at-state-theatr
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:98324ba2cb69c9051a84@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Pepper
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43496596-pepper-at-aura\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/aura/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43496596-pepper-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:00f3580ef06704326e02@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Roger Eno
+LOCATION:First Congregational Church\, South Portland\, ME
+DESCRIPTION:Venue: First Congregational Church\, South Portland\, ME\nDetai
+ ls: https://www.songkick.com/concerts/43532106-roger-eno-at-first-congrega
+ tional-church-ucc\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /first-congregational-church/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43532106-roger-eno-at-first-congregat
+ ional-church-ucc
+END:VEVENT
+BEGIN:VEVENT
+UID:565d5655d9449457aaaa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Niko Moon
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43461363-niko-moon-at-state-theatre\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43461363-niko-moon-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:a479a30af31f44cef21b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Spafford
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43580952-spafford-at-aura\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43580952-spafford-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:eb177edbe4e475878f80@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Dar Williams
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549434-dar-williams-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43549434-dar-williams-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:c3becee5dbe2b0e043b3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Millington
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43534364-millington-at-portland-house-of-music
+ -and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portl
+ and-house-of-music/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43534364-millington-at-portland-house
+ -of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:f49f3ddb9693eb4154fd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Adam Doleac
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43566947-adam-doleac-at-aura\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43566947-adam-doleac-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:62e1b1253295486ed0d6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Richy Mitch & The Coal Miners
+LOCATION:Live at Madrid's\, Portland\, ME
+DESCRIPTION:Venue: Live at Madrid's\, Portland\, ME\nDetails: https://www.s
+ ongkick.com/concerts/43523562-richy-mitch-and-the-coal-miners-at-live-at-m
+ adrids\nMore shows: https://route1live.sugarbizmusic.com/venues/live-at-ma
+ drid-s/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.songkick.com/concerts/43523562-richy-mitch-and-the-coal-min
+ ers-at-live-at-madrids
+END:VEVENT
+BEGIN:VEVENT
+UID:f004d374a79c872da121@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Dar Williams
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549435-dar-williams-at-one-longfellow-square\n
+ More shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squ
+ are/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.songkick.com/concerts/43549435-dar-williams-at-one-longfell
+ ow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:f6eb7a29f96fe854dd87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:The Wood Brothers and Chris Kasper
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43475058-wood-brothers-at-state-theatre\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43475058-wood-brothers-at-state-theat
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:a44090eee1b57e1440d2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Dropkick Murphys\, Spiritual Cramp and The Home Front
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43438545-dropkick-murphys-at-state-theatre\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.songkick.com/concerts/43438545-dropkick-murphys-at-state-th
+ eatre
+END:VEVENT
+BEGIN:VEVENT
+UID:b1d15e9b90b7e2fa1081@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Funeral Portrait\, Archers\, CREEPER\, If Not for Me\, FKA Rayn
+ e
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43511273-funeral-portrait-at-aura\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43511273-funeral-portrait-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:83cf3dc08706f7b70076@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Cold Cave
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43567241-cold-cave-at-space\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can 
+ change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43567241-cold-cave-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:a414e352bda676a4edc4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Dark Star Orchestra
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43577507-dark-star-orchestra-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43577507-dark-star-orchestra-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:9f7be2d13c099ee830c1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Dark Star Orchestra
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43577590-dark-star-orchestra-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43577590-dark-star-orchestra-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:767ee898e4ccba9bf781@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Superchunk\, Tanner York
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43522375-superchunk-at-space\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43522375-superchunk-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:810efcbaa5a87c43a6ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:MARCH (NL)
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43568850-march-nl-at-one-longfellow-square\nMore
+  shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.songkick.com/concerts/43568850-march-nl-at-one-longfellow-s
+ quare
+END:VEVENT
+BEGIN:VEVENT
+UID:b3fef3302930d4bef7d6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Claud
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43534463-claud-at-portland-house-of-music-and-
+ events\nMore shows: https://route1live.sugarbizmusic.com/venues/portland-h
+ ouse-of-music/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://www.songkick.com/concerts/43534463-claud-at-portland-house-of-m
+ usic-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:31b942a4b7c91693f7b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Corey Kent
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43405249-corey-kent-at-aura\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43405249-corey-kent-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:7a2b2415648efba5f4ec@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The Brothers Comatose
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43534472-brothers-comatose-at-portland-house-o
+ f-music-and-events\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/portland-house-of-music/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43534472-brothers-comatose-at-portlan
+ d-house-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:570fb63eb512af9eb547@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:DJ Shadow
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43520714-dj-shadow-at-state-theatre\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43520714-dj-shadow-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:da19f1b9e027e46d3d0e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:The Rock Orchestra By Candlelight
+LOCATION:Merrill Auditorium\, Portland\, ME
+DESCRIPTION:Venue: Merrill Auditorium\, Portland\, ME\nDetails: https://www
+ .songkick.com/concerts/43506583-rock-orchestra-by-candlelight-at-merrill-a
+ uditorium-portland-city-hall\nMore shows: https://route1live.sugarbizmusic
+ .com/venues/merrill-auditorium/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43506583-rock-orchestra-by-candleligh
+ t-at-merrill-auditorium-portland-city-hall
+END:VEVENT
+BEGIN:VEVENT
+UID:474c542f895aa343cd79@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Jake Swamp and The Pine
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43552347-jake-swamp-and-the-pine-at-one-longfell
+ ow-square\nMore shows: https://route1live.sugarbizmusic.com/venues/one-lon
+ gfellow-square/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://www.songkick.com/concerts/43552347-jake-swamp-and-the-pine-at-o
+ ne-longfellow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:81f3b2d913c20377d327@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Doom Gong
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43581862-doom-gong-at-portland-house-of-music-
+ and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portla
+ nd-house-of-music/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581862-doom-gong-at-portland-house-
+ of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:4c82ae0d5a82ebf7e864@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Michelle Branch and Charlotte Sands
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43373152-michelle-branch-at-state-theatre\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.songkick.com/concerts/43373152-michelle-branch-at-state-the
+ atre
+END:VEVENT
+BEGIN:VEVENT
+UID:d141c9868d4a2dd1bce6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Elderbrook\, Arlo and Rules (UK)
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43467199-elderbrook-at-state-theatre\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43467199-elderbrook-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:93ae51c3b58f7f995f47@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Efrim Manuel Menuck\, Tashi Dorji\, Bloom One Leg One Eye
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43532799-efrim-manuel-menuck-at-space\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/space/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43532799-efrim-manuel-menuck-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:cef072a10bb573d74331@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Marcy Playground
+LOCATION:Live at Madrid's\, Portland\, ME
+DESCRIPTION:Venue: Live at Madrid's\, Portland\, ME\nDetails: https://www.s
+ ongkick.com/concerts/43543422-marcy-playground-at-live-at-madrids\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/live-at-madrid-s/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.songkick.com/concerts/43543422-marcy-playground-at-live-at-
+ madrids
+END:VEVENT
+BEGIN:VEVENT
+UID:2f94e8de337f41c50d98@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Low Cut Connie
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43549442-low-cut-connie-at-one-longfellow-square
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-s
+ quare/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.songkick.com/concerts/43549442-low-cut-connie-at-one-longfe
+ llow-square
+END:VEVENT
+BEGIN:VEVENT
+UID:3d988d76e235cca3265d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Cel Genesis
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43511447-cel-genesis-at-space\nMore shows: https://route1live.su
+ garbizmusic.com/venues/space/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43511447-cel-genesis-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:1055e3cf0eee616aba91@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Passion Pit
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43563387-passion-pit-at-state-theatre\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43563387-passion-pit-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:22b5507a21a58515d8ba@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Vapors of Morphine
+LOCATION:Bayside Bowl\, Portland\, ME
+DESCRIPTION:Venue: Bayside Bowl\, Portland\, ME\nDetails: https://www.songk
+ ick.com/concerts/43552173-vapors-of-morphine-at-bayside-bowl\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/bayside-bowl/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.songkick.com/concerts/43552173-vapors-of-morphine-at-baysid
+ e-bowl
+END:VEVENT
+BEGIN:VEVENT
+UID:a3328d274302637a2c1d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Evening Elephants
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43534542-evening-elephants-at-portland-house-o
+ f-music-and-events\nMore shows: https://route1live.sugarbizmusic.com/venue
+ s/portland-house-of-music/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43534542-evening-elephants-at-portlan
+ d-house-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:13ce30d48756cc7f58ce@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:The Record Company
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43549786-record-company-at-aura\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43549786-record-company-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:7490030e3784f8f55ee4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Peter Case\, Sid Griffin
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43565956-peter-case-at-one-longfellow-square\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squar
+ e/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://www.songkick.com/concerts/43565956-peter-case-at-one-longfellow
+ -square
+END:VEVENT
+BEGIN:VEVENT
+UID:4294a93538de73af3a5d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Ninth Key
+LOCATION:Oxbow Blending & Bottling\, Portland\, ME
+DESCRIPTION:Venue: Oxbow Blending & Bottling\, Portland\, ME\nDetails: http
+ s://www.songkick.com/concerts/43568133-ninth-key-at-oxbow-blending-and-bot
+ tling\nMore shows: https://route1live.sugarbizmusic.com/venues/oxbow-blend
+ ing-and-bottling/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.songkick.com/concerts/43568133-ninth-key-at-oxbow-blending-
+ and-bottling
+END:VEVENT
+BEGIN:VEVENT
+UID:91c06d17d53477aca718@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:The Slackers
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43559063-slackers-at-portland-house-of-music-a
+ nd-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portlan
+ d-house-of-music/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.songkick.com/concerts/43559063-slackers-at-portland-house-o
+ f-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:7a5f7c10bf6188a81939@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Dirty Deeds
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43443844-dirty-deeds-at-aura\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43443844-dirty-deeds-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:32870c13ead7b9024791@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Soggy Po Boys
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43581567-soggy-po-boys-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43581567-soggy-po-boys-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:653e7782bd7cdee0f4fe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:New Translations
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43581882-new-translations-at-portland-house-of
+ -music-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /portland-house-of-music/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581882-new-translations-at-portland
+ -house-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:40174a905bbf6bb71181@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Josh Ross
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43547439-josh-ross-at-aura\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/aura/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43547439-josh-ross-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:34b4912eac7e42e9469d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:bryan andrews
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43505178-bryan-andrews-at-portland-house-of-mu
+ sic-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/po
+ rtland-house-of-music/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43505178-bryan-andrews-at-portland-ho
+ use-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e9b8ef2bb031775c21@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Skillet\, Pop Evil\, and Autumn Kings
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43563335-skillet-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43563335-skillet-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:f8fa450545416414ce38@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:The Free Label
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43570639-free-label-at-portland-house-of-music
+ -and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portl
+ and-house-of-music/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43570639-free-label-at-portland-house
+ -of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:42e71ef3bff6777e09bd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:MercyMe and Ben Fuller
+LOCATION:Cross Insurance Arena\, Portland\, ME
+DESCRIPTION:Venue: Cross Insurance Arena\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43469416-mercyme-at-cross-insurance-arena\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/cross-insurance-arena/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://www.songkick.com/concerts/43469416-mercyme-at-cross-insurance-a
+ rena
+END:VEVENT
+BEGIN:VEVENT
+UID:60075416318f73afb168@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Couch\, Forager
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43560834-couch-at-state-theatre\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43560834-couch-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:d0cdd906a6a0be1c97b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Night Zero
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43573488-night-zero-at-portland-house-of-music
+ -and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portl
+ and-house-of-music/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43573488-night-zero-at-portland-house
+ -of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:2a4c3b3e233d4d4dab35@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Steel Pulse
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43566504-steel-pulse-at-state-theatre\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43566504-steel-pulse-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:c329ebdc4ec3dd12dccf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:lespecial
+LOCATION:Live at Madrid's\, Portland\, ME
+DESCRIPTION:Venue: Live at Madrid's\, Portland\, ME\nDetails: https://www.s
+ ongkick.com/concerts/43577724-lespecial-at-live-at-madrids\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/live-at-madrid-s/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.songkick.com/concerts/43577724-lespecial-at-live-at-madrids
+END:VEVENT
+BEGIN:VEVENT
+UID:3600b9888052b6f06e84@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Scott Bradlee's Postmodern Jukebox
+LOCATION:Merrill Auditorium\, Portland\, ME
+DESCRIPTION:Venue: Merrill Auditorium\, Portland\, ME\nDetails: https://www
+ .songkick.com/concerts/43505182-scott-bradlees-postmodern-jukebox-at-merri
+ ll-auditorium-portland-city-hall\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/merrill-auditorium/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43505182-scott-bradlees-postmodern-ju
+ kebox-at-merrill-auditorium-portland-city-hall
+END:VEVENT
+BEGIN:VEVENT
+UID:09dd221aab99359e52ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Death Cab for Cutie\, SwapMeet
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43421656-death-cab-for-cutie-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43421656-death-cab-for-cutie-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:0706008817f23706b294@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:April
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43584605-april-at-one-longfellow-square\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/one-longfellow-square/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.songkick.com/concerts/43584605-april-at-one-longfellow-squa
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:46c9c6aa11dcb47f03ad@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:The Knocks
+LOCATION:Aura\, Portland\, ME
+DESCRIPTION:Venue: Aura\, Portland\, ME\nDetails: https://www.songkick.com/
+ concerts/43419333-knocks-at-aura\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/aura/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43419333-knocks-at-aura
+END:VEVENT
+BEGIN:VEVENT
+UID:06c8745deb8823089606@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Ty Segall
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43519352-ty-segall-at-state-theatre\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43519352-ty-segall-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:22873349f8ce4108c062@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Dylan Chambers
+LOCATION:Oxbow Live\, Portland\, ME
+DESCRIPTION:Venue: Oxbow Live\, Portland\, ME\nDetails: https://www.songkic
+ k.com/concerts/43524991-dylan-chambers-at-oxbow-live\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/oxbow-live/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43524991-dylan-chambers-at-oxbow-live
+END:VEVENT
+BEGIN:VEVENT
+UID:36880477504026fc93aa@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:The Quasi Kings
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43585280-quasi-kings-at-state-theatre\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43585280-quasi-kings-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:c30402821592016e84f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Racing Mount Pleasant and Dutch Interior
+LOCATION:Live at Madrid's\, Portland\, ME
+DESCRIPTION:Venue: Live at Madrid's\, Portland\, ME\nDetails: https://www.s
+ ongkick.com/concerts/43523415-racing-mount-pleasant-at-live-at-madrids\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/live-at-madrid-s/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.songkick.com/concerts/43523415-racing-mount-pleasant-at-liv
+ e-at-madrids
+END:VEVENT
+BEGIN:VEVENT
+UID:933229f2b7bf73965275@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:James McMurtry
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43558281-james-mcmurtry-at-portland-house-of-m
+ usic-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/p
+ ortland-house-of-music/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43558281-james-mcmurtry-at-portland-h
+ ouse-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:24cb1681072df743bf4a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Bonnie 'Prince' Billy
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43499244-bonnie-prince-billy-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43499244-bonnie-prince-billy-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:a33fb357c7990e14eb95@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Bay Ledges
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43571988-bay-ledges-at-space\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43571988-bay-ledges-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:19f950c7ad8325524610@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Bonnie 'Prince' Billy
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43513989-bonnie-prince-billy-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43513989-bonnie-prince-billy-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:c4670d9c0331004e25fe@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Shadowgrass
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43534644-shadowgrass-at-portland-house-of-musi
+ c-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/port
+ land-house-of-music/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43534644-shadowgrass-at-portland-hous
+ e-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:0cc2a88eda6eefc98875@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Bonnie 'Prince' Billy
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43499245-bonnie-prince-billy-at-state-theatre\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.songkick.com/concerts/43499245-bonnie-prince-billy-at-state
+ -theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:e182c813cd2e4d8f9f75@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Melissa Ferrick
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43581929-melissa-ferrick-at-portland-house-of-
+ music-and-events\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ portland-house-of-music/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581929-melissa-ferrick-at-portland-
+ house-of-music-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:9911d8caf3c98087c440@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Cavetown and Dev Lemons
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43549824-cavetown-at-state-theatre\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43549824-cavetown-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:4023cf2f30636126686a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Marc Ribot
+LOCATION:SPACE\, Portland\, ME
+DESCRIPTION:Venue: SPACE\, Portland\, ME\nDetails: https://www.songkick.com
+ /concerts/43581151-marc-ribot-at-space\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/space/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43581151-marc-ribot-at-space
+END:VEVENT
+BEGIN:VEVENT
+UID:ad14db24e341b2430041@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Mat Kearney
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43484579-mat-kearney-at-state-theatre\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43484579-mat-kearney-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:34c95d8f69e72708fffd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Jon Pardi\, The Wilder Blue\, and George Birge
+LOCATION:Cross Insurance Arena\, Portland\, ME
+DESCRIPTION:Venue: Cross Insurance Arena\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43560449-jon-pardi-at-cross-insurance-arena\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/cross-insurance-arena
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.songkick.com/concerts/43560449-jon-pardi-at-cross-insurance
+ -arena
+END:VEVENT
+BEGIN:VEVENT
+UID:16948690e0d9b18bfcdf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270430T200000
+DTEND;TZID=America/New_York:20270430T230000
+SUMMARY:The Mallett Brothers Band
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$35 adv / $45 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 926\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274926
+END:VEVENT
+BEGIN:VEVENT
+UID:307881131dccb38c12ca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:for KING + COUNTRY
+LOCATION:Cross Insurance Arena\, Portland\, ME
+DESCRIPTION:Venue: Cross Insurance Arena\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43569694-for-king-country-at-cross-insurance-are
+ na\nMore shows: https://route1live.sugarbizmusic.com/venues/cross-insuranc
+ e-arena/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://www.songkick.com/concerts/43569694-for-king-country-at-cross-in
+ surance-arena
+END:VEVENT
+BEGIN:VEVENT
+UID:5d19b4a9ca60debd18bc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Hazlett and Anna Hamilton
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43275777-hazlett-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43275777-hazlett-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:8986aa514294712a6864@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Zephyr Love
+LOCATION:Zero Bar & Grille\, Portland\, ME
+DESCRIPTION:Venue: Zero Bar & Grille\, Portland\, ME\nDetails: https://www.
+ songkick.com/concerts/43504951-zephyr-love-at-zero-bar-and-grille\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/zero-bar-and-grille/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.songkick.com/concerts/43504951-zephyr-love-at-zero-bar-and-
+ grille
+END:VEVENT
+BEGIN:VEVENT
+UID:4f0f9e134a74fdce48e2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:In This Moment
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43577738-in-this-moment-at-state-theatre\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 
+ 1 Live. Times and prices can change\, so check with the venue before you g
+ o.
+URL:https://www.songkick.com/concerts/43577738-in-this-moment-at-state-thea
+ tre
+END:VEVENT
+BEGIN:VEVENT
+UID:716ad37392f488eba763@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:August Burns Red\, Currents\, Malevolence\, Synestia
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43577613-august-burns-red-at-state-theatre\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.songkick.com/concerts/43577613-august-burns-red-at-state-th
+ eatre
+END:VEVENT
+BEGIN:VEVENT
+UID:fac7bf8457ac5cbc8d3a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Apocalyptica
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43554897-apocalyptica-at-state-theatre\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 
+ Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43554897-apocalyptica-at-state-theatr
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab6f398a4e69bb0d952@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270507T200000
+DTEND;TZID=America/New_York:20270507T230000
+SUMMARY:Vyntyge Skynyrd
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25-30 adv / $35-40 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/273799\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/273799
+END:VEVENT
+BEGIN:VEVENT
+UID:4dd27d089cd526b75f3f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:The Kingston Trio
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43567766-kingston-trio-at-one-longfellow-square\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
+ uare/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://www.songkick.com/concerts/43567766-kingston-trio-at-one-longfel
+ low-square
+END:VEVENT
+BEGIN:VEVENT
+UID:fc79514ef9751657c8d4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Trace Bundy\, Shelby Means
+LOCATION:One Longfellow Square\, Portland\, ME
+DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
+ www.songkick.com/concerts/43521263-trace-bundy-at-one-longfellow-square\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-squa
+ re/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.songkick.com/concerts/43521263-trace-bundy-at-one-longfello
+ w-square
+END:VEVENT
+BEGIN:VEVENT
+UID:d08a25017db9d5d5669a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Firefly
+LOCATION:State Theatre\, Portland\, ME
+DESCRIPTION:Venue: State Theatre\, Portland\, ME\nDetails: https://www.song
+ kick.com/concerts/43509296-firefly-at-state-theatre\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/state-theatre/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.songkick.com/concerts/43509296-firefly-at-state-theatre
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9f8478463dccafc272@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270515T200000
+DTEND;TZID=America/New_York:20270515T230000
+SUMMARY:Sans Souci
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 058\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274058
+END:VEVENT
+BEGIN:VEVENT
+UID:8d5bc06bf5d413788b44@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270522T200000
+DTEND;TZID=America/New_York:20270522T230000
+SUMMARY:St. Alfonzo - A Tribute to Frank Zappa
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20-25 adv / $30-35 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/268736\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/268736
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc2406366a7577538e6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270528T200000
+DTEND;TZID=America/New_York:20270528T230000
+SUMMARY:Toby McAllister & The Sierra Sounds and Bailey's Mistake with Nora 
+ Haynes
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20-25 adv / $30-35 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274401\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274401
+END:VEVENT
+BEGIN:VEVENT
+UID:f63560716d0b3b7af0e5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270529T200000
+DTEND;TZID=America/New_York:20270529T230000
+SUMMARY:Livingston Taylor
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$60-65 adv / $70-75 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274057\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274057
+END:VEVENT
+BEGIN:VEVENT
+UID:a8a913034ff9eb0f04bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270612T200000
+DTEND;TZID=America/New_York:20270612T230000
+SUMMARY:Studio Two
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$30-35 adv / $40-45 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274259\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274259
+END:VEVENT
+BEGIN:VEVENT
+UID:54153d99295f8353c9d3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270624T200000
+DTEND;TZID=America/New_York:20270624T230000
+SUMMARY:Foreside Funk
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20 adv / $30 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 701\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274701
+END:VEVENT
+BEGIN:VEVENT
+UID:f650dd740f9c17ba2cdf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270627T200000
+DTEND;TZID=America/New_York:20270627T230000
+SUMMARY:Tom DiMenna: Story Songs of the 70s
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$35-40 adv / $45-50 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274279\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274279
+END:VEVENT
+BEGIN:VEVENT
+UID:561cc505337aa436f796@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270723T200000
+DTEND;TZID=America/New_York:20270723T230000
+SUMMARY:Bearly Dead
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25 adv / $35 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 749\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274749
+END:VEVENT
+BEGIN:VEVENT
+UID:f18252d32b79551be4a9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270724T200000
+DTEND;TZID=America/New_York:20270724T230000
+SUMMARY:Classic Rock Orchestra (Night One)
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$50-55 adv / $60-65 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274750\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274750
+END:VEVENT
+BEGIN:VEVENT
+UID:d9bdc1ad8a5bf5328053@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270725T190000
+DTEND;TZID=America/New_York:20270725T220000
+SUMMARY:Classic Rock Orchestra (Night Two)
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$50-55 adv / $60-65 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274751\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274751
+END:VEVENT
+BEGIN:VEVENT
+UID:270163bbd58362077cc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270805T190000
+DTEND;TZID=America/New_York:20270805T220000
+SUMMARY:Deep Blue C Studio Orchestra
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$25-30 adv / $35-40 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274799\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274799
+END:VEVENT
+BEGIN:VEVENT
+UID:64e5bdb0cdf7ffdfaaa8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270813T200000
+DTEND;TZID=America/New_York:20270813T230000
+SUMMARY:Everybody Knows: Neil Young Tribute
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$30-35 adv / $40-45 door\nVenue: Vinegar Hill Music Theatre\, A
+ rundel\, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/even
+ ts/274454\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar
+ -hill-music-theatre/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274454
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfce107bea206124320@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270911T200000
+DTEND;TZID=America/New_York:20270911T230000
+SUMMARY:Max Chase & Friends and SoulColour & Friends
+LOCATION:Vinegar Hill Music Theatre\, Arundel\, ME
+DESCRIPTION:$20 adv / $30 door\nVenue: Vinegar Hill Music Theatre\, Arundel
+ \, ME\nDetails: https://vinegarhillmusictheatre1.thundertix.com/events/274
+ 797\nMore shows: https://route1live.sugarbizmusic.com/venues/vinegar-hill-
+ music-theatre/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://vinegarhillmusictheatre1.thundertix.com/events/274797
+END:VEVENT
+END:VCALENDAR

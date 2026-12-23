@@ -1,0 +1,2762 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Route 1 Live: Metro North
+X-WR-CALDESC:Live music in Metro North and the North Shore\, from Route 1 L
+ ive
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f85ae6da7237db81c168@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T180000
+DTEND;TZID=America/New_York:20261222T210000
+SUMMARY:Two Towns Band
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/two-towns-band\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/two-towns-band
+END:VEVENT
+BEGIN:VEVENT
+UID:4ecc584d10dc824a1987@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261222T190000
+DTEND;TZID=America/New_York:20261222T220000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:0da987010ff51420bf37@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Wednesday with Alex Anthony!
+LOCATION:Minglewood Harborside\, Gloucester\, MA
+DESCRIPTION:Venue: Minglewood Harborside\, Gloucester\, MA\nDetails: https:
+ //www.minglewoodharborside.com/events/wednesday-with-alex-anthony-318ffb8e
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/minglewood-harbo
+ rside/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://www.minglewoodharborside.com/events/wednesday-with-alex-anthony
+ -318ffb8e
+END:VEVENT
+BEGIN:VEVENT
+UID:820f313d393f243dc284@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T180000
+DTEND;TZID=America/New_York:20261223T210000
+SUMMARY:Steve Trapper & Shira Moss
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/steve-trapper-shira-moss-1\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/steve-trapper-shira-moss-1
+END:VEVENT
+BEGIN:VEVENT
+UID:f67ab213753f074431da@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T190000
+DTEND;TZID=America/New_York:20261223T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:03f3237de912244f2bff@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261223T200000
+DTEND;TZID=America/New_York:20261223T230000
+SUMMARY:The AUX\, Gia Greene\, Eggy Benedict\, Kevin King
+LOCATION:Faces Brewing\, Malden\, MA
+DESCRIPTION:$10 / all ages\nVenue: Faces Brewing\, Malden\, MA\nDetails: ht
+ tps://www.facesbrewing.com/events/p/theaux\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/faces-brewing/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.facesbrewing.com/events/p/theaux
+END:VEVENT
+BEGIN:VEVENT
+UID:9ad1b8ca1e7f8f973a3b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T173000
+DTEND;TZID=America/New_York:20261226T203000
+SUMMARY:Orville Giddings
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2ffb41b988e8d7d64c4e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T180000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Allegra & the Daydreamers
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/allegra-the-daydreamers\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/allegra-the-daydreamers
+END:VEVENT
+BEGIN:VEVENT
+UID:e5235408ab97e8b81915@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T220000
+SUMMARY:Jetti Trio
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/jetti-trio-tickets-1998509454577\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/jetti-trio-tickets-1998509454577
+END:VEVENT
+BEGIN:VEVENT
+UID:53f3e9e94ce3d50177ea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T200000
+DTEND;TZID=America/New_York:20261226T230000
+SUMMARY:'Twas the Night after Christmas Concert w/ The Rule of 3 Experience
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.eventbrite.com/e/twas-the-night-after-christmas-concert-featuring-the-ru
+ le-of-3-experience-tickets-2006133454165\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/twas-the-night-after-christmas-concert-fea
+ turing-the-rule-of-3-experience-tickets-2006133454165
+END:VEVENT
+BEGIN:VEVENT
+UID:cceab430c18b50b215d3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T203000
+DTEND;TZID=America/New_York:20261226T233000
+SUMMARY:Orville Giddings Band
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:5182746e77c142743d8f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261226T210000
+DTEND;TZID=America/New_York:20261227T000000
+SUMMARY:Street Talk (party covers)
+LOCATION:Minglewood Harborside\, Gloucester\, MA
+DESCRIPTION:Venue: Minglewood Harborside\, Gloucester\, MA\nDetails: https:
+ //www.minglewoodharborside.com/events/street-talk-0553196f\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/minglewood-harborside/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.minglewoodharborside.com/events/street-talk-0553196f
+END:VEVENT
+BEGIN:VEVENT
+UID:480141d46efbd9dd49c0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T150000
+DTEND;TZID=America/New_York:20261227T180000
+SUMMARY:Joppa Jam
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/n9gr5gen44kxcn5e2dkwk3krwhzfst
+END:VEVENT
+BEGIN:VEVENT
+UID:ba209c12a2a458f64055@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T173000
+DTEND;TZID=America/New_York:20261227T203000
+SUMMARY:The Deep Blue Blues Band
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:e5a71174cf356a7453b4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T200000
+DTEND;TZID=America/New_York:20261227T230000
+SUMMARY:Alligator Wine: After Party for Grateful Dead Ball
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc3337fc3f70752c14d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261227T210000
+DTEND;TZID=America/New_York:20261228T000000
+SUMMARY:Jorgan Trio
+LOCATION:Mercy Tavern\, Salem\, MA
+DESCRIPTION:Venue: Mercy Tavern\, Salem\, MA\nDetails: https://www.sossreco
+ rds.com/jorgan-trio/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/mercy-tavern/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.sossrecords.com/jorgan-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:97a081563123c4b28b1a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T180000
+DTEND;TZID=America/New_York:20261228T210000
+SUMMARY:Bradley Royds & Eric Reardon
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:637bfb0f949501d779d4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261228T190000
+DTEND;TZID=America/New_York:20261228T220000
+SUMMARY:Jorgan Trio
+LOCATION:Gulu-Gulu Cafe\, Salem\, MA
+DESCRIPTION:Venue: Gulu-Gulu Cafe\, Salem\, MA\nDetails: https://www.sossre
+ cords.com/jorgan-trio/\nMore shows: https://route1live.sugarbizmusic.com/v
+ enues/gulu-gulu-cafe/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://www.sossrecords.com/jorgan-trio/
+END:VEVENT
+BEGIN:VEVENT
+UID:dba77414f1e5b70837a4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T180000
+DTEND;TZID=America/New_York:20261229T210000
+SUMMARY:Cole Davidson
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/cole-davidson\nMore shows: https://route1live.su
+ garbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/cole-davidson
+END:VEVENT
+BEGIN:VEVENT
+UID:84eb8194bd6ab91a38f7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Photocomfort\, Stevie Jick
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$10 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/photocomfort-stevie-jick-29th-dec-deep-cuts-medford-tickets\nM
+ ore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://dice.fm/event/photocomfort-stevie-jick-29th-dec-deep-cuts-medfo
+ rd-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:a0eefeeaaf0ad7ee176b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T190000
+DTEND;TZID=America/New_York:20261229T220000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:23f4580d58f2b3540ae1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261229T200000
+DTEND;TZID=America/New_York:20261229T230000
+SUMMARY:Silver Springs – Fleetwood Mac Tribute & Being Petty – The Tom 
+ Petty Experience
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$30.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/silver-springs-fleetwood-mac-t
+ ribute-being-petty-the-tom-petty-experience/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/silver-springs-fleetwood-mac-tribut
+ e-being-petty-the-tom-petty-experience/
+END:VEVENT
+BEGIN:VEVENT
+UID:311be805e5adaa17b121@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T180000
+DTEND;TZID=America/New_York:20261230T210000
+SUMMARY:Funny Feelingz
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/funny-feelingz-4\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/funny-feelingz-4
+END:VEVENT
+BEGIN:VEVENT
+UID:a67006dc560d395c205b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T190000
+DTEND;TZID=America/New_York:20261230T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:cc900b0ee66fa7c2fc0b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261230T200000
+DTEND;TZID=America/New_York:20261230T230000
+SUMMARY:Dark Desert Eagles ft. Scott Brown & The Diplomats
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
+ tails: https://www.blueoceanhall.com/event/dark-desert-eagles-6/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.blueoceanhall.com/event/dark-desert-eagles-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:1992e23903ca92578386@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T173000
+DTEND;TZID=America/New_York:20261231T203000
+SUMMARY:Satch Kerans & George Hall
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:efcfd73a0c3b5f2676e8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Dark Desert Eagles (New Year's Eve\, opener Francoix Simard)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$27.47–$85\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDe
+ tails: https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-g
+ uest-gary-cherone-friends/\nMore shows: https://route1live.sugarbizmusic.c
+ om/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices
+  can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest
+ -gary-cherone-friends/
+END:VEVENT
+BEGIN:VEVENT
+UID:3406a5f67efc77a89615@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Funk up the New Year w/ Big Ol' Dirty Bucket
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:0180b0a1bbfefaa2eee4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T200000
+DTEND;TZID=America/New_York:20261231T230000
+SUMMARY:Massive Prophet NYE party complete with grilled cheese
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/massive-prophet-nye-party-complete-with-grilled-
+ cheese\nMore shows: https://route1live.sugarbizmusic.com/venues/nbpt-brewi
+ ng/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.nbptbrewing.com/events-list/massive-prophet-nye-party-compl
+ ete-with-grilled-cheese
+END:VEVENT
+BEGIN:VEVENT
+UID:c63b1f7f2ca0542f80be@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:New Year's Eve with The Lisa Love Experience
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:$85\nVenue: Capone's\, Peabody\, MA\nDetails: https://capones.t
+ urntabletickets.com/shows/14123/2026-12-31\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/capone-s/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://capones.turntabletickets.com/shows/14123/2026-12-31
+END:VEVENT
+BEGIN:VEVENT
+UID:e58cc03869f35180bc01@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261231T210000
+DTEND;TZID=America/New_York:20270101T000000
+SUMMARY:Dead to the Core NYE Show
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $22 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/dead-to-the-core-nye-show\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://thecutlive.com/pages/events/dead-to-the-core-nye-show
+END:VEVENT
+BEGIN:VEVENT
+UID:cd3d22482cbf353d009c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T140000
+DTEND;TZID=America/New_York:20270101T170000
+SUMMARY:Way Up South
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/lmxbrjh3ax76x7gw69r75mlftfgybp
+END:VEVENT
+BEGIN:VEVENT
+UID:3c02bb9c740f55b74436@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270101T190000
+DTEND;TZID=America/New_York:20270101T220000
+SUMMARY:James Stark
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/james-stark-tickets-2005173440739\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/james-stark-tickets-2005173440739
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2241216bffa3f3d441@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T140000
+DTEND;TZID=America/New_York:20270102T170000
+SUMMARY:ATLAS
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/atlas\nMore shows: https://route1live.sugarbizmu
+ sic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/atlas
+END:VEVENT
+BEGIN:VEVENT
+UID:6e4060f3e1673f830b77@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T170000
+DTEND;TZID=America/New_York:20270102T200000
+SUMMARY:Battle of The Bands - Gloucester Alumni
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/battle-of-the-bands-gloucester-a
+ lumni\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://thecutlive.com/pages/events/battle-of-the-bands-gloucester-alum
+ ni
+END:VEVENT
+BEGIN:VEVENT
+UID:98090be7089e50bb0baf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T173000
+DTEND;TZID=America/New_York:20270102T203000
+SUMMARY:Gil Clark
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:17da50a26fdcade131b0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T180000
+DTEND;TZID=America/New_York:20270102T210000
+SUMMARY:The Fool's Agenda
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list/the-fools-agenda-5\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list/the-fools-agenda-5
+END:VEVENT
+BEGIN:VEVENT
+UID:c0cab7cf7df787b753bf@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T190000
+DTEND;TZID=America/New_York:20270102T220000
+SUMMARY:Jump Street
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/jump-street-tickets-2005408088577\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/jump-street-tickets-2005408088577
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd697522943a01b4ef2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T230000
+SUMMARY:Dot Dot Curve :)
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/dot-dot-curve-from-this-day-forward-02-jan\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/dot-dot-curve-from-this-day-forward-
+ 02-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:e3eae378d2b3f4c5ae87@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270102T203000
+DTEND;TZID=America/New_York:20270102T233000
+SUMMARY:The Carnivals
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:ca86d82e9988a79ca10a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Spike the Punch
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:95ce41a40c2f4f0573c8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270103T173000
+DTEND;TZID=America/New_York:20270103T203000
+SUMMARY:Jim & Tonic
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ab3e8bf7a8b2ad7c70@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T210000
+SUMMARY:Headlands Acoustic Trio
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1d67ca57e924dff22061@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270105T193000
+DTEND;TZID=America/New_York:20270105T223000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:05bd180d5ef04a7fd7f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270106T190000
+DTEND;TZID=America/New_York:20270106T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:f592aa75662d9166325d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T220000
+SUMMARY:Pocket Money Sessions hosted by Brian Cogger
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6bf29f0f7601d193de@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T190000
+DTEND;TZID=America/New_York:20270107T220000
+SUMMARY:Kiwi Jr.\, Hallelujah the Hills
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-medford-tickets
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://dice.fm/event/kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-me
+ dford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1c97a009174c0dc08800@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270107T193000
+DTEND;TZID=America/New_York:20270107T223000
+SUMMARY:Dave Sags Blues Party
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:891625349b54947724b8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T173000
+DTEND;TZID=America/New_York:20270108T203000
+SUMMARY:Orville Giddings & EJ Ouellette
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:166f864727798b92ab35@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:Bonus CAT
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/bonus-cat-tickets-2005408430600\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/bonus-cat-tickets-2005408430600
+END:VEVENT
+BEGIN:VEVENT
+UID:3167918c751afcb30757@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:Moby Dick: A Led Zeppelin Tribute
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e4395e9f6e5ee5ddda@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T200000
+DTEND;TZID=America/New_York:20270108T230000
+SUMMARY:WhiskeyTalk FREE Show at The Cut
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:Free\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecut
+ live.com/pages/events/whiskey-talk-free-show-at-the-cut\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/whiskey-talk-free-show-at-the-cut
+END:VEVENT
+BEGIN:VEVENT
+UID:11ceb0319857314baa4e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T203000
+DTEND;TZID=America/New_York:20270108T233000
+SUMMARY:Local 28
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:665ce6e92366578f3892@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T173000
+DTEND;TZID=America/New_York:20270109T203000
+SUMMARY:Allen Estes & Mike O'Connell
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:959f61dc50f25316b44e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T183000
+DTEND;TZID=America/New_York:20270109T213000
+SUMMARY:Mad Shows Presents: Bonginator and Frog Mallet
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/mad-shows-presents-bonginator-and-frog-mallet-09-jan\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/mad-shows-presents-bonginator-and-fr
+ og-mallet-09-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:df788b7edc8709f79181@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T220000
+SUMMARY:The Racketeers\, 'Bald Guys\, Andy California
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-deep-cuts-med
+ ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
+ -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://dice.fm/event/the-racketeers-bald-guys-andy-california-9th-jan-
+ deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:dcde0ef9b7d2f025e661@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T190000
+DTEND;TZID=America/New_York:20270109T220000
+SUMMARY:Red Tail Hawk
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/red-tail-hawk-tickets-2005415185805\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/red-tail-hawk-tickets-2005415185805
+END:VEVENT
+BEGIN:VEVENT
+UID:e1eba7b3984df54b7274@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T200000
+DTEND;TZID=America/New_York:20270109T230000
+SUMMARY:Legend of Ozzy
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $25 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/legend-of-ozzy\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/legend-of-ozzy
+END:VEVENT
+BEGIN:VEVENT
+UID:369b16a2a2f77fec64d4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270109T203000
+DTEND;TZID=America/New_York:20270109T233000
+SUMMARY:Millie & the Half Nelsons
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:5a2feb9aa6cf3e8abe2d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270110T173000
+DTEND;TZID=America/New_York:20270110T203000
+SUMMARY:Line's End
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2ebecd1eda75501d1554@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T210000
+SUMMARY:The Mitchell Brothers
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a18efddbdfb7ebc620@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T223000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1da44066293acc1e0ae1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:583f0de741106d84c957@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T220000
+SUMMARY:Pocket Money Sessions hosted by Brian Cogger
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2d983d7e7241628630a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T190000
+DTEND;TZID=America/New_York:20270114T220000
+SUMMARY:Hey I'm Outside\, Big Brute\, Little Oso
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$10 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/hey-im-outside-big-brute-little-oso-14th-jan-deep-cuts-medford
+ -tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cut
+ s/\nListed on Route 1 Live. Times and prices can change\, so check with th
+ e venue before you go.
+URL:https://dice.fm/event/hey-im-outside-big-brute-little-oso-14th-jan-deep
+ -cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:ab464168803689b98119@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270114T193000
+DTEND;TZID=America/New_York:20270114T223000
+SUMMARY:Dave Sags Blues Party
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:fb37e4f8117684cdfaa9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T173000
+DTEND;TZID=America/New_York:20270115T203000
+SUMMARY:Marina Evans & Bernardo Baglioni
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1f4b1113dd4cbe9a3b43@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T220000
+SUMMARY:Hell Beach\, Rebuilder\, PWRUP
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-medford-tickets\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListe
+ d on Route 1 Live. Times and prices can change\, so check with the venue b
+ efore you go.
+URL:https://dice.fm/event/hell-beach-rebuilder-pwrup-15th-jan-deep-cuts-med
+ ford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:7b6c10596a33a95d9806@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T190000
+DTEND;TZID=America/New_York:20270115T220000
+SUMMARY:Dead to the Core
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/dead-to-the-core-tickets-2005415702350\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2005415702350
+END:VEVENT
+BEGIN:VEVENT
+UID:7e4f3005a9d89b5583ea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:AM Gold Yacht Rock
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$29.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b021573bffbfdb04b2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T200000
+DTEND;TZID=America/New_York:20270115T230000
+SUMMARY:When Without
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/when-without-15-jan\nMore shows: https://route1live.sugarbizmus
+ ic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/when-without-15-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:d36440431502f2f4f2ea@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270115T203000
+DTEND;TZID=America/New_York:20270115T233000
+SUMMARY:Funbucket
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:90d90e1cc1576770e900@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T173000
+DTEND;TZID=America/New_York:20270116T203000
+SUMMARY:Bradley Royds & Eric Reardon
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:c95f5a54f2fed543692d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:The Dreadnoughts\, Consuelo's Revenge
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-cuts-medford-
+ tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://dice.fm/event/the-dreadnoughts-consuelos-revenge-16th-jan-deep-
+ cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:c15c7562d358068108f6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T190000
+DTEND;TZID=America/New_York:20270116T220000
+SUMMARY:Line's End featuring Millie Manning
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/lines-end-featuring-millie-manning-tickets-2005416078475\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-grog/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.eventbrite.com/e/lines-end-featuring-millie-manning-tickets
+ -2005416078475
+END:VEVENT
+BEGIN:VEVENT
+UID:a6254f71a8a3d0d3e9c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T193000
+DTEND;TZID=America/New_York:20270116T223000
+SUMMARY:Unplugged (MTV Unplugged Tribute)
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/unplugged-mtv-unplugged-tribute-16-jan-4ec09\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-j
+ an-4ec09
+END:VEVENT
+BEGIN:VEVENT
+UID:998a5c72bb394b18e918@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T200000
+DTEND;TZID=America/New_York:20270116T230000
+SUMMARY:The Beautiful Losers -- A Tribute to Bob Seger & The Silver Bullet 
+ Band
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $34 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-beautiful-losers-a-tribute-t
+ o-bob-seger-the-silver-bullet-band-1\nMore shows: https://route1live.sugar
+ bizmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can
+  change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/the-beautiful-losers-a-tribute-to-b
+ ob-seger-the-silver-bullet-band-1
+END:VEVENT
+BEGIN:VEVENT
+UID:ccb18a42364a024d94c0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270116T203000
+DTEND;TZID=America/New_York:20270116T233000
+SUMMARY:Skunk Sessions
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:37e2c9c848727d6896a5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270117T173000
+DTEND;TZID=America/New_York:20270117T203000
+SUMMARY:The Bordellos
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1b66701dfe3030e1a279@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270118T180000
+DTEND;TZID=America/New_York:20270118T210000
+SUMMARY:Ron & Sheila Schrank
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:4cac1bbb5dbc12bc3748@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270119T193000
+DTEND;TZID=America/New_York:20270119T223000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:6ba4aa04da709109c0e2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270119T200000
+DTEND;TZID=America/New_York:20270119T230000
+SUMMARY:Albert Lee with Special Guests\, The Cryers
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $40\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thec
+ utlive.com/pages/events/albert-lee\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can c
+ hange\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/albert-lee
+END:VEVENT
+BEGIN:VEVENT
+UID:3a96c2dbd7e6f98d0b14@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270120T190000
+DTEND;TZID=America/New_York:20270120T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:67befbe4e5226b124c27@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T220000
+SUMMARY:Pocket Money Sessions hosted by Brian Cogger
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb273b5fb54a4693dd1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T220000
+SUMMARY:Sam Burton
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/sam-burton-21st-jan-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2c87ef6b9585425bfb31@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T193000
+DTEND;TZID=America/New_York:20270121T223000
+SUMMARY:Dave Sags Blues Party
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:56fc06663729deeb9352@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T173000
+DTEND;TZID=America/New_York:20270122T203000
+SUMMARY:Gloucester Beatles
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:b25a891b05996a1e5864@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:Glacier\, Morne\, Eden Rayz
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medford-tickets\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://dice.fm/event/glacier-morne-eden-rayz-22nd-jan-deep-cuts-medfor
+ d-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:1aa5fbf1a27f89122261@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T190000
+DTEND;TZID=America/New_York:20270122T220000
+SUMMARY:Maddi Ryan Band
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/maddi-ryan-band-tickets-2005416684287\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/maddi-ryan-band-tickets-2005416684287
+END:VEVENT
+BEGIN:VEVENT
+UID:ee0a7c2f89e556935977@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:Every Breath You Take – A Tribute to Sting & The Police
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/every-breath-you-take-a-tribut
+ e-to-sting-the-police-2/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-
+ sting-the-police-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a496104fe6a05a9952e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T200000
+DTEND;TZID=America/New_York:20270122T230000
+SUMMARY:John Jerome and his Island Cowboy Band - Record Release Bash
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/john-jerome-and-his-island-cowbo
+ y-band-record-release-bash\nMore shows: https://route1live.sugarbizmusic.c
+ om/venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, 
+ so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/john-jerome-and-his-island-cowboy-b
+ and-record-release-bash
+END:VEVENT
+BEGIN:VEVENT
+UID:58f75b7b2de49c96f060@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270122T203000
+DTEND;TZID=America/New_York:20270122T233000
+SUMMARY:Kier Byrnes & the Kettle Burners
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:800ee269ff506cb73ac7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T170000
+DTEND;TZID=America/New_York:20270123T200000
+SUMMARY:Headlands
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:fb99cc4413361cd9d83b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T180000
+DTEND;TZID=America/New_York:20270123T210000
+SUMMARY:Sugar Business 2027 Kickoff
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Free\nVenue: NBPT Brewing\, Newburyport\, MA\nDetails: https://
+ route1live.sugarbizmusic.com/#promo-pmxxeq0r2\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://route1live.sugarbizmusic.com/#promo-pmxxeq0r2
+END:VEVENT
+BEGIN:VEVENT
+UID:bfe4163286261825fbb5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:BLOWW\, Astral Bitch\, Pink Slip\, Evan Greer
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan-deep-cuts-me
+ dford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/dee
+ p-cuts/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://dice.fm/event/bloww-wastral-bitch-pink-slip-evan-greer-23rd-jan
+ -deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:778bf3e2e729404bb37c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:Krewe De Groove
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/krewe-de-groove-tickets-2005416881878\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/krewe-de-groove-tickets-2005416881878
+END:VEVENT
+BEGIN:VEVENT
+UID:b198646848bbe83924f6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T230000
+SUMMARY:Draw the Line (Aerosmith Tribute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/draw-the-line-4/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.blueoceanhall.com/event/draw-the-line-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:a09c47fd0ed5f1bb0a57@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T200000
+DTEND;TZID=America/New_York:20270123T230000
+SUMMARY:Groove Party 2027 with Big Ol' Dirty Bucket & The Crab Elastic
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:Free\nVenue: The Cut\, Gloucester\, MA\nDetails: https://thecut
+ live.com/pages/events/groove-party-2027-with-big-ol-dirty-bucket-the-crab-
+ elastic\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://thecutlive.com/pages/events/groove-party-2027-with-big-ol-dirty
+ -bucket-the-crab-elastic
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bad602abf51a5bf490@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270123T203000
+DTEND;TZID=America/New_York:20270123T233000
+SUMMARY:The Guy Ford Band
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:ec6875eab961f847424f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270124T173000
+DTEND;TZID=America/New_York:20270124T203000
+SUMMARY:The Clay Pigeons
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:08518a6cf8b8f852c363@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270125T180000
+DTEND;TZID=America/New_York:20270125T210000
+SUMMARY:John Troy
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:32a5a719eca60c628195@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270126T193000
+DTEND;TZID=America/New_York:20270126T223000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:f464a05a95aa4243f3e8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270127T190000
+DTEND;TZID=America/New_York:20270127T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2c98ecf1a557bdc4f0c3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270128T190000
+DTEND;TZID=America/New_York:20270128T220000
+SUMMARY:Pocket Money Sessions hosted by Brian Cogger
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:8c0991699cfa99537736@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270128T193000
+DTEND;TZID=America/New_York:20270128T223000
+SUMMARY:Dave Sags Blues Party
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:635a5661536a4587c10c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T163000
+DTEND;TZID=America/New_York:20270129T193000
+SUMMARY:Orville Giddings
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:7ca2c31d84d7adfe4053@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Spirit Ghost\, Black Beach\, Justin Schaefers
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$12 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-jan-deep-cuts-m
+ edford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/de
+ ep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check w
+ ith the venue before you go.
+URL:https://dice.fm/event/spirit-ghost-black-beach-justin-schaefers-29th-ja
+ n-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:23843a56cbac68bd16e7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T190000
+DTEND;TZID=America/New_York:20270129T220000
+SUMMARY:Lazy Susan
+LOCATION:The Grog\, Newburyport\, MA
+DESCRIPTION:Venue: The Grog\, Newburyport\, MA\nDetails: https://www.eventb
+ rite.com/e/lazy-susan-tickets-2005417029319\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-grog/\nListed on Route 1 Live. Times and pr
+ ices can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/lazy-susan-tickets-2005417029319
+END:VEVENT
+BEGIN:VEVENT
+UID:05b1f2ab6313f81ae7ed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T200000
+DTEND;TZID=America/New_York:20270129T230000
+SUMMARY:Mamma Mania (ABBA Tribute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$33-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDeta
+ ils: https://www.blueoceanhall.com/event/mamma-mania/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Rou
+ te 1 Live. Times and prices can change\, so check with the venue before yo
+ u go.
+URL:https://www.blueoceanhall.com/event/mamma-mania/
+END:VEVENT
+BEGIN:VEVENT
+UID:7038da3b249832decbe7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270129T203000
+DTEND;TZID=America/New_York:20270129T233000
+SUMMARY:The Spynz
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:2130693b83771348f794@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T173000
+DTEND;TZID=America/New_York:20270130T203000
+SUMMARY:Jittery Jack
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:96b2ba14d8e5566357c0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T190000
+DTEND;TZID=America/New_York:20270130T220000
+SUMMARY:Talon\, Bug Crush\, Puppy Problems
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/talon-bug-crush-puppy-problems-30th-jan-deep-cuts-medford-tick
+ ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://dice.fm/event/talon-bug-crush-puppy-problems-30th-jan-deep-cuts
+ -medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:d61326e79d818908e591@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:The Brothers Doobie (Doobie Brothers Tribute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/the-brothers-doobie/\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nLi
+ sted on Route 1 Live. Times and prices can change\, so check with the venu
+ e before you go.
+URL:https://www.blueoceanhall.com/event/the-brothers-doobie/
+END:VEVENT
+BEGIN:VEVENT
+UID:4ebff79a2e68280ce342@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Walshy + FIXCOOP
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/walshy-30-jan\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/taffeta/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/walshy-30-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:aa14b485a07974eb6378@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T200000
+DTEND;TZID=America/New_York:20270130T230000
+SUMMARY:Will Evans with Steve Rondo
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/will-evans\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/will-evans
+END:VEVENT
+BEGIN:VEVENT
+UID:a464b073b739103c0637@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T203000
+DTEND;TZID=America/New_York:20270130T233000
+SUMMARY:The Orville Giddings Band
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:18ddf6c0a78226323874@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T120000
+DTEND;TZID=America/New_York:20270131T150000
+SUMMARY:Recycled Percussion
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$39-$49\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails
+ : https://www.blueoceanhall.com/event/recycled-percussion-6/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.blueoceanhall.com/event/recycled-percussion-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:1eb6400fa47e94a0a74c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T160000
+DTEND;TZID=America/New_York:20270131T190000
+SUMMARY:Recycled Percussion
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$39-$49\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails
+ : https://www.blueoceanhall.com/event/recycled-percussion-8/\nMore shows: 
+ https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.blueoceanhall.com/event/recycled-percussion-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:7463f5926e983f8d4192@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T173000
+DTEND;TZID=America/New_York:20270131T203000
+SUMMARY:Deep Blue Blues Band
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:57ec86d882bb90aaccae@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270131T200000
+DTEND;TZID=America/New_York:20270131T230000
+SUMMARY:Jim & Tonic
+LOCATION:Chianti Bar & Lounge\, Beverly\, MA
+DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
+ w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.chiantibeverlyma.com/our-calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:8dde8041eb1bcff2f896@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270201T180000
+DTEND;TZID=America/New_York:20270201T210000
+SUMMARY:Bradley Royds & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:251174d15a8090335302@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T193000
+DTEND;TZID=America/New_York:20270202T223000
+SUMMARY:Bluegrass night with Joe Wilkins
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:b83f3a165737f6ed1981@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T190000
+DTEND;TZID=America/New_York:20270203T220000
+SUMMARY:Tara Clerkin Trio
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-tickets\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://dice.fm/event/tara-clerkin-trio-3rd-feb-deep-cuts-medford-ticke
+ ts
+END:VEVENT
+BEGIN:VEVENT
+UID:1d6871826809e27c6286@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270203T190000
+DTEND;TZID=America/New_York:20270203T220000
+SUMMARY:Matt Rich & Guest
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:6304cc7d56136cff3153@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270204T193000
+DTEND;TZID=America/New_York:20270204T223000
+SUMMARY:Dave Sags Blues Party
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:99be4ca127a6c0feaa5d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T190000
+DTEND;TZID=America/New_York:20270205T220000
+SUMMARY:Beeef\, Jonny Tex\, Amory Sivertson
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts-medford-tick
+ ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://dice.fm/event/beeef-jonny-tex-amory-sivertson-5th-feb-deep-cuts
+ -medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:98b2d7f550d7375f3084@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270205T203000
+DTEND;TZID=America/New_York:20270205T233000
+SUMMARY:Tregony Bow
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:f47e204d36264cb20df6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T170000
+DTEND;TZID=America/New_York:20270206T200000
+SUMMARY:Headlands
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:ffa96d084ee5d07e393d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T220000
+SUMMARY:Dan Campbell
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:sold out / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https
+ ://dice.fm/event/an-evening-with-dan-campbell-6th-feb-deep-cuts-medford-ti
+ ckets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://dice.fm/event/an-evening-with-dan-campbell-6th-feb-deep-cuts-me
+ dford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:71fbad553875900698ca@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T193000
+DTEND;TZID=America/New_York:20270206T223000
+SUMMARY:The Back Alley - Back At Home Tour 2027
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/the-back-alley-06-feb\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/the-back-alley-06-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:851c9bc851bff829ec20@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:17th Annual New England Winter Blues Festival
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$40\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: ht
+ tps://www.blueoceanhall.com/event/17th-annual-new-england-winter-blues-fes
+ tival/\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-ocean
+ -music-hall/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.blueoceanhall.com/event/17th-annual-new-england-winter-blue
+ s-festival/
+END:VEVENT
+BEGIN:VEVENT
+UID:41e930ce18e6a2d1867d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Lux Lives (featuring Demon Seeds\, Gossip Collar\, Thee Benevolent 
+ Tarots)
+LOCATION:Faces Brewing\, Malden\, MA
+DESCRIPTION:$20 / all ages\nVenue: Faces Brewing\, Malden\, MA\nDetails: ht
+ tps://www.facesbrewing.com/events/p/luxlives\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/faces-brewing/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.facesbrewing.com/events/p/luxlives
+END:VEVENT
+BEGIN:VEVENT
+UID:f6e6e579444904d198c2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T200000
+DTEND;TZID=America/New_York:20270206T230000
+SUMMARY:Jambalaya Horns Mardi Gras Party
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/jambalaya-horns-mardi-gras-party
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://thecutlive.com/pages/events/jambalaya-horns-mardi-gras-party
+END:VEVENT
+BEGIN:VEVENT
+UID:5a1d0912cd810e9cad17@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T210000
+DTEND;TZID=America/New_York:20270207T000000
+SUMMARY:Skunk Sessions
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:1bc35654b974dacb91a0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T193000
+DTEND;TZID=America/New_York:20270211T223000
+SUMMARY:Share the Love with Reve Elegant
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/share-the-love-with-reve-elegant
+ \nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://thecutlive.com/pages/events/share-the-love-with-reve-elegant
+END:VEVENT
+BEGIN:VEVENT
+UID:d8fb53e460604c824af0@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:Gabe Dixon
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $31.45 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\n
+ Details: https://thecutlive.com/pages/events/gabe-dixon\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/gabe-dixon
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8be8e4009ad91f7d34@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Blizzard of Ozz with special guest The Lords of Salem
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$28.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/blizzard-of-ozz-with-special-g
+ uest-the-lords-of-salem/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/blizzard-of-ozz-with-special-guest-
+ the-lords-of-salem/
+END:VEVENT
+BEGIN:VEVENT
+UID:c93a9a8ff5d8159eb939@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:King Jeremy: A Pearl Jam Anthology
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/king-jeremy-a-pearl-jam-anthology-13-feb\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13
+ -feb
+END:VEVENT
+BEGIN:VEVENT
+UID:6418b6645b310cd11174@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T200000
+DTEND;TZID=America/New_York:20270213T230000
+SUMMARY:Herland Brothers - Yacht Rock
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/herland-brothers-yacht-rock\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://thecutlive.com/pages/events/herland-brothers-yacht-rock
+END:VEVENT
+BEGIN:VEVENT
+UID:aa25a1284f545187361a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T210000
+DTEND;TZID=America/New_York:20270214T000000
+SUMMARY:Skunk Sessions (listed every Saturday from Feb on\; may be a placeh
+ older)
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb717c3ca2abc2f5076@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270219T200000
+DTEND;TZID=America/New_York:20270219T230000
+SUMMARY:Song Garden & Nothing Safe
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/song-garden-nothing-safe/\nMor
+ e shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-hall
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.blueoceanhall.com/event/song-garden-nothing-safe/
+END:VEVENT
+BEGIN:VEVENT
+UID:710e883ac90a8b97ce30@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T200000
+DTEND;TZID=America/New_York:20270220T230000
+SUMMARY:Kashmir ft. Jean Violet – The Spirit of Led Zeppelin Live!
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/kashmir-ft-jean-violet-the-spi
+ rit-of-led-zeppelin-live/\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/kashmir-ft-jean-violet-the-spirit-o
+ f-led-zeppelin-live/
+END:VEVENT
+BEGIN:VEVENT
+UID:9b3a77af0c573e43b7a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T200000
+DTEND;TZID=America/New_York:20270220T230000
+SUMMARY:Altan at The Cut
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $34 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/altan-at-the-cut\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/altan-at-the-cut
+END:VEVENT
+BEGIN:VEVENT
+UID:45001b6c9f6112fcb726@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270220T210000
+DTEND;TZID=America/New_York:20270221T000000
+SUMMARY:Skunk Sessions (listed every Saturday from Feb on\; may be a placeh
+ older)
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:08b29471f9df796b2bb2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270221T190000
+DTEND;TZID=America/New_York:20270221T220000
+SUMMARY:Youth Fountain w/ Not My Weekend
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/youth-fountain-21-feb\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/youth-fountain-21-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:321189002de1e58e4bc2@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270223T183000
+DTEND;TZID=America/New_York:20270223T213000
+SUMMARY:Nervosa: Slave Machine Tour 2027 w Castrator\, Embryonic Autopsy
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/nervosa-slave-machine-tour-2027-w-castrator-embryonic-autopsy-2
+ 3-feb\nMore shows: https://route1live.sugarbizmusic.com/venues/taffeta/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-ca
+ strator-embryonic-autopsy-23-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:ceecaad94e04a4534a46@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T190000
+DTEND;TZID=America/New_York:20270226T220000
+SUMMARY:Babyteeth
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/babyteeth-26th-feb-deep-cuts-medford-tickets\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/babyteeth-26th-feb-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:c036f53fc150c9830a6b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:Obey Your Master - Metallica Tribute
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/obey-your-master-metallica-tribute-26-feb\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/obey-your-master-metallica-tribute-2
+ 6-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:a98a382d73a640e83b49@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:No Static - A Tribute to Steeley Dan - Aja's 50th Anniversary
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $39 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-d
+ an-ajas-50th-anniversary\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-cut/\nListed on Route 1 Live. Times and prices can change\, so
+  check with the venue before you go.
+URL:https://thecutlive.com/pages/events/no-static-a-tribute-to-steeley-dan-
+ ajas-50th-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:ee2317118b94a3b932f4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T190000
+DTEND;TZID=America/New_York:20270227T220000
+SUMMARY:The Grownup Noise\, Josh Gondelman\, Ryan Walsh
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$15 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-feb-deep-cuts
+ -medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so check
+  with the venue before you go.
+URL:https://dice.fm/event/the-grownup-noise-josh-gondelman-ryan-walsh-27th-
+ feb-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:66ec23d6a3319364eb02@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Foxtails & Tysk Tysk Task & Andro Queen
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/foxtails-tysk-tysk-task-andro-queen-27-feb\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/foxtails-tysk-tysk-task-andro-queen-
+ 27-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:32651e2563abe29e61f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T200000
+DTEND;TZID=America/New_York:20270227T230000
+SUMMARY:Rhythm of the Saints Paul Simon Tribute
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-
+ tribute\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\
+ nListed on Route 1 Live. Times and prices can change\, so check with the v
+ enue before you go.
+URL:https://thecutlive.com/pages/events/rhythm-of-the-saints-paul-simon-tri
+ bute
+END:VEVENT
+BEGIN:VEVENT
+UID:59ae45adb56976d73a5a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T210000
+DTEND;TZID=America/New_York:20270228T000000
+SUMMARY:Skunk Sessions (listed every Saturday from Feb on\; may be a placeh
+ older)
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:b8e9af732c1a164354ef@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T183000
+DTEND;TZID=America/New_York:20270228T213000
+SUMMARY:Patience in Suffering
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/patience-in-suffering-28-feb\nMore shows: https://route1live.su
+ garbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/patience-in-suffering-28-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:fd883a72c62072554054@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270302T190000
+DTEND;TZID=America/New_York:20270302T220000
+SUMMARY:Sarah and the Safe Word\, Super Cassette
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/sarah-and-the-safe-word-super-cassette-2nd-mar-deep-cuts-medfo
+ rd-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-c
+ uts/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://dice.fm/event/sarah-and-the-safe-word-super-cassette-2nd-mar-de
+ ep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:3fe629325a54e0b78c92@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T190000
+DTEND;TZID=America/New_York:20270305T220000
+SUMMARY:Codeine\, Insomnies
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$30 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tickets\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://dice.fm/event/codeine-winsomnies-5th-mar-deep-cuts-medford-tick
+ ets
+END:VEVENT
+BEGIN:VEVENT
+UID:82363a0da3fc55fe63e9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Blue Collar Men (Styx Tribute) / Dirty Trick (Cheap Trick Tribute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/blue-collar-men-a-tribute-to-s
+ tyx-dirty-trick-a-tribute-to-cheap-trick/\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/blue-collar-men-a-tribute-to-styx-d
+ irty-trick-a-tribute-to-cheap-trick/
+END:VEVENT
+BEGIN:VEVENT
+UID:40417dd161d8bab26271@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270305T200000
+DTEND;TZID=America/New_York:20270305T230000
+SUMMARY:Bar Dust: A Tribute to The Pogues
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/bar-dust-a-tribute-to-the-pogues-05-mar\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/bar-dust-a-tribute-to-the-pogues-05-
+ mar
+END:VEVENT
+BEGIN:VEVENT
+UID:ecbd43fda9b02ac70d65@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T200000
+DTEND;TZID=America/New_York:20270306T230000
+SUMMARY:Joshua Tree – The Nation's Premier U2 Tribute
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$27.50-$31.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/joshua-tree-premier-u2-tribute
+ /\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-musi
+ c-hall/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.blueoceanhall.com/event/joshua-tree-premier-u2-tribute/
+END:VEVENT
+BEGIN:VEVENT
+UID:46217ae37fb544ee206d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T210000
+DTEND;TZID=America/New_York:20270307T000000
+SUMMARY:Skunk Sessions (listed every Saturday from Feb on\; may be a placeh
+ older)
+LOCATION:The Rhumb Line\, Gloucester\, MA
+DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
+ herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:97e2f238a650b8487788@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270310T200000
+DTEND;TZID=America/New_York:20270310T230000
+SUMMARY:The Red Hot Chilli Pipers
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$29.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/the-red-hot-chilli-pipers-2/\n
+ More shows: https://route1live.sugarbizmusic.com/venues/blue-ocean-music-h
+ all/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://www.blueoceanhall.com/event/the-red-hot-chilli-pipers-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ff95c0390bd61b6bd465@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Almost Creed with special guest King Jeremy
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$28.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/almost-creed-with-special-gues
+ t-king-jeremy/\nMore shows: https://route1live.sugarbizmusic.com/venues/bl
+ ue-ocean-music-hall/\nListed on Route 1 Live. Times and prices can change\
+ , so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/almost-creed-with-special-guest-kin
+ g-jeremy/
+END:VEVENT
+BEGIN:VEVENT
+UID:eefea88301ff38abe985@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Touch The Flame: The U2 Tribute Experience
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/touch-the-flame-the-u2-tribute-experience-13-mar\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/touch-the-flame-the-u2-tribute-exper
+ ience-13-mar
+END:VEVENT
+BEGIN:VEVENT
+UID:f91c1e514f7f81153fed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T200000
+DTEND;TZID=America/New_York:20270313T230000
+SUMMARY:Neon 90's
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $22 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/neon-90-s-1\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/neon-90-s-1
+END:VEVENT
+BEGIN:VEVENT
+UID:387e35256fbf593a0f94@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T190000
+DTEND;TZID=America/New_York:20270314T220000
+SUMMARY:Chris Cohen\, Stephen Steinbrink & guests
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-deep-cuts-med
+ ford-tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep
+ -cuts/\nListed on Route 1 Live. Times and prices can change\, so check wit
+ h the venue before you go.
+URL:https://dice.fm/event/chris-cohen-w-stephen-steinbrink-guests-14th-mar-
+ deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:c10271ea9acabdebe98c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T193000
+DTEND;TZID=America/New_York:20270314T223000
+SUMMARY:Story Songs of the 70's with Tom DiMenna
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom
+ -di-menna\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom-di
+ -menna
+END:VEVENT
+BEGIN:VEVENT
+UID:15b740b0a684e8c779bb@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T193000
+DTEND;TZID=America/New_York:20270317T223000
+SUMMARY:Texas Flood - A Tribute to Stevie Ray Vaughan
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-
+ ray-vaughan\nMore shows: https://route1live.sugarbizmusic.com/venues/the-c
+ ut/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-ray
+ -vaughan
+END:VEVENT
+BEGIN:VEVENT
+UID:b11ed838534cdcd8681c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T193000
+DTEND;TZID=America/New_York:20270318T223000
+SUMMARY:VentanA & Deadly Apples
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/ventana-deadly-apples-aeternum-25-nov\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/ventana-deadly-apples-aeternum-25-no
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:faa2babfbc88451b8b28@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T200000
+DTEND;TZID=America/New_York:20270319T230000
+SUMMARY:So Good! The Neil Diamond Experience
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$35.50-$39.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/so-good-the-neil-diamond-exper
+ ience/\nMore shows: https://route1live.sugarbizmusic.com/venues/blue-ocean
+ -music-hall/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.blueoceanhall.com/event/so-good-the-neil-diamond-experience
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:026b28f150645abbe17d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T220000
+SUMMARY:Westbound Train\, The Flying Vipers
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$22 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/westbound-train-wthe-flying-vipers-20th-mar-deep-cuts-medford-
+ tickets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://dice.fm/event/westbound-train-wthe-flying-vipers-20th-mar-deep-
+ cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6125c463e0a3b999f5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T200000
+DTEND;TZID=America/New_York:20270320T230000
+SUMMARY:Peacheaters (Allman Brothers Tribute) & Amoricans (Black Crowes Tri
+ bute)
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25.50-$29.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nD
+ etails: https://www.blueoceanhall.com/event/peacheaters-a-tribute-to-the-a
+ llman-brothers-amoricans-a-tribute-to-the-black-crows/\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.blueoceanhall.com/event/peacheaters-a-tribute-to-the-allman
+ -brothers-amoricans-a-tribute-to-the-black-crows/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0d7d386c9191227f28@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270322T190000
+DTEND;TZID=America/New_York:20270322T220000
+SUMMARY:Love Letter
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$17 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/love-letter-22nd-mar-deep-cuts-medford-tickets\nMore shows: ht
+ tps://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/love-letter-22nd-mar-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:b7e98225c7068cae5773@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270326T200000
+DTEND;TZID=America/New_York:20270326T230000
+SUMMARY:Boogie Nights ft. Booty Vortex
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:$25-$30\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails
+ : https://www.blueoceanhall.com/event/boogie-nights-ft-booty-vortex-fundra
+ iser-for-salisbury-beach-partnership/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times
+  and prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/boogie-nights-ft-booty-vortex-fundr
+ aiser-for-salisbury-beach-partnership/
+END:VEVENT
+BEGIN:VEVENT
+UID:9d7271010d644b3cdc2a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T190000
+DTEND;TZID=America/New_York:20270327T220000
+SUMMARY:The Body\, Cel Genesis
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/the-body-cel-genesis-27th-mar-deep-cuts-medford-tickets\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://dice.fm/event/the-body-cel-genesis-27th-mar-deep-cuts-medford-t
+ ickets
+END:VEVENT
+BEGIN:VEVENT
+UID:041b726f255d7454cba4@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270327T200000
+DTEND;TZID=America/New_York:20270327T230000
+SUMMARY:Vyntyge Skynyrd & Whammer Jammer
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ef0a76dfb2327bf1f9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T190000
+DTEND;TZID=America/New_York:20270401T220000
+SUMMARY:Vlad Holiday
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$18–$22 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: http
+ s://dice.fm/event/vlad-holiday-1st-apr-deep-cuts-medford-tickets\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://dice.fm/event/vlad-holiday-1st-apr-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:39cb4508798d95a05467@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:The Fools April Fools Show
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a8041b86b8012933a1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:Sun & Steel and The Priest: A Night of Iron Maiden and Judas Priest
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/sun-steel-the-priest-03-apr\nMore shows: https://route1live.sug
+ arbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/sun-steel-the-priest-03-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8b0c1ffd75942c75c9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270403T200000
+DTEND;TZID=America/New_York:20270403T230000
+SUMMARY:The Clements Brothers 2027 Show
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $27 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-clements-brothers-2027-show\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/\nListed 
+ on Route 1 Live. Times and prices can change\, so check with the venue bef
+ ore you go.
+URL:https://thecutlive.com/pages/events/the-clements-brothers-2027-show
+END:VEVENT
+BEGIN:VEVENT
+UID:70b099f4eb64bf42d20b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T180000
+DTEND;TZID=America/New_York:20270409T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:3c52e43e08152d7c863a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270410T200000
+DTEND;TZID=America/New_York:20270410T230000
+SUMMARY:Panorama with 4Play
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d7ab3da5b0b2b02659d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270411T190000
+DTEND;TZID=America/New_York:20270411T220000
+SUMMARY:Sister Wife Sex Strike\, Local News Legend\, Troll 2
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-11th-apr-deep
+ -cuts-medford-tickets\nMore shows: https://route1live.sugarbizmusic.com/ve
+ nues/deep-cuts/\nListed on Route 1 Live. Times and prices can change\, so 
+ check with the venue before you go.
+URL:https://dice.fm/event/sister-wife-sex-strike-local-news-legend-troll-2-
+ 11th-apr-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:2b34ae29629e44f7f22d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270413T190000
+DTEND;TZID=America/New_York:20270413T220000
+SUMMARY:Dummy\, Touch Girl Apple Blossom
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts-medford-tick
+ ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://dice.fm/event/dummy-touch-girl-apple-blossom-13th-apr-deep-cuts
+ -medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:aedbe14e794ca805ef3c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270418T200000
+DTEND;TZID=America/New_York:20270418T230000
+SUMMARY:Etana
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/etana\nMore shows: https://route
+ 1live.sugarbizmusic.com/venues/the-cut/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/etana
+END:VEVENT
+BEGIN:VEVENT
+UID:fcec2d88ff0a5089a4d5@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270424T190000
+DTEND;TZID=America/New_York:20270424T220000
+SUMMARY:Humbird
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/humbird-24th-apr-deep-cuts-medford-tickets\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/humbird-24th-apr-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:a83b44a1ef333fdf2584@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270427T193000
+DTEND;TZID=America/New_York:20270427T223000
+SUMMARY:Priest & Julien-K
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/priest-julien-k-27-apr\nMore shows: https://route1live.sugarbiz
+ music.com/venues/taffeta/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/priest-julien-k-27-apr
+END:VEVENT
+BEGIN:VEVENT
+UID:e60b5ed6d6f8f95aad5b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270429T190000
+DTEND;TZID=America/New_York:20270429T220000
+SUMMARY:Peel Dream Magazine\, Jawdropped
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts-medford-tick
+ ets\nMore shows: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nL
+ isted on Route 1 Live. Times and prices can change\, so check with the ven
+ ue before you go.
+URL:https://dice.fm/event/peel-dream-magazine-jawdropped-29th-apr-deep-cuts
+ -medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:8d189810b484fa888061@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270430T190000
+DTEND;TZID=America/New_York:20270430T220000
+SUMMARY:Fat Dog
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/fat-dog-30th-apr-deep-cuts-medford-tickets\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/fat-dog-30th-apr-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:6f524999c7b76f41377e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270501T190000
+DTEND;TZID=America/New_York:20270501T220000
+SUMMARY:Knifeplay\, Superfan
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$18 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tickets\nMore sho
+ ws: https://route1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://dice.fm/event/knifeplay-superfan-1st-may-deep-cuts-medford-tick
+ ets
+END:VEVENT
+BEGIN:VEVENT
+UID:e8acd97549e497265b20@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270507T190000
+DTEND;TZID=America/New_York:20270507T220000
+SUMMARY:Zouz
+LOCATION:Deep Cuts\, Medford\, MA
+DESCRIPTION:$20 / 18+\nVenue: Deep Cuts\, Medford\, MA\nDetails: https://di
+ ce.fm/event/zouz-7th-may-deep-cuts-medford-tickets\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/deep-cuts/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://dice.fm/event/zouz-7th-may-deep-cuts-medford-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:63587167d0c67236852c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270507T200000
+DTEND;TZID=America/New_York:20270507T230000
+SUMMARY:Playing Dead
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:56e05dad2f0681ffa4fc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270508T200000
+DTEND;TZID=America/New_York:20270508T230000
+SUMMARY:Hollywood Nights
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:9c893cf48f81f58de976@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270519T200000
+DTEND;TZID=America/New_York:20270519T230000
+SUMMARY:JOURNEYMAN Presents 50 Years of SLOWHAND
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $35 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/journeyman-presents-50-years-of-
+ slowhand\nMore shows: https://route1live.sugarbizmusic.com/venues/the-cut/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://thecutlive.com/pages/events/journeyman-presents-50-years-of-slo
+ whand
+END:VEVENT
+BEGIN:VEVENT
+UID:4b7ccb5b4b4e09d2b32a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Sugar Business
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:6ebd72a2cff8a6cbf343@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270618T200000
+DTEND;TZID=America/New_York:20270618T230000
+SUMMARY:Classic Stones
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/event/classic-stones/\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/event/classic-stones/
+END:VEVENT
+BEGIN:VEVENT
+UID:9652bd51a7a10934425a@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270619T200000
+DTEND;TZID=America/New_York:20270619T230000
+SUMMARY:The Breakers
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:b6a4f68539d54a9960ee@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270710T200000
+DTEND;TZID=America/New_York:20270710T230000
+SUMMARY:Fortune
+LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
+DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
+ /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
+ usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.blueoceanhall.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:46d91af3a8b459fad815@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270717T200000
+DTEND;TZID=America/New_York:20270717T230000
+SUMMARY:Western Standard Time Ska Orchestra & The Dubtone Orchestra
+LOCATION:The Cut\, Gloucester\, MA
+DESCRIPTION:GA $32 (+$5 day of show)\nVenue: The Cut\, Gloucester\, MA\nDet
+ ails: https://thecutlive.com/pages/events/the-dubtone-orchestra-and-wester
+ n-standard-time-ska-orchestra\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/the-cut/\nListed on Route 1 Live. Times and prices can change
+ \, so check with the venue before you go.
+URL:https://thecutlive.com/pages/events/the-dubtone-orchestra-and-western-s
+ tandard-time-ska-orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:922aca7ba0d87a89ba05@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271030T180000
+DTEND;TZID=America/New_York:20271030T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+BEGIN:VEVENT
+UID:b24ff1406ab806c1699d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20271217T180000
+DTEND;TZID=America/New_York:20271217T210000
+SUMMARY:Sugar Business (6–9pm)
+LOCATION:NBPT Brewing\, Newburyport\, MA
+DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
+ ptbrewing.com/events-list\nMore shows: https://route1live.sugarbizmusic.co
+ m/venues/nbpt-brewing/\nListed on Route 1 Live. Times and prices can chang
+ e\, so check with the venue before you go.
+URL:https://www.nbptbrewing.com/events-list
+END:VEVENT
+END:VCALENDAR

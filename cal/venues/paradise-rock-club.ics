@@ -1,0 +1,718 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paradise Rock Club on Route 1 Live
+X-WR-CALDESC:Upcoming live music at Paradise Rock Club\, Allston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3ad0ab23febb997ec1e9@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270108T190000
+DTEND;TZID=America/New_York:20270108T220000
+SUMMARY:TesseracT\, Entheos\, Sunborn
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
+ tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdq-Q
+ -Q\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-
+ club/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eG
+ kdq-Q-Q
+END:VEVENT
+BEGIN:VEVENT
+UID:d4936927cd342b18ae5f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270121T190000
+DTEND;TZID=America/New_York:20270121T220000
+SUMMARY:Puzzle\, 3L3D3P
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
+ tps://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkTQbke
+ K\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-c
+ lub/\nListed on Route 1 Live. Times and prices can change\, so check with 
+ the venue before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
+ TQbkeK
+END:VEVENT
+BEGIN:VEVENT
+UID:cdb3a29df566eca7613e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270130T190000
+DTEND;TZID=America/New_York:20270130T220000
+SUMMARY:Hans Williams\, Lyla George
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:all ages\nVenue: Paradise Rock Club\, Allston\, MA\nDetails: ht
+ tps://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eGkdGuw
+ So\nMore shows: https://route1live.sugarbizmusic.com/venues/paradise-rock-
+ club/\nListed on Route 1 Live. Times and prices can change\, so check with
+  the venue before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4eG
+ kdGuwSo
+END:VEVENT
+BEGIN:VEVENT
+UID:cd900b019338c26a904d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270202T190000
+DTEND;TZID=America/New_York:20270202T220000
+SUMMARY:La Roux
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkDpMkq9\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ DpMkq9
+END:VEVENT
+BEGIN:VEVENT
+UID:9b2c8d5bedf3f8557955@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270206T190000
+DTEND;TZID=America/New_York:20270206T220000
+SUMMARY:Ibeyi
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vvG17Z_GXULYJh\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_GXU
+ LYJh
+END:VEVENT
+BEGIN:VEVENT
+UID:82edaf210d8e23888aed@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Penelope Road\, Arts Fishing Club
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk49GkdjzpuE\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk49G
+ kdjzpuE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7f6f4ab318a8bccb28@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270213T183000
+DTEND;TZID=America/New_York:20270213T213000
+SUMMARY:James Marriott
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkfsGkd56j_u\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfsG
+ kd56j_u
+END:VEVENT
+BEGIN:VEVENT
+UID:a088467e30b55a16c0fd@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270224T190000
+DTEND;TZID=America/New_York:20270224T220000
+SUMMARY:Yoke Lore
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MGkd9NqRJ\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
+ kd9NqRJ
+END:VEVENT
+BEGIN:VEVENT
+UID:05ed9ad496bc3a6a2327@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270225T190000
+DTEND;TZID=America/New_York:20270225T220000
+SUMMARY:Thao\, V.V. Lightbody
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkDsRWGl\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ DsRWGl
+END:VEVENT
+BEGIN:VEVENT
+UID:16f7c36996243373d8e3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270226T190000
+DTEND;TZID=America/New_York:20270226T220000
+SUMMARY:Ruby Waters\, The Rose Hips
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkDZXRx4\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
+ DZXRx4
+END:VEVENT
+BEGIN:VEVENT
+UID:aa25d2a659e9c6729f83@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270227T190000
+DTEND;TZID=America/New_York:20270227T220000
+SUMMARY:The Push Stars
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_4GkRrR06R\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
+ RrR06R
+END:VEVENT
+BEGIN:VEVENT
+UID:5ae3773e7ae0ab5e9012@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270228T180000
+DTEND;TZID=America/New_York:20270228T210000
+SUMMARY:Northlane\, Aviana\, ALLT\, Reliqa
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkfYGkdvXBUH\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfYG
+ kdvXBUH
+END:VEVENT
+BEGIN:VEVENT
+UID:2582f359c43b09676e26@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270302T190000
+DTEND;TZID=America/New_York:20270302T220000
+SUMMARY:Pepper\, SensaMotion
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_4GkSdl9E6\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
+ Sdl9E6
+END:VEVENT
+BEGIN:VEVENT
+UID:9643ab619630f753f8ff@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270306T190000
+DTEND;TZID=America/New_York:20270306T220000
+SUMMARY:The Castellows\, Lance Roark
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_4GkM3b_fE\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
+ M3b_fE
+END:VEVENT
+BEGIN:VEVENT
+UID:a14e5eb23da97da219ff@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270308T190000
+DTEND;TZID=America/New_York:20270308T220000
+SUMMARY:Gus Dapperton\, the booyah! kids
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk44GkdxXAai\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk44G
+ kdxXAai
+END:VEVENT
+BEGIN:VEVENT
+UID:99e4176d5084cd54c212@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270309T183000
+DTEND;TZID=America/New_York:20270309T213000
+SUMMARY:Silversun Pickups\, Hannah Cole
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_4GkS4SHMh\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
+ S4SHMh
+END:VEVENT
+BEGIN:VEVENT
+UID:a0caa6d33db65d1fff6c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270311T173000
+DTEND;TZID=America/New_York:20270311T203000
+SUMMARY:The Funeral Portrait: A Hex On The Nation
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xGkdSA3R_\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4xG
+ kdSA3R_
+END:VEVENT
+BEGIN:VEVENT
+UID:261c6d42acb53ac78179@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270312T190000
+DTEND;TZID=America/New_York:20270312T220000
+SUMMARY:Games We Play
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkTG10eU\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ TG10eU
+END:VEVENT
+BEGIN:VEVENT
+UID:25609863688346f5a0ab@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270313T190000
+DTEND;TZID=America/New_York:20270313T220000
+SUMMARY:Winona Fighter\, Spaced
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk46GkeM2Xgv\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46G
+ keM2Xgv
+END:VEVENT
+BEGIN:VEVENT
+UID:44373335c6876ee63ad8@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270314T180000
+DTEND;TZID=America/New_York:20270314T210000
+SUMMARY:THROWN\, Guilt Trip\, fromjoy
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_fGkDxUk68\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_fGk
+ DxUk68
+END:VEVENT
+BEGIN:VEVENT
+UID:e108fb8183ca1dfb2173@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270315T190000
+DTEND;TZID=America/New_York:20270315T220000
+SUMMARY:Hurray for the Riff Raff\, Sen Morimoto
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdGkdc64HU\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
+ kdc64HU
+END:VEVENT
+BEGIN:VEVENT
+UID:13fc84c2b012f1b28a52@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270317T183000
+DTEND;TZID=America/New_York:20270317T213000
+SUMMARY:Jack Kays\, Willowake\, Dear Cincinnati
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkfzGkd_vPbt\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfzG
+ kd_vPbt
+END:VEVENT
+BEGIN:VEVENT
+UID:e62c51a995d3778e7b9c@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270318T190000
+DTEND;TZID=America/New_York:20270318T220000
+SUMMARY:Valley\, Moody Joody
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkmVpNdN\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ mVpNdN
+END:VEVENT
+BEGIN:VEVENT
+UID:c53645b55fa47f7b1c0b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270319T190000
+DTEND;TZID=America/New_York:20270319T220000
+SUMMARY:Wasia Project
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GkDyFmTJ\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ DyFmTJ
+END:VEVENT
+BEGIN:VEVENT
+UID:7f0b29dbafe7c5ae3d02@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270320T190000
+DTEND;TZID=America/New_York:20270320T220000
+SUMMARY:Spin Doctors
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkfIGkdrZTE2\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkfIG
+ kdrZTE2
+END:VEVENT
+BEGIN:VEVENT
+UID:f324c6c129aa61222402@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270326T190000
+DTEND;TZID=America/New_York:20270326T220000
+SUMMARY:Red NOT Chili Peppers
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk46GkdkQNG-\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk46G
+ kdkQNG-
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0a48b7b6221240fc62@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270331T190000
+DTEND;TZID=America/New_York:20270331T220000
+SUMMARY:Molly Santana
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdGkdbXd2S\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpdG
+ kdbXd2S
+END:VEVENT
+BEGIN:VEVENT
+UID:7b27c799161c385ef2dc@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270401T190000
+DTEND;TZID=America/New_York:20270401T220000
+SUMMARY:Sasha Keable\, EJ Ross
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_pGkMCN8zS\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pGk
+ MCN8zS
+END:VEVENT
+BEGIN:VEVENT
+UID:aaf4fa1a89ed612e25c1@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270402T190000
+DTEND;TZID=America/New_York:20270402T220000
+SUMMARY:Josh Ross
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MGkd6eDcF\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
+ kd6eDcF
+END:VEVENT
+BEGIN:VEVENT
+UID:f8effc1e0f7cc786913d@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270404T190000
+DTEND;TZID=America/New_York:20270404T220000
+SUMMARY:The White Buffalo
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4JGkd1ldK9\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4JG
+ kd1ldK9
+END:VEVENT
+BEGIN:VEVENT
+UID:5aba269ea56d55d94715@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270407T200000
+DTEND;TZID=America/New_York:20270407T230000
+SUMMARY:VNV Nation
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177ZbVGkMc0qfX\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177ZbVGk
+ Mc0qfX
+END:VEVENT
+BEGIN:VEVENT
+UID:37f88b9dce91525eb283@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270409T190000
+DTEND;TZID=America/New_York:20270409T220000
+SUMMARY:Elder\, Blackwater Holylight
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vvG17Z_1NZCkEG\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_1NZ
+ CkEG
+END:VEVENT
+BEGIN:VEVENT
+UID:38a2dc1cc9dcfdb6d911@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270420T190000
+DTEND;TZID=America/New_York:20270420T220000
+SUMMARY:Racing Mount Pleasant\, Dutch Interior
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_pGkS-PxMM\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pGk
+ S-PxMM
+END:VEVENT
+BEGIN:VEVENT
+UID:f534db6d809bb8bc3c96@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270423T190000
+DTEND;TZID=America/New_York:20270423T220000
+SUMMARY:Chasing Abbey
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_3GklSY5Et\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_3Gk
+ lSY5Et
+END:VEVENT
+BEGIN:VEVENT
+UID:10660e84597e74e622e6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270426T190000
+DTEND;TZID=America/New_York:20270426T220000
+SUMMARY:Palaye Royale
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_KGkMkUx6g\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_KGk
+ MkUx6g
+END:VEVENT
+BEGIN:VEVENT
+UID:980356459b53cc9ee85f@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270427T183000
+DTEND;TZID=America/New_York:20270427T213000
+SUMMARY:The Chats\, Chain Whip\, Gymshorts
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_4GkBWtSdu\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_4Gk
+ BWtSdu
+END:VEVENT
+BEGIN:VEVENT
+UID:30c6db26a99f4c88d331@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270501T190000
+DTEND;TZID=America/New_York:20270501T220000
+SUMMARY:Beach Weather\, Kevian Kraemer\, Appleby
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1k7Z_9J6G7ifcH\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1k7Z_9J6
+ G7ifcH
+END:VEVENT
+BEGIN:VEVENT
+UID:ddccea0e761b78eac2a3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270502T190000
+DTEND;TZID=America/New_York:20270502T220000
+SUMMARY:Hazlett\, Anna Hamilton
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vvG17Z_GRNBKKR\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_GRN
+ BKKR
+END:VEVENT
+BEGIN:VEVENT
+UID:c7d5926f0d89c2941c65@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270504T183000
+DTEND;TZID=America/New_York:20270504T213000
+SUMMARY:SiM\, aurorawave\, Zero 9:36
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vvG17Z_51gHiTD\nMore show
+ s: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vvG17Z_51g
+ HiTD
+END:VEVENT
+BEGIN:VEVENT
+UID:1266a3b0910ffa8a1a7e@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270505T190000
+DTEND;TZID=America/New_York:20270505T220000
+SUMMARY:Hippie Sabotage
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1k7Z_bfxG7UB0q\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1k7Z_bfx
+ G7UB0q
+END:VEVENT
+BEGIN:VEVENT
+UID:e58b57de539a46c8b255@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270506T190000
+DTEND;TZID=America/New_York:20270506T220000
+SUMMARY:The Green\, Johnny Suite
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_bGknWRfL1\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_bGk
+ nWRfL1
+END:VEVENT
+BEGIN:VEVENT
+UID:3235909bee8cdaa267a6@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270508T190000
+DTEND;TZID=America/New_York:20270508T220000
+SUMMARY:Yo La Tengo
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFGkdRZxJn\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFG
+ kdRZxJn
+END:VEVENT
+BEGIN:VEVENT
+UID:e066f42f8829aff82ec7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270509T190000
+DTEND;TZID=America/New_York:20270509T220000
+SUMMARY:Yo La Tengo
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFGkdRvwJR\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZkpFG
+ kdRvwJR
+END:VEVENT
+BEGIN:VEVENT
+UID:7f1136c5ca1dbd7aaee3@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270511T180000
+DTEND;TZID=America/New_York:20270511T210000
+SUMMARY:Snot\, Nonpoint\, Lions at the Gate\, Magdalene Rose
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MGkdx7TZF\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv1AvZk4MG
+ kdx7TZF
+END:VEVENT
+BEGIN:VEVENT
+UID:273e3cb41844f8957b5b@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270525T190000
+DTEND;TZID=America/New_York:20270525T220000
+SUMMARY:Chuwi
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv168vP-38gZ75G7G\nMore s
+ hows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv168vP-38
+ gZ75G7G
+END:VEVENT
+BEGIN:VEVENT
+UID:e38477f83f95e51052a7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270602T190000
+DTEND;TZID=America/New_York:20270602T220000
+SUMMARY:Xana
+LOCATION:Paradise Rock Club\, Allston\, MA
+DESCRIPTION:Venue: Paradise Rock Club\, Allston\, MA\nDetails: https://cros
+ sroadspresents.com/pages/more-info-event?eventid=vv177Z_pGkSAImxF\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/paradise-rock-club/\nList
+ ed on Route 1 Live. Times and prices can change\, so check with the venue 
+ before you go.
+URL:https://crossroadspresents.com/pages/more-info-event?eventid=vv177Z_pGk
+ SAImxF
+END:VEVENT
+END:VCALENDAR

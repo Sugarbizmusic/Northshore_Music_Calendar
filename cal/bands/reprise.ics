@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reprise on Route 1 Live
+X-WR-CALDESC:Upcoming Reprise shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d1469e7f79c5240defe7@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Reprise
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //songkick.com/concerts/43534139-reprise-at-portland-house-of-music-and-ev
+ ents\nMore shows: https://route1live.sugarbizmusic.com/venues/portland-hou
+ se-of-music/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://songkick.com/concerts/43534139-reprise-at-portland-house-of-mus
+ ic-and-events
+END:VEVENT
+BEGIN:VEVENT
+UID:140f428469c363e1e992@route1live.sugarbizmusic.com
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20270211T190000
+DTEND;TZID=America/New_York:20270211T220000
+SUMMARY:Reprise - Recreating Iconic Phish Shows
+LOCATION:Brighton Music Hall\, Allston\, MA
+DESCRIPTION:Venue: Brighton Music Hall\, Allston\, MA\nDetails: https://www
+ .ticketmaster.com/event/0100656DD6562130\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/brighton-music-hall/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketmaster.com/event/0100656DD6562130
+END:VEVENT
+END:VCALENDAR
