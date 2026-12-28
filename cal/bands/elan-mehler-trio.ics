@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7edf06763a4f2d397ec@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T220000
 SUMMARY:Elan Mehler Trio
@@ -46,7 +46,7 @@ URL:https://www.lilypadinman.com/home/2026/elan-mehler-triopj-pjx-x2m5j-z9z
 END:VEVENT
 BEGIN:VEVENT
 UID:f102f51f0952086feee8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Elan Mehler Trio
@@ -59,7 +59,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z
 END:VEVENT
 BEGIN:VEVENT
 UID:0885d19ee5ce7c2b5df1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Elan Mehler Trio
@@ -72,7 +72,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-73d7e
 END:VEVENT
 BEGIN:VEVENT
 UID:d91efa680052d400ca85@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T220000
 SUMMARY:Elan Mehler Trio
@@ -85,7 +85,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz
 END:VEVENT
 BEGIN:VEVENT
 UID:e43366d40cb441df80c6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T220000
 SUMMARY:Elan Mehler Trio
@@ -98,7 +98,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg
 END:VEVENT
 BEGIN:VEVENT
 UID:13d699e4fc810429737d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T190000
 DTEND;TZID=America/New_York:20270201T220000
 SUMMARY:Elan Mehler Trio
@@ -111,7 +111,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8c4a015a1fe813db8a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T190000
 DTEND;TZID=America/New_York:20270208T220000
 SUMMARY:Elan Mehler Trio
@@ -124,7 +124,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78
 END:VEVENT
 BEGIN:VEVENT
 UID:ec48fff66a97ee24ef22@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T190000
 DTEND;TZID=America/New_York:20270215T220000
 SUMMARY:Elan Mehler Trio
@@ -137,7 +137,7 @@ URL:https://www.lilypadinman.com/home/elan-mehler-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:8df645e2c5a0eb15fe50@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T190000
 DTEND;TZID=America/New_York:20270222T220000
 SUMMARY:Elan Mehler Trio
@@ -150,7 +150,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs
 END:VEVENT
 BEGIN:VEVENT
 UID:d2f71dc20fed9d84b477@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T190000
 DTEND;TZID=America/New_York:20270301T220000
 SUMMARY:Elan Mehler Trio
@@ -165,7 +165,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
 END:VEVENT
 BEGIN:VEVENT
 UID:56e6e4f699d0f19c81a9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T190000
 DTEND;TZID=America/New_York:20270308T220000
 SUMMARY:Elan Mehler Trio
@@ -178,7 +178,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync
 END:VEVENT
 BEGIN:VEVENT
 UID:6349c0679cd9708b636e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T190000
 DTEND;TZID=America/New_York:20270315T220000
 SUMMARY:Elan Mehler Trio
@@ -193,7 +193,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
 END:VEVENT
 BEGIN:VEVENT
 UID:7d976d1f73f4dbbf49df@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T190000
 DTEND;TZID=America/New_York:20270322T220000
 SUMMARY:Elan Mehler Trio
@@ -205,5 +205,80 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
  go.
 URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
  lg
+END:VEVENT
+BEGIN:VEVENT
+UID:8ec0d0b80aa00212eecf@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T190000
+DTEND;TZID=America/New_York:20270329T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh
+END:VEVENT
+BEGIN:VEVENT
+UID:bfadb73f739c700307ad@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T190000
+DTEND;TZID=America/New_York:20270405T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
+ lg-teb8d
+END:VEVENT
+BEGIN:VEVENT
+UID:5f53a228083cde878ab4@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T190000
+DTEND;TZID=America/New_York:20270412T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-
+ 2e2pt\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh-2e2pt
+END:VEVENT
+BEGIN:VEVENT
+UID:7a2563b0405048a1b4d8@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T190000
+DTEND;TZID=America/New_York:20270419T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d-ln6bw\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
+ lg-teb8d-ln6bw
+END:VEVENT
+BEGIN:VEVENT
+UID:5634c65c34898a69e81c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T190000
+DTEND;TZID=America/New_York:20270426T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-
+ 2e2pt-rfcf5\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh-2e2pt-rfcf5
 END:VEVENT
 END:VCALENDAR

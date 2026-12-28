@@ -19,12 +19,29 @@
 2026-12-29||Manuel Kaufman||https://www.beehiveboston.com/event-details/manuel-kaufman
 2026-12-30||Session 450||https://www.beehiveboston.com/event-details/session-450
 2026-12-31||NEW YEARS EVE||https://www.beehiveboston.com/event-details/new-years-eve
+2027-01-02||Bruce Bartlett Trio||https://www.beehiveboston.com/event-details/bruce-bartlett-trio-2
+2027-01-02||Renato Malavas Trio-Jazz||https://www.beehiveboston.com/event-details/renato-malavas-trio-jazz-1
+2027-01-02||Sonya Rae||https://www.beehiveboston.com/event-details/sonya-rae
 2027-01-02||Pop Into The Chemist||https://www.beehiveboston.com/event-details/pop-into-the-chemist-3
+2027-01-03||Brunch: Lizje Sarria||https://www.beehiveboston.com/event-details/brunch-lizje-sarria
+2027-01-03||Sunday Blues with Bruce Bears & Friends||https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bears-friends-2027-01-03-19-30
+2027-01-05||Ahren Shreeve||https://www.beehiveboston.com/event-details/ahren-shreeve
+2027-01-06||Rich Graiko & Friends||https://www.beehiveboston.com/event-details/rich-graiko-friends
+2027-01-07||BT Allstars||https://www.beehiveboston.com/event-details/bt-allstars-2
+2027-01-07||Early Dinner Set||https://www.beehiveboston.com/event-details/early-dinner-set-3
 #capones|https://caponesdining.com/events/calendar/ (read in browser 2026-12-17)
 2026-12-18||Mojo Slim||https://caponesdining.com/events/calendar/
 2026-12-19|9:00 PM|Neon 90s Christmas Party||https://capones.turntabletickets.com/shows/2638/2026-12-19
 2026-12-31|9:00 PM|New Year's Eve with The Lisa Love Experience|$85|https://capones.turntabletickets.com/shows/14123/2026-12-31
 2027-01-02||Spike the Punch||https://caponesdining.com/events/calendar/
+2027-01-08||THE RADIO||
+2027-01-09||WILDSIDE||
+2027-01-15||MOJO SLIM||
+2027-01-16||WILDFIRE||
+2027-01-22||FUNBUCKET||
+2027-01-23||BACK TO THE 80s||
+2027-01-29||THE LISA LOVE EXPERIENCE||
+2027-01-30||X/S BAND||
 #roadrunner|https://www.roadrunnerboston.com/calendar (read in browser 2026-12-17; times are doors)
 2027-01-16|7:00 PM|Embrace Honors MLK: One Night. One Boston.||https://www.axs.com/events/1692992
 2027-02-05|4:00 PM|Something In The Way Fest 2027 (Day 1)||https://www.axs.com/events/1612796
@@ -286,13 +303,13 @@
 2027-04-16||Luke Combs UK||https://www.ticketmaster.com/event/0100658987855234
 2027-04-25||Jay Webb||https://www.ticketmaster.com/event/0100658A9682A0EC
 #blueocean|https://www.blueoceanhall.com/calendar/ (read 2026-12-17)
-2026-12-29|8:00 PM|Silver Springs & Being Petty|$25.50–$30.50|https://www.blueoceanhall.com/calendar/
+2026-12-29|8:00 PM|Silver Springs & Being Petty|$20.50|https://www.blueoceanhall.com/calendar/
 2026-12-30|8:00 PM|Dark Desert Eagles||https://www.blueoceanhall.com/event/dark-desert-eagles-6/
 2026-12-31|8:00 PM|Dark Desert Eagles NYE ft. Gary Cherone & Friends||https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest-gary-cherone-friends/
 2027-01-15|8:00 PM|AM Gold Yacht Rock||https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
 2027-01-22|8:00 PM|Every Breath You Take: A Tribute to Sting & The Police||https://www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-sting-the-police-2/
 2027-01-23|8:00 PM|Draw the Line|$25.50|https://www.blueoceanhall.com/event/draw-the-line-4/
-2027-01-29|8:00 PM|Mamma Mania||https://www.blueoceanhall.com/event/mamma-mania/
+2027-01-29|8:00 PM|Mamma Mania|$33|https://www.blueoceanhall.com/event/mamma-mania/
 2027-01-30|8:00 PM|The Brothers Doobie||https://www.blueoceanhall.com/event/the-brothers-doobie/
 2027-01-31|12:00 PM|Recycled Percussion||https://www.blueoceanhall.com/event/recycled-percussion-6/
 2027-01-31|4:00 PM|Recycled Percussion||https://www.blueoceanhall.com/event/recycled-percussion-8/
@@ -301,7 +318,7 @@
 2027-02-19|8:00 PM|Song Garden & Nothing Safe||https://www.blueoceanhall.com/calendar/
 2027-02-20|8:00 PM|Kashmir ft. Jean Violet||https://www.blueoceanhall.com/calendar/
 2027-03-05|8:00 PM|Blue Collar Men & Dirty Trick|$25.50|https://www.blueoceanhall.com/calendar/
-2027-03-06|8:00 PM|Joshua Tree||https://www.blueoceanhall.com/calendar/
+2027-03-06|8:00 PM|Joshua Tree|$27.50|https://www.blueoceanhall.com/calendar/
 2027-03-10|8:00 PM|The Red Hot Chilli Pipers||https://www.blueoceanhall.com/calendar/
 2027-03-13|8:00 PM|Almost Creed with King Jeremy||https://www.blueoceanhall.com/calendar/
 2027-03-19|8:00 PM|So Good! The Neil Diamond Experience||https://www.blueoceanhall.com/calendar/
@@ -310,7 +327,7 @@
 2027-03-27|8:00 PM|Vyntyge Skynyrd & Whammer Jammer||https://www.blueoceanhall.com/calendar/
 2027-04-03|8:00 PM|The Fools April Fools Show||https://www.blueoceanhall.com/calendar/
 2027-04-10|8:00 PM|Panorama with 4Play||https://www.blueoceanhall.com/calendar/
-2027-05-07|8:00 PM|Playing Dead||https://www.blueoceanhall.com/calendar/
+2027-05-07|8:00 PM|Playing Dead|$25.50|https://www.blueoceanhall.com/calendar/
 2027-05-08|8:00 PM|Hollywood Nights||https://www.blueoceanhall.com/calendar/
 2027-06-18|8:00 PM|Classic Stones||https://www.blueoceanhall.com/event/classic-stones/
 2027-06-19|8:00 PM|The Breakers||https://www.blueoceanhall.com/calendar/

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:566ca3d55d3f3e538edb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T193000
 DTEND;TZID=America/New_York:20270101T223000
 SUMMARY:No Static: Celebrating the 50th anniversary of Aja
@@ -42,7 +42,7 @@ URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
 END:VEVENT
 BEGIN:VEVENT
 UID:20668c5b8b7c78585b75@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T193000
 DTEND;TZID=America/New_York:20270102T223000
 SUMMARY:No Static: Celebrating the 50th anniversary of Aja
@@ -57,7 +57,7 @@ URL:https://tickets.citywinery.com/event/no-static-celebrating-the-50th-ann
 END:VEVENT
 BEGIN:VEVENT
 UID:a98a382d73a640e83b49@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270226T200000
 DTEND;TZID=America/New_York:20270226T230000
 SUMMARY:No Static - A Tribute to Steeley Dan - Aja's 50th Anniversary

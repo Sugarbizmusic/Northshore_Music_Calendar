@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:24f9f83fd3c62065cc28@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270312T193000
 DTEND;TZID=America/New_York:20270312T223000
 SUMMARY:Christian McBride and Ursa Major
@@ -41,7 +41,7 @@ URL:https://jimmysoncongress.com/event/christian-mcbride-and-ursa-major/
 END:VEVENT
 BEGIN:VEVENT
 UID:f01aafe9566d1e5f7d60@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T193000
 DTEND;TZID=America/New_York:20270313T223000
 SUMMARY:Christian McBride and Ursa Major

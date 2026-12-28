@@ -26,7 +26,10 @@
 2027-03-13|8:00 PM|Neon 90's|$22|https://thecutlive.com/pages/events/neon-90-s-1
 2027-03-14|7:30 PM|Story Songs of the 70's with Tom DiMenna|$27|https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom-di-menna
 2027-03-17|7:30 PM|Texas Flood - A Tribute to Stevie Ray Vaughan|$35|https://thecutlive.com/pages/events/texas-flood-a-tribute-to-stevie-ray-vaughan
+2027-03-20|8:00 PM|Everybody Wants Some –- A Tribute to Van Halen|$35|https://thecutlive.com/pages/events/everybody-wants-some-a-tribute-to-van-halen-dlte8s4p
 2027-04-03|8:00 PM|The Clements Brothers 2027 Show|$27|https://thecutlive.com/pages/events/the-clements-brothers-2027-show
+2027-04-10|8:00 PM|Back to the 80's|$27|https://thecutlive.com/pages/events/back-to-the-80-s
+2027-04-17|8:00 PM|PINK HOUSES - N.E.'s Authentic John Mellencamp Tribute|$27|https://thecutlive.com/pages/events/pink-houses-n-e-s-authentic-john-mellencamp-tribute
 2027-04-18|8:00 PM|Etana|$35|https://thecutlive.com/pages/events/etana
 2027-05-19|8:00 PM|Journeyman: 50 Years of Slowhand (Eric Clapton tribute)|$35|https://thecutlive.com/pages/events/journeyman-presents-50-years-of-slowhand
 2027-07-17|8:00 PM|Western Standard Time Ska Orchestra & The Dubtone Orchestra|$32|https://thecutlive.com/pages/events/the-dubtone-orchestra-and-western-standard-time-ska-orchestra
@@ -62,11 +65,13 @@
 2027-01-16|7:30 PM|Unplugged (MTV Unplugged Tribute)||https://www.taffetamusic.com/shows/unplugged-mtv-unplugged-tribute-16-jan-4ec09
 2027-01-22||Serial Killer Speakeasy||https://www.taffetamusic.com/shows/serial-killer-speakeasy-22-jan
 2027-01-23||Serial Killer Speakeasy||https://www.taffetamusic.com/shows/serial-killer-speakeasy-23-jan
-2027-01-29||Winter Ruby Fest||https://www.taffetamusic.com/shows/winter-ruby-fest-29-jan
+2027-01-29||Winter RUBYFEST||https://www.taffetamusic.com/shows/winter-ruby-fest-29-jan
 2027-01-30|8:00 PM|Walshy + FIXCOOP||https://www.taffetamusic.com/shows/walshy-30-jan
 2027-02-06|7:30 PM|The Back Alley - Back At Home Tour 2027||https://www.taffetamusic.com/shows/the-back-alley-06-feb
 2027-02-12||Deprogrammer Cult / Crowfeeder / Sythe / Knock Over City||https://www.taffetamusic.com/shows/deprogrammer-cult-crowfeeder-sythe-knock-over-city-12-feb
 2027-02-13|8:00 PM|King Jeremy: A Pearl Jam Anthology||https://www.taffetamusic.com/shows/king-jeremy-a-pearl-jam-anthology-13-feb
+2027-02-19||Candlelight: Coldplay vs. Imagine Dragons||https://www.taffetamusic.com/shows/candlelight-coldplay-vs-imagine-dragons-19-feb
+2027-02-19||Candlelight: Queen vs. ABBA||https://www.taffetamusic.com/shows/candlelight-queen-vs-abba-19-feb
 2027-02-20|9:00 PM|CRIMEWAVE: A Goth, Post-Punk, and Darkwave Party||https://www.taffetamusic.com/shows/crimewave-a-goth-post-punk-and-darkwave-party-20-feb
 2027-02-21|7:00 PM|Youth Fountain w/ Not My Weekend||https://www.taffetamusic.com/shows/youth-fountain-21-feb
 2027-02-23|6:30 PM|Nervosa: Slave Machine Tour 2027 w Castrator, Embryonic Autopsy||https://www.taffetamusic.com/shows/nervosa-slave-machine-tour-2027-w-castrator-embryonic-autopsy-23-feb

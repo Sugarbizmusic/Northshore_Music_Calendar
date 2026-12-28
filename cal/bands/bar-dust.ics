@@ -26,8 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:123c1cf9e09bcb1f9aba@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Bar Dust
+LOCATION:Portland House of Music\, Portland\, ME
+DESCRIPTION:Venue: Portland House of Music\, Portland\, ME\nDetails: https:
+ //www.songkick.com/concerts/43592676-bar-dust-at-portland-house-of-music-a
+ nd-events\nMore shows: https://route1live.sugarbizmusic.com/venues/portlan
+ d-house-of-music/\nListed on Route 1 Live. Times and prices can change\, s
+ o check with the venue before you go.
+URL:https://www.songkick.com/concerts/43592676-bar-dust-at-portland-house-o
+ f-music-and-events
+END:VEVENT
+BEGIN:VEVENT
 UID:7e3358b38b8da0e65c66@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Bar Dust: A Tribute to The Pogues

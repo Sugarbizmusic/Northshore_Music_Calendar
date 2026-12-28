@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af1bea6fc85bc30c803d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270103T110000
 DTEND;TZID=America/New_York:20270103T140000
 SUMMARY:Matt Heaton's Burren Boogie: Family Music
@@ -40,7 +40,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=1944
 END:VEVENT
 BEGIN:VEVENT
 UID:3b1c506246c9d10e9ae1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T120000
 DTEND;TZID=America/New_York:20270118T150000
 SUMMARY:Matt Heaton's Burren Boogie: Family Music Special Monday Edition

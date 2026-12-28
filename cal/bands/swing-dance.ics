@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2e75ab04699187eb9259@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T210000
 SUMMARY:Swing Dance with Sergiy Georgiyev & Eddie Scheer’s Swinging All S
@@ -43,7 +43,7 @@ URL:https://www.sanctuarymaynard.com/shows/swing-dance-with-sergiy-georgiye
 END:VEVENT
 BEGIN:VEVENT
 UID:6ee05fb1ea78de3516cf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270207T180000
 DTEND;TZID=America/New_York:20270207T210000
 SUMMARY:Swing Dance with Sergiy Georgiyev & Eddie Scheer’s Swinging All S

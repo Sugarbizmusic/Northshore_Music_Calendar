@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f75e99e673ebfa18a4b1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T160000
 DTEND;TZID=America/New_York:20270117T190000
 SUMMARY:Mess Around
@@ -40,9 +40,22 @@ URL:https://squarerootrozzie.com/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:37022292089e9cfc397f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270221T160000
 DTEND;TZID=America/New_York:20270221T190000
+SUMMARY:Mess Around
+LOCATION:The Square Root\, Roslindale\, MA
+DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
+ rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://squarerootrozzie.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:689ead5c4276067fdb1e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270321T160000
+DTEND;TZID=America/New_York:20270321T190000
 SUMMARY:Mess Around
 LOCATION:The Square Root\, Roslindale\, MA
 DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa

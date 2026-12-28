@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:41e63062ca998770df01@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Playing Dead - A Grateful Dead Tribute: 2027 Kickoff!
@@ -41,8 +41,38 @@ URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-dead-tri
  bute-2027-kick-off-02-jan
 END:VEVENT
 BEGIN:VEVENT
+UID:d832bac51ee7fe540a9a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Playing Dead - Grateful Wednesday Residency
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/playing-dead-grateful-wednesday-residency-06
+ -jan\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-s
+ tudios/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
+ y-residency-06-jan
+END:VEVENT
+BEGIN:VEVENT
+UID:007e8d6b07295a55e1c9@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Playing Dead - Grateful Wednesday Residency
+LOCATION:Soundcheck Studios\, Pembroke\, MA
+DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
+ .soundcheck-studios.com/shows/playing-dead-grateful-wednesday-residency-13
+ -jan\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-s
+ tudios/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
+ y-residency-13-jan
+END:VEVENT
+BEGIN:VEVENT
 UID:9695b544cb0b41d0a243@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270207T000000
 SUMMARY:Playing Dead
@@ -55,15 +85,15 @@ URL:https://www.fireflysbbq.com/dantes
 END:VEVENT
 BEGIN:VEVENT
 UID:63587167d0c67236852c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270507T200000
 DTEND;TZID=America/New_York:20270507T230000
 SUMMARY:Playing Dead
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
- /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
- usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$25.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

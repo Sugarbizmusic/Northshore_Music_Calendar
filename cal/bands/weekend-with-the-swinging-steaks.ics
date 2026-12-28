@@ -26,22 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:54bebfda0efd3c3cec11@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20270227T200000
-DTEND;TZID=America/New_York:20270227T230000
-SUMMARY:WEEKEND WITH THE SWINGING STEAKS
-LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$39.25 to $43.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
-  https://spirecenter.org/event/weekend-with-the-swinging-steaks/\nMore sho
- ws: https://route1live.sugarbizmusic.com/venues/spire-center/\nListed on R
- oute 1 Live. Times and prices can change\, so check with the venue before 
- you go.
-URL:https://spirecenter.org/event/weekend-with-the-swinging-steaks/
-END:VEVENT
-BEGIN:VEVENT
 UID:0b2a3f96f9d1ad919691@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270228T150000
 DTEND;TZID=America/New_York:20270228T180000
 SUMMARY:WEEKEND WITH THE SWINGING STEAKS

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:73b3148845c5bc2a79fd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270219T180000
 DTEND;TZID=America/New_York:20270219T210000
 SUMMARY:Dan White featuring Mark Lettieri (from Snarky Puppy)
@@ -42,7 +42,7 @@ URL:https://tickets.citywinery.com/event/dan-white-ft-mark-lettieri-from-sn
 END:VEVENT
 BEGIN:VEVENT
 UID:12e8e862cdd38d8c37e9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270219T213000
 DTEND;TZID=America/New_York:20270220T003000
 SUMMARY:Dan White featuring Mark Lettieri (from Snarky Puppy)

@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a409b6c84059299a93bf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T230000
 SUMMARY:Silver Springs & Being Petty
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50–$30.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\
- nDetails: https://www.blueoceanhall.com/calendar/\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1
-  Live. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

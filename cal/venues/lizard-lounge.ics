@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:5a4aa5917cec216d68a3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Wailer Wednesdays with The Duppy Conquerors
@@ -42,7 +42,7 @@ URL:https://www.eventbrite.com/e/wailer-wednesdays-with-the-duppy-conqueror
 END:VEVENT
 BEGIN:VEVENT
 UID:17130b570c2fccb515af@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Ward Hayden & The Outliers NYE
@@ -57,7 +57,7 @@ URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-nye-tickets-20039
 END:VEVENT
 BEGIN:VEVENT
 UID:40a27943f95229a5d632@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Ward Hayden & The Outliers New Years Day
@@ -72,7 +72,7 @@ URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ffaea2786a0d1c8a40@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T230000
 SUMMARY:Ward Hayden & The Outliers New Years Day
@@ -87,7 +87,7 @@ URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-lat
 END:VEVENT
 BEGIN:VEVENT
 UID:c70ee145d25b3fcfa088@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T210000
 DTEND;TZID=America/New_York:20270103T000000
 SUMMARY:Kabir Sen & The Krush Factory
@@ -102,7 +102,7 @@ URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
 END:VEVENT
 BEGIN:VEVENT
 UID:dda112a67aabddaf94ab@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270107T200000
 DTEND;TZID=America/New_York:20270107T230000
 SUMMARY:Dead To The Core
@@ -115,7 +115,7 @@ URL:https://www.eventbrite.com/e/dead-to-the-core-tickets-2006086054391
 END:VEVENT
 BEGIN:VEVENT
 UID:1f142e8fcf1ffcd3ddc5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270108T200000
 DTEND;TZID=America/New_York:20270108T230000
 SUMMARY:The Ghouls/Tyler and the Names/Our Home the Aviary
@@ -130,7 +130,7 @@ URL:https://www.eventbrite.com/e/the-ghoulstyler-and-the-namesour-home-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:51c1929357ce6c21d7c0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:"Fully Supported" Brothers McCann\, Jim Larkin & Spotted Tiger
@@ -145,7 +145,7 @@ URL:https://www.eventbrite.com/e/fully-supported-brothers-mccann-jim-larkin
 END:VEVENT
 BEGIN:VEVENT
 UID:bce0a0762fa910ede2bd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270114T190000
 DTEND;TZID=America/New_York:20270114T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -160,7 +160,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:87d9ba5a2e7958b663eb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270114T213000
 DTEND;TZID=America/New_York:20270115T003000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -175,7 +175,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:7092c5bb3c32125371f8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:Ohm Foam/Dead Flowers/Dolata
@@ -190,7 +190,7 @@ URL:https://www.eventbrite.com/e/ohm-foamdead-flowersdolata-tickets-2005574
 END:VEVENT
 BEGIN:VEVENT
 UID:3a25c6f6af9d5e1529ca@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Britt Connors/Pace Jay
@@ -205,7 +205,7 @@ URL:https://www.eventbrite.com/e/britt-connorspace-jay-tickets-200609628800
 END:VEVENT
 BEGIN:VEVENT
 UID:522e5a61278e848a128a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -220,7 +220,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:8ce1626b7f1880e58a20@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T213000
 DTEND;TZID=America/New_York:20270122T003000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -235,7 +235,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:d11124c3287bc2a7666a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:The Thunder Road All Stars
@@ -250,7 +250,7 @@ URL:https://www.eventbrite.com/e/the-thunder-road-all-stars-tickets-2006854
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2c9aba91f88442611a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270128T190000
 DTEND;TZID=America/New_York:20270128T220000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -265,7 +265,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:3d2249386803432895e3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270128T213000
 DTEND;TZID=America/New_York:20270129T003000
 SUMMARY:Duke Levine & The Super Sweet Sounds Of The 70s
@@ -280,7 +280,7 @@ URL:https://www.eventbrite.com/e/duke-levine-the-super-sweet-sounds-of-the-
 END:VEVENT
 BEGIN:VEVENT
 UID:d0003b0a500fe90aa806@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270130T210000
 DTEND;TZID=America/New_York:20270131T000000
 SUMMARY:Pressure Cooker
@@ -295,7 +295,7 @@ URL:https://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:d8dd0f01f39d0a2cd32a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
 SUMMARY:The Gravel Project/Sonya Rae Taylor
@@ -310,7 +310,7 @@ URL:https://www.eventbrite.com/e/the-gravel-projectsonya-rae-taylor-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:05d78e6f74783de6781a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270206T210000
 DTEND;TZID=America/New_York:20270207T000000
 SUMMARY:Kabir Sen & The Krush Factory
@@ -324,8 +324,23 @@ URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
  8346003
 END:VEVENT
 BEGIN:VEVENT
+UID:db66418f72227789d003@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270212T200000
+DTEND;TZID=America/New_York:20270212T230000
+SUMMARY:Jen Kearney/Erik White
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$23\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/jen-kearneyerik-white-tickets-2005919672739\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/lizard-lounge/\nListed on Ro
+ ute 1 Live. Times and prices can change\, so check with the venue before y
+ ou go.
+URL:https://www.eventbrite.com/e/jen-kearneyerik-white-tickets-200591967273
+ 9
+END:VEVENT
+BEGIN:VEVENT
 UID:a451fdc9998ebde73607@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270218T200000
 DTEND;TZID=America/New_York:20270218T230000
 SUMMARY:Legends of Mary
@@ -337,8 +352,24 @@ DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
 URL:https://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402
 END:VEVENT
 BEGIN:VEVENT
+UID:780373f234a6d2ee0116@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270226T200000
+DTEND;TZID=America/New_York:20270226T230000
+SUMMARY:Bob Bradshaw Band "Time's Got a Mind Of It's Own" Release with Jame
+ s Rohr
+LOCATION:Lizard Lounge\, Cambridge\, MA
+DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
+ w.eventbrite.com/e/bob-bradshaw-band-times-got-a-mind-of-its-own-release-w
+ -james-rohr-tickets-2007735303339\nMore shows: https://route1live.sugarbiz
+ music.com/venues/lizard-lounge/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.eventbrite.com/e/bob-bradshaw-band-times-got-a-mind-of-its-
+ own-release-w-james-rohr-tickets-2007735303339
+END:VEVENT
+BEGIN:VEVENT
 UID:e3266890c5c65af1d03d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T210000
 DTEND;TZID=America/New_York:20270307T000000
 SUMMARY:Kabir Sen & The Krush Factory
@@ -353,7 +384,7 @@ URL:https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-199708
 END:VEVENT
 BEGIN:VEVENT
 UID:344014489ad5e99e7f88@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270403T210000
 DTEND;TZID=America/New_York:20270404T000000
 SUMMARY:Kabir Sen & The Krush Factory

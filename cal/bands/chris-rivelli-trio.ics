@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:59642ce4e79c71f853a9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T193000
 DTEND;TZID=America/New_York:20270121T223000
 SUMMARY:Chris Rivelli Trio
@@ -40,9 +40,22 @@ URL:https://www.facebook.com/share/19dqV3bGLG/
 END:VEVENT
 BEGIN:VEVENT
 UID:6931cac0b9452cb2d82e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270218T193000
 DTEND;TZID=America/New_York:20270218T223000
+SUMMARY:Chris Rivelli Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.facebook.com/share/19dqV3bGLG/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.facebook.com/share/19dqV3bGLG/
+END:VEVENT
+BEGIN:VEVENT
+UID:441f3988bd912ec3678d@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270325T193000
+DTEND;TZID=America/New_York:20270325T223000
 SUMMARY:Chris Rivelli Trio
 LOCATION:Aeronaut Brewing\, Somerville\, MA
 DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https

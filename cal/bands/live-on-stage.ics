@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:88139769658bf4361385@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -42,7 +42,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:49539cb6aacf6e660a5f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -57,7 +57,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:579a7babead911a95db4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270307T200000
 DTEND;TZID=America/New_York:20270307T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -72,7 +72,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:b06ddc05ad46196f5ccf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T200000
 DTEND;TZID=America/New_York:20270308T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -87,7 +87,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f6f697f92d2752e221@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270309T200000
 DTEND;TZID=America/New_York:20270309T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins

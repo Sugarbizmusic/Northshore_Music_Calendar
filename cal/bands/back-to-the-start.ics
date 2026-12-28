@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:33995f63afbdb24050b3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Back to the Start: A Tribute to Coldplay
@@ -42,7 +42,7 @@ URL:https://www.soundcheck-studios.com/shows/back-to-the-start-a-tribute-to
 END:VEVENT
 BEGIN:VEVENT
 UID:aedcd24a1774c06c94e0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270131T193000
 DTEND;TZID=America/New_York:20270131T223000
 SUMMARY:Back To The Start: A Tribute to Coldplay

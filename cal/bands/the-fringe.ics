@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:32b8260d26f3e2be06b4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T220000
 DTEND;TZID=America/New_York:20261229T010000
 SUMMARY:The Fringe
@@ -40,7 +40,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc
 END:VEVENT
 BEGIN:VEVENT
 UID:6f2f2d718c675e537f3c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T220000
 DTEND;TZID=America/New_York:20270105T010000
 SUMMARY:The Fringe
@@ -55,7 +55,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:1304b351d7893af58f33@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T220000
 DTEND;TZID=America/New_York:20270112T010000
 SUMMARY:The Fringe
@@ -68,7 +68,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73
 END:VEVENT
 BEGIN:VEVENT
 UID:acfa605940dfb2739659@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T220000
 DTEND;TZID=America/New_York:20270119T010000
 SUMMARY:The Fringe
@@ -83,7 +83,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:4d61868053da007473db@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T220000
 DTEND;TZID=America/New_York:20270126T010000
 SUMMARY:The Fringe
@@ -98,7 +98,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-brr
 END:VEVENT
 BEGIN:VEVENT
 UID:caaba1cc799aa0439475@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T220000
 DTEND;TZID=America/New_York:20270202T010000
 SUMMARY:The Fringe
@@ -113,7 +113,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
 END:VEVENT
 BEGIN:VEVENT
 UID:448648179dec5cee4432@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T220000
 DTEND;TZID=America/New_York:20270209T010000
 SUMMARY:The Fringe
@@ -128,7 +128,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:99bf0f1377aa61a1cc2c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T220000
 DTEND;TZID=America/New_York:20270216T010000
 SUMMARY:The Fringe
@@ -143,7 +143,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
 END:VEVENT
 BEGIN:VEVENT
 UID:86ff6622a0e0268f9bed@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T220000
 DTEND;TZID=America/New_York:20270223T010000
 SUMMARY:The Fringe
@@ -156,7 +156,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027-isdj
 END:VEVENT
 BEGIN:VEVENT
 UID:8069fc2f800976b591fe@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T220000
 DTEND;TZID=America/New_York:20270302T010000
 SUMMARY:The Fringe
@@ -169,7 +169,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:06b2c15f48c4f2a77f75@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T220000
 DTEND;TZID=America/New_York:20270309T010000
 SUMMARY:The Fringe
@@ -182,7 +182,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
 END:VEVENT
 BEGIN:VEVENT
 UID:19b757a61705129f42c3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T220000
 DTEND;TZID=America/New_York:20270316T010000
 SUMMARY:The Fringe
@@ -195,7 +195,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027-cd94m
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b22455ffe259301b70@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T220000
 DTEND;TZID=America/New_York:20270323T010000
 SUMMARY:The Fringe
@@ -205,5 +205,72 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
  ute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Ti
  mes and prices can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ba4737017092c7c666@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T220000
+DTEND;TZID=America/New_York:20270330T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne
+END:VEVENT
+BEGIN:VEVENT
+UID:2d51df70859dfd9ef8b7@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T220000
+DTEND;TZID=America/New_York:20270406T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5b5b120c93189709e4@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T220000
+DTEND;TZID=America/New_York:20270413T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s
+END:VEVENT
+BEGIN:VEVENT
+UID:a3a26390406d82e5117a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T220000
+DTEND;TZID=America/New_York:20270420T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x58m9\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x5
+ 8m9
+END:VEVENT
+BEGIN:VEVENT
+UID:7b79b4be6c55c1936d52@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T220000
+DTEND;TZID=America/New_York:20270427T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s-43gjw\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s-43gjw
 END:VEVENT
 END:VCALENDAR

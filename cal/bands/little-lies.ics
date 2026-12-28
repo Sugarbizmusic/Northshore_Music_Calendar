@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8452944880ad3c0d4573@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Little Lies - A Tribute to Fleetwood Mac
@@ -42,7 +42,7 @@ URL:https://www.soundcheck-studios.com/shows/little-lies-a-fleetwood-mac-tr
 END:VEVENT
 BEGIN:VEVENT
 UID:f571cd8c027e1f95281a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Little Lies (Fleetwood Mac tribute)
@@ -57,7 +57,7 @@ URL:https://products.spothopperapp.com/checkout?spotId=475961&externalProdu
 END:VEVENT
 BEGIN:VEVENT
 UID:d00063f6f737261ba12b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270205T193000
 DTEND;TZID=America/New_York:20270205T223000
 SUMMARY:Little Lies: A Tribute to Fleetwood Mac
@@ -72,7 +72,7 @@ URL:https://tickets.citywinery.com/event/little-lies-a-tribute-to-fleetwood
 END:VEVENT
 BEGIN:VEVENT
 UID:31968dbde8768cd2c83b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Little Lies: A Tribute to Fleetwood Mac
@@ -87,7 +87,7 @@ URL:https://www.sanctuarymaynard.com/shows/little-lies-a-tribute-to-fleetwo
 END:VEVENT
 BEGIN:VEVENT
 UID:1cd869c6790a8b72130b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:Little Lies - Fleetwood Mac Tribute

@@ -27,20 +27,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a409b6c84059299a93bf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T200000
 DTEND;TZID=America/New_York:20261229T230000
 SUMMARY:Silver Springs & Being Petty
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:$25.50–$30.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\
- nDetails: https://www.blueoceanhall.com/calendar/\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1
-  Live. Times and prices can change\, so check with the venue before you go.
+DESCRIPTION:$20.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a631eba912823400f25@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Dark Desert Eagles
@@ -54,7 +54,7 @@ URL:https://www.blueoceanhall.com/event/dark-desert-eagles-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b94956e1f031ea93fb1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Dark Desert Eagles NYE ft. Gary Cherone & Friends
@@ -69,7 +69,7 @@ URL:https://www.blueoceanhall.com/event/dark-desert-eagles-ft-special-guest
 END:VEVENT
 BEGIN:VEVENT
 UID:7e4f3005a9d89b5583ea@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:AM Gold Yacht Rock
@@ -83,7 +83,7 @@ URL:https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:95d5943bce18c7a8a93b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T200000
 DTEND;TZID=America/New_York:20270122T230000
 SUMMARY:Every Breath You Take: A Tribute to Sting & The Police
@@ -98,7 +98,7 @@ URL:https://www.blueoceanhall.com/event/every-breath-you-take-a-tribute-to-
 END:VEVENT
 BEGIN:VEVENT
 UID:438fe7f1ea95537572ef@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270123T200000
 DTEND;TZID=America/New_York:20270123T230000
 SUMMARY:Draw the Line
@@ -112,20 +112,20 @@ URL:https://www.blueoceanhall.com/event/draw-the-line-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3e99d4bf4f37e62e26e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270129T200000
 DTEND;TZID=America/New_York:20270129T230000
 SUMMARY:Mamma Mania
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
- /www.blueoceanhall.com/event/mamma-mania/\nMore shows: https://route1live.
- sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
+DESCRIPTION:$33\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: ht
+ tps://www.blueoceanhall.com/event/mamma-mania/\nMore shows: https://route1
+ live.sugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/event/mamma-mania/
 END:VEVENT
 BEGIN:VEVENT
 UID:0049b49294553bc46bdb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:The Brothers Doobie
@@ -138,7 +138,7 @@ URL:https://www.blueoceanhall.com/event/the-brothers-doobie/
 END:VEVENT
 BEGIN:VEVENT
 UID:18ddf6c0a78226323874@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270131T120000
 DTEND;TZID=America/New_York:20270131T150000
 SUMMARY:Recycled Percussion
@@ -152,7 +152,7 @@ URL:https://www.blueoceanhall.com/event/recycled-percussion-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb6400fa47e94a0a74c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270131T160000
 DTEND;TZID=America/New_York:20270131T190000
 SUMMARY:Recycled Percussion
@@ -166,7 +166,7 @@ URL:https://www.blueoceanhall.com/event/recycled-percussion-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:851c9bc851bff829ec20@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270206T200000
 DTEND;TZID=America/New_York:20270206T230000
 SUMMARY:17th Annual New England Winter Blues Festival
@@ -179,7 +179,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:1b40884477bba5c84c6d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270213T200000
 DTEND;TZID=America/New_York:20270213T230000
 SUMMARY:Blizzard of Ozz with The Lords of Salem
@@ -192,7 +192,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:8bb717c3ca2abc2f5076@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270219T200000
 DTEND;TZID=America/New_York:20270219T230000
 SUMMARY:Song Garden & Nothing Safe
@@ -205,7 +205,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d33c9f3cc882472824d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270220T200000
 DTEND;TZID=America/New_York:20270220T230000
 SUMMARY:Kashmir ft. Jean Violet
@@ -218,7 +218,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc83cd3373ffc552a36@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:Blue Collar Men & Dirty Trick
@@ -231,20 +231,20 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8bf9a2bf1a60d348558@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Joshua Tree
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
- /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
- usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$27.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:97e2f238a650b8487788@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270310T200000
 DTEND;TZID=America/New_York:20270310T230000
 SUMMARY:The Red Hot Chilli Pipers
@@ -257,7 +257,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:329ba4365c5e69f9bdd8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:Almost Creed with King Jeremy
@@ -270,7 +270,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:faa2babfbc88451b8b28@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
 SUMMARY:So Good! The Neil Diamond Experience
@@ -283,7 +283,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:e334e526b16b36230567@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270320T200000
 DTEND;TZID=America/New_York:20270320T230000
 SUMMARY:Peacheaters & Amoricans
@@ -296,7 +296,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7e98225c7068cae5773@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270326T200000
 DTEND;TZID=America/New_York:20270326T230000
 SUMMARY:Boogie Nights ft. Booty Vortex
@@ -309,7 +309,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:041b726f255d7454cba4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270327T200000
 DTEND;TZID=America/New_York:20270327T230000
 SUMMARY:Vyntyge Skynyrd & Whammer Jammer
@@ -322,7 +322,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:39cb4508798d95a05467@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270403T200000
 DTEND;TZID=America/New_York:20270403T230000
 SUMMARY:The Fools April Fools Show
@@ -335,7 +335,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:3c52e43e08152d7c863a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270410T200000
 DTEND;TZID=America/New_York:20270410T230000
 SUMMARY:Panorama with 4Play
@@ -348,20 +348,20 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:63587167d0c67236852c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270507T200000
 DTEND;TZID=America/New_York:20270507T230000
 SUMMARY:Playing Dead
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
- /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
- usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$25.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:56e05dad2f0681ffa4fc@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270508T200000
 DTEND;TZID=America/New_York:20270508T230000
 SUMMARY:Hollywood Nights
@@ -374,7 +374,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:6ebd72a2cff8a6cbf343@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270618T200000
 DTEND;TZID=America/New_York:20270618T230000
 SUMMARY:Classic Stones
@@ -387,7 +387,7 @@ URL:https://www.blueoceanhall.com/event/classic-stones/
 END:VEVENT
 BEGIN:VEVENT
 UID:9652bd51a7a10934425a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270619T200000
 DTEND;TZID=America/New_York:20270619T230000
 SUMMARY:The Breakers
@@ -400,7 +400,7 @@ URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:b6a4f68539d54a9960ee@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270710T200000
 DTEND;TZID=America/New_York:20270710T230000
 SUMMARY:Fortune

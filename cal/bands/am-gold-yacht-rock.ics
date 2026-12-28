@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7e4f3005a9d89b5583ea@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T200000
 DTEND;TZID=America/New_York:20270115T230000
 SUMMARY:AM Gold Yacht Rock
@@ -41,16 +41,17 @@ URL:https://www.blueoceanhall.com/event/am-gold-yacht-rock-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:e92d27f70a24fe9c6d55@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AM Gold Yacht Rock
 LOCATION:Soundcheck Studios\, Pembroke\, MA
 DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
- .soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan\nMore shows: https
- ://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
-URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan
+ .soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan-815d1\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/soundcheck-studios/\nListed o
+ n Route 1 Live. Times and prices can change\, so check with the venue befo
+ re you go.
+URL:https://www.soundcheck-studios.com/shows/am-gold-yacht-rock-16-jan-815d
+ 1
 END:VEVENT
 END:VCALENDAR

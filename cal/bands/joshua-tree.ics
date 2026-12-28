@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a45287d3f90db13d4984@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T200000
 DTEND;TZID=America/New_York:20261230T230000
 SUMMARY:Joshua Tree - Tribute to U2
@@ -40,15 +40,15 @@ URL:https://spirecenter.org/event/joshua-tree-tribute-to-u2/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8bf9a2bf1a60d348558@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:Joshua Tree
 LOCATION:Blue Ocean Music Hall\, Salisbury\, MA
-DESCRIPTION:Venue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails: https:/
- /www.blueoceanhall.com/calendar/\nMore shows: https://route1live.sugarbizm
- usic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Times and 
- prices can change\, so check with the venue before you go.
+DESCRIPTION:$27.50\nVenue: Blue Ocean Music Hall\, Salisbury\, MA\nDetails:
+  https://www.blueoceanhall.com/calendar/\nMore shows: https://route1live.s
+ ugarbizmusic.com/venues/blue-ocean-music-hall/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
 URL:https://www.blueoceanhall.com/calendar/
 END:VEVENT
 END:VCALENDAR

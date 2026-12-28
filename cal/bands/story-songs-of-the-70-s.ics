@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c10271ea9acabdebe98c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270314T193000
 DTEND;TZID=America/New_York:20270314T223000
 SUMMARY:Story Songs of the 70's with Tom DiMenna
@@ -41,7 +41,7 @@ URL:https://thecutlive.com/pages/events/story-songs-of-the-70-s-with-tom-di
 END:VEVENT
 BEGIN:VEVENT
 UID:ef07179d6e3f441608f2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270418T150000
 DTEND;TZID=America/New_York:20270418T180000
 SUMMARY:Story Songs of the 70's: Cat Stevens\, Gordon Lightfoot & Harry Cha

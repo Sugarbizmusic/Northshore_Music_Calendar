@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ce6bc97516af3af244d2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:The Django Cadre
@@ -40,7 +40,7 @@ URL:https://www.burren.com/music.html#:~:text=December%2029
 END:VEVENT
 BEGIN:VEVENT
 UID:c4494174ad00740acfb1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270105T190000
 DTEND;TZID=America/New_York:20270105T220000
 SUMMARY:The Django Cadre
@@ -50,5 +50,31 @@ DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
  .sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and p
  rices can change\, so check with the venue before you go.
 URL:https://www.burren.com/music.html#:~:text=January%205
+END:VEVENT
+BEGIN:VEVENT
+UID:dd8a534e83139191ca73@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270112T190000
+DTEND;TZID=America/New_York:20270112T220000
+SUMMARY:The Django Cadre
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2012\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2012
+END:VEVENT
+BEGIN:VEVENT
+UID:1e2ebd04a2e2a57ec112@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270119T190000
+DTEND;TZID=America/New_York:20270119T220000
+SUMMARY:The Django Cadre
+LOCATION:The Burren\, Somerville\, MA
+DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
+ .burren.com/music.html#:~:text=January%2019\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.burren.com/music.html#:~:text=January%2019
 END:VEVENT
 END:VCALENDAR

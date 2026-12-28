@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7edf06763a4f2d397ec@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T190000
 DTEND;TZID=America/New_York:20261228T220000
 SUMMARY:Elan Mehler Trio
@@ -46,7 +46,7 @@ URL:https://www.lilypadinman.com/home/2026/elan-mehler-triopj-pjx-x2m5j-z9z
 END:VEVENT
 BEGIN:VEVENT
 UID:4a8ce248fcca707f5156@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T203000
 DTEND;TZID=America/New_York:20261228T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -63,7 +63,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:32b8260d26f3e2be06b4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T220000
 DTEND;TZID=America/New_York:20261229T010000
 SUMMARY:The Fringe
@@ -76,7 +76,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc
 END:VEVENT
 BEGIN:VEVENT
 UID:8a748df3d564a078568f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T171500
 DTEND;TZID=America/New_York:20261230T201500
 SUMMARY:Untidy 20th Anniversary Show featuring Hallway
@@ -91,7 +91,7 @@ URL:https://www.lilypadinman.com/home/2026/12/30/untidy-20th-anniversary-sh
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb35bbe08c11cad3a4d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T201500
 DTEND;TZID=America/New_York:20261230T231500
 SUMMARY:Gill Aharon Trio
@@ -106,7 +106,7 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
 END:VEVENT
 BEGIN:VEVENT
 UID:f97b43dd214615cda8ac@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T190000
 DTEND;TZID=America/New_York:20270101T220000
 SUMMARY:Star Family Singers / Beetsblog / Miss Bones / Jetties
@@ -121,7 +121,7 @@ URL:https://www.lilypadinman.com/home/2027/1/1/miss-bones-jetties-star-fami
 END:VEVENT
 BEGIN:VEVENT
 UID:7f644372212cb6276380@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270103T180000
 DTEND;TZID=America/New_York:20270103T210000
 SUMMARY:"Inimigos do fim!" - Tipton-Tsiganov-Lockwood-Barata Quartet
@@ -134,7 +134,7 @@ URL:https://www.lilypadinman.com/home/2027/1/3/inimigos-do-fim
 END:VEVENT
 BEGIN:VEVENT
 UID:f102f51f0952086feee8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T190000
 DTEND;TZID=America/New_York:20270104T220000
 SUMMARY:Elan Mehler Trio
@@ -147,7 +147,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z
 END:VEVENT
 BEGIN:VEVENT
 UID:a296f49f5f332abe1a0f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T203000
 DTEND;TZID=America/New_York:20270104T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -164,7 +164,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:6f2f2d718c675e537f3c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T220000
 DTEND;TZID=America/New_York:20270105T010000
 SUMMARY:The Fringe
@@ -179,7 +179,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:b67135a2cf53c47ca66d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270106T183000
 DTEND;TZID=America/New_York:20270106T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -194,7 +194,7 @@ URL:https://www.lilypadinman.com/home/2026/bert-seagers-heart-of-hearing-8f
 END:VEVENT
 BEGIN:VEVENT
 UID:ff589fdc4243a664fee0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270106T201500
 DTEND;TZID=America/New_York:20270106T231500
 SUMMARY:Gill Aharon Trio
@@ -211,7 +211,7 @@ URL:https://www.lilypadinman.com/home/wfk2wgtrnm9ymkx-4l2jm-s2bbk-zcskn-78e
 END:VEVENT
 BEGIN:VEVENT
 UID:87ec7c861fd0416668b8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:Construction Party featuring Dave Rempis
@@ -226,7 +226,7 @@ URL:https://www.lilypadinman.com/home/2027/1/8/construction-party-featuring
 END:VEVENT
 BEGIN:VEVENT
 UID:eaacd8c7f460e9731cd1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270109T193000
 DTEND;TZID=America/New_York:20270109T223000
 SUMMARY:foodbaby
@@ -238,8 +238,21 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
 URL:https://www.lilypadinman.com/home/2027/1/9/foodbaby
 END:VEVENT
 BEGIN:VEVENT
+UID:b8bb6c67ac371d9c2d52@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270110T130000
+DTEND;TZID=America/New_York:20270110T160000
+SUMMARY:Yiddish Dance for Simchas
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$20\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/10/yiddish-dance-for-simchas\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/10/yiddish-dance-for-simchas
+END:VEVENT
+BEGIN:VEVENT
 UID:0e798e3e93fee0d5bfc2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270110T150000
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:Jake Leckie Quintet
@@ -252,7 +265,7 @@ URL:https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
 END:VEVENT
 BEGIN:VEVENT
 UID:485611fa0e81569aa198@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270110T183000
 DTEND;TZID=America/New_York:20270110T213000
 SUMMARY:Emma Blanc - Resection EP Anniversary Show
@@ -266,8 +279,21 @@ URL:https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-ann
  iversary-show
 END:VEVENT
 BEGIN:VEVENT
+UID:77d98ec19cd60a675ee2@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270111T173000
+DTEND;TZID=America/New_York:20270111T203000
+SUMMARY:CRLS Jazz Workshop
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$5\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.l
+ ilypadinman.com/home/2027/1/11/crls-jazz-workshop\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/11/crls-jazz-workshop
+END:VEVENT
+BEGIN:VEVENT
 UID:0885d19ee5ce7c2b5df1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T190000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:Elan Mehler Trio
@@ -280,7 +306,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-73d7e
 END:VEVENT
 BEGIN:VEVENT
 UID:31fbe83b57c78b3eef92@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T203000
 DTEND;TZID=America/New_York:20270111T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -297,7 +323,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:1304b351d7893af58f33@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T220000
 DTEND;TZID=America/New_York:20270112T010000
 SUMMARY:The Fringe
@@ -309,8 +335,21 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
 URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73
 END:VEVENT
 BEGIN:VEVENT
+UID:ffc9e5bbf5aa7d3624e2@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T223000
+SUMMARY:Point 01 Percent
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/12/point-01-percent\nMore shows: https://rout
+ e1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/12/point-01-percent
+END:VEVENT
+BEGIN:VEVENT
 UID:a4faf6860a54dcf63dad@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270113T201500
 DTEND;TZID=America/New_York:20270113T231500
 SUMMARY:Gill Aharon Trio
@@ -325,7 +364,7 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
 END:VEVENT
 BEGIN:VEVENT
 UID:32c0f65874ce9612816b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T180000
 DTEND;TZID=America/New_York:20270117T210000
 SUMMARY:Allan Chase Quartet
@@ -340,7 +379,7 @@ URL:https://www.lilypadinman.com/home/2026/allan-chase-quartet-w-sheryl-bai
 END:VEVENT
 BEGIN:VEVENT
 UID:11af73fcd39de07ae803@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T200000
 DTEND;TZID=America/New_York:20270117T230000
 SUMMARY:Joe Hunt Group
@@ -353,7 +392,7 @@ URL:https://www.lilypadinman.com/home/2027-joe-hunt-group
 END:VEVENT
 BEGIN:VEVENT
 UID:d91efa680052d400ca85@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T190000
 DTEND;TZID=America/New_York:20270118T220000
 SUMMARY:Elan Mehler Trio
@@ -366,7 +405,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz
 END:VEVENT
 BEGIN:VEVENT
 UID:a17c964454c9ab0924c8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T203000
 DTEND;TZID=America/New_York:20270118T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -383,7 +422,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:acfa605940dfb2739659@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T220000
 DTEND;TZID=America/New_York:20270119T010000
 SUMMARY:The Fringe
@@ -398,7 +437,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:95d7ddfca71685bdd20b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270120T201500
 DTEND;TZID=America/New_York:20270120T231500
 SUMMARY:Gill Aharon Trio
@@ -412,8 +451,23 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
  -pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n
 END:VEVENT
 BEGIN:VEVENT
+UID:e22f789c56b0dcffd20d@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270123T190000
+DTEND;TZID=America/New_York:20270123T220000
+SUMMARY:The Starlings / Beth Kaplan & her Killer Friends / Tom Leach
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/23/the-starlings-beth-kaplan-amp-her-killer-f
+ riends-tom-leach\nMore shows: https://route1live.sugarbizmusic.com/venues/
+ the-lilypad/\nListed on Route 1 Live. Times and prices can change\, so che
+ ck with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/23/the-starlings-beth-kaplan-a
+ mp-her-killer-friends-tom-leach
+END:VEVENT
+BEGIN:VEVENT
 UID:cc9f79cb51655a6432b0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270124T123000
 DTEND;TZID=America/New_York:20270124T153000
 SUMMARY:Zoë Knight Studio Winter Recital
@@ -427,8 +481,23 @@ URL:https://www.lilypadinman.com/home/2027/1/24/zo-knight-studio-winter-rec
  ital
 END:VEVENT
 BEGIN:VEVENT
+UID:bd2186adb45aaa1a4bd9@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270124T160000
+DTEND;TZID=America/New_York:20270124T190000
+SUMMARY:Jens Rybo & Trillium Album Release gig + Pace Jay
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/1/24/jens-rybo-amp-trillium-album-release-gig-p
+ ace-jay\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilyp
+ ad/\nListed on Route 1 Live. Times and prices can change\, so check with t
+ he venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/24/jens-rybo-amp-trillium-albu
+ m-release-gig-pace-jay
+END:VEVENT
+BEGIN:VEVENT
 UID:e43366d40cb441df80c6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T190000
 DTEND;TZID=America/New_York:20270125T220000
 SUMMARY:Elan Mehler Trio
@@ -441,7 +510,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg
 END:VEVENT
 BEGIN:VEVENT
 UID:80c336126d0dc2df2d86@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T203000
 DTEND;TZID=America/New_York:20270125T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -460,7 +529,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:4d61868053da007473db@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T220000
 DTEND;TZID=America/New_York:20270126T010000
 SUMMARY:The Fringe
@@ -474,8 +543,21 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-brr
  fx
 END:VEVENT
 BEGIN:VEVENT
+UID:733dab5de409d9a6da14@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270126T191500
+DTEND;TZID=America/New_York:20270126T221500
+SUMMARY:Moore and Cannon Quintet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:Venue: The Lilypad\, Cambridge\, MA\nDetails: https://www.lilyp
+ adinman.com/home/2027/1/26/moore-and-cannon-quintet\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/1/26/moore-and-cannon-quintet
+END:VEVENT
+BEGIN:VEVENT
 UID:25713833533c20207c08@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270127T201500
 DTEND;TZID=America/New_York:20270127T231500
 SUMMARY:Gill Aharon Trio
@@ -490,7 +572,7 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
 END:VEVENT
 BEGIN:VEVENT
 UID:f85a29732b987acd7429@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270129T191500
 DTEND;TZID=America/New_York:20270129T221500
 SUMMARY:Barabas - Orbit / Album Launch Concert
@@ -505,7 +587,7 @@ URL:https://www.lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch-
 END:VEVENT
 BEGIN:VEVENT
 UID:15a0c39c32e94af3aafe@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270130T200000
 DTEND;TZID=America/New_York:20270130T230000
 SUMMARY:Jared Sims - Full Circle Album Release
@@ -520,7 +602,7 @@ URL:https://www.lilypadinman.com/home/2027/1/30/jared-sims-full-circle-albu
 END:VEVENT
 BEGIN:VEVENT
 UID:13d699e4fc810429737d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T190000
 DTEND;TZID=America/New_York:20270201T220000
 SUMMARY:Elan Mehler Trio
@@ -533,7 +615,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x
 END:VEVENT
 BEGIN:VEVENT
 UID:df25634532ffa1cf7945@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T203000
 DTEND;TZID=America/New_York:20270201T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -552,7 +634,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:caaba1cc799aa0439475@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T220000
 DTEND;TZID=America/New_York:20270202T010000
 SUMMARY:The Fringe
@@ -567,7 +649,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
 END:VEVENT
 BEGIN:VEVENT
 UID:41e5467d1a1ef59fcf6b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270202T220000
 DTEND;TZID=America/New_York:20270203T010000
 SUMMARY:Nathaniel Plocinski Quartet
@@ -580,7 +662,7 @@ URL:https://www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet
 END:VEVENT
 BEGIN:VEVENT
 UID:1c336ca41c1d443ffadf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270203T183000
 DTEND;TZID=America/New_York:20270203T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -593,7 +675,7 @@ URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:1c4808403a6001a48f1a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270203T201500
 DTEND;TZID=America/New_York:20270203T231500
 SUMMARY:Gill Aharon Trio
@@ -607,8 +689,21 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
  -pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92
 END:VEVENT
 BEGIN:VEVENT
+UID:bd10646f214775455dfa@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270204T193000
+DTEND;TZID=America/New_York:20270204T223000
+SUMMARY:The Cry Birds
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/2/4/the-cry-birds\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
+END:VEVENT
+BEGIN:VEVENT
 UID:f1638007a2ddaae3fd1c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270207T183000
 DTEND;TZID=America/New_York:20270207T213000
 SUMMARY:Melissa Kassel & Tom Zicarelli Group
@@ -623,7 +718,7 @@ URL:https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-zicarelli
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8c4a015a1fe813db8a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T190000
 DTEND;TZID=America/New_York:20270208T220000
 SUMMARY:Elan Mehler Trio
@@ -636,7 +731,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78
 END:VEVENT
 BEGIN:VEVENT
 UID:da5c3a5844bae0e0dc5e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T203000
 DTEND;TZID=America/New_York:20270208T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -655,7 +750,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:448648179dec5cee4432@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T220000
 DTEND;TZID=America/New_York:20270209T010000
 SUMMARY:The Fringe
@@ -670,7 +765,7 @@ URL:https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8y
 END:VEVENT
 BEGIN:VEVENT
 UID:baa3037a174f6c751a42@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270210T201500
 DTEND;TZID=America/New_York:20270210T231500
 SUMMARY:Gill Aharon Trio
@@ -685,7 +780,7 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
 END:VEVENT
 BEGIN:VEVENT
 UID:ec48fff66a97ee24ef22@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T190000
 DTEND;TZID=America/New_York:20270215T220000
 SUMMARY:Elan Mehler Trio
@@ -698,7 +793,7 @@ URL:https://www.lilypadinman.com/home/elan-mehler-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc0a2fab78afa1baa3e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T203000
 DTEND;TZID=America/New_York:20270215T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -717,7 +812,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:99bf0f1377aa61a1cc2c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T220000
 DTEND;TZID=America/New_York:20270216T010000
 SUMMARY:The Fringe
@@ -732,7 +827,7 @@ URL:https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-srd
 END:VEVENT
 BEGIN:VEVENT
 UID:5c62a7b61abc740d8887@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270217T201500
 DTEND;TZID=America/New_York:20270217T231500
 SUMMARY:Gill Aharon Trio
@@ -747,7 +842,7 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
 END:VEVENT
 BEGIN:VEVENT
 UID:76d1c37898c1ad542230@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270219T193000
 DTEND;TZID=America/New_York:20270219T223000
 SUMMARY:Rodeo / Hyber
@@ -760,7 +855,7 @@ URL:https://www.lilypadinman.com/home/2027/2/19/rodeo-hyber
 END:VEVENT
 BEGIN:VEVENT
 UID:29fe37c2e3bb64bec0aa@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270221T180000
 DTEND;TZID=America/New_York:20270221T210000
 SUMMARY:Charlie Kohlhase's Explorers Club
@@ -773,7 +868,7 @@ URL:https://www.lilypadinman.com/home/2027/charlie-kohlhases-explorers-club
 END:VEVENT
 BEGIN:VEVENT
 UID:7bbba6db3aef09b9e9f8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270221T200000
 DTEND;TZID=America/New_York:20270221T230000
 SUMMARY:Joe Hunt Group
@@ -786,7 +881,7 @@ URL:https://www.lilypadinman.com/home/2027-joe-hunt-xw3dr
 END:VEVENT
 BEGIN:VEVENT
 UID:8df645e2c5a0eb15fe50@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T190000
 DTEND;TZID=America/New_York:20270222T220000
 SUMMARY:Elan Mehler Trio
@@ -799,7 +894,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs
 END:VEVENT
 BEGIN:VEVENT
 UID:f83934003d65bfe312b3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T203000
 DTEND;TZID=America/New_York:20270222T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -818,7 +913,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:86ff6622a0e0268f9bed@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T220000
 DTEND;TZID=America/New_York:20270223T010000
 SUMMARY:The Fringe
@@ -831,7 +926,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027-isdj
 END:VEVENT
 BEGIN:VEVENT
 UID:6af27f93cad60c315247@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270224T201500
 DTEND;TZID=America/New_York:20270224T231500
 SUMMARY:Gill Aharon Trio
@@ -845,8 +940,23 @@ URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
  -pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe-72fmf
 END:VEVENT
 BEGIN:VEVENT
+UID:21e567df9b1221429c83@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270226T220000
+DTEND;TZID=America/New_York:20270227T010000
+SUMMARY:Duncan Van Norden / Alex Sanders / Palermo
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-sanders-palermo\nMo
+ re shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed
+  on Route 1 Live. Times and prices can change\, so check with the venue be
+ fore you go.
+URL:https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-sand
+ ers-palermo
+END:VEVENT
+BEGIN:VEVENT
 UID:5489c31f421696139f77@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270227T221500
 DTEND;TZID=America/New_York:20270228T011500
 SUMMARY:Indie Sleaze Night
@@ -859,7 +969,7 @@ URL:https://www.lilypadinman.com/home/2027/2/27/indie-sleaze-night
 END:VEVENT
 BEGIN:VEVENT
 UID:d2f71dc20fed9d84b477@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T190000
 DTEND;TZID=America/New_York:20270301T220000
 SUMMARY:Elan Mehler Trio
@@ -874,7 +984,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4bdb65fb800a315768@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T203000
 DTEND;TZID=America/New_York:20270301T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -887,7 +997,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:8069fc2f800976b591fe@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T220000
 DTEND;TZID=America/New_York:20270302T010000
 SUMMARY:The Fringe
@@ -900,7 +1010,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:01c244f26ec46821957d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270303T183000
 DTEND;TZID=America/New_York:20270303T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -914,8 +1024,21 @@ URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
  5jh
 END:VEVENT
 BEGIN:VEVENT
+UID:72b461a4fa9adad65258@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270303T201500
+DTEND;TZID=America/New_York:20270303T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:5e78d22d5ff9fd2bba64@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T193000
 DTEND;TZID=America/New_York:20270306T223000
 SUMMARY:Kate Yeager
@@ -928,7 +1051,7 @@ URL:https://www.lilypadinman.com/home/2027/3/6/kate-yeager
 END:VEVENT
 BEGIN:VEVENT
 UID:56e6e4f699d0f19c81a9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T190000
 DTEND;TZID=America/New_York:20270308T220000
 SUMMARY:Elan Mehler Trio
@@ -941,7 +1064,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync
 END:VEVENT
 BEGIN:VEVENT
 UID:76167fa8c7ad0ad93901@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T203000
 DTEND;TZID=America/New_York:20270308T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -960,7 +1083,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:06b2c15f48c4f2a77f75@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T220000
 DTEND;TZID=America/New_York:20270309T010000
 SUMMARY:The Fringe
@@ -972,8 +1095,21 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
 URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
 END:VEVENT
 BEGIN:VEVENT
+UID:379da097f1a71339b59d@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270310T201500
+DTEND;TZID=America/New_York:20270310T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy
+END:VEVENT
+BEGIN:VEVENT
 UID:ee9381395e969f76e154@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270311T193000
 DTEND;TZID=America/New_York:20270311T223000
 SUMMARY:Knats
@@ -986,7 +1122,7 @@ URL:https://www.lilypadinman.com/home/2027/3/11/knats
 END:VEVENT
 BEGIN:VEVENT
 UID:6349c0679cd9708b636e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T190000
 DTEND;TZID=America/New_York:20270315T220000
 SUMMARY:Elan Mehler Trio
@@ -1001,7 +1137,7 @@ URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
 END:VEVENT
 BEGIN:VEVENT
 UID:317f01c40ee45668cb23@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T203000
 DTEND;TZID=America/New_York:20270315T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -1014,7 +1150,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
 END:VEVENT
 BEGIN:VEVENT
 UID:19b757a61705129f42c3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T220000
 DTEND;TZID=America/New_York:20270316T010000
 SUMMARY:The Fringe
@@ -1026,8 +1162,21 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
 URL:https://www.lilypadinman.com/home/fringe-2027-cd94m
 END:VEVENT
 BEGIN:VEVENT
+UID:c87bcee2c6819ead6cc7@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270317T201500
+DTEND;TZID=America/New_York:20270317T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm
+END:VEVENT
+BEGIN:VEVENT
 UID:7d976d1f73f4dbbf49df@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T190000
 DTEND;TZID=America/New_York:20270322T220000
 SUMMARY:Elan Mehler Trio
@@ -1042,7 +1191,7 @@ URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
 END:VEVENT
 BEGIN:VEVENT
 UID:48234421b151f78da4c1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T203000
 DTEND;TZID=America/New_York:20270322T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -1055,7 +1204,7 @@ URL:https://www.lilypadinman.com/home/wn7atedz7ex349t
 END:VEVENT
 BEGIN:VEVENT
 UID:a2b22455ffe259301b70@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T220000
 DTEND;TZID=America/New_York:20270323T010000
 SUMMARY:The Fringe
@@ -1068,7 +1217,7 @@ URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f867a7b59f5db696b4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T220000
 SUMMARY:Ryley Walker
@@ -1080,8 +1229,120 @@ DESCRIPTION:$20\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
 URL:https://www.lilypadinman.com/home/2027/ryley-walker
 END:VEVENT
 BEGIN:VEVENT
+UID:72abb258282079f079a6@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270324T201500
+DTEND;TZID=America/New_York:20270324T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk\nMore shows:
+  https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route
+  1 Live. Times and prices can change\, so check with the venue before you 
+ go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk
+END:VEVENT
+BEGIN:VEVENT
+UID:8ec0d0b80aa00212eecf@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T190000
+DTEND;TZID=America/New_York:20270329T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh
+END:VEVENT
+BEGIN:VEVENT
+UID:30d6d0448abfc102853a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T203000
+DTEND;TZID=America/New_York:20270329T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ba4737017092c7c666@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T220000
+DTEND;TZID=America/New_York:20270330T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne
+END:VEVENT
+BEGIN:VEVENT
+UID:094b370fa9660580a128@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270331T201500
+DTEND;TZID=America/New_York:20270331T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx
+END:VEVENT
+BEGIN:VEVENT
+UID:bfadb73f739c700307ad@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T190000
+DTEND;TZID=America/New_York:20270405T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d\nMore 
+ shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on
+  Route 1 Live. Times and prices can change\, so check with the venue befor
+ e you go.
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
+ lg-teb8d
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0618e50b771fac9825@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T203000
+DTEND;TZID=America/New_York:20270405T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/wn7atedz7ex349t-8y4wd\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd
+END:VEVENT
+BEGIN:VEVENT
+UID:2d51df70859dfd9ef8b7@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T220000
+DTEND;TZID=America/New_York:20270406T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p
+END:VEVENT
+BEGIN:VEVENT
 UID:b2f35759fbf90a9b1f86@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270407T183000
 DTEND;TZID=America/New_York:20270407T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -1095,8 +1356,122 @@ URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
  5jh-gyl4t
 END:VEVENT
 BEGIN:VEVENT
+UID:be1c01e4549f94d3e64f@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270407T201500
+DTEND;TZID=America/New_York:20270407T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j
+END:VEVENT
+BEGIN:VEVENT
+UID:5f53a228083cde878ab4@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T190000
+DTEND;TZID=America/New_York:20270412T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-
+ 2e2pt\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh-2e2pt
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ecfc3b38a59dd4abad@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T203000
+DTEND;TZID=America/New_York:20270412T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa
+END:VEVENT
+BEGIN:VEVENT
+UID:8f5b5b120c93189709e4@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T220000
+DTEND;TZID=America/New_York:20270413T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. T
+ imes and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s
+END:VEVENT
+BEGIN:VEVENT
+UID:64b9ff7e95229c723fa8@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270414T201500
+DTEND;TZID=America/New_York:20270414T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad
+ /\nListed on Route 1 Live. Times and prices can change\, so check with the
+  venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8
+END:VEVENT
+BEGIN:VEVENT
+UID:7a2563b0405048a1b4d8@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T190000
+DTEND;TZID=America/New_York:20270419T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d-ln6bw\
+ nMore shows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nLis
+ ted on Route 1 Live. Times and prices can change\, so check with the venue
+  before you go.
+URL:https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8
+ lg-teb8d-ln6bw
+END:VEVENT
+BEGIN:VEVENT
+UID:092bf2b86c78231e0bda@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T203000
+DTEND;TZID=America/New_York:20270419T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd
+END:VEVENT
+BEGIN:VEVENT
+UID:a3a26390406d82e5117a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T220000
+DTEND;TZID=America/New_York:20270420T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x58m9\nMore shows
+ : https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Rout
+ e 1 Live. Times and prices can change\, so check with the venue before you
+  go.
+URL:https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x5
+ 8m9
+END:VEVENT
+BEGIN:VEVENT
 UID:6737d28627da8f9fed97@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270421T180000
 DTEND;TZID=America/New_York:20270421T210000
 SUMMARY:Benno Marmur Quartet – Cellar Live Album Release Concert
@@ -1110,8 +1485,81 @@ URL:https://www.lilypadinman.com/home/2027/4/21/benno-marmur-quartet-cellar
  -live-album-release-concert
 END:VEVENT
 BEGIN:VEVENT
+UID:ce61951a81a12bc64281@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270421T201500
+DTEND;TZID=America/New_York:20270421T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke
+END:VEVENT
+BEGIN:VEVENT
+UID:5634c65c34898a69e81c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T190000
+DTEND;TZID=America/New_York:20270426T220000
+SUMMARY:Elan Mehler Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-
+ 2e2pt-rfcf5\nMore shows: https://route1live.sugarbizmusic.com/venues/the-l
+ ilypad/\nListed on Route 1 Live. Times and prices can change\, so check wi
+ th the venue before you go.
+URL:https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwy
+ h7-9ja63-wk8sh-2e2pt-rfcf5
+END:VEVENT
+BEGIN:VEVENT
+UID:c8075bb365344372f76c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T203000
+DTEND;TZID=America/New_York:20270426T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa-3zhw7\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa
+ -3zhw7
+END:VEVENT
+BEGIN:VEVENT
+UID:7b79b4be6c55c1936d52@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T220000
+DTEND;TZID=America/New_York:20270427T010000
+SUMMARY:The Fringe
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s-43gjw\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s-43gjw
+END:VEVENT
+BEGIN:VEVENT
+UID:088c125e49e259713e87@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270428T201500
+DTEND;TZID=America/New_York:20270428T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke-lfmhf\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /the-lilypad/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf
+END:VEVENT
+BEGIN:VEVENT
 UID:be6f1079c383438522cc@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270505T183000
 DTEND;TZID=America/New_York:20270505T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -1125,8 +1573,68 @@ URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
  5jh-gyl4t-sz3bp
 END:VEVENT
 BEGIN:VEVENT
+UID:a3126b1d013b6f2b5986@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270505T201500
+DTEND;TZID=America/New_York:20270505T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke-lfmhf-b8pjl\nMore shows: https://route1live.sugarbizmusic.com/
+ venues/the-lilypad/\nListed on Route 1 Live. Times and prices can change\,
+  so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb0b408cc8d2edc241a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270512T201500
+DTEND;TZID=America/New_York:20270512T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke-lfmhf-b8pjl-ylgf8\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices can ch
+ ange\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8
+END:VEVENT
+BEGIN:VEVENT
+UID:fdbc3ff1358279c8abcf@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270519T201500
+DTEND;TZID=America/New_York:20270519T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and prices 
+ can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl
+END:VEVENT
+BEGIN:VEVENT
+UID:19e7e76c4c20c031a255@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270526T201500
+DTEND;TZID=America/New_York:20270526T231500
+SUMMARY:Gill Aharon Trio
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-
+ 9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl-2ddbc\nMore shows: https://route1live.
+ sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and p
+ rices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7
+ bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl-2ddbc
+END:VEVENT
+BEGIN:VEVENT
 UID:9bc10806a1b9d0e85832@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270602T183000
 DTEND;TZID=America/New_York:20270602T213000
 SUMMARY:Bert Seager's Heart of Hearing
@@ -1141,7 +1649,7 @@ URL:https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p
 END:VEVENT
 BEGIN:VEVENT
 UID:8cd1c1651770a98d8905@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270707T183000
 DTEND;TZID=America/New_York:20270707T213000
 SUMMARY:Bert Seager's Heart of Hearing

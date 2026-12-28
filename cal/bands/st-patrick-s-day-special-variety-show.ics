@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bdbd92399360f8424811@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -40,7 +40,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:91b85d222318178286d9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T120000
 DTEND;TZID=America/New_York:20270313T150000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -53,7 +53,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:670149319a55eef975e5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T140000
 DTEND;TZID=America/New_York:20270313T170000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -66,7 +66,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:7c57ae8eb60d9722aa4d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270314T170000
 DTEND;TZID=America/New_York:20270314T200000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -79,7 +79,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:43a647fe6bb1c4cade32@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T110000
 DTEND;TZID=America/New_York:20270317T140000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -92,7 +92,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:8ae1c5db723a62e9fae2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T130000
 DTEND;TZID=America/New_York:20270317T160000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -105,7 +105,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:1dd771f9311fb7202700@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T150000
 DTEND;TZID=America/New_York:20270317T180000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -118,7 +118,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:beac65af40479807e98d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T170000
 DTEND;TZID=America/New_York:20270317T200000
 SUMMARY:St. Patrick's Day Special Variety Show
@@ -131,7 +131,7 @@ URL:https://24hourconcerts.showare.com/eventperformances.asp?evt=797
 END:VEVENT
 BEGIN:VEVENT
 UID:33e68f542345698526fe@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T190000
 DTEND;TZID=America/New_York:20270317T220000
 SUMMARY:St. Patrick's Day Special Variety Show

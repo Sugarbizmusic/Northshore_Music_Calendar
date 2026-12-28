@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Candlelight on Route 1 Live
-X-WR-CALDESC:Upcoming shows: Candlelight
+X-WR-CALDESC:Upcoming Candlelight shows
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,4 +25,31 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:06d48f734dd8193dcd56@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Candlelight: Coldplay vs. Imagine Dragons
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/candlelight-coldplay-vs-imagine-dragons-19-feb\nMore shows: htt
+ ps://route1live.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/candlelight-coldplay-vs-imagine-drag
+ ons-19-feb
+END:VEVENT
+BEGIN:VEVENT
+UID:fb86a1c7a6a7c36d232e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Candlelight: Queen vs. ABBA
+LOCATION:Taffeta\, Lowell\, MA
+DESCRIPTION:Venue: Taffeta\, Lowell\, MA\nDetails: https://www.taffetamusic
+ .com/shows/candlelight-queen-vs-abba-19-feb\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/taffeta/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.taffetamusic.com/shows/candlelight-queen-vs-abba-19-feb
+END:VEVENT
 END:VCALENDAR

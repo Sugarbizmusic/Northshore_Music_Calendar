@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c63b1f7f2ca0542f80be@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T210000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:New Year's Eve with The Lisa Love Experience
@@ -40,10 +40,114 @@ URL:https://capones.turntabletickets.com/shows/14123/2026-12-31
 END:VEVENT
 BEGIN:VEVENT
 UID:ca86d82e9988a79ca10a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Spike the Punch
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:30c77e827948a4a00eb4@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:THE RADIO
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:13a318187e89dacba94e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WILDSIDE
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:87f4b0f4ff79c3abb341@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:MOJO SLIM
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:81e4ba3e11557cb791d3@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:WILDFIRE
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:0eceb2a00b5d938da48f@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:FUNBUCKET
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:575f50c3a200562b058a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BACK TO THE 80s
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:de38568c27eccdac32f5@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:THE LISA LOVE EXPERIENCE
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
+END:VEVENT
+BEGIN:VEVENT
+UID:c55b6fd598f0adf7cb0a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:X/S BAND
 LOCATION:Capone's\, Peabody\, MA
 DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
  com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven

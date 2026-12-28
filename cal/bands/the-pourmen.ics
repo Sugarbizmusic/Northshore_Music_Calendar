@@ -27,15 +27,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:387bd609bab33729442f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:THE POURMEN
 LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$30.25\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://s
- pirecenter.org/event/the-pourmen/\nMore shows: https://route1live.sugarbiz
- music.com/venues/spire-center/\nListed on Route 1 Live. Times and prices c
- an change\, so check with the venue before you go.
+DESCRIPTION:$30.25 to $34.15\nVenue: Spire Center\, Plymouth\, MA\nDetails:
+  https://spirecenter.org/event/the-pourmen/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
 URL:https://spirecenter.org/event/the-pourmen/
 END:VEVENT
 END:VCALENDAR

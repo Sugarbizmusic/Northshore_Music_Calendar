@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:792c7e6a41cba66cfb84@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270131T163000
 DTEND;TZID=America/New_York:20270131T193000
 SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry: Barside
@@ -39,5 +39,20 @@ DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
  e\, so check with the venue before you go.
 URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
  rty-kevin-barry-barside-january-31-2027-801657
+END:VEVENT
+BEGIN:VEVENT
+UID:afbaf564d7f210ecb4ee@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270228T163000
+DTEND;TZID=America/New_York:20270228T193000
+SUMMARY:Dennis Brennan Trio ft. Jim Haggerty & Kevin Barry: Barside
+LOCATION:Sanctuary\, Maynard\, MA
+DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
+ ctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-haggerty-kevin-barry-ba
+ rside-february-28-2027-801658\nMore shows: https://route1live.sugarbizmusi
+ c.com/venues/sanctuary/\nListed on Route 1 Live. Times and prices can chan
+ ge\, so check with the venue before you go.
+URL:https://www.sanctuarymaynard.com/shows/dennis-brennan-trio-ft-jim-hagge
+ rty-kevin-barry-barside-february-28-2027-801658
 END:VEVENT
 END:VCALENDAR

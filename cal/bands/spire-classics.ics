@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Route 1 Live//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SPIRE CLASSICS on Route 1 Live
+X-WR-CALDESC:Upcoming SPIRE CLASSICS shows
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4ba34c01122b8271a96e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:SPIRE CLASSICS: LIFE WITH FATHER (1947)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-life-with-father-1947/\nMore shows: https:
+ //route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Liv
+ e. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-life-with-father-1947/
+END:VEVENT
+BEGIN:VEVENT
+UID:1cb840f33f46b1c92f63@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:SPIRE CLASSICS: THE FLYING DEUCES (1939)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-the-flying-deuces-1939/\nMore shows: https
+ ://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-the-flying-deuces-1939/
+END:VEVENT
+BEGIN:VEVENT
+UID:942c443909b2c02b1640@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:SPIRE CLASSICS: MY MAN GODFREY (1936)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-my-man-godfrey-1936/\nMore shows: https://
+ route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-my-man-godfrey-1936/
+END:VEVENT
+BEGIN:VEVENT
+UID:a71a28beaf08a82db38b@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:SPIRE CLASSICS: HIS GIRL FRIDAY (1940)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-his-girl-friday-1940/\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live
+ . Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-his-girl-friday-1940/
+END:VEVENT
+BEGIN:VEVENT
+UID:87399084011de6bfb6ad@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:SPIRE CLASSICS: CYRANO DE BERGERAC (1950)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-cyrano-de-bergerac-1950/\nMore shows: http
+ s://route1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 L
+ ive. Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-cyrano-de-bergerac-1950/
+END:VEVENT
+BEGIN:VEVENT
+UID:5455267fae3db344a305@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:SPIRE CLASSICS: MEET JOHN DOE (1941)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-meet-john-doe-1941/\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. 
+ Times and prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-meet-john-doe-1941/
+END:VEVENT
+BEGIN:VEVENT
+UID:8794f3b219975a97174c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:SPIRE CLASSICS: D.O.A. (1950)
+LOCATION:Spire Center\, Plymouth\, MA
+DESCRIPTION:$7\nVenue: Spire Center\, Plymouth\, MA\nDetails: https://spire
+ center.org/event/spire-classics-d-o-a-1950/\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/spire-center/\nListed on Route 1 Live. Times an
+ d prices can change\, so check with the venue before you go.
+URL:https://spirecenter.org/event/spire-classics-d-o-a-1950/
+END:VEVENT
+END:VCALENDAR

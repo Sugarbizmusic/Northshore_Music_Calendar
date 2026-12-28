@@ -47,6 +47,8 @@
 2027-02-05||Bronwyn Keith-Hynes||https://songkick.com/concerts/43449572-bronwyn-keithhynes-at-portland-house-of-music-and-events
 2027-02-13||Amelia Day||https://songkick.com/concerts/43542970-amelia-day-at-portland-house-of-music-and-events
 2027-02-24||Luca Fogale||https://songkick.com/concerts/43534320-luca-fogale-at-portland-house-of-music-and-events
+2027-02-26||High June||https://www.songkick.com/concerts/43592101-high-june-at-portland-house-of-music-and-events
+2027-03-04||Bar Dust||https://www.songkick.com/concerts/43592676-bar-dust-at-portland-house-of-music-and-events
 2027-03-05||Millington||https://www.songkick.com/concerts/43534364-millington-at-portland-house-of-music-and-events
 2027-03-14||Sunsquabi||https://www.songkick.com/concerts/43589714-sunsquabi-at-portland-house-of-music-and-events
 2027-03-18||Claud||https://www.songkick.com/concerts/43534463-claud-at-portland-house-of-music-and-events

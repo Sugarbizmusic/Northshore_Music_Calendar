@@ -27,9 +27,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:1e36901e6bf321a906b3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270110T210000
 DTEND;TZID=America/New_York:20270111T000000
+SUMMARY:Camilla Montero
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
+END:VEVENT
+BEGIN:VEVENT
+UID:82b6741c437a30f8f8e3@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270124T210000
+DTEND;TZID=America/New_York:20270125T000000
 SUMMARY:Camilla Montero
 LOCATION:Wally's Cafe\, Boston\, MA
 DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d36440431502f2f4f2ea@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T203000
 DTEND;TZID=America/New_York:20270115T233000
 SUMMARY:Funbucket
@@ -37,5 +37,18 @@ DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
  /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
  ge\, so check with the venue before you go.
 URL:https://www.therhumbline.com/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:0eceb2a00b5d938da48f@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:FUNBUCKET
+LOCATION:Capone's\, Peabody\, MA
+DESCRIPTION:Venue: Capone's\, Peabody\, MA\nDetails: https://caponesdining.
+ com/events/calendar/\nMore shows: https://route1live.sugarbizmusic.com/ven
+ ues/capone-s/\nListed on Route 1 Live. Times and prices can change\, so ch
+ eck with the venue before you go.
+URL:https://caponesdining.com/events/calendar/
 END:VEVENT
 END:VCALENDAR

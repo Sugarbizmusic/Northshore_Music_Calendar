@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9fcbe2f58da350e3c983@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Manuel Kaufman
@@ -40,7 +40,7 @@ URL:https://www.beehiveboston.com/event-details/manuel-kaufman
 END:VEVENT
 BEGIN:VEVENT
 UID:0e3666e46493e627c337@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Session 450
@@ -53,7 +53,7 @@ URL:https://www.beehiveboston.com/event-details/session-450
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3e6d665de3343ac6da@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:NEW YEARS EVE
@@ -65,8 +65,47 @@ DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
 URL:https://www.beehiveboston.com/event-details/new-years-eve
 END:VEVENT
 BEGIN:VEVENT
+UID:4eea00818faa2e2d7c4a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Bruce Bartlett Trio
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/bruce-bartlett-trio-2\nMore shows: https://route1l
+ ive.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times a
+ nd prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/bruce-bartlett-trio-2
+END:VEVENT
+BEGIN:VEVENT
+UID:6ff1a527e5ef93da3c2b@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Renato Malavas Trio-Jazz
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/renato-malavas-trio-jazz-1\nMore shows: https://ro
+ ute1live.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Ti
+ mes and prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/renato-malavas-trio-jazz-1
+END:VEVENT
+BEGIN:VEVENT
+UID:4ff86e3874a76cf9e30f@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Sonya Rae
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/sonya-rae\nMore shows: https://route1live.sugarbiz
+ music.com/venues/the-beehive/\nListed on Route 1 Live. Times and prices ca
+ n change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/sonya-rae
+END:VEVENT
+BEGIN:VEVENT
 UID:3ae120e8b4d59e35feeb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Pop Into The Chemist
@@ -76,5 +115,85 @@ DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
  live.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times 
  and prices can change\, so check with the venue before you go.
 URL:https://www.beehiveboston.com/event-details/pop-into-the-chemist-3
+END:VEVENT
+BEGIN:VEVENT
+UID:2ceb55f46542bbb1991b@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Brunch: Lizje Sarria
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/brunch-lizje-sarria\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/brunch-lizje-sarria
+END:VEVENT
+BEGIN:VEVENT
+UID:20a70d33a517c42f13b9@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Sunday Blues with Bruce Bears & Friends
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/sunday-blues-with-bruce-bears-friends-2027-01-03-1
+ 9-30\nMore shows: https://route1live.sugarbizmusic.com/venues/the-beehive/
+ \nListed on Route 1 Live. Times and prices can change\, so check with the 
+ venue before you go.
+URL:https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bea
+ rs-friends-2027-01-03-19-30
+END:VEVENT
+BEGIN:VEVENT
+UID:ced95b9df54c39c79a6c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Ahren Shreeve
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/ahren-shreeve\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/ahren-shreeve
+END:VEVENT
+BEGIN:VEVENT
+UID:0bdff5bf20d639dc6c9c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Rich Graiko & Friends
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/rich-graiko-friends\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/rich-graiko-friends
+END:VEVENT
+BEGIN:VEVENT
+UID:1e62d0eb049a44b4a75e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:BT Allstars
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/bt-allstars-2\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and price
+ s can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/bt-allstars-2
+END:VEVENT
+BEGIN:VEVENT
+UID:c40bebaf18381a3ca12e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Early Dinner Set
+LOCATION:The Beehive\, Boston\, MA
+DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
+ oston.com/event-details/early-dinner-set-3\nMore shows: https://route1live
+ .sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.beehiveboston.com/event-details/early-dinner-set-3
 END:VEVENT
 END:VCALENDAR

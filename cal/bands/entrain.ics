@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9f6fab0223590891d90a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Entrain: A Funky-World-Jam-Ska-Reggae-Rock Stew With Enough Drums t
@@ -44,7 +44,7 @@ URL:https://www.sanctuarymaynard.com/shows/entrain-a-funky-world-jam-ska-re
 END:VEVENT
 BEGIN:VEVENT
 UID:cdfa6ae9f0a34334bcd5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T200000
 DTEND;TZID=America/New_York:20270116T230000
 SUMMARY:Entrain

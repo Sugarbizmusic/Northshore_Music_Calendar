@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e71cd7c8f3405e17dfde@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270107T193000
 DTEND;TZID=America/New_York:20270107T223000
 SUMMARY:Adventure Time Trio
@@ -40,7 +40,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:e90be19db2124d184df6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270114T193000
 DTEND;TZID=America/New_York:20270114T223000
 SUMMARY:Bruce Gertz Trio
@@ -53,7 +53,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:0d9fc9acf19c641c6052@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T143000
 DTEND;TZID=America/New_York:20270117T173000
 SUMMARY:Dylan Block
@@ -66,7 +66,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:59642ce4e79c71f853a9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T193000
 DTEND;TZID=America/New_York:20270121T223000
 SUMMARY:Chris Rivelli Trio
@@ -79,7 +79,7 @@ URL:https://www.facebook.com/share/19dqV3bGLG/
 END:VEVENT
 BEGIN:VEVENT
 UID:63a757be0076d128ebd1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270128T193000
 DTEND;TZID=America/New_York:20270128T223000
 SUMMARY:Dave Fox Trio
@@ -92,7 +92,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:184afb1c36fbfa73c2bd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270204T193000
 DTEND;TZID=America/New_York:20270204T223000
 SUMMARY:Bill Jones Trio
@@ -105,7 +105,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ae4a7e5bc8cc7c6c6d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270207T143000
 DTEND;TZID=America/New_York:20270207T173000
 SUMMARY:CoastWise Radio
@@ -118,7 +118,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:9f8ff01c9fc3b9885b05@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270211T193000
 DTEND;TZID=America/New_York:20270211T223000
 SUMMARY:Adventure Time Trio
@@ -131,7 +131,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:21b834cd62d274bc0700@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270217T193000
 DTEND;TZID=America/New_York:20270217T223000
 SUMMARY:Orkest
@@ -144,7 +144,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:6931cac0b9452cb2d82e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270218T193000
 DTEND;TZID=America/New_York:20270218T223000
 SUMMARY:Chris Rivelli Trio
@@ -157,7 +157,7 @@ URL:https://www.facebook.com/share/19dqV3bGLG/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ea4156025a4bca35f57@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270221T143000
 DTEND;TZID=America/New_York:20270221T173000
 SUMMARY:Molly McKeon
@@ -170,7 +170,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:7424f07151af13f57123@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270225T193000
 DTEND;TZID=America/New_York:20270225T223000
 SUMMARY:Bruce Gertz Trio
@@ -183,7 +183,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:b2f72c1f6a9b77945b2c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270228T143000
 DTEND;TZID=America/New_York:20270228T173000
 SUMMARY:Joe Everett's Jamboree
@@ -196,7 +196,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:42bd1e9d418614dfabe4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270304T193000
 DTEND;TZID=America/New_York:20270304T223000
 SUMMARY:Dave Fox Trio
@@ -209,7 +209,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:4eb9c1e252cd85dbb2c6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270307T143000
 DTEND;TZID=America/New_York:20270307T173000
 SUMMARY:Temple Mountain
@@ -222,7 +222,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf0ead214f435f70383@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270311T193000
 DTEND;TZID=America/New_York:20270311T223000
 SUMMARY:Bill Jones Trio
@@ -235,7 +235,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:fae5bc8e4b65fa2a9736@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270314T143000
 DTEND;TZID=America/New_York:20270314T173000
 SUMMARY:Nathaniel Braddock's Done Gone
@@ -248,7 +248,7 @@ URL:https://www.aeronautbrewing.com/visit/somerville/#events
 END:VEVENT
 BEGIN:VEVENT
 UID:3924863320ab302bd461@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270318T193000
 DTEND;TZID=America/New_York:20270318T223000
 SUMMARY:Adventure Time Trio
@@ -258,5 +258,31 @@ DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
  oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
  ve. Times and prices can change\, so check with the venue before you go.
 URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:3d95bf3710f475210261@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270321T143000
+DTEND;TZID=America/New_York:20270321T173000
+SUMMARY:Midnight Motion - Acoustic Set
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.aeronautbrewing.com/visit/somerville/#events\nMore shows: https://r
+ oute1live.sugarbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Li
+ ve. Times and prices can change\, so check with the venue before you go.
+URL:https://www.aeronautbrewing.com/visit/somerville/#events
+END:VEVENT
+BEGIN:VEVENT
+UID:441f3988bd912ec3678d@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270325T193000
+DTEND;TZID=America/New_York:20270325T223000
+SUMMARY:Chris Rivelli Trio
+LOCATION:Aeronaut Brewing\, Somerville\, MA
+DESCRIPTION:free\nVenue: Aeronaut Brewing\, Somerville\, MA\nDetails: https
+ ://www.facebook.com/share/19dqV3bGLG/\nMore shows: https://route1live.suga
+ rbizmusic.com/venues/aeronaut-brewing/\nListed on Route 1 Live. Times and 
+ prices can change\, so check with the venue before you go.
+URL:https://www.facebook.com/share/19dqV3bGLG/
 END:VEVENT
 END:VCALENDAR

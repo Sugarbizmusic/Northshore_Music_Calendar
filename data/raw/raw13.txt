@@ -223,23 +223,30 @@
 2027-01-17|2:00 PM|INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-3/
 2027-01-22|8:00 PM|Knickerbocker All-Stars|$35.50 to $39|https://spirecenter.org/event/knickerbocker-all-stars/
 2027-01-24|3:00 PM|SUNDAY SERENADES: The Corvettes Doo Wop Revue|$39.10 to $43|https://spirecenter.org/event/sunday-serenades-the-corvettes-doo-wop-revue/
+2027-01-27||SPIRE CLASSICS: LIFE WITH FATHER (1947)|$7|https://spirecenter.org/event/spire-classics-life-with-father-1947/
 2027-01-30|8:00 PM|Ellis Paul|$37.30 to $41|https://spirecenter.org/event/ellis-paul/
 2027-01-31|3:00 PM|SUNDAY SERENADES: RHYTHM FUTURE QUARTET|$35.50 to $39|https://spirecenter.org/event/sunday-serenades-rhythm-future-quartet/
+2027-02-03||SPIRE CLASSICS: THE FLYING DEUCES (1939)|$7|https://spirecenter.org/event/spire-classics-the-flying-deuces-1939/
 2027-02-04|7:30 PM|SPIRE LOBBY SERIES: JOE MERRICK on the MAINSTAGE!|$22|https://spirecenter.org/event/spire-lobby-series-joe-merrick-on-the-mainstage/
 2027-02-05|8:00 PM|TAPESTRY / The Carole King Songbook|$44.50 to $49|https://spirecenter.org/event/tapestry-the-carole-king-songbook/
 2027-02-07|2:00 PM|INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-4/
+2027-02-10||SPIRE CLASSICS: MY MAN GODFREY (1936)|$7|https://spirecenter.org/event/spire-classics-my-man-godfrey-1936/
 2027-02-12|8:00 PM|Soggy Po' Boys|$30.25 to $34.15|https://spirecenter.org/event/soggy-po-boys/
-2027-02-20||THE POURMEN|$30.25|https://spirecenter.org/event/the-pourmen/
+2027-02-17||SPIRE CLASSICS: HIS GIRL FRIDAY (1940)|$7|https://spirecenter.org/event/spire-classics-his-girl-friday-1940/
+2027-02-20||THE POURMEN|$30.25 to $34.15|https://spirecenter.org/event/the-pourmen/
 2027-02-21|3:00 PM|Balourdet Quartet (Classical Serenades)|$53.50 to $59|https://spirecenter.org/event/classical-serenades-balourdet-quartet/
+2027-02-24||SPIRE CLASSICS: CYRANO DE BERGERAC (1950)|$7|https://spirecenter.org/event/spire-classics-cyrano-de-bergerac-1950/
 2027-02-25|7:30 PM|SPIRE LOBBY SERIES: UNCLE JOHN’S BANJO|$22|https://spirecenter.org/event/spire-lobby-series-uncle-johns-banjo/
 2027-02-26|8:00 PM|Ímar|$32.95 to $36.15|https://spirecenter.org/event/%c3%admar/
-2027-02-27||WEEKEND WITH THE SWINGING STEAKS PACKAGE|$66.83 to $73.85|https://spirecenter.org/event/weekend-with-the-swinging-steaks-package/
-2027-02-27|8:00 PM|WEEKEND WITH THE SWINGING STEAKS|$39.25 to $43.15|https://spirecenter.org/event/weekend-with-the-swinging-steaks/
+2027-02-27||WEEKEND WITH THE SWINGING STEAKS PACKAGE|$39.25 to $43.15|https://spirecenter.org/event/weekend-with-the-swinging-steaks/
+2027-02-27|8:00 PM|WEEKEND WITH THE SWINGING STEAKS PACKAGE|$66.83 to $73.85|https://spirecenter.org/event/weekend-with-the-swinging-steaks-package/
 2027-02-28|3:00 PM|WEEKEND WITH THE SWINGING STEAKS|$39.25 to $43.15|https://spirecenter.org/event/weekend-with-the-swinging-steaks-2/
+2027-03-03||SPIRE CLASSICS: MEET JOHN DOE (1941)|$7|https://spirecenter.org/event/spire-classics-meet-john-doe-1941/
 2027-03-04|7:30 PM|SPIRE LOBBY SERIES: RACHEL SUMNER & TRAVELING LIGHT|$17|https://spirecenter.org/event/spire-lobby-series-rachel-sumner-traveling-light/
 2027-03-05|8:00 PM|Little Lies - Fleetwood Mac Tribute|$39.25 to $43.15|https://spirecenter.org/event/little-lies-fleetwood-mac-tribute/
 2027-03-06|8:00 PM|Ana Popović|$57.15 to $63.15|https://spirecenter.org/event/ana-popovi%c4%87/
 2027-03-07|3:00 PM|Galvin Cello Quartet (Classical Serenades)|$53.50 to $59|https://spirecenter.org/event/classical-serenades-galvin-cello-quartet/
+2027-03-10||SPIRE CLASSICS: D.O.A. (1950)|$7|https://spirecenter.org/event/spire-classics-d-o-a-1950/
 2027-03-11|7:30 PM|SPIRE LOBBY SERIES: ONEAL ARMSTRONG Featuring John Cooke W/ Special Guest James Calandrella|$17|https://spirecenter.org/event/spire-lobby-series-oneal-armstrong-featuring-john-cooke-w-special-guest-james-calandrella/
 2027-03-13|8:00 PM|Johnny A Syndicate|$44.65 to $49.15|https://spirecenter.org/event/johnny-a-syndicate/
 2027-03-14|2:00 PM|INDIEFERM BREWING PRESENTS SUNDAY FUNDAY With the SHADY ROOSTERS||https://spirecenter.org/event/indieferm-brewing-presents-sunday-funday-with-the-shady-roosters-5/

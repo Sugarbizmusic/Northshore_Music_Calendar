@@ -29,6 +29,7 @@
 2027-01-02|2:00 PM|Pleasure Wheel / FEEP / Tyler and the Names||https://obrienspubboston.com/show/pleasure-wheel-feep-tyler-and-the-names/
 2027-01-02|7:00 PM|Annihilus Mundi / Exosphere / Terminus||https://obrienspubboston.com/show/annihilus-mundi-exosphere-terminus/
 2027-01-03|7:00 PM|David Cloud Berman Day||https://obrienspubboston.com/show/david-cloud-berman-day/
+2027-01-04|7:00 PM|Dalton Moon / Andro Queen / Paper Crane / Release The Distraction!||https://obrienspubboston.com/show/dalton-moon-andro-queen-paper-crane-release-the-distraction/
 2027-01-05|7:00 PM|Retribution Body / CtLT / Pixel Grinder / Consecrated Venom / Noise Soup Miasma||https://obrienspubboston.com/show/retribution-body-ctlt-consecrated-venom-noise-soup-miasma/
 2027-01-06|7:00 PM|The Blind Morning / Terraces / Buried or Burned||https://obrienspubboston.com/show/the-blind-morning-terraces-buried-or-burned/
 2027-01-07|7:00 PM|Stella Star Fox / SilverHorizon / Love, Casually||https://obrienspubboston.com/show/stella-star-fox-silverhorizon-love-casually/
@@ -37,15 +38,18 @@
 2027-01-10|2:00 PM|Notadog / Hrushka / Pyramid Scheme / The Yardbakers||https://obrienspubboston.com/show/notadog-hrushka-pyramid-scheme-the-yardbakers/
 2027-01-10|7:00 PM|Horrible Earth / Blast Shield / Razed / Posthumous||https://obrienspubboston.com/show/horrible-earth-blast-shield-razed-posthumous/
 2027-01-11|7:00 PM|Hate Incarnate / Trespass / SHAÐOWS||https://obrienspubboston.com/show/hate-incarnate-trespass-shadows/
+2027-01-12|7:00 PM|Soft Spot / Maggie Foley / Hedge||https://obrienspubboston.com/show/soft-spot-maggie-foley-hedge/
 2027-01-13|7:00 PM|CLAMB / Wendy Lucas / Sound Advice / Lekha||https://obrienspubboston.com/show/clamb-wendy-lucas-sound-advice-lekha/
 2027-01-14|7:00 PM|Spectacle / Super Heathen / Pledge of Allegiance||https://obrienspubboston.com/show/spectacle-super-heathen-pledge-of-allegiance/
 2027-01-15|7:00 PM|Plastic Actor / Regal Seagull / Dr. Vet and the Dead Pets / Zip-Tie Handcuffs||https://obrienspubboston.com/show/plastic-actor-regal-seagull-dr-vet-and-the-dead-pets-zip-tie-handcuffs/
 2027-01-16|7:00 PM|Bastard Leg / The Farewell Drugs / Keeps Ons / Feel Happiness||https://obrienspubboston.com/show/bastard-leg-the-farewell-drugs-keeps-ons-feel-happiness/
 2027-01-17|7:00 PM|The Smugs / Wildfeuer / Newcastle Anchorman / Feral||https://obrienspubboston.com/show/the-smugs-wildfeuer-newcastle-anchorman-feral/
 2027-01-18|7:00 PM|Last Second Dropout / Island of Alaska / Moral Injury||https://obrienspubboston.com/show/last-second-dropout-island-of-alaska-moral-injury/
+2027-01-20|7:00 PM|Ava Mirzadean / Kennedy Mann / Grace Givertz / Kings Evil||https://obrienspubboston.com/show/ava-mirzadean-kennedy-mann-grace-givertz-kings-evil/
 2027-01-22|7:00 PM|Spirit Hotel / Vivid Bloom / Eldridge Rodriguez / Adi Sun||https://obrienspubboston.com/show/spirit-hotel-vivid-bloom-eldridge-rodriguez-adi-sun/
 2027-01-23|2:00 PM|TJ Welch and The Wasted / The Grimly Pleased / Torch Red / The Relegated||https://obrienspubboston.com/show/tj-welch-and-the-wasted-the-grimly-pleased-torch-red-the-relegated/
 2027-01-29|7:00 PM|Trey Magnifique / Chaki the Funk Wizard||https://obrienspubboston.com/show/trey-magnifique/
+2027-01-31|6:00 PM|Transweek Benefit & Friends||https://obrienspubboston.com/show/transweek-benefit-friends/
 2027-02-06|7:00 PM|Dosser / Bedroom Eyes / Slow Quit / Dowsing Rod||https://obrienspubboston.com/show/dosser-bedroom-eyes-slow-quit-dowsing/
 2027-03-20|2:00 PM|Showcase For Grownups||https://obrienspubboston.com/show/showcase-for-grownups/
 #plough|https://calendar.ploughandstars.com/events/calendar
@@ -124,6 +128,8 @@
 2026-12-31||Harrison Goodell – Feed My Fire EP Release Show||https://www.pressroomnh.com/event/harrison-goodell-feed-my-fire-ep-release-show
 2027-01-02||HIGHWAY 95 REVISITED: A Tribute To Bob Dylan feat. The Stray Horses & Laura Fox||https://www.pressroomnh.com/event/highway-95-revisited-a-tribute-to-bob-dylan-feat-the-stray-horses-laura-fox
 2027-01-06||Granite State Blues Society Challenge Winners Bees Deluxe & One Dime Band||https://www.pressroomnh.com/event/granite-state-blues-society-challenge-winners-the-blues-express-bees-deluxe-xaz2y
+2027-01-07||Victor Jones (Solo Show)||https://www.pressroomnh.com/event/victor-jones-solo-show
+2027-01-08||Heart Attack Ack Ack Ack Ack Ack||https://www.pressroomnh.com/event/heart-attack-ack-ack-ack-ack-ack
 2027-02-12||Amelia Day w/ Sarah Gross||
 2027-03-20||The Wolff Sisters||
 2027-03-22||Ryley Walker||

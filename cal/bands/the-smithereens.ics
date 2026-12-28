@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:15d0a3551fd02b3468aa@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T193000
 DTEND;TZID=America/New_York:20270122T223000
 SUMMARY:The Smithereens with special guest vocalist Wesley Stace
@@ -41,7 +41,7 @@ URL:https://jimmysoncongress.com/event/the-smithereens/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a77b9c08728481177bc@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270123T193000
 DTEND;TZID=America/New_York:20270123T223000
 SUMMARY:The Smithereens with guest vocalist John Wesley Harding

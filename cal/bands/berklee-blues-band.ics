@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:16169ce2f6b428c4925d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T210000
 DTEND;TZID=America/New_York:20261229T000000
 SUMMARY:Berklee Blues Band
@@ -40,7 +40,7 @@ URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:5998d85841e40b1bf1b5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T210000
 DTEND;TZID=America/New_York:20270105T000000
 SUMMARY:Berklee Blues Band
@@ -53,7 +53,7 @@ URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:ca3d6ebd658a5cb123f9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T210000
 DTEND;TZID=America/New_York:20270112T000000
 SUMMARY:Berklee Blues Band
@@ -66,9 +66,22 @@ URL:https://wallyscafe.com/ritual/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff565f4f439e0cca44dd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T210000
 DTEND;TZID=America/New_York:20270119T000000
+SUMMARY:Berklee Blues Band
+LOCATION:Wally's Cafe\, Boston\, MA
+DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
+ scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
+ /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
+ heck with the venue before you go.
+URL:https://wallyscafe.com/ritual/
+END:VEVENT
+BEGIN:VEVENT
+UID:0595df8c06be94c65b3e@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270125T210000
+DTEND;TZID=America/New_York:20270126T000000
 SUMMARY:Berklee Blues Band
 LOCATION:Wally's Cafe\, Boston\, MA
 DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally

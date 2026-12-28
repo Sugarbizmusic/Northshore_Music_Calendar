@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7a7ed0c1ca7ddf42f5e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270205T190000
 DTEND;TZID=America/New_York:20270205T220000
 SUMMARY:Goldings/Bernstein/Stewart Organ Trio
@@ -42,7 +42,7 @@ URL:https://www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scu
 END:VEVENT
 BEGIN:VEVENT
 UID:1fb540790091a2878e0a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270205T210000
 DTEND;TZID=America/New_York:20270206T000000
 SUMMARY:Goldings/Bernstein/Stewart Organ Trio

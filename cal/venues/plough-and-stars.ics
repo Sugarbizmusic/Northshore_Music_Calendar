@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a9ca95e5efd037f8e446@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T220000
 DTEND;TZID=America/New_York:20261230T010000
 SUMMARY:Johnny Trama and The B3 Kings
@@ -40,7 +40,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:856eaaf60f71260147e2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T220000
 DTEND;TZID=America/New_York:20270101T010000
 SUMMARY:Samantha Farrell (New Year's Eve)
@@ -53,7 +53,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:88d84a2f46a552f47444@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T220000
 DTEND;TZID=America/New_York:20270102T010000
 SUMMARY:The Spring Hill Rounders
@@ -66,7 +66,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d8987bbe98386f0b7638@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T220000
 DTEND;TZID=America/New_York:20270103T010000
 SUMMARY:Clippertones
@@ -79,7 +79,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:7898da2aa1e90e2bf6fc@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Randy Black and the Heathcroppers
@@ -92,7 +92,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:dad3b511564fd01add51@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270103T190000
 DTEND;TZID=America/New_York:20270103T220000
 SUMMARY:Frank Morey
@@ -105,7 +105,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:bdae9af039728dd156a8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Sarah Levecque Band
@@ -118,7 +118,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:22d02c4207ad3af3b67a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270105T220000
 DTEND;TZID=America/New_York:20270106T010000
 SUMMARY:Johnny Trama and The B3 Kings
@@ -131,7 +131,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:4bfaa1d74710e3b65866@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270107T220000
 DTEND;TZID=America/New_York:20270108T010000
 SUMMARY:Amber Angelina
@@ -144,7 +144,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b81718d088f26f2fd2b0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270108T220000
 DTEND;TZID=America/New_York:20270109T010000
 SUMMARY:Scott Damgaard
@@ -157,7 +157,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c71c174df43a9cfdd75d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270109T220000
 DTEND;TZID=America/New_York:20270110T010000
 SUMMARY:Stan Martin Band
@@ -170,7 +170,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1a99a8c61ba3dc6d44c8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Josh Lederman and the Cambridge-Somerville All-Stars
@@ -183,7 +183,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5e57ea28c111f5a480@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Tom Hagerty Band
@@ -196,7 +196,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:9e290fe1f312aad58f2c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270112T220000
 DTEND;TZID=America/New_York:20270113T010000
 SUMMARY:Johnny Trama and The B3 Kings
@@ -209,7 +209,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:e271e897bb1d1f42f1d4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270114T220000
 DTEND;TZID=America/New_York:20270115T010000
 SUMMARY:Double Down with Tom Baker
@@ -222,7 +222,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f47a61937cadeeb18adb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T220000
 DTEND;TZID=America/New_York:20270116T010000
 SUMMARY:The Handymen
@@ -235,7 +235,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:f70edba1db097dcd0d72@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T220000
 DTEND;TZID=America/New_York:20270117T010000
 SUMMARY:KaBeatles
@@ -248,7 +248,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d2fdda49853c795faec6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Mean Black Spider
@@ -261,7 +261,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:9fccd12db6e84e8998a0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Franc Graham Band
@@ -274,7 +274,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:41731600e1930eb261c2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270119T220000
 DTEND;TZID=America/New_York:20270120T010000
 SUMMARY:Johnny Trama and The B3 Kings
@@ -287,7 +287,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3093c60e4e9c9d238381@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T220000
 DTEND;TZID=America/New_York:20270122T010000
 SUMMARY:Fat n’ Gristle Blues Band
@@ -300,7 +300,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:746d7ed615474167fd0e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T220000
 DTEND;TZID=America/New_York:20270123T010000
 SUMMARY:Sinnet
@@ -313,7 +313,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:65aeec791f12f92c4557@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270123T220000
 DTEND;TZID=America/New_York:20270124T010000
 SUMMARY:Juliet Hawkins
@@ -326,7 +326,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3bafa629160126ee526f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Tom Hagerty Band
@@ -339,7 +339,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:bb0d75deeb4422d90eed@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Sarah Mendelsohn
@@ -352,7 +352,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:fac6b859e0d6b308b077@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270126T220000
 DTEND;TZID=America/New_York:20270127T010000
 SUMMARY:Johnny Trama and The B3 Kings
@@ -365,7 +365,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:7f4d76e1398929e97df2@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270127T213000
 DTEND;TZID=America/New_York:20270128T003000
 SUMMARY:Joe and The Door Guy
@@ -378,7 +378,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:97c696f8018f0baf10a1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270128T220000
 DTEND;TZID=America/New_York:20270129T010000
 SUMMARY:Samantha Farrell
@@ -391,7 +391,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:76c8a3206011cde48c38@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270129T220000
 DTEND;TZID=America/New_York:20270130T010000
 SUMMARY:The Attractors
@@ -404,7 +404,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:d42192ab433d6256cb24@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270130T220000
 DTEND;TZID=America/New_York:20270131T010000
 SUMMARY:Bad Art Ensemble
@@ -417,7 +417,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:2e26a854069a44dbaed1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Josh Lederman and the Cambridge-Somerville All-Stars
@@ -430,7 +430,7 @@ URL:https://calendar.ploughandstars.com/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:575df2e8d885c55eed6c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Dub Apocalypse

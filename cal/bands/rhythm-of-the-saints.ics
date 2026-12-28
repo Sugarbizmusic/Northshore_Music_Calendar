@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0505c1ccb44f9570ff50@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270119T193000
 DTEND;TZID=America/New_York:20270119T223000
 SUMMARY:Rhythm of the Saints: A Tribute to Paul Simon
@@ -42,7 +42,7 @@ URL:https://tickets.citywinery.com/event/rhythm-of-the-saints-a-tribute-to-
 END:VEVENT
 BEGIN:VEVENT
 UID:0c80383dc92557529a61@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270227T200000
 DTEND;TZID=America/New_York:20270227T230000
 SUMMARY:Rhythm of the Saints - Paul Simon tribute (16+)

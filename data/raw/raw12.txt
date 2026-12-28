@@ -55,6 +55,8 @@
 2027-03-11|7:30 PM|Bill Jones Trio|free|https://www.aeronautbrewing.com/visit/somerville/#events
 2027-03-14|2:30 PM|Nathaniel Braddock's Done Gone|free|https://www.aeronautbrewing.com/visit/somerville/#events
 2027-03-18|7:30 PM|Adventure Time Trio|free|https://www.aeronautbrewing.com/visit/somerville/#events
+2027-03-21|2:30 PM|Midnight Motion - Acoustic Set|free|https://www.aeronautbrewing.com/visit/somerville/#events
+2027-03-25|7:30 PM|Chris Rivelli Trio|free|https://www.facebook.com/share/19dqV3bGLG/
 #jungle|https://bostonshows.org/venues/the-jungle.html (read 2026-12-17)
 2026-12-17|8:00 PM|KenneHighland, 1977, JayAllen, MickeyBliss|free / 21+|https://www.eventbrite.com/e/noise-christmas-party-w-kennehighland-1977jayallen-mickeybliss-tickets-2002769044124
 2026-12-18|8:00 PM|Slack Magic, Twin Peel, The Leftovers, Warrens|$11–$17 / 21+|https://www.eventbrite.com/e/slack-magic-twin-peel-the-leftovers-warrens-tickets-2004852355364
@@ -76,7 +78,7 @@
 2026-12-19|7:00 PM|A Soulful Christmas: Motown And More||https://www.ticketweb.com/event/a-soulful-christmas-motown-and-scullers-jazz-club-tickets/14331674
 2026-12-19|9:00 PM|A Soulful Christmas: Motown And More||https://www.ticketweb.com/event/a-soulful-christmas-motown-and-scullers-jazz-club-tickets/14331684
 2026-12-31|11:00 PM|Ring In The New Year With Jackiem Joyner|$110|https://www.ticketweb.com/event/ring-in-the-new-year-scullers-jazz-club-tickets/14416834
-2026-12-31|8:30 PM|Ring In The New Year With Jackiem Joyner|$98|https://www.ticketweb.com/event/ring-in-the-new-year-scullers-jazz-club-tickets/14416864
+2026-12-31|8:30 PM|Ring In The New Year With Jackiem Joyner|$104|https://www.ticketweb.com/event/ring-in-the-new-year-scullers-jazz-club-tickets/14416864
 2027-01-08|7:00 PM|Kenny Garrett And Sounds From The Ancestors|$48|https://www.ticketweb.com/event/kenny-garrett-and-sounds-from-scullers-jazz-club-tickets/15083823
 2027-01-08|9:00 PM|Kenny Garrett And Sounds From The Ancestors|$48|https://www.ticketweb.com/event/kenny-garrett-and-sounds-from-scullers-jazz-club-tickets/15084113
 2027-01-09|7:00 PM|Kenny Garrett And Sounds From The Ancestors|$48|https://www.ticketweb.com/event/kenny-garrett-and-sounds-from-scullers-jazz-club-tickets/15084333
@@ -88,11 +90,16 @@
 2027-02-05|9:00 PM|Goldings/Bernstein/Stewart Organ Trio|$48|https://www.ticketweb.com/event/goldingsbernsteinstewart-organ-trio-scullers-jazz-club-tickets/15109303
 2027-02-06|7:00 PM|Revolutionary Snake Ensemble's Mardi Gras Party With Special Guest Henri Smith|$42|https://www.ticketweb.com/event/revolutionary-snake-ensembles-mardi-gras-scullers-jazz-club-tickets/15118003
 2027-02-12|7:00 PM|Jeremy Pelt Quintet|$48|https://www.ticketweb.com/event/jeremy-pelt-quintet-scullers-jazz-club-tickets/15118193
+2027-02-13|7:00 PM|The Soul & R&B Valentine Love Show|$48|https://www.ticketweb.com/event/the-soul-rb-valentine-scullers-jazz-club-tickets/15140043
+2027-02-13|9:00 PM|The Soul & R&B Valentine Love Show|$48|https://www.ticketweb.com/event/the-soul-rb-valentine-scullers-jazz-club-tickets/15140053
 2027-02-19|7:00 PM|Emmaline - Be My Valentine Tour|$53|https://www.ticketweb.com/event/emmaline-be-my-scullers-jazz-club-tickets/14441894
 2027-02-19|9:00 PM|Emmaline: Be My Valentine Tour|$53|https://www.ticketweb.com/event/emmaline-be-my-valentine-tour-scullers-jazz-club-tickets/15064673
 2027-02-20|7:00 PM|Larry Fuller Trio|$42|https://www.ticketweb.com/event/larry-fuller-trio-scullers-jazz-club-tickets/15127093
+2027-02-26|7:00 PM|Ben Wolfe Trio|$42|https://www.ticketweb.com/event/ben-wolfe-trio-scullers-jazz-club-tickets/15138753
 2027-03-12|7:00 PM|A Tribute To The Queen Of Soul - Aretha Franklin|$48|https://www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-club-tickets/15121353
 2027-03-12|9:00 PM|A Tribute To The Queen Of Soul - Aretha Franklin|$48|https://www.ticketweb.com/event/a-tribute-to-the-queen-scullers-jazz-club-tickets/15121413
+2027-03-13|7:00 PM|Steve Cole|$48|https://www.ticketweb.com/event/steve-cole-scullers-jazz-club-tickets/15141453
+2027-03-13|9:00 PM|Steve Cole|$48|https://www.ticketweb.com/event/steve-cole-scullers-jazz-club-tickets/15141473
 #burren|https://bostonshows.org/venues/the-burren.html (read 2026-12-17)
 2026-12-17|7:00 PM|Brendan Cleary, Wilf|sold out|https://24hourconcerts.showare.com/eventperformances.asp?evt=1924
 2026-12-17|7:30 PM|Torn And Frayed|free|
@@ -124,6 +131,8 @@
 2027-01-09|10:00 PM|Closing Time||https://www.burren.com/music.html#:~:text=January%209
 2027-01-09|7:00 PM|The Young Americans - David Bowie's 80th Birthday Celebration|$29|https://24hourconcerts.showare.com/eventperformances.asp?evt=685
 2027-01-10|8:00 PM|JGB Tribute, The Diamond Blues|$21|https://24hourconcerts.showare.com/eventperformances.asp?evt=822
+2027-01-12|7:00 PM|The Django Cadre|free|https://www.burren.com/music.html#:~:text=January%2012
+2027-01-12|8:15 PM|Silver Arrow Band||https://www.silverarrowband.com/
 2027-01-13|7:00 PM|Grain Thief|free|https://www.burren.com/music.html#:~:text=January%2013
 2027-01-13|7:30 PM|Rockaway Bound|$36|https://24hourconcerts.showare.com/eventperformances.asp?evt=1929
 2027-01-15|10:00 PM|Inside Out||https://www.burren.com/music.html#:~:text=January%2015
@@ -131,6 +140,8 @@
 2027-01-16|10:00 PM|Third Man In||https://www.burren.com/music.html#:~:text=January%2016
 2027-01-16|7:00 PM|John Powhida Infirmary|$26|https://24hourconcerts.showare.com/eventperformances.asp?evt=1942
 2027-01-18|12:00 PM|Matt Heaton's Burren Boogie: Family Music Special Monday Edition|$10|https://24hourconcerts.showare.com/eventperformances.asp?evt=1697
+2027-01-19|7:00 PM|The Django Cadre|free|https://www.burren.com/music.html#:~:text=January%2019
+2027-01-19|8:00 PM|Which Side?: A Protest Music Teach-Out|$25|https://24hourconcerts.showare.com/eventperformances.asp?evt=1779
 2027-01-20|7:00 PM|Grain Thief|free|https://www.burren.com/music.html#:~:text=January%2020
 2027-01-20|7:30 PM|Revels Chantey Sing with David Coffin|$39|https://24hourconcerts.showare.com/eventperformances.asp?evt=862
 2027-01-21|7:00 PM|Yani Batteau|$24|https://24hourconcerts.showare.com/eventperformances.asp?evt=1932
@@ -204,7 +215,9 @@
 2027-01-30|9:00 PM|Pressure Cooker|$17|https://www.eventbrite.com/e/pressure-cooker-at-the-lizard-lounge-tickets-2005417572945
 2027-02-05|8:00 PM|The Gravel Project/Sonya Rae Taylor|$23|https://www.eventbrite.com/e/the-gravel-projectsonya-rae-taylor-tickets-2006474099043
 2027-02-06|9:00 PM|Kabir Sen & The Krush Factory|$17|https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088346003
+2027-02-12|8:00 PM|Jen Kearney/Erik White|$23|https://www.eventbrite.com/e/jen-kearneyerik-white-tickets-2005919672739
 2027-02-18|8:00 PM|Legends of Mary|$17|https://www.eventbrite.com/e/legends-of-mary-tickets-2006465526402
+2027-02-26|8:00 PM|Bob Bradshaw Band "Time's Got a Mind Of It's Own" Release with James Rohr|$17|https://www.eventbrite.com/e/bob-bradshaw-band-times-got-a-mind-of-its-own-release-w-james-rohr-tickets-2007735303339
 2027-03-06|9:00 PM|Kabir Sen & The Krush Factory|$17|https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088347006
 2027-04-03|9:00 PM|Kabir Sen & The Krush Factory|$17|https://www.eventbrite.com/e/kabir-sen-the-krush-factory-tickets-1997088348009
 #cantab|https://bostonshows.org/venues/the-cantab-lounge.html (read 2026-12-17)
@@ -230,7 +243,7 @@
 2027-01-23|10:30 PM|Vtr Entertainment|$12|https://tunehatch.com/shows/3af3e2c5-b8df-4336-a815-e06c49b3d094
 2027-01-23|6:30 PM|Steeples & Satellites|$12|https://tunehatch.com/shows/6e1de7c5-6ae2-4430-bd6f-d1c364bc02b8
 2027-01-24|5:00 PM|Haven West Veraguas|$10|https://tunehatch.com/shows/044148f5-f66e-4940-a0e8-29e53d2f5a10
-2027-01-24|8:00 PM|Day-Glow Foxes & Still Counts|$10|https://tunehatch.com/shows/d0fedafe-00e7-4860-9cae-2d251401d781
+2027-01-24|8:00 PM|Day-Glow Foxes, Semi Formal, & Still Counts|$10|https://tunehatch.com/shows/d0fedafe-00e7-4860-9cae-2d251401d781
 2027-01-26|8:00 PM|John Kane|free|https://tunehatch.com/shows/32198551-528e-46ce-b69d-ed519dbf71af
 2027-01-28|8:00 PM|Ten Feet Tall|$15|https://tunehatch.com/shows/b4ac9ef7-f9cd-4b76-a489-d6932c454f0a
 2027-01-29|6:30 PM|Vacant Voice|$15|https://tunehatch.com/shows/013ff958-caa7-4b78-90c3-aa2ee1f85e37
@@ -239,6 +252,7 @@
 2027-01-31|5:00 PM|John Gerard|$10|https://tunehatch.com/shows/6638b681-9a94-43a0-bbc1-6966436fe0a2
 2027-01-31|8:00 PM|Skruple|$10|https://tunehatch.com/shows/8d5b8b09-649f-433c-a58e-eff811eeebf3
 2027-02-02|8:00 PM|Linsy Clark|free|https://tunehatch.com/shows/556f549f-a94c-43a9-854c-3467a769eee7
+2027-02-04|8:00 PM|Kungíz|$10|https://tunehatch.com/shows/73de5ef2-8775-4276-b004-6c772e78b2ff
 2027-02-05|6:30 PM|Toad Patrol|$10|https://tunehatch.com/shows/d537e3d0-96b2-4cb9-adef-a0f863d886e9
 2027-02-05|9:30 PM|Singe|$10|https://tunehatch.com/shows/f4835362-7f6d-45b5-88e6-19249c5ee8e3
 2027-02-06|10:30 PM|Decades Down|$10|https://tunehatch.com/shows/9f2ae6d5-09c1-409a-94aa-c7be67541136
@@ -261,6 +275,7 @@
 2027-03-19|6:30 PM|Unmuted|$10|https://tunehatch.com/shows/4a8f90c0-39ca-48bf-82e0-2a5bc6ff6ff5
 2027-03-25|8:00 PM|Boy Polloi|$10|https://tunehatch.com/shows/bf4ba6a8-ad02-4073-afbb-8bbbbb388d75
 2027-03-26|6:30 PM|NAHreally|$10|https://tunehatch.com/shows/5b25933d-cb7d-40c2-9dec-3bf021f9d6db
+2027-03-28|8:00 PM|McKenna Overdrive|$15|https://tunehatch.com/shows/161b9b0e-6581-4ff0-9e7c-e62aaca1c3f9
 2027-04-03|6:30 PM|Sink or Swim|$10|https://tunehatch.com/shows/5fbaae6b-369d-437b-9711-b279127f726f
 2027-04-04|6:00 PM|The Girlhood Mixtape|$10|https://tunehatch.com/shows/15fd75d4-f4ea-4a9b-96dd-92c299fa97ae
 2027-04-06|9:00 PM|Clockwerk Productions|$10|https://tunehatch.com/shows/df258ade-55b0-49d5-bafb-cc60c776cb53
@@ -268,6 +283,7 @@
 2027-04-10|6:30 PM|Night Talks|$15|https://tunehatch.com/shows/4e5fa8c0-5754-47d8-bde5-d4d3b5ad6afc
 2027-04-11|8:00 PM|Saguaro / The Balsam Firs|$10|https://tunehatch.com/shows/6975d582-e242-48b3-a648-9d86250b0aa0
 2027-04-15|8:00 PM|Tilly Foster|$10|https://tunehatch.com/shows/6b662466-dc0b-4cca-90fa-ffb41ca61067
+2027-05-20|9:00 PM|Groove Atlas|$10|https://tunehatch.com/shows/52b267fb-1504-4d3b-a1ed-678c687e981b
 #citywinery|https://bostonshows.org/venues/city-winery.html (read 2026-12-17)
 2026-12-17|7:30 PM|Shakedown Citi: A Celebration of the Grateful Dead|$33 / all ages|https://tickets.citywinery.com/event/shakedown-citi-ugk7kx
 2026-12-18|7:30 PM|Damien Escobar: Art of a Gentleman Tour|$66 / all ages|https://tickets.citywinery.com/event/damien-escobar-art-of-a-gentleman-tour-ovo15k
@@ -402,11 +418,14 @@
 2027-01-06|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/wfk2wgtrnm9ymkx-4l2jm-s2bbk-zcskn-78epn-xlbl7-cngcg-npstz-hn6sj-dn6dt-bs8m9-z46ds-gmmnf-j3zwb-l2cnz-znt7t-yzzsk-jmg62-km89d-e2td2-x8g93
 2027-01-08|7:00 PM|Construction Party featuring Dave Rempis|$15|https://www.lilypadinman.com/home/2027/1/8/construction-party-featuring-dave-rempis
 2027-01-09|7:30 PM|foodbaby|$10|https://www.lilypadinman.com/home/2027/1/9/foodbaby
+2027-01-10|1:00 PM|Yiddish Dance for Simchas|$20|https://www.lilypadinman.com/home/2027/1/10/yiddish-dance-for-simchas
 2027-01-10|3:00 PM|Jake Leckie Quintet|$10|https://www.lilypadinman.com/home/2027/1/10/jake-leckie-quintet
 2027-01-10|6:30 PM|Emma Blanc - Resection EP Anniversary Show|$15|https://www.lilypadinman.com/home/2027/1/10/emma-blanc-resection-ep-anniversary-show
 2027-01-11|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73
+2027-01-11|5:30 PM|CRLS Jazz Workshop|$5|https://www.lilypadinman.com/home/2027/1/11/crls-jazz-workshop
 2027-01-11|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-73d7e
 2027-01-11|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj
+2027-01-12|7:30 PM|Point 01 Percent|$15|https://www.lilypadinman.com/home/2027/1/12/point-01-percent
 2027-01-13|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g
 2027-01-17|6:00 PM|Allan Chase Quartet|$15|https://www.lilypadinman.com/home/2026/allan-chase-quartet-w-sheryl-bailey-ac42t
 2027-01-17|8:00 PM|Joe Hunt Group|$15|https://www.lilypadinman.com/home/2027-joe-hunt-group
@@ -414,10 +433,13 @@
 2027-01-18|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz
 2027-01-18|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2
 2027-01-20|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n
+2027-01-23|7:00 PM|The Starlings / Beth Kaplan & her Killer Friends / Tom Leach|$15|https://www.lilypadinman.com/home/2027/1/23/the-starlings-beth-kaplan-amp-her-killer-friends-tom-leach
 2027-01-24|12:30 PM|Zoë Knight Studio Winter Recital|free|https://www.lilypadinman.com/home/2027/1/24/zo-knight-studio-winter-recital
+2027-01-24|4:00 PM|Jens Rybo & Trillium Album Release gig + Pace Jay|$15|https://www.lilypadinman.com/home/2027/1/24/jens-rybo-amp-trillium-album-release-gig-pace-jay
 2027-01-25|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/ywrtrppg8anwbf4-3fh88-l3ftc-3mr73-brrfx
 2027-01-25|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg
 2027-01-25|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r6-9549d-dfbj2-rd8b4-7wg38-2r35t-b2m4f-bn6tg-7szpe-pe3kj-y6e9g
+2027-01-26|7:15 PM|Moore and Cannon Quintet||https://www.lilypadinman.com/home/2027/1/26/moore-and-cannon-quintet
 2027-01-27|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3
 2027-01-29|7:15 PM|Barabas - Orbit / Album Launch Concert|$22|https://www.lilypadinman.com/home/2027/1/29/barabas-orbit-album-launch-concert
 2027-01-30|8:00 PM|Jared Sims - Full Circle Album Release|$20|https://www.lilypadinman.com/home/2027/1/30/jared-sims-full-circle-album-release
@@ -427,6 +449,7 @@
 2027-02-02|10:00 PM|Nathaniel Plocinski Quartet|$10|https://www.lilypadinman.com/home/2027/2/2/nathaniel-plocinski-quartet
 2027-02-03|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing
 2027-02-03|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92
+2027-02-04|7:30 PM|The Cry Birds|$15|https://www.lilypadinman.com/home/2027/2/4/the-cry-birds
 2027-02-07|6:30 PM|Melissa Kassel & Tom Zicarelli Group|$15|https://www.lilypadinman.com/home/2027/2/7/melissa-kassel-tom-zicarelli-group
 2027-02-08|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/g4a5d9pfpb8x4n9-5p3lt-29gpk-zw8hj-w8yr8-3e4pl-g62nw
 2027-02-08|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78
@@ -443,26 +466,55 @@
 2027-02-22|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs
 2027-02-22|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g2n-2ny2z
 2027-02-24|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8lxnm-y8dpe-9e2es-t4z4g-dlt6n-534h3-5tb92-rznfa-r3swe-72fmf
+2027-02-26|10:00 PM|Duncan Van Norden / Alex Sanders / Palermo|$10|https://www.lilypadinman.com/home/2027/2/26/duncan-van-norden-alex-sanders-palermo
 2027-02-27|10:15 PM|Indie Sleaze Night|$10|https://www.lilypadinman.com/home/2027/2/27/indie-sleaze-night
 2027-03-01|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027
 2027-03-01|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7
 2027-03-01|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2027
 2027-03-03|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh
+2027-03-03|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027
 2027-03-06|7:30 PM|Kate Yeager|$15|https://www.lilypadinman.com/home/2027/3/6/kate-yeager
 2027-03-08|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg
 2027-03-08|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync
 2027-03-08|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh-c9yrx-lhd5t-abg8d-646n6-4tbmw-524y4-z8ca3-ad5g2-eeepz-r4amt-7jyxm-8l9bt-g3xmr-753hl-9w4r6-9549d-l7z4y-gknre-53z7s-5wf6m-rhe75-9pabg-y427r-hdxb2-c5g2n-2ny2z-hyx4s
+2027-03-10|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy
 2027-03-11|7:30 PM|Knats|$20|https://www.lilypadinman.com/home/2027/3/11/knats
 2027-03-15|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-cd94m
 2027-03-15|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63
 2027-03-15|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
+2027-03-17|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm
 2027-03-22|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr
 2027-03-22|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg
 2027-03-22|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/wn7atedz7ex349t
 2027-03-23|7:00 PM|Ryley Walker|$20|https://www.lilypadinman.com/home/2027/ryley-walker
+2027-03-24|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk
+2027-03-29|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne
+2027-03-29|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh
+2027-03-29|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk
+2027-03-31|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx
+2027-04-05|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p
+2027-04-05|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d
+2027-04-05|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd
 2027-04-07|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t
+2027-04-07|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j
+2027-04-12|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s
+2027-04-12|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-2e2pt
+2027-04-12|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa
+2027-04-14|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8
+2027-04-19|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-isdj-46ylg-bderr-nlc6p-x58m9
+2027-04-19|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/25kemlwjygsh8fz-j3d78-dzmxs-ltync-yh8lg-teb8d-ln6bw
+2027-04-19|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd
 2027-04-21|6:00 PM|Benno Marmur Quartet – Cellar Live Album Release Concert|$30|https://www.lilypadinman.com/home/2027/4/21/benno-marmur-quartet-cellar-live-album-release-concert
+2027-04-21|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke
+2027-04-26|10:00 PM|The Fringe|$10|https://www.lilypadinman.com/home/fringe-2027-cd94m-n7lne-h9m8s-43gjw
+2027-04-26|7:00 PM|Elan Mehler Trio|$10|https://www.lilypadinman.com/home/hcw3yfyh3bnf77z-npgtg-cm76x-fw5yn-pwyh7-9ja63-wk8sh-2e2pt-rfcf5
+2027-04-26|8:30 PM|Jerry Bergonzi Quartet|$10|https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa-3zhw7
+2027-04-28|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf
 2027-05-05|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp
+2027-05-05|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl
+2027-05-12|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8
+2027-05-19|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl
+2027-05-26|8:15 PM|Gill Aharon Trio|$10|https://www.lilypadinman.com/home/gill-aharon-trio-2027-l7bpy-ajgbm-hr7bk-mx8wx-wzn7j-9rfc8-njlke-lfmhf-b8pjl-ylgf8-dmdrl-2ddbc
 2027-06-02|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp-dlkd9
 2027-07-07|6:30 PM|Bert Seager's Heart of Hearing|$5|https://www.lilypadinman.com/home/2027/bert-seagers-heart-of-hearing-3p5jh-gyl4t-sz3bp-dlkd9-j75hn
 #bebop|https://bostonshows.org/venues/the-bebop.html (read 2026-12-17)
@@ -577,6 +629,8 @@
 2027-03-14|3:00 PM|Sado Domestics||https://squarerootrozzie.com/events/
 2027-03-19|8:00 PM|New Pope, SWRM and Upper Wilds||https://squarerootrozzie.com/events/
 2027-03-20|8:00 PM|John Howard Band, Pneumatics and the New Tellers||https://squarerootrozzie.com/events/
+2027-03-21|4:00 PM|Mess Around||https://squarerootrozzie.com/events/
+2027-03-26|8:00 PM|The Melt||https://squarerootrozzie.com/events/
 #wallyscafe|https://bostonshows.org/venues/wallys-cafe.html (read 2026-12-17)
 2026-12-17|7:00 PM|Benjamin Kassner Quintet|Free / 21+|
 2026-12-17|10:00 PM|Timba Messengers|Free / 21+|
@@ -638,3 +692,13 @@
 2027-01-19|9:00 PM|The A-Beez|free|https://wallyscafe.com/ritual/
 2027-01-20|10:00 PM|NWASoul|free|https://wallyscafe.com/ritual/
 2027-01-20|7:00 PM|Benjamin Kassner Quintet|free|https://wallyscafe.com/ritual/
+2027-01-21|10:00 PM|Timba Messengers|free|https://wallyscafe.com/ritual/
+2027-01-21|7:00 PM|Benjamin Kassner Quintet|free|https://wallyscafe.com/ritual/
+2027-01-22|10:00 PM|Noah Preminger Quintet|free|https://wallyscafe.com/ritual/
+2027-01-22|7:00 PM|Gabriel Maia Quintet|free|https://wallyscafe.com/ritual/
+2027-01-23|10:00 PM|Noah Preminger Quintet|free|https://wallyscafe.com/ritual/
+2027-01-23|7:00 PM|Otto Cook-Sharp Quintet|free|https://wallyscafe.com/ritual/
+2027-01-24|9:00 PM|Camilla Montero|free|https://wallyscafe.com/ritual/
+2027-01-25|9:00 PM|Berklee Blues Band|free|https://wallyscafe.com/ritual/
+2027-01-26|7:00 PM|Gabriel Maia Quintet|free|https://wallyscafe.com/ritual/
+2027-01-26|9:00 PM|The A-Beez|free|https://wallyscafe.com/ritual/

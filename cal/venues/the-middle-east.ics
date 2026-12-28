@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a8107e9f23966cf71f6e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
 DTEND;TZID=America/New_York:20261229T220000
 SUMMARY:Juhraj\, Grizzlies
@@ -42,7 +42,7 @@ URL:https://www.ticketweb.com/event/juhraj-grizzlies-middle-east-upstairs-t
 END:VEVENT
 BEGIN:VEVENT
 UID:43772a69a307e6aa5f72@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261229T213000
 DTEND;TZID=America/New_York:20261230T003000
 SUMMARY:Mood
@@ -57,7 +57,7 @@ URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:b35349b4b492a4144731@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261230T190000
 DTEND;TZID=America/New_York:20261230T220000
 SUMMARY:Ritual Grief\, The Spiral Continuum\, Screams of Hockomock\, Gravew
@@ -74,7 +74,7 @@ URL:https://www.ticketweb.com/event/ritual-grief-the-spiral-continuum-middl
 END:VEVENT
 BEGIN:VEVENT
 UID:d9eb0482dce649d545aa@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T200000
 DTEND;TZID=America/New_York:20261231T230000
 SUMMARY:Diode
@@ -89,7 +89,7 @@ URL:https://www.ticketweb.com/event/diode-sonia-tickets/14429194?pl=mideast
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd7aad5d9ab255bd076@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261231T210000
 DTEND;TZID=America/New_York:20270101T000000
 SUMMARY:Mourning Night NYE – Y2K27
@@ -104,7 +104,7 @@ URL:https://www.ticketweb.com/event/mourning-night-nye-middle-east-downstai
 END:VEVENT
 BEGIN:VEVENT
 UID:d61b564644a8250fa762@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T170000
 DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:Taha Gazipour
@@ -119,7 +119,7 @@ URL:https://www.ticketweb.com/event/taha-gazipour-middle-east-cornerbakery-
 END:VEVENT
 BEGIN:VEVENT
 UID:53facc7abb7def03dc91@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T200000
 DTEND;TZID=America/New_York:20270102T230000
 SUMMARY:Black Helicopter
@@ -134,7 +134,7 @@ URL:https://www.ticketweb.com/event/black-helicopter-middle-east-upstairs-t
 END:VEVENT
 BEGIN:VEVENT
 UID:240cd2ac3cef5fc60334@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T210000
 DTEND;TZID=America/New_York:20270103T000000
 SUMMARY:Global Entry
@@ -149,7 +149,7 @@ URL:https://www.ticketweb.com/event/global-entry-middle-east-cornerbakery-t
 END:VEVENT
 BEGIN:VEVENT
 UID:f68456c1edffffd0ab04@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270102T220000
 DTEND;TZID=America/New_York:20270103T010000
 SUMMARY:Disco Fatale
@@ -164,7 +164,7 @@ URL:https://www.ticketweb.com/event/disco-fatale-middle-east-zuzu-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:ec03845a1d101b65b1dd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270105T210000
 DTEND;TZID=America/New_York:20270106T000000
 SUMMARY:Mood
@@ -179,7 +179,7 @@ URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:b7b3fd03386030f7f91f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270105T213000
 DTEND;TZID=America/New_York:20270106T003000
 SUMMARY:Mike Messina Presents: PUNK-A-CANA ft. Weigh Boat\, The Grommets\, 
@@ -195,7 +195,7 @@ URL:https://www.ticketweb.com/event/mike-messina-presents-punk-a-middle-eas
 END:VEVENT
 BEGIN:VEVENT
 UID:06c3610dd0e3caa32489@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T220000
 SUMMARY:Otay:oni\, HIRRS\, Fed Ash
@@ -210,7 +210,7 @@ URL:https://www.ticketweb.com/event/otayoni-hirrs-fed-ash-middle-east-upsta
 END:VEVENT
 BEGIN:VEVENT
 UID:27b5c8d119e691ee9305@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270107T210000
 DTEND;TZID=America/New_York:20270108T000000
 SUMMARY:Patchwork
@@ -225,7 +225,7 @@ URL:https://www.ticketweb.com/event/patchwork-middle-east-zuzu-tickets/1440
 END:VEVENT
 BEGIN:VEVENT
 UID:358799e9d0f982277654@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270108T190000
 DTEND;TZID=America/New_York:20270108T220000
 SUMMARY:DUUNES\, The Broken View\, Jessica Woodlee
@@ -240,7 +240,7 @@ URL:https://www.ticketweb.com/event/duunes-the-broken-view-jessica-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:c82fa65b3e29e27937e3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270109T200000
 DTEND;TZID=America/New_York:20270109T230000
 SUMMARY:Scattered Remnants\, Anthropophagous\, Worm Altar\, Morgue
@@ -256,8 +256,23 @@ URL:https://www.ticketweb.com/event/scattered-remnants-anthropophagous-worm
  tewp
 END:VEVENT
 BEGIN:VEVENT
+UID:5302b6997c9ec4c90f44@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270110T200000
+DTEND;TZID=America/New_York:20270110T230000
+SUMMARY:HELLBOUND 2 YEAR ANNIVERSARY
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/hellbound-2-year-anniversary-sonia-tickets/15142713?pl=
+ mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmus
+ ic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and prices c
+ an change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/hellbound-2-year-anniversary-sonia-tick
+ ets/15142713?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
 UID:b344912dfbcae3e7ed82@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270110T210000
 DTEND;TZID=America/New_York:20270111T000000
 SUMMARY:Housewerk
@@ -272,7 +287,7 @@ URL:https://www.ticketweb.com/event/housewerk-middle-east-zuzu-tickets/1440
 END:VEVENT
 BEGIN:VEVENT
 UID:325d267a1d46bb4255b1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T220000
 SUMMARY:Keenan TreVon — Flowers After Dark Tour
@@ -287,7 +302,7 @@ URL:https://www.ticketweb.com/event/keenan-trevon-middle-east-upstairs-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:2599130ba2a81a38ea59@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270112T210000
 DTEND;TZID=America/New_York:20270113T000000
 SUMMARY:Mood
@@ -302,7 +317,7 @@ URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:62811162658b46a8e23e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T193000
 DTEND;TZID=America/New_York:20270115T223000
 SUMMARY:Slamwich\, Iron Gate\, Martial Law\, Altar
@@ -317,7 +332,7 @@ URL:https://www.ticketweb.com/event/slamwich-iron-gate-martial-law-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:7ba1df24a29ee943f1dc@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T203000
 DTEND;TZID=America/New_York:20270115T233000
 SUMMARY:House of Heavy
@@ -332,7 +347,7 @@ URL:https://www.ticketweb.com/event/house-of-heavy-middle-east-downstairs-t
 END:VEVENT
 BEGIN:VEVENT
 UID:baf105378fc67689998c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270115T213000
 DTEND;TZID=America/New_York:20270116T003000
 SUMMARY:Efemmeral Sounds
@@ -347,7 +362,7 @@ URL:https://www.ticketweb.com/event/efemmeral-sounds-middle-east-cornerbake
 END:VEVENT
 BEGIN:VEVENT
 UID:24dc5ad348d8129ed1d0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T170000
 DTEND;TZID=America/New_York:20270116T200000
 SUMMARY:Luke Barrozo
@@ -362,7 +377,7 @@ URL:https://www.ticketweb.com/event/luke-barrozo-middle-east-cornerbakery-t
 END:VEVENT
 BEGIN:VEVENT
 UID:cc3a5ce397f01ff02172@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:Drown\, King Jeremy\, Stone Temple Posers
@@ -378,7 +393,7 @@ URL:https://www.ticketweb.com/event/drown-king-jeremy-stone-temple-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:8cd90c5450b233ae3b70@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T190000
 DTEND;TZID=America/New_York:20270116T220000
 SUMMARY:Wikka\, Turbo Goth\, Morgan Cole Brown
@@ -393,7 +408,7 @@ URL:https://www.ticketweb.com/event/wikka-turbo-goth-morgan-cole-middle-eas
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7d5c5a8c0c3049ce6f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270116T211500
 DTEND;TZID=America/New_York:20270117T001500
 SUMMARY:Nightshift: Dungeon Sessions ft. Rhythmatic\, Symbiosa\, Rvnskvll\,
@@ -411,7 +426,7 @@ URL:https://www.ticketweb.com/event/nightshift-dungeon-sessions-ft-rhythmat
 END:VEVENT
 BEGIN:VEVENT
 UID:b3e90a195541602ba69e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T120000
 DTEND;TZID=America/New_York:20270117T150000
 SUMMARY:Sin Against Sin\, Outta Pocket\, Special Move\, Back of Tha Neck\, 
@@ -427,7 +442,7 @@ URL:https://www.ticketweb.com/event/sin-against-sin-outta-pocket-middle-eas
 END:VEVENT
 BEGIN:VEVENT
 UID:2d936c5f9fe8df191b53@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270117T190000
 DTEND;TZID=America/New_York:20270117T220000
 SUMMARY:Killing It Entertainment Presents: Sevalynn\, The Greying\, KNIVES\
@@ -444,7 +459,7 @@ URL:https://www.ticketweb.com/event/killing-it-entertainment-presents-seval
 END:VEVENT
 BEGIN:VEVENT
 UID:119450154d127369ba6c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270119T210000
 DTEND;TZID=America/New_York:20270120T000000
 SUMMARY:Mood
@@ -459,7 +474,7 @@ URL:https://www.ticketweb.com/event/mood-middle-east-cornerbakery-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:8ec6e0fecc3ed580f651@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T220000
 SUMMARY:Moosi\, Couvo\, Wisterio\, Human Mascot
@@ -474,7 +489,7 @@ URL:https://www.ticketweb.com/event/moosi-couvo-wisterio-human-mascot-middl
 END:VEVENT
 BEGIN:VEVENT
 UID:8dd80bd411bef79a2912@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270120T210000
 DTEND;TZID=America/New_York:20270121T000000
 SUMMARY:Battlemode Presents: Chip City
@@ -489,7 +504,7 @@ URL:https://www.ticketweb.com/event/battlemode-presents-chip-city-middle-ea
 END:VEVENT
 BEGIN:VEVENT
 UID:d515ae7ceb276efca273@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T190000
 DTEND;TZID=America/New_York:20270121T220000
 SUMMARY:Dead Pioneers\, Neighborhood Shit\, Dizeaze\, Cartridge
@@ -504,7 +519,7 @@ URL:https://www.ticketweb.com/event/dead-pioneers-neighborhood-shit-dizeaze
 END:VEVENT
 BEGIN:VEVENT
 UID:83eb873e88a31dc4165a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270121T210000
 DTEND;TZID=America/New_York:20270122T000000
 SUMMARY:No Frills
@@ -519,7 +534,7 @@ URL:https://www.ticketweb.com/event/no-frills-middle-east-zuzu-tickets/1510
 END:VEVENT
 BEGIN:VEVENT
 UID:8784047698e0dde74fc4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270122T210000
 DTEND;TZID=America/New_York:20270123T000000
 SUMMARY:Toonz From the Crypt III Album Release Party
@@ -533,8 +548,38 @@ URL:https://www.ticketweb.com/event/toonz-from-the-crypt-iii-sonia-tickets/
  15100503?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
+UID:3252d40e632526e78434@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270124T170000
+DTEND;TZID=America/New_York:20270124T200000
+SUMMARY:Ollie Gullick
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/-ollie-gullick-middle-east-cornerbakery-tickets/1432333
+ 4?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarb
+ izmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pri
+ ces can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/-ollie-gullick-middle-east-cornerbakery
+ -tickets/14323334?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
+UID:9a5c52db37f482ad2d32@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270124T210000
+DTEND;TZID=America/New_York:20270125T000000
+SUMMARY:MetaFaction
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/metafaction-middle-east-zuzu-tickets/15051403?pl=mideas
+ tclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com
+ /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
+ nge\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/metafaction-middle-east-zuzu-tickets/15
+ 051403?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
 UID:04f04bf7b6de3769c91e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270126T183000
 DTEND;TZID=America/New_York:20270126T213000
 SUMMARY:Never Easy\, Wayside\, Postdrome
@@ -549,7 +594,7 @@ URL:https://www.ticketweb.com/event/never-easy-wayside-postdrome-middle-eas
 END:VEVENT
 BEGIN:VEVENT
 UID:1c78a15ae8b670734a74@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270127T190000
 DTEND;TZID=America/New_York:20270127T220000
 SUMMARY:The Jet Black Band\, Laslau\, Jasper Derrick
@@ -564,7 +609,7 @@ URL:https://www.ticketweb.com/event/the-jet-black-band-laslau-middle-east-u
 END:VEVENT
 BEGIN:VEVENT
 UID:28c32ec7951640523113@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270129T190000
 DTEND;TZID=America/New_York:20270129T220000
 SUMMARY:Boy Golden
@@ -579,7 +624,7 @@ URL:https://www.ticketweb.com/event/boy-golden-middle-east-upstairs-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:45dc558ea619e25a3998@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270129T213000
 DTEND;TZID=America/New_York:20270130T003000
 SUMMARY:Blisspop Presents: Hot in Herre
@@ -595,7 +640,7 @@ URL:https://www.ticketweb.com/event/blisspop-presents-hot-in-herre-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:bfe67ba3beac9c3f4914@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270130T220000
 DTEND;TZID=America/New_York:20270131T010000
 SUMMARY:NU-NRG Presents: Deluge ft. Single Grind\, Gavin Quinn
@@ -610,7 +655,7 @@ URL:https://www.ticketweb.com/event/nu-nrg-presents-deluge-ft-middle-east-z
 END:VEVENT
 BEGIN:VEVENT
 UID:200de1da4a954b39aa7c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270202T190000
 DTEND;TZID=America/New_York:20270202T220000
 SUMMARY:Hot Freaks
@@ -625,7 +670,7 @@ URL:https://www.ticketweb.com/event/hot-freaks-sonia-tickets/14345664?pl=mi
 END:VEVENT
 BEGIN:VEVENT
 UID:784c00f4997566928be3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270204T190000
 DTEND;TZID=America/New_York:20270204T220000
 SUMMARY:Proleter\, Massive Nightmares\, Primitive Sounds
@@ -642,7 +687,7 @@ URL:https://www.ticketweb.com/event/proleter-massive-nightmares-primitive-s
 END:VEVENT
 BEGIN:VEVENT
 UID:4eae0eb48efb275e1b4e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270204T190000
 DTEND;TZID=America/New_York:20270204T220000
 SUMMARY:Ve'ondre Mitchell\, Benicio Bryant\, Blood Sisters
@@ -658,7 +703,7 @@ URL:https://www.ticketweb.com/event/veondre-mitchell-benicio-bryant-blood-m
 END:VEVENT
 BEGIN:VEVENT
 UID:56df052f6eb527ae80cb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270205T200000
 DTEND;TZID=America/New_York:20270205T230000
 SUMMARY:That 1 Guy
@@ -673,7 +718,7 @@ URL:https://www.ticketweb.com/event/that-1-guy-middle-east-upstairs-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:f774372099bf49f84140@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270206T190000
 DTEND;TZID=America/New_York:20270206T220000
 SUMMARY:Joker's Republic\, The Pomps\, The New Limits
@@ -688,7 +733,7 @@ URL:https://www.ticketweb.com/event/jokers-republic-the-pomps-the-middle-ea
 END:VEVENT
 BEGIN:VEVENT
 UID:71ba81218b8f0690e9f0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270207T190000
 DTEND;TZID=America/New_York:20270207T220000
 SUMMARY:The Band Feel
@@ -703,7 +748,7 @@ URL:https://www.ticketweb.com/event/the-band-feel-middle-east-upstairs-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:90f4c0a813440a2d3b07@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270209T190000
 DTEND;TZID=America/New_York:20270209T220000
 SUMMARY:Starbenders
@@ -718,7 +763,7 @@ URL:https://www.ticketweb.com/event/starbenders-middle-east-upstairs-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:fd3fcc8683c1f002b114@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T220000
 SUMMARY:Amelia Day\, Sarah Gross
@@ -733,7 +778,7 @@ URL:https://www.ticketweb.com/event/amelia-day-sarah-gross-middle-east-upst
 END:VEVENT
 BEGIN:VEVENT
 UID:78928df03d53d75d0300@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270211T190000
 DTEND;TZID=America/New_York:20270211T220000
 SUMMARY:Showly\, Tye Henney\, 4five6\, King Brickz\, Exit Fame
@@ -748,7 +793,7 @@ URL:https://www.ticketweb.com/event/showly-tye-henney-4five6-king-sonia-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:98b08f7aa78caa4f2188@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270212T190000
 DTEND;TZID=America/New_York:20270212T220000
 SUMMARY:Nat & Alex Wolff: The Soon Tour
@@ -763,7 +808,7 @@ URL:https://www.ticketweb.com/event/nat-alex-wolff-the-sonia-tickets/150713
 END:VEVENT
 BEGIN:VEVENT
 UID:6ac25f27b0b1a53abfc5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270213T190000
 DTEND;TZID=America/New_York:20270213T220000
 SUMMARY:ZepAlive
@@ -778,7 +823,7 @@ URL:https://www.ticketweb.com/event/zepalive-middle-east-upstairs-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:081c98e1f678c1007ab1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270217T180000
 DTEND;TZID=America/New_York:20270217T210000
 SUMMARY:Grayskull Booking Presents : Dying Fetus\, Cryptopsy\, Gorgasm
@@ -793,7 +838,7 @@ URL:https://www.ticketweb.com/event/grayskull-booking-presents-dying-sonia-
 END:VEVENT
 BEGIN:VEVENT
 UID:dd3111030fe6441dba6c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270217T190000
 DTEND;TZID=America/New_York:20270217T220000
 SUMMARY:Myles Bullen\, Troll 2
@@ -808,7 +853,7 @@ URL:https://www.ticketweb.com/event/myles-bullen-troll-2-middle-east-upstai
 END:VEVENT
 BEGIN:VEVENT
 UID:e20bead094e1a05370d1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270218T190000
 DTEND;TZID=America/New_York:20270218T220000
 SUMMARY:Ronobir
@@ -823,7 +868,7 @@ URL:https://www.ticketweb.com/event/ronobir-middle-east-upstairs-tickets/14
 END:VEVENT
 BEGIN:VEVENT
 UID:85974152e088203cc7b1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270220T213000
 DTEND;TZID=America/New_York:20270221T003000
 SUMMARY:Bass Collective Presents: Bass Face Saturdays
@@ -838,7 +883,7 @@ URL:https://www.ticketweb.com/event/bass-collective-presents-bass-face-midd
 END:VEVENT
 BEGIN:VEVENT
 UID:0a62793b1c132454bf7f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270221T190000
 DTEND;TZID=America/New_York:20270221T220000
 SUMMARY:Lydia Loveless
@@ -853,7 +898,7 @@ URL:https://www.ticketweb.com/event/lydia-loveless-middle-east-upstairs-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:8e242788fa182f4d09ac@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270223T190000
 DTEND;TZID=America/New_York:20270223T220000
 SUMMARY:quickly\, quickly
@@ -868,7 +913,7 @@ URL:https://www.ticketweb.com/event/quickly-quickly-middle-east-upstairs-ti
 END:VEVENT
 BEGIN:VEVENT
 UID:ee52ca746e5ea2965243@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270225T190000
 DTEND;TZID=America/New_York:20270225T220000
 SUMMARY:Luca Fogale
@@ -883,7 +928,7 @@ URL:https://www.ticketweb.com/event/luca-fogale-middle-east-upstairs-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:983ab01652dec5e3b089@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270225T190000
 DTEND;TZID=America/New_York:20270225T220000
 SUMMARY:Surfer Girl\, South Summit\, JOBY!
@@ -899,7 +944,7 @@ URL:https://www.ticketweb.com/event/surfer-girl-south-summit-joby-middle-ea
 END:VEVENT
 BEGIN:VEVENT
 UID:88139769658bf4361385@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270305T200000
 DTEND;TZID=America/New_York:20270305T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -914,7 +959,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:457bb37c1b33aa8982c7@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270305T210000
 DTEND;TZID=America/New_York:20270306T000000
 SUMMARY:The Matrix Rave
@@ -929,7 +974,7 @@ URL:https://www.ticketweb.com/event/the-matrix-rave-middle-east-downstairs-
 END:VEVENT
 BEGIN:VEVENT
 UID:49539cb6aacf6e660a5f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270306T200000
 DTEND;TZID=America/New_York:20270306T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -944,7 +989,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:81a3056b3fbfd857deb5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270307T180000
 DTEND;TZID=America/New_York:20270307T210000
 SUMMARY:Indie Movie Soundtrack Live
@@ -959,7 +1004,7 @@ URL:https://www.ticketweb.com/event/indie-movie-soundtrack-live-middle-east
 END:VEVENT
 BEGIN:VEVENT
 UID:579a7babead911a95db4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270307T200000
 DTEND;TZID=America/New_York:20270307T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -974,7 +1019,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:b06ddc05ad46196f5ccf@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T200000
 DTEND;TZID=America/New_York:20270308T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -989,7 +1034,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f6f697f92d2752e221@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270309T200000
 DTEND;TZID=America/New_York:20270309T230000
 SUMMARY:LIVE! On Stage: Jonathan Richman featuring Tommy Larkins
@@ -1004,7 +1049,7 @@ URL:https://www.ticketweb.com/event/live-on-stage-jonathan-richman-middle-e
 END:VEVENT
 BEGIN:VEVENT
 UID:24bcffe498e6475edd5a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270310T180000
 DTEND;TZID=America/New_York:20270310T210000
 SUMMARY:Tyr\, Dynazty\, Dominum\, Edge of Paradise
@@ -1019,7 +1064,7 @@ URL:https://www.ticketweb.com/event/tyr-dynazty-dominum-edge-of-middle-east
 END:VEVENT
 BEGIN:VEVENT
 UID:d7d6038b9f1ebe50dd50@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270312T190000
 DTEND;TZID=America/New_York:20270312T220000
 SUMMARY:Henry Jamison
@@ -1034,7 +1079,7 @@ URL:https://www.ticketweb.com/event/henry-jamison-middle-east-upstairs-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:e3796b17aaf698a1cd97@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T190000
 DTEND;TZID=America/New_York:20270313T220000
 SUMMARY:SunSquabi
@@ -1049,7 +1094,7 @@ URL:https://www.ticketweb.com/event/sunsquabi-middle-east-downstairs-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:edb50ec10b4a2e4c5065@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270313T200000
 DTEND;TZID=America/New_York:20270313T230000
 SUMMARY:CLRS Presents: Caso
@@ -1064,7 +1109,7 @@ URL:https://www.ticketweb.com/event/clrs-presents-middle-east-upstairs-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:36116421abda2a5dcfaa@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270314T183000
 DTEND;TZID=America/New_York:20270314T213000
 SUMMARY:SOAK\, Land of Talk
@@ -1079,7 +1124,7 @@ URL:https://www.ticketweb.com/event/soak-land-of-talk-sonia-tickets/1504416
 END:VEVENT
 BEGIN:VEVENT
 UID:a86bd3fb825122584b0c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270316T190000
 DTEND;TZID=America/New_York:20270316T220000
 SUMMARY:Anna Shoemaker
@@ -1094,7 +1139,7 @@ URL:https://www.ticketweb.com/event/anna-shoemaker-middle-east-upstairs-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:6079fce1f84fde128b2c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270317T190000
 DTEND;TZID=America/New_York:20270317T220000
 SUMMARY:Jesse Beaman
@@ -1109,7 +1154,7 @@ URL:https://www.ticketweb.com/event/jesse-beaman-middle-east-upstairs-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:cfa6870cb996ed13dbde@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270318T183000
 DTEND;TZID=America/New_York:20270318T213000
 SUMMARY:Niko Rubio
@@ -1124,7 +1169,7 @@ URL:https://www.ticketweb.com/event/niko-rubio-sonia-tickets/15104193?pl=mi
 END:VEVENT
 BEGIN:VEVENT
 UID:2cca615f899ecdd633f7@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270319T200000
 DTEND;TZID=America/New_York:20270319T230000
 SUMMARY:Primal Disco w/ Eliza J\, Michael V\, Xuxa\, Jess Here
@@ -1139,7 +1184,7 @@ URL:https://www.ticketweb.com/event/primal-disco-w-eliza-j-sonia-tickets/15
 END:VEVENT
 BEGIN:VEVENT
 UID:a40fd3ac5d4e6209653e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270320T190000
 DTEND;TZID=America/New_York:20270320T220000
 SUMMARY:Narrow Head\, Soul Blind\, Seko
@@ -1153,8 +1198,24 @@ URL:https://www.ticketweb.com/event/narrow-head-soul-blind-seko-middle-east
  -downstairs-tickets/14448724?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
+UID:f3c8703230eda5fbf9b5@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270321T180000
+DTEND;TZID=America/New_York:20270321T210000
+SUMMARY:Lack of Interest\, Peace Test\, Mercy Mission\, Search Warrant\, Er
+ upt
+LOCATION:The Middle East\, Cambridge\, MA
+DESCRIPTION:Venue: The Middle East\, Cambridge\, MA\nDetails: https://www.t
+ icketweb.com/event/lack-of-interest-peace-test-middle-east-upstairs-ticket
+ s/15142753?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1li
+ ve.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Time
+ s and prices can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/lack-of-interest-peace-test-middle-east
+ -upstairs-tickets/15142753?pl=mideastclub&REFID=clientsitewp
+END:VEVENT
+BEGIN:VEVENT
 UID:c729382cbf163c7f176e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T220000
 SUMMARY:Brooke Alexx: Dream Girl Tour
@@ -1169,7 +1230,7 @@ URL:https://www.ticketweb.com/event/brooke-alexx-dream-girl-tour-sonia-tick
 END:VEVENT
 BEGIN:VEVENT
 UID:6b2e97b728fe3ac4f752@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T220000
 SUMMARY:Call It Off
@@ -1184,7 +1245,7 @@ URL:https://www.ticketweb.com/event/call-it-off-middle-east-upstairs-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:22937c6cf53e38b2dac6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270324T190000
 DTEND;TZID=America/New_York:20270324T220000
 SUMMARY:Doom Gong
@@ -1199,7 +1260,7 @@ URL:https://www.ticketweb.com/event/doom-gong-middle-east-upstairs-tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:071a21103affb26a5f9d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270327T190000
 DTEND;TZID=America/New_York:20270327T220000
 SUMMARY:SZN4
@@ -1214,7 +1275,7 @@ URL:https://www.ticketweb.com/event/szn4-middle-east-downstairs-tickets/150
 END:VEVENT
 BEGIN:VEVENT
 UID:f2b8879b59ab970ab358@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270328T190000
 DTEND;TZID=America/New_York:20270328T220000
 SUMMARY:Martin Luke Brown
@@ -1229,7 +1290,7 @@ URL:https://www.ticketweb.com/event/martin-luke-brown-middle-east-upstairs-
 END:VEVENT
 BEGIN:VEVENT
 UID:b1968fa4f8d6ad74b4b3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270330T190000
 DTEND;TZID=America/New_York:20270330T220000
 SUMMARY:Couch Dog
@@ -1244,7 +1305,7 @@ URL:https://www.ticketweb.com/event/couch-dog-middle-east-upstairs-tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:db13a97e1d753705ee2a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270401T190000
 DTEND;TZID=America/New_York:20270401T220000
 SUMMARY:New Translations
@@ -1259,7 +1320,7 @@ URL:https://www.ticketweb.com/event/new-translations-middle-east-upstairs-t
 END:VEVENT
 BEGIN:VEVENT
 UID:5d6bb0af2d1ac242b6b7@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270402T193000
 DTEND;TZID=America/New_York:20270402T223000
 SUMMARY:Marielle Kraft
@@ -1274,7 +1335,7 @@ URL:https://www.ticketweb.com/event/marielle-kraft-sonia-tickets/15101153?p
 END:VEVENT
 BEGIN:VEVENT
 UID:7f2fa84cc019b53af83c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270404T190000
 DTEND;TZID=America/New_York:20270404T220000
 SUMMARY:Nero's Day at Disneyland
@@ -1289,7 +1350,7 @@ URL:https://www.ticketweb.com/event/neros-day-at-disneyland-sonia-tickets/1
 END:VEVENT
 BEGIN:VEVENT
 UID:1931ad2903bdf2024cbb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270407T190000
 DTEND;TZID=America/New_York:20270407T220000
 SUMMARY:Heartbent
@@ -1304,7 +1365,7 @@ URL:https://www.ticketweb.com/event/heartbent-middle-east-upstairs-tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:199f4ba05836335f1f1a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270407T190000
 DTEND;TZID=America/New_York:20270407T220000
 SUMMARY:The Backfires
@@ -1319,7 +1380,7 @@ URL:https://www.ticketweb.com/event/the-backfires-sonia-tickets/15056843?pl
 END:VEVENT
 BEGIN:VEVENT
 UID:0a7f3e293461ba806872@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270408T190000
 DTEND;TZID=America/New_York:20270408T220000
 SUMMARY:Minka & The Dream Eaters
@@ -1334,7 +1395,7 @@ URL:https://www.ticketweb.com/event/minka-the-dream-eaters-middle-east-upst
 END:VEVENT
 BEGIN:VEVENT
 UID:10c4ed6e89fd16d25267@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270410T200000
 DTEND;TZID=America/New_York:20270410T230000
 SUMMARY:Dark Spring Boston Festival
@@ -1349,7 +1410,7 @@ URL:https://www.ticketweb.com/event/dark-spring-boston-festival-middle-east
 END:VEVENT
 BEGIN:VEVENT
 UID:974efe055716c362704d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270414T190000
 DTEND;TZID=America/New_York:20270414T220000
 SUMMARY:VEAUX
@@ -1364,7 +1425,7 @@ URL:https://www.ticketweb.com/event/veaux-middle-east-upstairs-tickets/1444
 END:VEVENT
 BEGIN:VEVENT
 UID:cda6651cbe97264ebc8d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270415T190000
 DTEND;TZID=America/New_York:20270415T220000
 SUMMARY:Guitar Wolf – Coelacanth Galaxy Tour
@@ -1379,7 +1440,7 @@ URL:https://www.ticketweb.com/event/guitar-wolf-coelacanth-sonia-tickets/15
 END:VEVENT
 BEGIN:VEVENT
 UID:a51e88bab2b64fc37119@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270415T190000
 DTEND;TZID=America/New_York:20270415T220000
 SUMMARY:Uncle Strut
@@ -1394,7 +1455,7 @@ URL:https://www.ticketweb.com/event/uncle-strut-middle-east-upstairs-ticket
 END:VEVENT
 BEGIN:VEVENT
 UID:f638785b73020af149a9@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270416T190000
 DTEND;TZID=America/New_York:20270416T220000
 SUMMARY:Billy Marchiafava: The Billy Show
@@ -1410,7 +1471,7 @@ URL:https://www.ticketweb.com/event/billy-marchiafava-the-billy-show-middle
 END:VEVENT
 BEGIN:VEVENT
 UID:22c544947cbb0df8b3a4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270416T190000
 DTEND;TZID=America/New_York:20270416T220000
 SUMMARY:David J (Bauhaus / Love & Rockets) \, Dusty Gannon (Vision Video / 
@@ -1426,7 +1487,7 @@ URL:https://www.ticketweb.com/event/david-j-bauhaus-love-sonia-tickets/1511
 END:VEVENT
 BEGIN:VEVENT
 UID:f9df1283548ee7441289@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270417T190000
 DTEND;TZID=America/New_York:20270417T220000
 SUMMARY:The Free Label
@@ -1441,7 +1502,7 @@ URL:https://www.ticketweb.com/event/the-free-label-middle-east-upstairs-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:5c78bcda5a039e010513@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270420T190000
 DTEND;TZID=America/New_York:20270420T220000
 SUMMARY:Hotel Mira\, Pretty Bitter\, Lisa Heller
@@ -1457,7 +1518,7 @@ URL:https://www.ticketweb.com/event/hotel-mira-pretty-bitter-lisa-middle-ea
 END:VEVENT
 BEGIN:VEVENT
 UID:3d61d472d132459a628a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270420T190000
 DTEND;TZID=America/New_York:20270420T220000
 SUMMARY:Nico Play
@@ -1472,7 +1533,7 @@ URL:https://www.ticketweb.com/event/nico-play-middle-east-upstairs-tickets/
 END:VEVENT
 BEGIN:VEVENT
 UID:52c4eb66a4faf19091dd@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270421T183000
 DTEND;TZID=America/New_York:20270421T213000
 SUMMARY:Bay Ledges
@@ -1487,7 +1548,7 @@ URL:https://www.ticketweb.com/event/bay-ledges-sonia-tickets/15105573?pl=mi
 END:VEVENT
 BEGIN:VEVENT
 UID:11e077689b026e1e7953@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270423T183000
 DTEND;TZID=America/New_York:20270423T213000
 SUMMARY:Grayskull Booking Presents : Seven Spires\, Aether Realm\, Lords of
@@ -1503,22 +1564,22 @@ URL:https://www.ticketweb.com/event/grayskull-booking-presents-seven-sonia-
 END:VEVENT
 BEGIN:VEVENT
 UID:5a3f31f3cccec8d78574@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270425T183000
 DTEND;TZID=America/New_York:20270425T213000
 SUMMARY:mike watt & the missingmen
 LOCATION:The Middle East\, Cambridge\, MA
 DESCRIPTION:$33.44\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443?pl=mideas
- tclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-middle-east/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://www.ticketweb.com/event/-mike-watt-the-sonia-tickets/15104443?p
- l=mideastclub&REFID=clientsitewp
+ ://www.ticketweb.com/event/mike-watt-the-missingmen-sonia-tickets/15104443
+ ?pl=mideastclub&REFID=clientsitewp\nMore shows: https://route1live.sugarbi
+ zmusic.com/venues/the-middle-east/\nListed on Route 1 Live. Times and pric
+ es can change\, so check with the venue before you go.
+URL:https://www.ticketweb.com/event/mike-watt-the-missingmen-sonia-tickets/
+ 15104443?pl=mideastclub&REFID=clientsitewp
 END:VEVENT
 BEGIN:VEVENT
 UID:909ea4c5ed0d86997e13@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270425T190000
 DTEND;TZID=America/New_York:20270425T220000
 SUMMARY:Mega Ran\, Spaceman Bob\, Schäffer the Darklord
@@ -1533,7 +1594,7 @@ URL:https://www.ticketweb.com/event/mega-ran-spaceman-bob-schffer-middle-ea
 END:VEVENT
 BEGIN:VEVENT
 UID:f7b2277e76393c33df85@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270429T190000
 DTEND;TZID=America/New_York:20270429T220000
 SUMMARY:Babes In Canyon
@@ -1548,7 +1609,7 @@ URL:https://www.ticketweb.com/event/babes-in-canyon-sonia-tickets/14416324?
 END:VEVENT
 BEGIN:VEVENT
 UID:16ac93dcb0a0e7a6b788@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270505T190000
 DTEND;TZID=America/New_York:20270505T220000
 SUMMARY:Enjambre
@@ -1563,7 +1624,7 @@ URL:https://www.ticketweb.com/event/enjambre-middle-east-downstairs-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:3c7b58462992f6bf503c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270522T210000
 DTEND;TZID=America/New_York:20270523T000000
 SUMMARY:Bass Collective Presents: Bassurgence\, Migz\, Dave The Wave\, Boka
@@ -1578,7 +1639,7 @@ URL:https://www.ticketweb.com/event/bass-collective-presents-bassurgence-mi
 END:VEVENT
 BEGIN:VEVENT
 UID:c2621161cad129b27d82@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270612T190000
 DTEND;TZID=America/New_York:20270612T220000
 SUMMARY:Alfie Jukes – Funny Little Feeling Tour
@@ -1593,7 +1654,7 @@ URL:https://www.ticketweb.com/event/alfie-jukes-funny-middle-east-upstairs-
 END:VEVENT
 BEGIN:VEVENT
 UID:952f4969e9a092deb700@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270626T190000
 DTEND;TZID=America/New_York:20270626T220000
 SUMMARY:Jimmy Dale Surf Trio\, The Electric Heaters
@@ -1608,7 +1669,7 @@ URL:https://www.ticketweb.com/event/jimmy-dale-surf-trio-the-middle-east-up
 END:VEVENT
 BEGIN:VEVENT
 UID:6d7bdd14fe71e3cae8be@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270701T190000
 DTEND;TZID=America/New_York:20270701T220000
 SUMMARY:Sex Mex\, 95 Bulls
@@ -1623,7 +1684,7 @@ URL:https://www.ticketweb.com/event/sex-mex-95-bulls-middle-east-upstairs-t
 END:VEVENT
 BEGIN:VEVENT
 UID:fec7ca6fa126ec9bd70c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270707T190000
 DTEND;TZID=America/New_York:20270707T220000
 SUMMARY:Earth Tongue

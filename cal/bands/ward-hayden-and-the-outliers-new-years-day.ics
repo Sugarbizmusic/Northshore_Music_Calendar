@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:40a27943f95229a5d632@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T160000
 DTEND;TZID=America/New_York:20270101T190000
 SUMMARY:Ward Hayden & The Outliers New Years Day
@@ -42,7 +42,7 @@ URL:https://www.eventbrite.com/e/ward-hayden-the-outliers-new-years-day-tic
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ffaea2786a0d1c8a40@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270101T200000
 DTEND;TZID=America/New_York:20270101T230000
 SUMMARY:Ward Hayden & The Outliers New Years Day

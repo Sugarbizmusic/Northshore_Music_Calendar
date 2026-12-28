@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4a8ce248fcca707f5156@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20261228T203000
 DTEND;TZID=America/New_York:20261228T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -44,7 +44,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:a296f49f5f332abe1a0f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270104T203000
 DTEND;TZID=America/New_York:20270104T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -61,7 +61,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:31fbe83b57c78b3eef92@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270111T203000
 DTEND;TZID=America/New_York:20270111T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -78,7 +78,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:a17c964454c9ab0924c8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270118T203000
 DTEND;TZID=America/New_York:20270118T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -95,7 +95,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:80c336126d0dc2df2d86@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270125T203000
 DTEND;TZID=America/New_York:20270125T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -114,7 +114,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:df25634532ffa1cf7945@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270201T203000
 DTEND;TZID=America/New_York:20270201T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -133,7 +133,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:da5c3a5844bae0e0dc5e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270208T203000
 DTEND;TZID=America/New_York:20270208T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -152,7 +152,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc0a2fab78afa1baa3e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270215T203000
 DTEND;TZID=America/New_York:20270215T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -171,7 +171,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:f83934003d65bfe312b3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270222T203000
 DTEND;TZID=America/New_York:20270222T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -190,7 +190,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:3a4bdb65fb800a315768@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270301T203000
 DTEND;TZID=America/New_York:20270301T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -203,7 +203,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:76167fa8c7ad0ad93901@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270308T203000
 DTEND;TZID=America/New_York:20270308T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -222,7 +222,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2026-ppejb-xz8jt-taahh
 END:VEVENT
 BEGIN:VEVENT
 UID:317f01c40ee45668cb23@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270315T203000
 DTEND;TZID=America/New_York:20270315T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -235,7 +235,7 @@ URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh
 END:VEVENT
 BEGIN:VEVENT
 UID:48234421b151f78da4c1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=America/New_York:20270322T203000
 DTEND;TZID=America/New_York:20270322T233000
 SUMMARY:Jerry Bergonzi Quartet
@@ -245,5 +245,72 @@ DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
  rbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and price
  s can change\, so check with the venue before you go.
 URL:https://www.lilypadinman.com/home/wn7atedz7ex349t
+END:VEVENT
+BEGIN:VEVENT
+UID:30d6d0448abfc102853a@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270329T203000
+DTEND;TZID=America/New_York:20270329T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk\nMore shows: https:/
+ /route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live.
+  Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0618e50b771fac9825@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270405T203000
+DTEND;TZID=America/New_York:20270405T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/wn7atedz7ex349t-8y4wd\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times and
+  prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd
+END:VEVENT
+BEGIN:VEVENT
+UID:a9ecfc3b38a59dd4abad@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270412T203000
+DTEND;TZID=America/New_York:20270412T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa\nMore shows: h
+ ttps://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1
+  Live. Times and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa
+END:VEVENT
+BEGIN:VEVENT
+UID:092bf2b86c78231e0bda@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270419T203000
+DTEND;TZID=America/New_York:20270419T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd\nMore shows: https://rou
+ te1live.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Tim
+ es and prices can change\, so check with the venue before you go.
+URL:https://www.lilypadinman.com/home/wn7atedz7ex349t-8y4wd-56fmd
+END:VEVENT
+BEGIN:VEVENT
+UID:c8075bb365344372f76c@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=America/New_York:20270426T203000
+DTEND;TZID=America/New_York:20270426T233000
+SUMMARY:Jerry Bergonzi Quartet
+LOCATION:The Lilypad\, Cambridge\, MA
+DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
+ lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa-3zhw7\nMore sh
+ ows: https://route1live.sugarbizmusic.com/venues/the-lilypad/\nListed on R
+ oute 1 Live. Times and prices can change\, so check with the venue before 
+ you go.
+URL:https://www.lilypadinman.com/home/jerry-bergonzi-2027-efdnh-wknmk-2saaa
+ -3zhw7
 END:VEVENT
 END:VCALENDAR

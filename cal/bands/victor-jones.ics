@@ -26,8 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:989458c00f5ea7f39eec@route1live.sugarbizmusic.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Victor Jones (Solo Show)
+LOCATION:The Press Room\, Portsmouth\, NH
+DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
+ ressroomnh.com/event/victor-jones-solo-show\nMore shows: https://route1liv
+ e.sugarbizmusic.com/venues/the-press-room/\nListed on Route 1 Live. Times 
+ and prices can change\, so check with the venue before you go.
+URL:https://www.pressroomnh.com/event/victor-jones-solo-show
+END:VEVENT
+BEGIN:VEVENT
 UID:210d89cb200749580f85@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Victor Jones
