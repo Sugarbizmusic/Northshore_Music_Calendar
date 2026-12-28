@@ -6,6 +6,7 @@ Writes, and fully replaces on each run:
   regions/ towns/ venues/ bands/ calendars/                         directory pages
   cal/all.ics, cal/regions/<slug>.ics, cal/venues/<slug>.ics, cal/bands/<slug>.ics
   sitemap.xml
+Adds to data/pages.json, the list of pages ever published; pages with no upcoming shows are kept.
 Nothing here reads the network, and it never edits shows.json or promos.json.
 """
 import json, os, re, html, shutil, hashlib, datetime, zoneinfo, collections
@@ -153,6 +154,9 @@ def event_ld(s):
     m = re.search(r'\$\s?(\d+(?:\.\d{2})?)', s['price'] or '')
     if re.search(r'\bfree\b', s['price'] or '', re.I) or m:
         e['offers'] = {"@type": "Offer", "price": m.group(1) if m else "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": e['url']}
+    e['organizer'] = {"@type": "Organization", "name": s['venue'], "url": s['venue_url'] or e['location']['url']}
+    e['description'] = f"{s['title']} at {s['venue']} in {place(s)}, {dlabel(s['date'])}."
+    e['image'] = f"{SITE}/og-image.png"
     if s['promo']:
         if s['promo'].get('details'): e['description'] = str(s['promo']['details'])[:500]
         th = s['promo'].get('thumb') or ''
@@ -429,6 +433,29 @@ feeds = f'''<h2>All shows</h2>{feed_box('', '', 'every Route 1 Live show')}
 <h2>How it works</h2><ul class="howto"><li><b>iPhone or Mac:</b> tap Subscribe, then Subscribe again in the Calendar app.</li><li><b>Google Calendar:</b> tap Add to Google Calendar on a computer, then Add. It shows on your phone too.</li><li><b>Outlook and others:</b> copy the link and use Add calendar, From internet (or Subscribe from web).</li><li>Calendars refresh on their own, usually every few hours. Google can take up to a day.</li></ul>'''
 dir_page('calendars/', 'Live music calendar feeds · Route 1 Live', 'Subscribe to Route 1 Live in Apple, Google or Outlook Calendar: every show, or just one region, venue or band. New shows appear on their own.',
          'Calendar feeds', 'Put upcoming shows straight into your phone’s calendar. Pick a region, or open any venue or band page for its own feed.', feeds, [('Route 1 Live', '/'), ('Calendar feeds', '/calendars/')])
+
+# ---------- pages with no upcoming shows ----------
+# data/pages.json remembers every venue, town and band page ever published, so old links keep working.
+# These stay out of the sitemap and the directory pages.
+KNOWN_PATH = os.path.join(ROOT, 'data', 'pages.json')
+known = {'venues': {}, 'towns': {}, 'bands': {}}
+if os.path.exists(KNOWN_PATH):
+    with open(KNOWN_PATH) as f: known.update(json.load(f))
+live = {'venues': {VSL[v]: v for v in VEN}, 'towns': {TSL[t]: t for t in TOWNS}, 'bands': {BSL[b]: b for b in BANDS}}
+INDEX = {'venues': 'All venues', 'towns': 'All towns', 'bands': 'All bands'}
+for kind, pages in known.items():
+    for sl, name in pages.items():
+        if sl in live[kind]: continue
+        path = f'{kind}/{sl}/'
+        cr = [('Route 1 Live', '/'), (kind.title(), f'/{kind}/'), (name, f'/{path}')]
+        body = f'''<h1>{esc(name)}</h1>
+<p class="none">No upcoming shows are listed right now. Check back after the next update.</p>
+<p class="acts"><a class="cal" href="/">Open the full calendar</a> · <a href="/{kind}/">{INDEX[kind]}</a></p>'''
+        write(path + 'index.html', page(path, f'{name} · Route 1 Live', f'No upcoming shows are listed for {name} right now.', body, ld_block([crumbs(cr)]), crumb_html(cr)))
+        if kind != 'towns':
+            write(f'cal/{kind}/{sl}.ics', ics(f'{name} on Route 1 Live', f'Upcoming shows: {name}', [], f'{SITE}/{path}'))
+    pages.update(live[kind])
+write('data/pages.json', json.dumps(known, indent=1, sort_keys=True, ensure_ascii=False) + '\n')
 
 # sitemap
 lm = UPDATED

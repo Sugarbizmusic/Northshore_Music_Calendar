@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:The Matt Swanton Band on Route 1 Live
-X-WR-CALDESC:Upcoming The Matt Swanton Band shows
+X-WR-CALDESC:Upcoming shows: The Matt Swanton Band
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:1ae20df0789216ccfa8e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:The Matt Swanton Band
-LOCATION:The Bull Run\, Shirley\, MA
-DESCRIPTION:Venue: The Bull Run\, Shirley\, MA\nDetails: https://tickets.bu
- llrunrestaurant.com/ordertickets.asp?p=2542\nMore shows: https://route1liv
- e.sugarbizmusic.com/venues/the-bull-run/\nListed on Route 1 Live. Times an
- d prices can change\, so check with the venue before you go.
-URL:https://tickets.bullrunrestaurant.com/ordertickets.asp?p=2542
-END:VEVENT
 END:VCALENDAR

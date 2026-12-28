@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Alicia Devereaux on Route 1 Live
-X-WR-CALDESC:Upcoming Alicia Devereaux shows
+X-WR-CALDESC:Upcoming shows: Alicia Devereaux
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:ac45a147b8db20e6c436@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Apthic / Beft / Alicia Devereaux / Hotel Saturn (solo)
-LOCATION:O'Brien's Pub\, Allston\, MA
-DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
- bboston.com/show/apthic-beft-alicia-devereaux/\nMore shows: https://route1
- live.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
-URL:https://obrienspubboston.com/show/apthic-beft-alicia-devereaux/
-END:VEVENT
 END:VCALENDAR

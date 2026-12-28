@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Big Yellow Taxi on Route 1 Live
-X-WR-CALDESC:Upcoming Big Yellow Taxi shows
+X-WR-CALDESC:Upcoming shows: Big Yellow Taxi
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,18 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:db7f9a6efddea6f38d65@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T200000
-DTEND;TZID=America/New_York:20261227T230000
-SUMMARY:Big Yellow Taxi
-LOCATION:Sanctuary\, Maynard\, MA
-DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
- maynard.com/shows/big-yellow-taxi-december-27-2026-794349\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Liv
- e. Times and prices can change\, so check with the venue before you go.
-URL:https://www.sanctuarymaynard.com/shows/big-yellow-taxi-december-27-2026
- -794349
-END:VEVENT
 END:VCALENDAR

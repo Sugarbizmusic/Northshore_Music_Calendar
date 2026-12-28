@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Kabir Sen & Friends on Route 1 Live
-X-WR-CALDESC:Upcoming Kabir Sen & Friends shows
+X-WR-CALDESC:Upcoming shows: Kabir Sen & Friends
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:4dc253ff34959cb2cd51@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T170000
-DTEND;TZID=America/New_York:20261227T200000
-SUMMARY:Kabir Sen & Friends
-LOCATION:Sally O'Brien's\, Somerville\, MA
-DESCRIPTION:Venue: Sally O'Brien's\, Somerville\, MA\nDetails: https://www.
- sallyobriensbar.com/music/\nMore shows: https://route1live.sugarbizmusic.c
- om/venues/sally-o-brien-s/\nListed on Route 1 Live. Times and prices can c
- hange\, so check with the venue before you go.
-URL:https://www.sallyobriensbar.com/music/
-END:VEVENT
 END:VCALENDAR

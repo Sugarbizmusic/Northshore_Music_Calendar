@@ -26,32 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2a480d057b18fb80987f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Benjamin Kassner Quintet
-LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
- scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
- /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
-URL:https://wallyscafe.com/ritual/
-END:VEVENT
-BEGIN:VEVENT
-UID:69ad33b85dda15a27932@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261224T190000
-DTEND;TZID=America/New_York:20261224T220000
-SUMMARY:Benjamin Kassner Quintet
-LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
- scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
- /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
-URL:https://wallyscafe.com/ritual/
-END:VEVENT
-BEGIN:VEVENT
 UID:05c41010a567990c2d58@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T190000

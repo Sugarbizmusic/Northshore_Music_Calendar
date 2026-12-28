@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8e1dc0410a34208b3fa7@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Grain Thief
-LOCATION:The Burren\, Somerville\, MA
-DESCRIPTION:free\nVenue: The Burren\, Somerville\, MA\nDetails: https://www
- .burren.com/music.html#:~:text=December%2023\nMore shows: https://route1li
- ve.sugarbizmusic.com/venues/the-burren/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
-URL:https://www.burren.com/music.html#:~:text=December%2023
-END:VEVENT
-BEGIN:VEVENT
 UID:216d19ac8a2c9f3ecf6e@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T190000

@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Chris Stovall Brown on Route 1 Live
-X-WR-CALDESC:Upcoming Chris Stovall Brown shows
+X-WR-CALDESC:Upcoming shows: Chris Stovall Brown
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:5ae8b8a61c99f5e85e0c@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Chris Stovall Brown
-LOCATION:The Beehive\, Boston\, MA
-DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
- oston.com/event-details/chris-stovall-brown-3\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/the-beehive/\nListed on Route 1 Live. Times a
- nd prices can change\, so check with the venue before you go.
-URL:https://www.beehiveboston.com/event-details/chris-stovall-brown-3
-END:VEVENT
 END:VCALENDAR

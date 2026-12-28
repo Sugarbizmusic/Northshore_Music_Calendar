@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5182746e77c142743d8f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T210000
-DTEND;TZID=America/New_York:20261227T000000
-SUMMARY:Street Talk (party covers)
-LOCATION:Minglewood Harborside\, Gloucester\, MA
-DESCRIPTION:Venue: Minglewood Harborside\, Gloucester\, MA\nDetails: https:
- //www.minglewoodharborside.com/events/street-talk-0553196f\nMore shows: ht
- tps://route1live.sugarbizmusic.com/venues/minglewood-harborside/\nListed o
- n Route 1 Live. Times and prices can change\, so check with the venue befo
- re you go.
-URL:https://www.minglewoodharborside.com/events/street-talk-0553196f
-END:VEVENT
-BEGIN:VEVENT
 UID:4181a0544ff9c7131d6f@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T223000

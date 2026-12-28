@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6428cbe417b2071bd77f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T201500
-DTEND;TZID=America/New_York:20261223T231500
-SUMMARY:Gill Aharon Trio
-LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
- lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8l
- xnm-y8dpe\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lil
- ypad/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
-URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
- -pcxzb-zhkjk-8lxnm-y8dpe
-END:VEVENT
-BEGIN:VEVENT
 UID:fbb35bbe08c11cad3a4d@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T201500

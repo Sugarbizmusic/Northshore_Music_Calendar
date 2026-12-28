@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:54c27418c94425d1011b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Playing Dead - Grateful Wednesday Residency
-LOCATION:Soundcheck Studios\, Pembroke\, MA
-DESCRIPTION:Venue: Soundcheck Studios\, Pembroke\, MA\nDetails: https://www
- .soundcheck-studios.com/shows/playing-dead-grateful-wednesday-residency-23
- -dec\nMore shows: https://route1live.sugarbizmusic.com/venues/soundcheck-s
- tudios/\nListed on Route 1 Live. Times and prices can change\, so check wi
- th the venue before you go.
-URL:https://www.soundcheck-studios.com/shows/playing-dead-grateful-wednesda
- y-residency-23-dec
-END:VEVENT
-BEGIN:VEVENT
 UID:41e63062ca998770df01@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270102

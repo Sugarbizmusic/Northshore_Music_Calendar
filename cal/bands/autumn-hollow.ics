@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Autumn Hollow on Route 1 Live
-X-WR-CALDESC:Upcoming Autumn Hollow shows
+X-WR-CALDESC:Upcoming shows: Autumn Hollow
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,19 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:cf4ad711e949721d8a7f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T173000
-DTEND;TZID=America/New_York:20261226T203000
-SUMMARY:Autumn Hollow (barside)
-LOCATION:Sanctuary\, Maynard\, MA
-DESCRIPTION:Free\nVenue: Sanctuary\, Maynard\, MA\nDetails: https://www.san
- ctuarymaynard.com/shows/autumn-hollow-barside-december-26-2026-803305\nMor
- e shows: https://route1live.sugarbizmusic.com/venues/sanctuary/\nListed on
-  Route 1 Live. Times and prices can change\, so check with the venue befor
- e you go.
-URL:https://www.sanctuarymaynard.com/shows/autumn-hollow-barside-december-2
- 6-2026-803305
-END:VEVENT
 END:VCALENDAR

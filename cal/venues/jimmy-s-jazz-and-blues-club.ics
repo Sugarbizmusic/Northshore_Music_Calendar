@@ -26,35 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2114b0d8e240ff45074e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T223000
-SUMMARY:Warren Wolf's Christmas Vibes
-LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
-DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
- tps://jimmysoncongress.com/event/warren-wolfs-christmas-vibes/\nMore shows
- : https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-blues-club/
- \nListed on Route 1 Live. Times and prices can change\, so check with the 
- venue before you go.
-URL:https://jimmysoncongress.com/event/warren-wolfs-christmas-vibes/
-END:VEVENT
-BEGIN:VEVENT
-UID:d311967a927749ebf58b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T100000
-DTEND;TZID=America/New_York:20261227T130000
-SUMMARY:Jimmy’s Jazz Brunch: Bryan Killough Trio
-LOCATION:Jimmy's Jazz & Blues Club\, Portsmouth\, NH
-DESCRIPTION:Venue: Jimmy's Jazz & Blues Club\, Portsmouth\, NH\nDetails: ht
- tps://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-trio/\n
- More shows: https://route1live.sugarbizmusic.com/venues/jimmy-s-jazz-and-b
- lues-club/\nListed on Route 1 Live. Times and prices can change\, so check
-  with the venue before you go.
-URL:https://jimmysoncongress.com/event/jimmys-jazz-brunch-bryan-killough-tr
- io/
-END:VEVENT
-BEGIN:VEVENT
 UID:6366fd3cd20d24a1a467@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T190000

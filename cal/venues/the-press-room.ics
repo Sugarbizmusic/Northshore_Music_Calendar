@@ -26,48 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d5c47d3158f815042759@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Rob Bellamy & The Rebel Hearts w/ Old Tom
-LOCATION:The Press Room\, Portsmouth\, NH
-DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
- ressroomnh.com/event/rob-bellamy-the-rebel-hearts-w-old-tom\nMore shows: h
- ttps://route1live.sugarbizmusic.com/venues/the-press-room/\nListed on Rout
- e 1 Live. Times and prices can change\, so check with the venue before you
-  go.
-URL:https://www.pressroomnh.com/event/rob-bellamy-the-rebel-hearts-w-old-to
- m
-END:VEVENT
-BEGIN:VEVENT
-UID:dbbee7599d6fc5125b1f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:73 Duster w/ The Jarred Garneau Group
-LOCATION:The Press Room\, Portsmouth\, NH
-DESCRIPTION:Venue: The Press Room\, Portsmouth\, NH\nDetails: https://www.p
- ressroomnh.com/event/73-duster-w-the-jarred-garneau-group\nMore shows: htt
- ps://route1live.sugarbizmusic.com/venues/the-press-room/\nListed on Route 
- 1 Live. Times and prices can change\, so check with the venue before you g
- o.
-URL:https://www.pressroomnh.com/event/73-duster-w-the-jarred-garneau-group
-END:VEVENT
-BEGIN:VEVENT
-UID:13df25f7224d1edce5d5@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Celtic Session (downstairs)
-LOCATION:The Press Room\, Portsmouth\, NH
-DESCRIPTION:Free\nVenue: The Press Room\, Portsmouth\, NH\nDetails: https:/
- /www.pressroomnh.com/event/celtic-session-b9d6b\nMore shows: https://route
- 1live.sugarbizmusic.com/venues/the-press-room/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
-URL:https://www.pressroomnh.com/event/celtic-session-b9d6b
-END:VEVENT
-BEGIN:VEVENT
 UID:dd442dbe87ed85fc2dd5@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261228

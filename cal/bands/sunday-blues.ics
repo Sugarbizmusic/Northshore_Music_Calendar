@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sunday Blues on Route 1 Live
-X-WR-CALDESC:Upcoming Sunday Blues shows
+X-WR-CALDESC:Upcoming shows: Sunday Blues
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,19 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:37098848d18f5a164d21@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Sunday Blues with Bruce Bears & Friends
-LOCATION:The Beehive\, Boston\, MA
-DESCRIPTION:Venue: The Beehive\, Boston\, MA\nDetails: https://www.beehiveb
- oston.com/event-details/sunday-blues-with-bruce-bears-friends-2026-12-27-1
- 9-30\nMore shows: https://route1live.sugarbizmusic.com/venues/the-beehive/
- \nListed on Route 1 Live. Times and prices can change\, so check with the 
- venue before you go.
-URL:https://www.beehiveboston.com/event-details/sunday-blues-with-bruce-bea
- rs-friends-2026-12-27-19-30
-END:VEVENT
 END:VCALENDAR

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d95a0072d4191aacabf6@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T160000
-DTEND;TZID=America/New_York:20261227T190000
-SUMMARY:Slow Boat Home
-LOCATION:The Square Root\, Roslindale\, MA
-DESCRIPTION:Venue: The Square Root\, Roslindale\, MA\nDetails: https://squa
- rerootrozzie.com/events/\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-square-root/\nListed on Route 1 Live. Times and prices can cha
- nge\, so check with the venue before you go.
-URL:https://squarerootrozzie.com/events/
-END:VEVENT
-BEGIN:VEVENT
 UID:71a80dc7947580648e34@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000

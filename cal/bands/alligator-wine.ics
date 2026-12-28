@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Alligator Wine on Route 1 Live
-X-WR-CALDESC:Upcoming Alligator Wine shows
+X-WR-CALDESC:Upcoming shows: Alligator Wine
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:e5a71174cf356a7453b4@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T200000
-DTEND;TZID=America/New_York:20261227T230000
-SUMMARY:Alligator Wine: After Party for Grateful Dead Ball
-LOCATION:Chianti Bar & Lounge\, Beverly\, MA
-DESCRIPTION:Venue: Chianti Bar & Lounge\, Beverly\, MA\nDetails: https://ww
- w.chiantibeverlyma.com/our-calendar\nMore shows: https://route1live.sugarb
- izmusic.com/venues/chianti-bar-and-lounge/\nListed on Route 1 Live. Times 
- and prices can change\, so check with the venue before you go.
-URL:https://www.chiantibeverlyma.com/our-calendar
-END:VEVENT
 END:VCALENDAR

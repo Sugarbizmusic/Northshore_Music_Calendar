@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:The AUX on Route 1 Live
-X-WR-CALDESC:Upcoming The AUX shows
+X-WR-CALDESC:Upcoming shows: The AUX
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:03f3237de912244f2bff@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T200000
-DTEND;TZID=America/New_York:20261223T230000
-SUMMARY:The AUX\, Gia Greene\, Eggy Benedict\, Kevin King
-LOCATION:Faces Brewing\, Malden\, MA
-DESCRIPTION:$10\nVenue: Faces Brewing\, Malden\, MA\nDetails: https://www.f
- acesbrewing.com/events/p/theaux\nMore shows: https://route1live.sugarbizmu
- sic.com/venues/faces-brewing/\nListed on Route 1 Live. Times and prices ca
- n change\, so check with the venue before you go.
-URL:https://www.facesbrewing.com/events/p/theaux
-END:VEVENT
 END:VCALENDAR

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a62fb0be863767ee5a86@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T200000
-DTEND;TZID=America/New_York:20261226T230000
-SUMMARY:Bearly Dead
-LOCATION:Sanctuary\, Maynard\, MA
-DESCRIPTION:Venue: Sanctuary\, Maynard\, MA\nDetails: https://www.sanctuary
- maynard.com/shows/bearly-dead-december-26-2026-727197\nMore shows: https:/
- /route1live.sugarbizmusic.com/venues/sanctuary/\nListed on Route 1 Live. T
- imes and prices can change\, so check with the venue before you go.
-URL:https://www.sanctuarymaynard.com/shows/bearly-dead-december-26-2026-727
- 197
-END:VEVENT
-BEGIN:VEVENT
 UID:561cc505337aa436f796@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270723T200000

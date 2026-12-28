@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:988bffe4c6d25e4e3cf1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T213000
-DTEND;TZID=America/New_York:20261227T003000
-SUMMARY:Storrow Saturday
-LOCATION:The Cantab Lounge\, Cambridge\, MA
-DESCRIPTION:$10\nVenue: The Cantab Lounge\, Cambridge\, MA\nDetails: https:
- //tunehatch.com/shows/bca4958a-6aa6-49f9-bbc9-3b0affd0c44f\nMore shows: ht
- tps://route1live.sugarbizmusic.com/venues/the-cantab-lounge/\nListed on Ro
- ute 1 Live. Times and prices can change\, so check with the venue before y
- ou go.
-URL:https://tunehatch.com/shows/bca4958a-6aa6-49f9-bbc9-3b0affd0c44f
-END:VEVENT
-BEGIN:VEVENT
 UID:a9d7970e68bee5f79adf@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270130T213000

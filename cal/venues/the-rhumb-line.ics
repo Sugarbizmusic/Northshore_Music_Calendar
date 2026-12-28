@@ -26,58 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f67ab213753f074431da@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Matt Rich & Guest
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:9ad1b8ca1e7f8f973a3b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T173000
-DTEND;TZID=America/New_York:20261226T203000
-SUMMARY:Orville Giddings
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:cceab430c18b50b215d3@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T203000
-DTEND;TZID=America/New_York:20261226T233000
-SUMMARY:Orville Giddings Band
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:ba209c12a2a458f64055@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T173000
-DTEND;TZID=America/New_York:20261227T203000
-SUMMARY:The Deep Blue Blues Band
-LOCATION:The Rhumb Line\, Gloucester\, MA
-DESCRIPTION:Venue: The Rhumb Line\, Gloucester\, MA\nDetails: https://www.t
- herhumbline.com/calendar\nMore shows: https://route1live.sugarbizmusic.com
- /venues/the-rhumb-line/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://www.therhumbline.com/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:97a081563123c4b28b1a@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T180000

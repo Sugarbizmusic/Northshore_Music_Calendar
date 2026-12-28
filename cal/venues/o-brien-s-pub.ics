@@ -26,45 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:46e47001f20a371e8351@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Always Bethany / Walshy / Alfred Be Loud
-LOCATION:O'Brien's Pub\, Allston\, MA
-DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
- bboston.com/show/always-bethany-walshy-alfred-be-loud/\nMore shows: https:
- //route1live.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Li
- ve. Times and prices can change\, so check with the venue before you go.
-URL:https://obrienspubboston.com/show/always-bethany-walshy-alfred-be-loud/
-END:VEVENT
-BEGIN:VEVENT
-UID:e131f5b9d8833b4d1f4a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Naturally Happening / LAZARUS / Mailman Dan
-LOCATION:O'Brien's Pub\, Allston\, MA
-DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
- bboston.com/show/naturally-happening-lazarus/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
-URL:https://obrienspubboston.com/show/naturally-happening-lazarus/
-END:VEVENT
-BEGIN:VEVENT
-UID:ac45a147b8db20e6c436@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Apthic / Beft / Alicia Devereaux / Hotel Saturn (solo)
-LOCATION:O'Brien's Pub\, Allston\, MA
-DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
- bboston.com/show/apthic-beft-alicia-devereaux/\nMore shows: https://route1
- live.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Live. Time
- s and prices can change\, so check with the venue before you go.
-URL:https://obrienspubboston.com/show/apthic-beft-alicia-devereaux/
-END:VEVENT
-BEGIN:VEVENT
 UID:7507f5eb8aa63e7549b4@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T190000

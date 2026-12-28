@@ -26,49 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ae9948dd2c3fdda8d135@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Cozy Throne\, Two Minutes Out\, and Peach Hat
-LOCATION:Flask Lounge\, Portland\, ME
-DESCRIPTION:Venue: Flask Lounge\, Portland\, ME\nDetails: https://songkick.
- com/concerts/43566168-cozy-throne-at-flask-lounge\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/flask-lounge/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43566168-cozy-throne-at-flask-lounge
-END:VEVENT
-BEGIN:VEVENT
-UID:3fcf9ad117ead160239d@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Katie Matzell
-LOCATION:One Longfellow Square\, Portland\, ME
-DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
- www.songkick.com/concerts/43589081-katie-matzell-at-one-longfellow-square\
- nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
- uare/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
-URL:https://www.songkick.com/concerts/43589081-katie-matzell-at-one-longfel
- low-square
-END:VEVENT
-BEGIN:VEVENT
-UID:eaeb80759de3cc92e693@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Katie Matzell
-LOCATION:One Longfellow Square\, Portland\, ME
-DESCRIPTION:Venue: One Longfellow Square\, Portland\, ME\nDetails: https://
- www.songkick.com/concerts/43589084-katie-matzell-at-one-longfellow-square\
- nMore shows: https://route1live.sugarbizmusic.com/venues/one-longfellow-sq
- uare/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
-URL:https://www.songkick.com/concerts/43589084-katie-matzell-at-one-longfel
- low-square
-END:VEVENT
-BEGIN:VEVENT
 UID:681e69f5917c3ac3ab87@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20261231

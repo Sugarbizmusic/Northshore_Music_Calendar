@@ -26,32 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bb638925fcd2fe73e64b@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261225T220000
-DTEND;TZID=America/New_York:20261226T010000
-SUMMARY:Noah Preminger Quintet
-LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
- scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
- /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
-URL:https://wallyscafe.com/ritual/
-END:VEVENT
-BEGIN:VEVENT
-UID:45985a7c76d750792439@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T220000
-DTEND;TZID=America/New_York:20261227T010000
-SUMMARY:Noah Preminger Quintet
-LOCATION:Wally's Cafe\, Boston\, MA
-DESCRIPTION:free\nVenue: Wally's Cafe\, Boston\, MA\nDetails: https://wally
- scafe.com/ritual/\nMore shows: https://route1live.sugarbizmusic.com/venues
- /wally-s-cafe/\nListed on Route 1 Live. Times and prices can change\, so c
- heck with the venue before you go.
-URL:https://wallyscafe.com/ritual/
-END:VEVENT
-BEGIN:VEVENT
 UID:0b30d6b83bb8a4437b2b@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270101T220000

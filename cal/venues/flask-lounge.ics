@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Flask Lounge on Route 1 Live
-X-WR-CALDESC:Upcoming live music at Flask Lounge\, Portland
+X-WR-CALDESC:Upcoming shows: Flask Lounge
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:ae9948dd2c3fdda8d135@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Cozy Throne\, Two Minutes Out\, and Peach Hat
-LOCATION:Flask Lounge\, Portland\, ME
-DESCRIPTION:Venue: Flask Lounge\, Portland\, ME\nDetails: https://songkick.
- com/concerts/43566168-cozy-throne-at-flask-lounge\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/flask-lounge/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43566168-cozy-throne-at-flask-lounge
-END:VEVENT
 END:VCALENDAR

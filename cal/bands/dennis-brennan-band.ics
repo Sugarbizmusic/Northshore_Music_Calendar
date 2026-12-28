@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Dennis Brennan Band on Route 1 Live
-X-WR-CALDESC:Upcoming Dennis Brennan Band shows
+X-WR-CALDESC:Upcoming shows: Dennis Brennan Band
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:27e81aabdbb9abbf9987@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T193000
-DTEND;TZID=America/New_York:20261226T223000
-SUMMARY:Dennis Brennan Band
-LOCATION:Sally O'Brien's\, Somerville\, MA
-DESCRIPTION:$10\nVenue: Sally O'Brien's\, Somerville\, MA\nDetails: https:/
- /www.sallyobriensbar.com/music/\nMore shows: https://route1live.sugarbizmu
- sic.com/venues/sally-o-brien-s/\nListed on Route 1 Live. Times and prices 
- can change\, so check with the venue before you go.
-URL:https://www.sallyobriensbar.com/music/
-END:VEVENT
 END:VCALENDAR

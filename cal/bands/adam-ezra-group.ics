@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:29555603c969c205c5bb@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T200000
-DTEND;TZID=America/New_York:20261226T230000
-SUMMARY:Adam Ezra Group\, Jeff Kazee
-LOCATION:Narrows Center for the Arts\, Fall River\, MA
-DESCRIPTION:Venue: Narrows Center for the Arts\, Fall River\, MA\nDetails: 
- https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-center-f
- or-the-arts\nMore shows: https://route1live.sugarbizmusic.com/venues/narro
- ws-center-for-the-arts/\nListed on Route 1 Live. Times and prices can chan
- ge\, so check with the venue before you go.
-URL:https://songkick.com/concerts/43374794-adam-ezra-group-at-narrows-cente
- r-for-the-arts
-END:VEVENT
-BEGIN:VEVENT
 UID:f6ce105e096163232aaf@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270313T200000

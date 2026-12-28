@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rotimi on Route 1 Live
-X-WR-CALDESC:Upcoming Rotimi shows
+X-WR-CALDESC:Upcoming shows: Rotimi
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:b966f6e8e4f113c75616@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T223000
-SUMMARY:Rotimi
-LOCATION:City Winery Boston\, Boston\, MA
-DESCRIPTION:$42\nVenue: City Winery Boston\, Boston\, MA\nDetails: https://
- tickets.citywinery.com/event/rotimi-dcln92\nMore shows: https://route1live
- .sugarbizmusic.com/venues/city-winery-boston/\nListed on Route 1 Live. Tim
- es and prices can change\, so check with the venue before you go.
-URL:https://tickets.citywinery.com/event/rotimi-dcln92
-END:VEVENT
 END:VCALENDAR

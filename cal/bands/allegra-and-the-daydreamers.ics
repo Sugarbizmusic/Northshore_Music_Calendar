@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Allegra & the Daydreamers on Route 1 Live
-X-WR-CALDESC:Upcoming Allegra & the Daydreamers shows
+X-WR-CALDESC:Upcoming shows: Allegra & the Daydreamers
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:2ffb41b988e8d7d64c4e@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T180000
-DTEND;TZID=America/New_York:20261226T210000
-SUMMARY:Allegra & the Daydreamers
-LOCATION:NBPT Brewing\, Newburyport\, MA
-DESCRIPTION:Venue: NBPT Brewing\, Newburyport\, MA\nDetails: https://www.nb
- ptbrewing.com/events-list/allegra-the-daydreamers\nMore shows: https://rou
- te1live.sugarbizmusic.com/venues/nbpt-brewing/\nListed on Route 1 Live. Ti
- mes and prices can change\, so check with the venue before you go.
-URL:https://www.nbptbrewing.com/events-list/allegra-the-daydreamers
-END:VEVENT
 END:VCALENDAR

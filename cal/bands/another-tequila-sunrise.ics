@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Another Tequila Sunrise on Route 1 Live
-X-WR-CALDESC:Upcoming Another Tequila Sunrise shows
+X-WR-CALDESC:Upcoming shows: Another Tequila Sunrise
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,34 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:8771bef39d2e714c4b10@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T200000
-DTEND;TZID=America/New_York:20261226T230000
-SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
-LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles/
- \nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\nL
- isted on Route 1 Live. Times and prices can change\, so check with the ven
- ue before you go.
-URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
- gles/
-END:VEVENT
-BEGIN:VEVENT
-UID:de35c4cfe686dee0dbb1@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T140000
-DTEND;TZID=America/New_York:20261227T170000
-SUMMARY:Another Tequila Sunrise - Tribute to the Eagles
-LOCATION:Spire Center\, Plymouth\, MA
-DESCRIPTION:$38.20 to $42\nVenue: Spire Center\, Plymouth\, MA\nDetails: ht
- tps://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-eagles-
- 2/\nMore shows: https://route1live.sugarbizmusic.com/venues/spire-center/\
- nListed on Route 1 Live. Times and prices can change\, so check with the v
- enue before you go.
-URL:https://spirecenter.org/event/another-tequila-sunrise-tribute-to-the-ea
- gles-2/
-END:VEVENT
 END:VCALENDAR

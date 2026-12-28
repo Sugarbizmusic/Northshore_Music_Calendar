@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:LAZARUS on Route 1 Live
-X-WR-CALDESC:Upcoming LAZARUS shows
+X-WR-CALDESC:Upcoming shows: LAZARUS
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,17 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:e131f5b9d8833b4d1f4a@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Naturally Happening / LAZARUS / Mailman Dan
-LOCATION:O'Brien's Pub\, Allston\, MA
-DESCRIPTION:Venue: O'Brien's Pub\, Allston\, MA\nDetails: https://obrienspu
- bboston.com/show/naturally-happening-lazarus/\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/o-brien-s-pub/\nListed on Route 1 Live. Times
-  and prices can change\, so check with the venue before you go.
-URL:https://obrienspubboston.com/show/naturally-happening-lazarus/
-END:VEVENT
 END:VCALENDAR

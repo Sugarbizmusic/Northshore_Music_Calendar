@@ -26,34 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6428cbe417b2071bd77f@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T201500
-DTEND;TZID=America/New_York:20261223T231500
-SUMMARY:Gill Aharon Trio
-LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$10\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
- lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7-pcxzb-zhkjk-8l
- xnm-y8dpe\nMore shows: https://route1live.sugarbizmusic.com/venues/the-lil
- ypad/\nListed on Route 1 Live. Times and prices can change\, so check with
-  the venue before you go.
-URL:https://www.lilypadinman.com/home/gat2026-z72zc-tj945-amlsk-6353h-dasr7
- -pcxzb-zhkjk-8lxnm-y8dpe
-END:VEVENT
-BEGIN:VEVENT
-UID:5eafc81ec543694b7399@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261227T190000
-DTEND;TZID=America/New_York:20261227T220000
-SUMMARY:Chacra Blues
-LOCATION:The Lilypad\, Cambridge\, MA
-DESCRIPTION:$15\nVenue: The Lilypad\, Cambridge\, MA\nDetails: https://www.
- lilypadinman.com/home/2026/12/27/chacra-blues\nMore shows: https://route1l
- ive.sugarbizmusic.com/venues/the-lilypad/\nListed on Route 1 Live. Times a
- nd prices can change\, so check with the venue before you go.
-URL:https://www.lilypadinman.com/home/2026/12/27/chacra-blues
-END:VEVENT
-BEGIN:VEVENT
 UID:e7edf06763a4f2d397ec@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261228T190000

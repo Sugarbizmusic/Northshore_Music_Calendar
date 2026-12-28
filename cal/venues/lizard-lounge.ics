@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3ee4511cddf3dd8d13d8@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T200000
-DTEND;TZID=America/New_York:20261223T230000
-SUMMARY:Sol Fyah Christmas : A Jazzy Reggae Night With Safiya
-LOCATION:Lizard Lounge\, Cambridge\, MA
-DESCRIPTION:$17\nVenue: Lizard Lounge\, Cambridge\, MA\nDetails: https://ww
- w.eventbrite.com/e/sol-fyah-christmas-a-jazzy-reggae-night-with-safiya-tic
- kets-2003834282280\nMore shows: https://route1live.sugarbizmusic.com/venue
- s/lizard-lounge/\nListed on Route 1 Live. Times and prices can change\, so
-  check with the venue before you go.
-URL:https://www.eventbrite.com/e/sol-fyah-christmas-a-jazzy-reggae-night-wi
- th-safiya-tickets-2003834282280
-END:VEVENT
-BEGIN:VEVENT
 UID:5a4aa5917cec216d68a3@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20261230T200000

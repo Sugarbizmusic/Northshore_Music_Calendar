@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bef523755b28c56a33ad@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T220000
-SUMMARY:Jared Hanrahan
-LOCATION:Dante's at Firefly's\, Marlborough\, MA
-DESCRIPTION:Free\nVenue: Dante's at Firefly's\, Marlborough\, MA\nDetails: 
- https://www.fireflysbbq.com/dantes\nMore shows: https://route1live.sugarbi
- zmusic.com/venues/dante-s-at-firefly-s/\nListed on Route 1 Live. Times and
-  prices can change\, so check with the venue before you go.
-URL:https://www.fireflysbbq.com/dantes
-END:VEVENT
-BEGIN:VEVENT
 UID:2c772e48b696c746282f@route1live.sugarbizmusic.com
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=America/New_York:20270102T183000

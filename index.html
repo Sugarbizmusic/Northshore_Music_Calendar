@@ -786,6 +786,9 @@ function eventLD(r){
  const e={"@type":"MusicEvent",name:r[5],startDate:ldStart(r[0],r[1]),eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
   location:{"@type":"Place",name:r[2],address:{"@type":"PostalAddress",addressLocality:r[3]||undefined,addressRegion:ldState(r[4]),addressCountry:"US"}},
   performer:{"@type":"MusicGroup",name:r[10]||r[5]},url:p?pubUrl(p):(/^https:\/\//.test(r[7]||'')?r[7]:PUBLIC_URL)};
+ e.organizer={"@type":"Organization",name:r[2],url:/^https:\/\//.test(r[9]||'')?r[9]:PUBLIC_URL};
+ e.description=`${r[5]} at ${r[2]} in ${r[3]?r[3]+', ':''}${ldState(r[4])}, ${new Date(r[0]+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}.`;
+ e.image=PUBLIC_URL+'og-image.png';
  if(p){const im=[imgUrl(p.thumb),...pImgs(p)].filter(Boolean).map(abs);if(im.length)e.image=im;if(p.details)e.description=String(p.details).slice(0,500);if(p.end)e.endDate=ldStart(r[0],p.end)}
  const pt=String(p?(price.type==='free'?'free':price.pr||p.price||''):r[6]||'');const pm=/\$\s?(\d+(?:\.\d{2})?)/.exec(pt);
  if(/\bfree\b/i.test(pt)||pm)e.offers={"@type":"Offer",price:pm?pm[1]:"0",priceCurrency:"USD",availability:"https://schema.org/InStock",url:e.url};

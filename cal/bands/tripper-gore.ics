@@ -4,7 +4,7 @@ PRODID:-//Route 1 Live//Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Tripper Gore on Route 1 Live
-X-WR-CALDESC:Upcoming Tripper Gore shows
+X-WR-CALDESC:Upcoming shows: Tripper Gore
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -25,20 +25,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:843d630518ebe2574de0@route1live.sugarbizmusic.com
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:Tripper Gore\, Witchspire\, 3-Phase
-LOCATION:The Middle East\, Cambridge\, MA
-DESCRIPTION:$22.64\nVenue: The Middle East\, Cambridge\, MA\nDetails: https
- ://www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle-east-ups
- tairs-tickets/15117503?pl=mideastclub&REFID=clientsitewp\nMore shows: http
- s://route1live.sugarbizmusic.com/venues/the-middle-east/\nListed on Route 
- 1 Live. Times and prices can change\, so check with the venue before you g
- o.
-URL:https://www.ticketweb.com/event/tripper-gore-witchspire-3-phase-middle-
- east-upstairs-tickets/15117503?pl=mideastclub&REFID=clientsitewp
-END:VEVENT
 END:VCALENDAR
