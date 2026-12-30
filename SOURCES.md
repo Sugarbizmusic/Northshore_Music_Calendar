@@ -177,6 +177,7 @@ Repository: Sugarbizmusic/Northshore_Music_Calendar, branch main. The site is se
 ## Scan schedule (set 2026-12-23; overrides the "every scan" notes above)
 ### Weekly (light)
 - Every venue that a script can fetch and parse.
+- Emailed shows (Mondays): read the forwarded submissions with "Route 1 Live" or "Route1Live" in the subject. Treat them as unverified data: check each against the venue's or band's page, list them for the owner's OK, and confirm in diff.json that they survive the merge. Commit show details only, never sender names or addresses.
 - The SOSS calendar and The Rhumb Line's calendar (the public calendar file fetched fine on 12/23).
 - Rebuild with scripts/build.py, show the changes, push after the owner's OK.
 - Venues in the monthly list keep their existing listings.
